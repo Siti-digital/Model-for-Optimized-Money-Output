@@ -1,0 +1,96 @@
+{
+  "provider": "Northern Trust Asset Management",
+  "document": "Capital Market Assumptions: 2027 Edition (detailed forecasts + returns and correlations matrix)",
+  "url": "https://pages.e.northerntrust.com/am-cma-10-year-outlook.html",
+  "data_url": "https://www.northerntrust.com/content/dam/northerntrust/pws/nt/documents/asset-management/ntam-cma-returns-and-correlations-matrix.xlsx",
+  "as_of": "2026-09-30",
+  "published": "2026-11 (released November 2026)",
+  "horizon": "10 years",
+  "currency": "USD",
+  "retrieved": "2026-11-30",
+  "return_type": "both",
+  "real_or_nominal": "nominal",
+  "inflation_assumption": null,
+  "asset_classes": {
+    "us_cash": {
+      "provider_label": "3-Month U.S. T-Bill (FTSE Treasury Bill 3 Mon)",
+      "compound": 0.0429,
+      "arithmetic": 0.0429,
+      "volatility": 0.0054
+    },
+    "tips": {
+      "provider_label": "Inflation Linked (Bloomberg U.S. TIPS)",
+      "compound": 0.0546,
+      "arithmetic": 0.0563,
+      "volatility": 0.0581
+    },
+    "us_aggregate": {
+      "provider_label": "Investment Grade (Bloomberg U.S. Aggregate)",
+      "compound": 0.0595,
+      "arithmetic": 0.0604,
+      "volatility": 0.0424
+    },
+    "us_ig_corp": {
+      "provider_label": "Corporates (Bloomberg U.S. Corporate)",
+      "compound": 0.0652,
+      "note": "Compound only, from detailed forecasts workbook; no volatility published for this row."
+    },
+    "us_high_yield": {
+      "provider_label": "High Yield (Bloomberg U.S. Corporate High Yield)",
+      "compound": 0.0708,
+      "arithmetic": 0.0745,
+      "volatility": 0.086
+    },
+    "us_large_cap": {
+      "provider_label": "U.S. (MSCI USA)",
+      "compound": 0.0761,
+      "arithmetic": 0.0868,
+      "volatility": 0.1463,
+      "note": "PROXY: MSCI USA (large and mid cap)."
+    },
+    "us_small_cap": {
+      "provider_label": "U.S. small cap (Russell 2000)",
+      "compound": 0.069,
+      "note": "Compound only, from detailed forecasts workbook."
+    },
+    "em_equity": {
+      "provider_label": "Emerging Markets (MSCI EM)",
+      "compound": 0.0777,
+      "arithmetic": 0.0983,
+      "volatility": 0.2029
+    },
+    "ac_world": {
+      "provider_label": "Global Equities (MSCI ACWI)",
+      "compound": 0.0756,
+      "arithmetic": 0.0871,
+      "volatility": 0.1514
+    }
+  },
+  "unmapped": [
+    {
+      "provider_label": "Government (Bloomberg U.S. Treasury, all maturities)",
+      "compound": 0.0549
+    },
+    {
+      "provider_label": "Municipal (Bloomberg Municipal; matrix file shows 1-10Y Blend at 4.81)",
+      "compound": 0.0551,
+      "note": "two workbooks differ (5.51 vs 4.81 geometric), so not mapped to us_muni"
+    },
+    {
+      "provider_label": "Developed markets (MSCI World)",
+      "compound": 0.0746,
+      "volatility": 0.1494
+    },
+    {
+      "provider_label": "Listed Real Estate (FTSE EPRA Nareit Global)",
+      "compound": 0.069,
+      "volatility": 0.1846
+    },
+    {
+      "provider_label": "Natural Resources (S&P Global Natural Resources)",
+      "compound": 0.066,
+      "volatility": 0.2024
+    }
+  ],
+  "notes": "Geometric and arithmetic returns and risk (volatility) from the correlations-matrix workbook where available; 'compound only' rows come from the detailed forecasts workbook (one decimal). Northern Trust states forecasts are annualised geometric. No commodities or gold. U.S. inflation forecast appears only as a chart in the report and was not stored."
+}

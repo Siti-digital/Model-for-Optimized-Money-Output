@@ -1,0 +1,228 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+\usepackage[T1]{fontenc}
+\usepackage[scaled=0.95]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{booktabs,tabularx,graphicx,tikz}
+\usetikzlibrary{positioning,arrows.meta}
+\definecolor{ink}{HTML}{111827}\definecolor{muted}{HTML}{4B5563}\definecolor{brand}{HTML}{4F46E5}
+\definecolor{brandlight}{HTML}{EEF2FF}\definecolor{rec}{HTML}{047857}\definecolor{reclight}{HTML}{ECFDF5}
+\definecolor{ci}{HTML}{C2410C}\definecolor{warn}{HTML}{B45309}\definecolor{rule}{HTML}{E5E7EB}
+\setbeamertemplate{navigation symbols}{}
+\setbeamercolor{normal text}{fg=ink,bg=white}
+\setbeamercolor{frametitle}{fg=brand,bg=white}
+\setbeamerfont{frametitle}{series=\bfseries,size=\Large}
+\setbeamercolor{structure}{fg=brand}
+\setbeamertemplate{itemize items}{\color{brand}\textbullet}
+\setbeamertemplate{footline}{\hfill{\scriptsize\color{muted}MOMO (Model for Optimized Money Output) \textbullet{} Inter IIT Tech Meet 15.0 \textbullet{} LPL Financial \quad \insertframenumber/\inserttotalframenumber}\hspace*{4mm}\vspace*{2mm}}
+\newcommand{\shot}[2][\linewidth]{\fcolorbox{rule}{white}{\includegraphics[width=#1]{#2}}}
+\begin{document}
+
+\begin{frame}[plain]
+\vspace*{8mm}
+{\color{brand}\rule{\linewidth}{2pt}}\\[6pt]
+{\fontsize{30}{34}\selectfont\bfseries MOMO}\\[4pt]
+{\Large Model for Optimized Money Output \textbullet{} Advisor Investment Transition Solution}\\[6pt]
+{\color{muted}Should the client move from the Current Investment (CI) to the Proposed Investment (PI)?\\
+We answer with every cost, tax and risk counted, from 60 to 90, and show the working.}\\[10pt]
+{\color{brand}\rule{\linewidth}{0.6pt}}\\[4pt]
+{\small Inter IIT Tech Meet 15.0 \textbullet{} LPL Financial problem statement \textbullet{} Final submission, 4 December 2026}
+\end{frame}
+
+\begin{frame}{The problem: a higher return is not a better plan}
+\begin{columns}[T]
+\column{0.5\linewidth}
+\begin{itemize}
+\item Advisors compare CI and PI across scattered tools; costs, taxes and retirement income are checked separately.
+\item A switch can trigger capital-gains tax, surrender charges and higher fees, and change Social Security, RMD and
+Medicare outcomes.
+\item The question: \textbf{is the PI truly better after all costs, risks and taxes, at 60 and through 70, 80 and
+90?} And if not, what is?
+\end{itemize}
+\column{0.46\linewidth}
+\begin{block}{Our answer, in one line}
+One engine that builds every reasonable plan, prices the switch, simulates the client's whole retirement with 2026
+tax, and recommends switch, phase, part-switch or keep, with every number traceable.
+\end{block}
+\end{columns}
+\end{frame}
+
+\begin{frame}{How it works: eight steps, one fair comparison}
+\centering
+\begin{tikzpicture}[node distance=3.5mm and 3.5mm,
+  stp/.style={draw=brand,fill=brandlight,rounded corners=3pt,align=center,font=\scriptsize,minimum height=11mm,text width=21mm},
+  outn/.style={draw=rec,fill=reclight,rounded corners=3pt,align=center,font=\scriptsize,minimum height=11mm,text width=21mm},
+  arr/.style={-{Stealth[length=2mm]},color=muted,line width=0.7pt}]
+\node[stp,dashed,draw=muted,fill=white] (in) {\textbf{Client}\\facts, goals, CI};
+\node[stp,right=of in] (s1) {\textbf{1 Risk profile}\\limits};
+\node[stp,right=of s1] (s2) {\textbf{2 Market view}\\11-firm consensus};
+\node[stp,right=of s2] (s3) {\textbf{3 Mixes}\\frontier, house, CVaR};
+\node[stp,right=of s3] (s4) {\textbf{4 Plans}\\mix $\times$ SS $\times$ Roth};
+\node[stp,below=6mm of s4] (s5) {\textbf{5 Switch cost}\\tax, surrender};
+\node[stp,left=of s5] (s6) {\textbf{6 Simulation}\\2,000 futures, tax};
+\node[stp,left=of s6] (s7) {\textbf{7 Evaluator}\\limits, then CE};
+\node[stp,left=of s7] (s8) {\textbf{8 Recommend}\\actions, back-test};
+\node[outn,left=of s8] (o) {\textbf{PI or keep CI}};
+\foreach \a/\b in {in/s1,s1/s2,s2/s3,s3/s4,s4/s5,s5/s6,s6/s7,s7/s8,s8/o} \draw[arr] (\a)--(\b);
+\end{tikzpicture}\\[6pt]
+\begin{minipage}{0.92\linewidth}\small
+\textbf{Best overall outcome:} pass every hard limit (risk cap, stock band, 85\% chance the money lasts), then the
+highest \emph{risk-adjusted spending} (certainty equivalent of spending to 90 plus after-tax wealth left), switch
+only if it beats today's plan by $>$2\% after costs.
+\end{minipage}
+\end{frame}
+
+\begin{frame}{The advisor workstation}
+\begin{columns}[T]
+\column{0.5\linewidth}\centering\shot{figures/ui_home.jpg}\\{\scriptsize\color{muted}Practice view: every household and what needs attention}
+\column{0.5\linewidth}\centering\shot{figures/ui_recommendation.jpg}\\{\scriptsize\color{muted}Recommendation: what to do, why, how sure}
+\end{columns}
+\vspace{4pt}
+{\small One screen per engine step \textbullet{} what-ifs scored by the engine \textbullet{} client report \textbullet{}
+dated history \textbullet{} copilot that explains and asks before changing anything}
+\end{frame}
+
+\begin{frame}{Representative scenario (section 2.3): \$700,000, age 50, California}
+\begin{columns}[T]
+\column{0.52\linewidth}
+\includegraphics[width=\linewidth]{figures/allocation.pdf}\\[2pt]
+\includegraphics[width=\linewidth]{figures/success.pdf}
+\column{0.45\linewidth}\small
+\begin{itemize}
+\item The brief's PI (Nasdaq fund, new annuity, Roth now) keeps the same mix: 59\% $\to$ 60\% chance of lasting.
+\item momo: low-cost index funds (41\% stocks, 36\% bonds, 10\% real estate), annuity by 1035 exchange into a 6.1\% guaranteed annuity, sales over 2026--28, Social
+Security at 69, Roth conversions in the 12\% bracket from 60.
+\item \textbf{59\% $\to$ 77\%}; wealth at 90 \$160k $\to$ \$621k; cost \$26,709 once, ahead of today's from age 54.
+\item Honest flag: at \$60k a year no plan reaches 85\%; \$51,500 reaches 93\%.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+\begin{frame}{CI vs PI vs recommendation at 60, 70, 80 and 90}
+\begin{columns}[T]
+\column{0.55\linewidth}
+\includegraphics[width=\linewidth]{figures/wealth_by_age.pdf}
+\column{0.43\linewidth}\scriptsize
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+ & \textbf{CI} & \textbf{PI} & \textbf{momo}\\
+\midrule
+Return, before fees & 6.3\% & 6.4\% & 7.3\%\\
+Fees & 0.16\% & 0.17\% & 0.06\%\\
+Net, after fees and tax & 5.3\% & 5.5\% & 6.1\%\\
+Volatility (whole) & 9.2\% & 9.4\% & 8.9\%\\
+Lasts to 90 & 59\% & 60\% & 77\%\\
+Wealth at 90 & \$160k & \$166k & \$621k\\
+Switch cost & \$0 & \$11.7k & \$26.7k\\
+Lifetime tax & \$136k & \$154k & \$143k\\
+Stays ahead from & -- & 89 & 54\\
+2008 replay at 60 & 44\% & -- & 61\%\\
+\bottomrule
+\end{tabular}
+\end{columns}
+\end{frame}
+
+\begin{frame}{Transition, taxes and retirement income}
+\begin{columns}[T]
+\column{0.5\linewidth}\centering\shot{figures/ui_transition.jpg}
+\column{0.48\linewidth}\small
+\begin{itemize}
+\item Every holding gets its own decision: switch, phase over 2--3 years, part-switch or keep, each priced on the same
+futures; then whole-portfolio tax schedules.
+\item 2026 federal tax (OBBBA), 50 states, NIIT, taxable Social Security, RMDs (SECURE 2.0), IRMAA, ACA cliff.
+\item Roth conversions fill the chosen bracket, kept under the ACA cliff before 65 and the first IRMAA tier from 63.
+\item Social Security claiming pairs for couples; the couple's rule is the advisor's choice.
+\item Optional lifetime annuity, priced from the IRS 2026 mortality table and a market quote.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+\begin{frame}{Back-testing: evidence, not a promise}
+\begin{columns}[T]
+\column{0.52\linewidth}
+\includegraphics[width=\linewidth]{figures/backtest.pdf}
+\column{0.46\linewidth}\small
+\begin{itemize}
+\item Same months, same \$700,000, after fees and tax, switching cost at the start; 1/3/5/10-year windows, rolling
+start dates, drawdowns, Sharpe-difference test.
+\item Recommendation led over 3 and 5 years; today's portfolio led over 10 and 12 (Bitcoin and REITs); the payback of the switch took 23 months (3-year window) and 47 (5-year).
+\item No difference is statistically significant (p = 0.26). The decision rests on the forward-looking consensus;
+the test period, data and method are disclosed.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+\begin{frame}{Does it agree with professionals? 89 published cases}
+\begin{columns}[T]
+\column{0.38\linewidth}
+\includegraphics[width=\linewidth]{figures/benchmark.pdf}
+\column{0.58\linewidth}\small
+\begin{itemize}
+\item Stock share 11.5 points from published planners on average (median 10; 20 of 39 within 10 points); 10.6
+on cases with complete facts.
+\item For scale: five planners on one couple ranged 30--80\%; advisors differ by about 19 points.
+\item Advisor survey fit $|z| = 0.24$; 12 different portfolios for 16 clients; Social Security age 2.2 years off.
+\item What the cases taught us: real products catch hidden costs; random streams per product; couple's claiming rule
+and annuity became the client's choice.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+\begin{frame}{Responsible AI, data and compliance}
+\begin{columns}[T]
+\column{0.5\linewidth}\small
+\begin{itemize}
+\item \textbf{No AI in the decision.} Deterministic engine; same inputs, same answer.
+\item \textbf{Copilot guardrails} (NIST AI RMF, FINRA 24-09): self-hosted model or Amazon Bedrock (live demo: Bedrock, fictional data), engine tools only, every number
+checked against the run, client-data changes need approval.
+\item \textbf{PII:} fictional personas, firm database, access code, secret scanning before packaging.
+\item \textbf{Data:} public sources only (IRS, SSA, CMS, FRED, BLS, BEA, SEC EDGAR, 11 firms' CMAs); unofficial prices
+labelled; unverified values flagged.
+\item \textbf{Disclosures:} FINRA 2330 annuity exchanges, Reg BI alternatives, hypothetical-projection notice; AI
+assistance disclosed.
+\end{itemize}
+\column{0.48\linewidth}\centering\shot{figures/ui_copilot.jpg}
+\end{columns}
+\end{frame}
+
+\begin{frame}{Live demo (5 minutes)}
+\begin{columns}[T]
+\column{0.5\linewidth}\small
+\begin{enumerate}
+\item Open the section 2.3 client; show holdings and the proposal.
+\item Run analysis: 672 plans on 2,000 futures.
+\item Recommendation: actions, gain, costs, goal gap.
+\item Transition ledger and action plan by year.
+\item Simulation at 60/70/80/90; back-test; crisis replays.
+\item What-if: spending \$51,500 reaches 93\%.
+\item Client report and copilot explanation.
+\end{enumerate}
+\vspace{4pt}
+{\scriptsize Link: \url{https://172-198-75-128.sslip.io} (access code in the README)}
+\column{0.48\linewidth}\centering\shot{figures/ui_simulation.jpg}
+\end{columns}
+\end{frame}
+
+\begin{frame}{Limits we state, and what comes next}
+\begin{columns}[T]
+\column{0.5\linewidth}\small
+\textbf{Known limits}
+\begin{itemize}
+\item Leans to bonds: the 2026 consensus gives stocks a small premium; about 5 points below planners.
+\item On 2007--2026 history the engine's plans trailed a plain 60/40 per unit of risk (0.67 vs 0.78).
+\item Flat real wages; state tax by effective rate plus main rules.
+\end{itemize}
+\column{0.48\linewidth}\small
+\textbf{Next}
+\begin{itemize}
+\item Risk-aware yardstick (time-separable CE) and an explicit equity-premium view.
+\item Per-plan back-test windows; wage growth paths.
+\item Custodian data feeds in place of manual entry.
+\end{itemize}
+\vspace{6pt}
+\begin{block}{Deliverables}\scriptsize Solution design \textbullet{} Technical report \textbullet{} Client proposal
+\textbullet{} Source code \textbullet{} Dataset \textbullet{} README \textbullet{} Results (CSV/JSON) \textbullet{}
+This deck\end{block}
+\end{columns}
+\end{frame}
+
+\end{document}

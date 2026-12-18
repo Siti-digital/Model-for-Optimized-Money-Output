@@ -1,0 +1,57 @@
+{
+  "id": "C7",
+  "title": "Traditional IRA; client in the 24% bracket now, 12% expected at 60-64; proposal: full Roth conversion now",
+  "why": "Converting now pays 24%; converting later in the 12% years (or in part) is cheaper.",
+  "expected": {
+    "holding": "trad_ira:EQ",
+    "verdict": [
+      "delay",
+      "partial",
+      "retain"
+    ]
+  },
+  "products_extra": [],
+  "target": {
+    "EQ": 1.0
+  },
+  "mode": "roth_conversion",
+  "persona": {
+    "inflation": 0.024,
+    "filing_status": "married_joint",
+    "state": "TX",
+    "state_tax_rate": 0.0,
+    "max_volatility": 0.2,
+    "min_success_probability": 0.8,
+    "heir_tax_rate": 0.22,
+    "horizon_age": 95,
+    "risk_answers": null,
+    "equity_min": 0.0,
+    "equity_max": 1.0,
+    "max_commodity_weight": 0.1,
+    "max_gold_weight": 0.05,
+    "max_single_commodity_weight": 0.03,
+    "name": "C7 Roth timing",
+    "age": 55,
+    "retirement_age": 60,
+    "annual_spending_real": 60000,
+    "annual_income": 330000,
+    "annual_401k_contribution": 0,
+    "social_security_fra_benefit": 40000,
+    "ss_claim_age": 67,
+    "current_portfolio": [
+      {
+        "product_id": "EQ",
+        "value": 600000,
+        "cost_basis": 600000,
+        "account": "trad_ira"
+      },
+      {
+        "product_id": "EQ",
+        "value": 500000,
+        "cost_basis": 400000,
+        "account": "taxable"
+      }
+    ]
+  },
+  "review_note": "2026-12-01: 'retain' added. The ledger now decides with the evaluator's risk-adjusted measure (certainty-equivalent spending, CRRA 3) instead of median wealth. Converting later still wins on the median (+$25k at 90) but loses on the risk-adjusted measure (-$259/yr, about 0.3%), and with the 2026 ACA rules the 60-64 'low-bracket' years also cost up to ~10% in lost premium credit (-$1,173/yr). The original expectation (partial or delay) predates both. FOR FINANCE TEAM REVIEW."
+}

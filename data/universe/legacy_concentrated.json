@@ -1,0 +1,293 @@
+{
+  "_note": "Legacy and concentrated holdings that a transferring client often brings: load-fund A and C shares, high-cost active funds, a low-paying cash sweep and concentrated single stocks. Not included (could not source): a closed B-share class (American Funds B shares are no longer shown on Capital Group fund pages; no verified source) and a non-traded REIT / interval fund (fees and redemption terms not sourced). Stock return/volatility from Yahoo Finance monthly adjusted closes; funds use J.P. Morgan 2027 LTCMA classes.",
+  "group": "Legacy & concentrated",
+  "products": [
+    {
+      "id": "AGTHX",
+      "name": "Growth Fund of America, Class A (front load)",
+      "category": "Legacy & concentrated",
+      "vehicle": "Mutual fund",
+      "representative_fund": "AGTHX - American Funds The Growth Fund of America Class A",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.0895,
+      "volatility": 0.1796,
+      "expense_ratio": 0.0058,
+      "exit_charge": 0,
+      "front_load": 0.0575,
+      "dividend_yield": 0.0007,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Expense ratio 0.58% gross=net (mgmt 0.25 + other 0.09 + 12b-1 0.24), prospectus dated 11/1/26; maximum sales charge 5.75%; 30-day SEC yield 0.07% at 10/31/26 (used as dividend_yield). https://www.capitalgroup.com/individual/investments/fund/agthx Return/volatility/correlations: J.P. Morgan 2027 LTCMA class us_large_cap via data/cma.json (gross of fund fees; engine subtracts expense ratio).",
+      "assumptions": {
+        "method": "jpm",
+        "class": "us_large_cap"
+      }
+    },
+    {
+      "id": "GFACX",
+      "name": "Growth Fund of America, Class C (level load, CDSC)",
+      "category": "Legacy & concentrated",
+      "vehicle": "Mutual fund",
+      "representative_fund": "GFACX - American Funds The Growth Fund of America Class C",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.0895,
+      "volatility": 0.1796,
+      "expense_ratio": 0.0133,
+      "exit_charge": 0.01,
+      "dividend_yield": 0.0,
+      "surrender_schedule": [
+        0.01,
+        0.0
+      ],
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Expense ratio 1.33% gross=net incl. 0.99% 12b-1, prospectus dated 11/1/26; 1% CDSC on shares sold within first year; 30-day SEC yield -0.70% at 10/31/26 so dividend_yield set to 0. Class C new-money availability not stated on the page; assumed open (per brief). Capital Group C shares typically convert to A after 8 years (not on page; unverified). https://www.capitalgroup.com/individual/investments/fund/gfacx Return/volatility/correlations: J.P. Morgan 2027 LTCMA class us_large_cap via data/cma.json (gross of fund fees; engine subtracts expense ratio).",
+      "assumptions": {
+        "method": "jpm",
+        "class": "us_large_cap"
+      }
+    },
+    {
+      "id": "ABNDX",
+      "name": "Bond Fund of America, Class A (front load)",
+      "category": "Legacy & concentrated",
+      "vehicle": "Mutual fund",
+      "representative_fund": "ABNDX - American Funds The Bond Fund of America Class A",
+      "asset_class": "bond",
+      "tax_class": "bond",
+      "expected_return": 0.057,
+      "volatility": 0.0468,
+      "expense_ratio": 0.0059,
+      "exit_charge": 0,
+      "front_load": 0.0375,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Expense ratio 0.59% gross=net (mgmt 0.19 + other 0.15 + 12b-1 0.25), prospectus dated 3/1/26; maximum sales charge 3.75%; 30-day SEC yield 4.54% at 10/31/26. https://www.capitalgroup.com/individual/investments/fund/abndx Return/volatility/correlations: J.P. Morgan 2027 LTCMA class us_aggregate via data/cma.json (gross of fund fees; engine subtracts expense ratio).",
+      "assumptions": {
+        "method": "jpm",
+        "class": "us_aggregate"
+      }
+    },
+    {
+      "id": "BFACX",
+      "name": "Bond Fund of America, Class C (level load, CDSC)",
+      "category": "Legacy & concentrated",
+      "vehicle": "Mutual fund",
+      "representative_fund": "BFACX - American Funds The Bond Fund of America Class C",
+      "asset_class": "bond",
+      "tax_class": "bond",
+      "expected_return": 0.057,
+      "volatility": 0.0468,
+      "expense_ratio": 0.0134,
+      "exit_charge": 0.01,
+      "surrender_schedule": [
+        0.01,
+        0.0
+      ],
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Expense ratio 1.34% gross=net incl. 1.00% 12b-1, prospectus dated 3/1/26; 1% CDSC on shares sold within first year; 30-day SEC yield 3.98% at 10/31/26. New-money availability not stated on page; assumed open (per brief). https://www.capitalgroup.com/individual/investments/fund/bfacx Return/volatility/correlations: J.P. Morgan 2027 LTCMA class us_aggregate via data/cma.json (gross of fund fees; engine subtracts expense ratio).",
+      "assumptions": {
+        "method": "jpm",
+        "class": "us_aggregate"
+      }
+    },
+    {
+      "id": "MDIDX",
+      "name": "MFS International Diversification, Class A (active intl)",
+      "category": "Legacy & concentrated",
+      "vehicle": "Mutual fund",
+      "representative_fund": "MDIDX - MFS International Diversification Fund Class A",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.0921,
+      "volatility": 0.1834,
+      "expense_ratio": 0.0107,
+      "exit_charge": 0,
+      "front_load": 0.0575,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Expense ratio 1.07% net (1.08% gross; waiver until at least 09/30/27); maximum sales charge 5.75%. Mapped to EAFE as the closest J.P. Morgan class (fund also holds EM; approximate). https://www.mfs.com/en-us/individual-investor/product-strategies/mutual-funds/MDIDX-international-diversification-fund.html Return/volatility/correlations: J.P. Morgan 2027 LTCMA class eafe via data/cma.json (gross of fund fees; engine subtracts expense ratio).",
+      "assumptions": {
+        "method": "jpm",
+        "class": "eafe"
+      }
+    },
+    {
+      "id": "MEDAX",
+      "name": "MFS Emerging Markets Debt, Class A (high-cost active bond)",
+      "category": "Legacy & concentrated",
+      "vehicle": "Mutual fund",
+      "representative_fund": "MEDAX - MFS Emerging Markets Debt Fund Class A",
+      "asset_class": "bond",
+      "tax_class": "bond",
+      "expected_return": 0.0686,
+      "volatility": 0.0877,
+      "expense_ratio": 0.0107,
+      "exit_charge": 0,
+      "front_load": 0.0425,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Expense ratio 1.07% net (1.08% gross; waiver until at least 11/30/27); maximum sales charge 4.25%; 30-day SEC yield 5.85% w/o waiver at 10/31/26. https://www.mfs.com/en-us/individual-investor/product-strategies/mutual-funds/MEDAX-emerging-markets-debt-fund.html Return/volatility/correlations: J.P. Morgan 2027 LTCMA class em_sovereign via data/cma.json (gross of fund fees; engine subtracts expense ratio).",
+      "assumptions": {
+        "method": "jpm",
+        "class": "em_sovereign"
+      }
+    },
+    {
+      "id": "SWEEP",
+      "name": "Broker bank-deposit cash sweep (Merrill Lynch Bank Deposit Program, Tier 1)",
+      "category": "Legacy & concentrated",
+      "vehicle": "Bank deposit",
+      "representative_fund": "Merrill Lynch Bank Deposit Program (BDP), Tier 1 (< $250,000)",
+      "asset_class": "bond",
+      "tax_class": "bond",
+      "expected_return": 0.0001,
+      "volatility": 0.0,
+      "expense_ratio": 0.0,
+      "exit_charge": 0.0,
+      "open_to_new_money": false,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Merrill 'Yields at a Glance - Cash Management Solutions': BDP Tier 1 (<$250k) and Tier 2 ($250k-$999,999) APY 0.01%, Tier 3 0.05%, Tier 4 0.15%, as of 11/27/2026 (advisory-program Tier 5 pays 3.35%; Merrill money-market sweep alternatives 3.44%): https://oaui.fs.ml.com/Publish/Content/application/pdf/GWMOL/ICCRateSheet.pdf . Expense ratio 0: the APY is already net of what the bank keeps. Models cash drag vs the J.P. Morgan cash rate of 3.2%.",
+      "assumptions": {
+        "method": "contractual",
+        "rate": 0.0001,
+        "volatility": 0.0,
+        "correlation_proxy": "us_cash",
+        "note": "Merrill Lynch Bank Deposit Program Tier 1 APY 0.01% as of 2026-11-27; FDIC-insured bank deposit."
+      }
+    },
+    {
+      "id": "STK_AAPL",
+      "name": "Apple Inc. common stock (concentrated / employer-stock position, Information Technology)",
+      "category": "Legacy & concentrated",
+      "vehicle": "Individual stock",
+      "representative_fund": "AAPL - Apple Inc.",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.0985,
+      "volatility": 0.272,
+      "expense_ratio": 0.0,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0031,
+      "open_to_new_money": false,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Prices: Yahoo Finance monthly adjusted closes 2016-11 to 2026-10 via scripts/capm_estimate.py (https://query1.finance.yahoo.com/v8/finance/chart/AAPL); Stooq blocked scripted downloads. Dividend yield = sum of 4 dividends paid 2025-11-01..2026-10-31 divided by the 2026-10-30 close, computed from Yahoo Finance dividend events. Expense ratio 0 (no fund fee); selling realises capital gains, handled by the tax engine. Single-index model: the stock's own volatility captures its idiosyncratic risk, but it correlates with other products only through the market (corr with IVV 0.654); real correlation to other holdings (e.g. same-sector stocks) is understated and diversification overstated.",
+      "assumptions": {
+        "method": "capm",
+        "proxy_ticker": "AAPL",
+        "history_file": "data/market/etf/AAPL.csv",
+        "window": "2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close",
+        "beta": 1.156,
+        "volatility": 0.272,
+        "corr_us_large_cap": 0.654
+      }
+    },
+    {
+      "id": "STK_MSFT",
+      "name": "Microsoft Corp. common stock (concentrated / employer-stock position, Information Technology)",
+      "category": "Legacy & concentrated",
+      "vehicle": "Individual stock",
+      "representative_fund": "MSFT - Microsoft Corp.",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.0879,
+      "volatility": 0.2285,
+      "expense_ratio": 0.0,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.007,
+      "open_to_new_money": false,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Prices: Yahoo Finance monthly adjusted closes 2016-11 to 2026-10 via scripts/capm_estimate.py (https://query1.finance.yahoo.com/v8/finance/chart/MSFT); Stooq blocked scripted downloads. Dividend yield = sum of 4 dividends paid 2025-11-01..2026-10-31 divided by the 2026-10-30 close, computed from Yahoo Finance dividend events. Expense ratio 0 (no fund fee); selling realises capital gains, handled by the tax engine. Single-index model: the stock's own volatility captures its idiosyncratic risk, but it correlates with other products only through the market (corr with IVV 0.654); real correlation to other holdings (e.g. same-sector stocks) is understated and diversification overstated.",
+      "assumptions": {
+        "method": "capm",
+        "proxy_ticker": "MSFT",
+        "history_file": "data/market/etf/MSFT.csv",
+        "window": "2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close",
+        "beta": 0.971,
+        "volatility": 0.2285,
+        "corr_us_large_cap": 0.654
+      }
+    },
+    {
+      "id": "STK_JNJ",
+      "name": "Johnson & Johnson common stock (concentrated / employer-stock position, Health Care)",
+      "category": "Legacy & concentrated",
+      "vehicle": "Individual stock",
+      "representative_fund": "JNJ - Johnson & Johnson",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.0585,
+      "volatility": 0.1722,
+      "expense_ratio": 0.0,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0193,
+      "open_to_new_money": false,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Prices: Yahoo Finance monthly adjusted closes 2016-11 to 2026-10 via scripts/capm_estimate.py (https://query1.finance.yahoo.com/v8/finance/chart/JNJ); Stooq blocked scripted downloads. Dividend yield = sum of 4 dividends paid 2025-11-01..2026-10-31 divided by the 2026-10-30 close, computed from Yahoo Finance dividend events. Expense ratio 0 (no fund fee); selling realises capital gains, handled by the tax engine. Single-index model: the stock's own volatility captures its idiosyncratic risk, but it correlates with other products only through the market (corr with IVV 0.411); real correlation to other holdings (e.g. same-sector stocks) is understated and diversification overstated.",
+      "assumptions": {
+        "method": "capm",
+        "proxy_ticker": "JNJ",
+        "history_file": "data/market/etf/JNJ.csv",
+        "window": "2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close",
+        "beta": 0.461,
+        "volatility": 0.1722,
+        "corr_us_large_cap": 0.411
+      }
+    },
+    {
+      "id": "STK_XOM",
+      "name": "Exxon Mobil Corp. common stock (concentrated / employer-stock position, Energy)",
+      "category": "Legacy & concentrated",
+      "vehicle": "Individual stock",
+      "representative_fund": "XOM - Exxon Mobil Corp.",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.0747,
+      "volatility": 0.2875,
+      "expense_ratio": 0.0,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.022,
+      "open_to_new_money": false,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Prices: Yahoo Finance monthly adjusted closes 2016-11 to 2026-10 via scripts/capm_estimate.py (https://query1.finance.yahoo.com/v8/finance/chart/XOM); Stooq blocked scripted downloads. Dividend yield = sum of 4 dividends paid 2025-11-01..2026-10-31 divided by the 2026-10-30 close, computed from Yahoo Finance dividend events. Expense ratio 0 (no fund fee); selling realises capital gains, handled by the tax engine. Single-index model: the stock's own volatility captures its idiosyncratic risk, but it correlates with other products only through the market (corr with IVV 0.397); real correlation to other holdings (e.g. same-sector stocks) is understated and diversification overstated.",
+      "assumptions": {
+        "method": "capm",
+        "proxy_ticker": "XOM",
+        "history_file": "data/market/etf/XOM.csv",
+        "window": "2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close",
+        "beta": 0.742,
+        "volatility": 0.2875,
+        "corr_us_large_cap": 0.397
+      }
+    },
+    {
+      "id": "STK_JPM",
+      "name": "JPMorgan Chase & Co. common stock (concentrated / employer-stock position, Financials)",
+      "category": "Legacy & concentrated",
+      "vehicle": "Individual stock",
+      "representative_fund": "JPM - JPMorgan Chase & Co.",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.0944,
+      "volatility": 0.2401,
+      "expense_ratio": 0.0,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0182,
+      "open_to_new_money": false,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Prices: Yahoo Finance monthly adjusted closes 2016-11 to 2026-10 via scripts/capm_estimate.py (https://query1.finance.yahoo.com/v8/finance/chart/JPM); Stooq blocked scripted downloads. Dividend yield = sum of 4 dividends paid 2025-11-01..2026-10-31 divided by the 2026-10-30 close, computed from Yahoo Finance dividend events. Expense ratio 0 (no fund fee); selling realises capital gains, handled by the tax engine. Single-index model: the stock's own volatility captures its idiosyncratic risk, but it correlates with other products only through the market (corr with IVV 0.695); real correlation to other holdings (e.g. same-sector stocks) is understated and diversification overstated.",
+      "assumptions": {
+        "method": "capm",
+        "proxy_ticker": "JPM",
+        "history_file": "data/market/etf/JPM.csv",
+        "window": "2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close",
+        "beta": 1.086,
+        "volatility": 0.2401,
+        "corr_us_large_cap": 0.695
+      }
+    }
+  ]
+}

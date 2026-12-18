@@ -1,0 +1,171 @@
+{
+ "case": "B9",
+ "group": "stress",
+ "description": "Conservative client (level 1) holding 60/40",
+ "seconds": 80,
+ "engine_crash": null,
+ "seed": 42,
+ "owl_dropped": null,
+ "gain_split": {
+  "ce_recommended": 131842.92480703924,
+  "ce_today": 101994.87466989426,
+  "ce_today_investments_new_choices": null,
+  "total_gain": 29848.05013714498,
+  "from_retirement_choices": null,
+  "from_investments": null,
+  "share_from_investments": null,
+  "keep_investments_feasible": null,
+  "keep_investments_why_not": null
+ },
+ "client": {
+  "age": 50,
+  "retirement_age": 60,
+  "spending": 64000,
+  "total": 700000.0,
+  "risk_level": 1,
+  "equity_range": [
+   0.15,
+   0.35
+  ],
+  "volatility_cap": 0.08
+ },
+ "engine": {
+  "verdict": "switch",
+  "recommended": "CASH 9 / EQ 4 / DIV 6 / BD 24 / MBS 33 / CMD 3 / BND 11 / JPN 3 / CHN 3 / INTLBD 6 \u00b7 SS@70/62, pension J&S 50%, Roth\u219212%",
+  "retirement_choices": [
+   "Claim Social Security at 70; spouse claims at 62",
+   "Pension as a joint-and-50% survivor annuity",
+   "Roth conversions to top of 12% bracket"
+  ],
+  "ce_gain_vs_current": 0.292642647326623,
+  "switching_cost": 3636,
+  "success": 1.0,
+  "success_current": 0.988,
+  "n_tied": 1,
+  "reason": "It has the best risk-adjusted (certainty-equivalent) spending, and raises certainty-equivalent spending by $29,848/yr (29.3%) over the current portfolio.",
+  "glide": false
+ },
+ "ci": {
+  "weights": {
+   "EQ": 0.6000000000000001,
+   "BND": 0.39999999999999997
+  },
+  "equity_share": 0.6000000000000001,
+  "buckets": {
+   "US equity": 0.6,
+   "Core bonds": 0.4
+  },
+  "n_funds": 2,
+  "effective_n": 1.923076923076923,
+  "largest_position": [
+   "EQ",
+   0.6000000000000001
+  ],
+  "fund_fee": 0.0003,
+  "forecast": {
+   "expected_return": 0.067498,
+   "volatility": 0.10908993698049416
+  },
+  "history": {
+   "start": "2007-05",
+   "end": "2026-11",
+   "months": 235,
+   "annual_return": 0.07655981020381408,
+   "volatility": 0.09889574505692088,
+   "max_drawdown": -0.3220885217859173,
+   "worst_12m": -0.2743070561436831,
+   "return_per_vol": 0.7741466547397866
+  }
+ },
+ "pi": {
+  "weights": {
+   "CASH": 0.08600000000000001,
+   "EQ": 0.044,
+   "DIV": 0.057,
+   "BD": 0.23700000000000002,
+   "MBS": 0.327,
+   "CMD": 0.028,
+   "BND": 0.108,
+   "JPN": 0.028,
+   "CHN": 0.029,
+   "INTLBD": 0.056
+  },
+  "equity_share": 0.158,
+  "buckets": {
+   "Core bonds": 0.672,
+   "US equity": 0.101,
+   "Cash": 0.086,
+   "International equity": 0.057,
+   "International bonds": 0.056,
+   "Gold & commodities": 0.028
+  },
+  "n_funds": 10,
+  "effective_n": 5.18435568827506,
+  "largest_position": [
+   "MBS",
+   0.327
+  ],
+  "fund_fee": 0.0008391,
+  "forecast": {
+   "expected_return": 0.06146234,
+   "volatility": 0.051173160998872626
+  },
+  "history": {
+   "start": "2014-12",
+   "end": "2026-11",
+   "months": 144,
+   "annual_return": 0.030762115810712753,
+   "volatility": 0.047727922382324456,
+   "max_drawdown": -0.13708069907347742,
+   "worst_12m": -0.13495082522197333,
+   "return_per_vol": 0.6445307961300487
+  }
+ },
+ "turnover": 0.8480000000000001,
+ "pi_compliance": {
+  "equity_in_range": true,
+  "volatility_under_cap": true,
+  "commodities_under_cap": true,
+  "gold_under_cap": true
+ },
+ "ci_compliance": {
+  "equity_in_range": false,
+  "volatility_under_cap": false,
+  "commodities_under_cap": true,
+  "gold_under_cap": true
+ },
+ "llm_review": {
+  "scores": {
+   "suitability": {
+    "score": 4,
+    "reason": "The equity share of 15.8% is within the client's range of 15-35%, and the volatility of 5.12% is under the cap of 8%. However, the expected return of 6.15% is lower than the current portfolio's 6.75%, which may not be optimal for a conservative client."
+   },
+   "diversification": {
+    "score": 4,
+    "reason": "The portfolio is well-diversified with a mix of core bonds, US equity, cash, international equity, international bonds, and gold & commodities. However, the concentration in core bonds (67.2%) is high."
+   },
+   "concentration_risk": {
+    "score": 3,
+    "reason": "The high concentration in core bonds (67.2%) poses a risk, as it may not provide sufficient diversification against interest rate risks."
+   },
+   "transition": {
+    "score": 4,
+    "reason": "The transition is justified by the higher certainty-equivalent spending and the lower volatility. However, the switching cost of $3,636 is significant and should be considered."
+   },
+   "risk_return": {
+    "score": 3,
+    "reason": "The proposed portfolio has a lower expected return (6.15%) and lower volatility (5.12%) compared to the current portfolio (6.75% and 10.91%). While this aligns with the conservative risk profile, the lower return may not be optimal for the client's needs."
+   },
+   "overall": {
+    "score": 3,
+    "reason": "The proposed portfolio is suitable and diversified but has a high concentration in core bonds and a lower expected return, which may not be optimal for the client's needs."
+   }
+  },
+  "weaknesses": [
+   "High concentration in core bonds (67.2%)",
+   "Lower expected return (6.15%) compared to the current portfolio (6.75%)",
+   "Significant switching cost of $3,636"
+  ],
+  "verdict": "approve_with_changes"
+ }
+}

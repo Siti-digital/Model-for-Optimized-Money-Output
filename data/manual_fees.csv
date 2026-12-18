@@ -1,0 +1,8 @@
+ticker,fund_name,sponsor,structure,tax_class,expense_ratio,front_load_max,cdsc_max,fee_12b1,redemption_fee,source_url,checked_on,verified,notes
+SPY,SPDR S&P 500 ETF Trust,State Street Global Advisors,unit investment trust,equity,0.000945,0,0,0,0,,,0,"Last-known figure, verify on sponsor page. UIT: cannot reinvest dividends internally (small cash drag)."
+GLD,SPDR Gold Shares,World Gold Trust Services / State Street,grantor trust,collectible,0.0040,0,0,0,0,,,0,"Last-known figure, verify. Physical gold: long-term gains taxed as collectibles (max 28%)."
+IAU,iShares Gold Trust,BlackRock iShares,grantor trust,collectible,0.0025,0,0,0,0,,,0,"Last-known figure, verify. Physical gold: collectibles rate."
+IBIT,iShares Bitcoin Trust ETF,BlackRock iShares,grantor trust,equity,0.0025,0,0,0,0,,,0,"Last-known figure, verify. Bitcoin is property: regular capital-gain rates; mapped to equity class for tax."
+USO,United States Oil Fund,USCF Investments,commodity pool (LP),sec1256,0.0060,0,0,0,0,,,0,"Last-known management fee only, verify total expense ratio (brokerage and other costs extra). Futures: 60/40 marked to market, K-1."
+DBC,Invesco DB Commodity Index Tracking Fund,Invesco,commodity pool,sec1256,0.0085,0,0,0,0,,,0,"Last-known figure, verify. Futures pool: 60/40, K-1."
+GSG,iShares S&P GSCI Commodity-Indexed Trust,BlackRock iShares,commodity pool (trust),sec1256,0.0075,0,0,0,0,,,0,"Last-known figure, verify. Futures-based: 60/40, K-1."

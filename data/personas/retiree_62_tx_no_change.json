@@ -1,0 +1,69 @@
+{
+  "_note": "ILLUSTRATIVE persona: conservative single retiree in a no-income-tax state with NO proposed change. Tests that 'retain' is a real outcome.",
+  "id": "retiree_62_tx_no_change",
+  "products_file": "products.json",
+  "name": "Single, 62, Texas, conservative, no proposed change",
+  "age": 62,
+  "retirement_age": 62,
+  "horizon_age": 92,
+  "annual_spending_real": 42000,
+  "inflation": 0.025,
+  "filing_status": "single",
+  "state": "TX",
+  "state_tax_rate": 0.0,
+  "annual_income": 0,
+  "annual_401k_contribution": 0,
+  "employer_match": 0,
+  "social_security_fra_benefit": 26000,
+  "ss_claim_age": 67,
+  "db_pension": null,
+  "heir_tax_rate": 0.12,
+  "max_volatility": 0.08,
+  "min_success_probability": 0.9,
+  "max_commodity_weight": 0.05,
+  "max_gold_weight": 0.05,
+  "max_single_commodity_weight": 0.0,
+  "current_portfolio": [
+    {
+      "product_id": "EQ",
+      "value": 120000,
+      "cost_basis": 80000,
+      "account": "taxable"
+    },
+    {
+      "product_id": "BD",
+      "value": 80000,
+      "cost_basis": 80000,
+      "account": "taxable"
+    },
+    {
+      "product_id": "BD",
+      "value": 260000,
+      "cost_basis": 260000,
+      "account": "trad_ira"
+    },
+    {
+      "product_id": "EQ",
+      "value": 140000,
+      "cost_basis": 140000,
+      "account": "trad_ira"
+    },
+    {
+      "product_id": "EQ",
+      "value": 50000,
+      "cost_basis": 50000,
+      "account": "roth"
+    }
+  ],
+  "options": {
+    "risk_tolerance": "conservative",
+    "liquidity_need_months": 24,
+    "withdrawal_rule": "guardrails",
+    "proposed_pi": null,
+    "assumptions": [
+      "Single filer, retired at 62, Texas (no state income tax), $42k spending, Social Security $26k at 67.",
+      "Conservative: 8% volatility limit, 90% success target, so gamma = 5 for CE spending."
+    ],
+    "model_irmaa": true
+  }
+}

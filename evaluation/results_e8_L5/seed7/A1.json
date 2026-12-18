@@ -1,0 +1,233 @@
+{
+ "case": "A1",
+ "group": "reference",
+ "description": "CRR baseline: 65-year-old couple, moderate risk, $350k",
+ "seconds": 66,
+ "engine_crash": null,
+ "seed": 7,
+ "owl_dropped": "Owl did not solve the case (status 'infeasible': No plan satisfies all the constraints. An input has to give: most often a bequest or a spending floor set higher than the assets can support.)",
+ "gain_split": {
+  "ce_today": 31168.420830334024,
+  "total_gain": 4134.184434662031,
+  "from_retirement_choices": 18.91808689919708,
+  "from_investments": 4115.266347762834,
+  "share_from_investments": 0.9954239857466002,
+  "keep_investments_feasible": false,
+  "keep_investments_why_not": "NO FEASIBLE PLAN - fallback ranking; success 0% < target 80%"
+ },
+ "client": {
+  "age": 65,
+  "retirement_age": 65,
+  "spending": 54000,
+  "total": 350000.0,
+  "risk_level": 3,
+  "equity_range": [
+   0.45,
+   0.65
+  ],
+  "volatility_cap": 0.125
+ },
+ "engine": {
+  "verdict": "no_plan_meets_target",
+  "recommended": "EQ 6 / DIV 10 / WORLD 16 / BD 20 / MBS 35 / MOM 5 / MVOL 9 \u00b7 SS@64/64, WD fill 12%",
+  "retirement_choices": [
+   "Claim Social Security at 64; spouse claims at 64",
+   "Withdrawals: 401(k)/IRA up to the top of the 12% bracket, then taxable, then Roth"
+  ],
+  "ce_gain_vs_current": 0.13264016349004507,
+  "switching_cost": 140,
+  "success": 0.058,
+  "success_current": 0.0,
+  "n_tied": 2,
+  "reason": "No plan keeps the money lasting to 90 in at least 80% of futures; the plan with the best risk-adjusted spending within the client's risk limits is shown. Spending, retirement date or savings need to change to reach the target.",
+  "scope": "both",
+  "risk_fit_volatility": 0.10567763632865569,
+  "tie_break": "risk_fit",
+  "gain_range_across_forecasts": {
+   "min": 0.0720514315869003,
+   "median": 0.14441539370963008,
+   "max": 0.16086655265042715
+  },
+  "history": {
+   "windows": [
+    {
+     "years": 1,
+     "n": 152,
+     "share_beating_current": 0.8421052631578947,
+     "median_rec": 0.07116284976217402,
+     "median_current": 0.007790144846492986,
+     "worst_drawdown_rec": -0.17686227076671945,
+     "worst_drawdown_current": -0.00427536843765608
+    },
+    {
+     "years": 3,
+     "n": 128,
+     "share_beating_current": 0.8515625,
+     "median_rec": 0.0586268037146952,
+     "median_current": 0.009513382738394194,
+     "worst_drawdown_rec": -0.17784289901897676,
+     "worst_drawdown_current": -0.0103894236979436
+    },
+    {
+     "years": 5,
+     "n": 104,
+     "share_beating_current": 1.0,
+     "median_rec": 0.05468586313244739,
+     "median_current": 0.007203205254887712,
+     "worst_drawdown_rec": -0.17784289901897676,
+     "worst_drawdown_current": -0.011111599018460816
+    },
+    {
+     "years": 10,
+     "n": 44,
+     "share_beating_current": 1.0,
+     "median_rec": 0.055661426553868076,
+     "median_current": 0.014485014837287036,
+     "worst_drawdown_rec": -0.17784289901897676,
+     "worst_drawdown_current": -0.011111599018460816
+    }
+   ],
+   "sharpe": {
+    "sharpe_recommended": 0.8567171968347675,
+    "sharpe_current": 2.493995775238369,
+    "difference": -1.6372785784036015,
+    "p_value": 0.028,
+    "significant_at_10pct": true,
+    "months": 163
+   }
+  },
+  "glide": false
+ },
+ "ci": {
+  "weights": {
+   "CASH": 1.0
+  },
+  "equity_share": 0.0,
+  "buckets": {
+   "Cash": 1.0
+  },
+  "n_funds": 1,
+  "effective_n": 1.0,
+  "largest_position": [
+   "CASH",
+   1.0
+  ],
+  "fund_fee": 0.0009,
+  "forecast": {
+   "expected_return": 0.03612,
+   "volatility": 0.00555
+  },
+  "history": {
+   "start": "2007-06",
+   "end": "2026-11",
+   "months": 234,
+   "annual_return": 0.01360431167870435,
+   "volatility": 0.005660769501359308,
+   "max_drawdown": -0.010411448424355596,
+   "worst_12m": -0.0024289788949694024,
+   "return_per_vol": 2.403261902014837
+  }
+ },
+ "pi": {
+  "weights": {
+   "EQ": 0.058476848470607204,
+   "DIV": 0.1,
+   "WORLD": 0.1573333033972616,
+   "BD": 0.20000000000000015,
+   "MBS": 0.35,
+   "MOM": 0.04807112284715994,
+   "MVOL": 0.08611872528497126
+  },
+  "equity_share": 0.45,
+  "buckets": {
+   "Core bonds": 0.55,
+   "US equity": 0.1585,
+   "International equity": 0.1573,
+   "Sector & factor equity": 0.1342
+  },
+  "n_funds": 7,
+  "effective_n": 4.752838657403941,
+  "largest_position": [
+   "MBS",
+   0.35
+  ],
+  "fund_fee": 0.0005382278087777359,
+  "forecast": {
+   "expected_return": 0.07187887731965961,
+   "volatility": 0.08585226887836318
+  },
+  "history": {
+   "start": "2013-05",
+   "end": "2026-11",
+   "months": 163,
+   "annual_return": 0.06212777149014337,
+   "volatility": 0.07201498751909077,
+   "max_drawdown": -0.174116867119818,
+   "worst_12m": -0.14530014930064572,
+   "return_per_vol": 0.8627061342428705
+  }
+ },
+ "turnover": 1.0,
+ "pi_compliance": {
+  "equity_in_range": true,
+  "volatility_under_cap": true,
+  "commodities_under_cap": true,
+  "gold_under_cap": true
+ },
+ "ci_compliance": {
+  "equity_in_range": false,
+  "volatility_under_cap": true,
+  "commodities_under_cap": true,
+  "gold_under_cap": true
+ },
+ "reference": {
+  "source": "CRR advisor survey 2025 (400 advisors), Table 1",
+  "mean": 0.48,
+  "sd": 0.18,
+  "no_stocks_share": 0.01,
+  "morningstar": 0.48,
+  "engine_equity": 0.45,
+  "difference": -0.02999999999999997,
+  "z": -0.16666666666666652,
+  "advisor_percentile_normal": 0.4338161673890964,
+  "within_1sd": true,
+  "vs_morningstar": -0.02999999999999997,
+  "two_bucket_tvd": 0.02999999999999997
+ },
+ "llm_review": {
+  "scores": {
+   "suitability": {
+    "score": 3,
+    "reason": "The portfolio's equity share of 45% aligns with the client's moderate risk profile (45-65% range), and volatility of 8.59% is under the 12.5% cap. However, the recommended allocation includes significant exposure to factor/quantitative equity (MVOL 8.6%, MOM 4.8%) which may not align with a 65-year-old's risk tolerance or understanding, especially given the historical drawdowns and complexity."
+   },
+   "diversification": {
+    "score": 3,
+    "reason": "The portfolio includes some diversification across asset classes (MBS, BD, WORLD, DIV, EQ, MVOL, MOM), but the factor equity components (MVOL, MOM) introduce potential overlap with other equity holdings and may not add true diversification. The concentration in core bonds (20%) and MBS (35%) is substantial, which could limit flexibility."
+   },
+   "concentration_risk": {
+    "score": 4,
+    "reason": "While no single holding exceeds 20%, the portfolio has notable concentration in MBS (35%) and BD (20%), which may be excessive for a 65-year-old investor seeking stability. The factor equity components (MVOL, MOM) also introduce some risk concentration."
+   },
+   "transition": {
+    "score": 2,
+    "reason": "The switch from 100% cash to this portfolio involves a significant cost ($140) and a major shift in risk profile. However, the engine's verdict indicates no plan meets the target with 80% success rate to age 90, suggesting that even this recommended plan is suboptimal for long-term sustainability. The transition may not be worth the cost given the low success probability."
+   },
+   "risk_return": {
+    "score": 3,
+    "reason": "The portfolio's expected return of 7.19% with volatility of 8.59% yields a Sharpe ratio of 0.86, which is significantly lower than the current portfolio's Sharpe of 2.49. Historical performance shows a max drawdown of -17.41%, which is concerning for a 65-year-old investor. The risk-adjusted return does not justify the move from cash."
+   },
+   "overall": {
+    "score": 2,
+    "reason": "While the portfolio meets equity and volatility constraints, it fails to deliver meaningful improvement over the current cash position in terms of risk-adjusted returns or long-term sustainability. The transition is poorly justified given the low success rate and high switching cost."
+   }
+  },
+  "weaknesses": [
+   "High allocation to MBS (35%) and BD (20%) creates concentration risk for a 65-year-old investor.",
+   "Factor equity components (MVOL, MOM) introduce complexity and potential overlap with other holdings.",
+   "The transition cost ($140) is not justified by the expected improvement in risk-adjusted returns.",
+   "Historical max drawdown of -17.41% is concerning for a retirement portfolio.",
+   "No plan meets the 80% success rate to age 90, indicating the recommended portfolio is suboptimal."
+  ],
+  "verdict": "reject"
+ }
+}

@@ -1,0 +1,725 @@
+{
+ "case_id": "RM-01",
+ "variant": "base",
+ "verdict": {
+  "verdict": "no_plan_meets_target",
+  "winner_id": "c172",
+  "runner_up_id": "c294",
+  "ci_id": "c0",
+  "reason": "No plan keeps the money lasting to 90 in at least 85% of futures; the plan with the best risk-adjusted spending within the client's risk limits is shown. Spending, retirement date or savings need to change to reach the target.",
+  "evaluation_age": 90,
+  "success_target": 0.85,
+  "ci_success": 0.6215,
+  "margin_vs_runner_up": {
+   "point": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "margin_vs_ci": {
+   "point": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "bands": {
+   "c172": [
+    0.0,
+    0.0
+   ],
+   "c294": [
+    0.0,
+    0.0
+   ],
+   "c0": [
+    0.0,
+    0.0
+   ]
+  },
+  "p10": {
+   "c172": 0.0,
+   "c294": 0.0,
+   "c0": 0.0
+  },
+  "ces": {
+   "c172": 151657.45254228965,
+   "c294": 150995.6949393365,
+   "c0": 136862.53520532852
+  },
+  "ces_gain_vs_ci": 14794.917336961138,
+  "ce_gain_by_gamma": {
+   "1.0": 0.13875285234938906,
+   "2.0": 0.12165840245764237,
+   "3.0": 0.10810056466340479,
+   "5.0": 0.08855856923184602
+  },
+  "hurdle": 0.02,
+  "n_survivors": 0,
+  "n_dominated": 0,
+  "n_tied": 1,
+  "config": {
+   "bootstrap": 500,
+   "band": 0.9,
+   "hurdle": 0.02,
+   "crra": 3.0,
+   "tie_test": "paired",
+   "objective": "ce",
+   "tie_break": "risk_fit",
+   "success_tolerance": 0.01,
+   "success_z": 1.645,
+   "risk_fit_window": 0.005,
+   "materiality": 0.01
+  },
+  "scope": "both",
+  "investments_change": 0.82,
+  "risk_fit": {
+   "target_volatility": 0.10702152474959196,
+   "range": [
+    0.04315533075076357,
+    0.10702152474959196
+   ],
+   "points": [
+    [
+     0.04315533075076357,
+     130863.46755650005
+    ],
+    [
+     0.052151347867737056,
+     138909.40914714284
+    ],
+    [
+     0.06600543099233269,
+     143205.85889371234
+    ],
+    [
+     0.07536969366300456,
+     146356.09083734846
+    ],
+    [
+     0.08717455197942402,
+     148051.85651385778
+    ],
+    [
+     0.0989299028203286,
+     150489.8183389972
+    ],
+    [
+     0.10702152474959196,
+     151657.45254228965
+    ]
+   ],
+   "coef": [
+    -4514178.061214195,
+    973640.9345661489,
+    98553.67554634441
+   ],
+   "gain_over_worst_end": 18886.24700471376
+  },
+  "keep_investments_id": "c4",
+  "gain_split": {
+   "keep_investments_feasible": false,
+   "keep_investments_why_not": "NO FEASIBLE PLAN - fallback ranking; success 66% < target 85%",
+   "total": 14794.917336961138,
+   "from_retirement_choices": 4115.448613845161,
+   "from_investments": 10679.468723115977
+  }
+ },
+ "keep_current": false,
+ "actions": [
+  "Rebalance every account to EQ 18 / MID 5 / INTL 6 / EM 9 / WORLD 4 / LTT 4 / IGC 12 / MBS 29 / VAL 6 / MOM 4 / XLK 3",
+  "Claim Social Security at 70 instead of 66",
+  "Convert IRA money to Roth each year from 66 until RMDs start at 75, up to the top of the 12% bracket"
+ ],
+ "explanation": "['No plan meets every limit. The best available plan reaches only 60% (95% range 58%-62%) chance of meeting spending to 95 (target 85%). Consider lower spending, later retirement or a different risk profile.', \"Verdict: No plan meets the target. No plan keeps the money lasting to 90 in at least 85% of futures; the plan with the best risk-adjusted spending within the client's risk limits is shown. Spending, retirement date or savings need to change to reach the target.\", \"Where the gain comes from: +14,795/yr of risk-adjusted spending in total; +4,115/yr from the retirement choices alone (today's investments kept), +10,679/yr from changing the investments.\", 'Bad-case wealth at 95: $0 today -> $0. Median: $0 -> $346,372.', 'Chance spending is met every year to 95: 41% (95% range 39%-43%) today -> 60% (95% range 58%-62%).', 'Switching costs $713 ($0 tax, $713 exit/surrender charges).', 'Lifetime taxes (median): $354,824 -> $277,547 (-$77,277); Medicare surcharges $14,369 -> $7,478.', 'Volatility: 8.6% -> 10.7% (profile band 0%-12.0%).']",
+ "best": {
+  "id": "c172",
+  "label": "EQ 18 / MID 5 / INTL 6 / EM 9 / WORLD 4 / LTT 4 / IGC 12 / MBS 29 / VAL 6 / MOM 4 / XLK 3 \u00b7 SS@70/66, Roth\u219212%",
+  "type": null,
+  "weights": {
+   "EQ": 0.18,
+   "MID": 0.05,
+   "INTL": 0.06,
+   "EM": 0.09,
+   "WORLD": 0.04,
+   "LTT": 0.04,
+   "IGC": 0.12,
+   "MBS": 0.29,
+   "VAL": 0.06,
+   "MOM": 0.04,
+   "XLK": 0.03
+  },
+  "policy": {
+   "ss_claim_age": 70,
+   "spouse_ss_claim_age": 66,
+   "db_election": "annuity",
+   "roth_conversion_bracket": 0.12,
+   "withdrawal": "taxable_first",
+   "text": [
+    "Claim Social Security at 70; spouse claims at 66",
+    "Roth conversions to top of 12% bracket"
+   ]
+  },
+  "metrics": {
+   "success_probability": 0.6005,
+   "success_lifetime": 0.7315,
+   "median_at": {
+    "70": 1494740,
+    "80": 1175145,
+    "90": 668817,
+    "95": 346372
+   },
+   "p10_at": {
+    "70": 1111585,
+    "80": 416703,
+    "90": 0.0,
+    "95": 0.0
+   },
+   "volatility": 0.10702,
+   "expected_net_return": 0.07482,
+   "annualised_return": {
+    "median": 0.06958,
+    "p10": 0.04432,
+    "p90": 0.09544,
+    "mean": 0.07482,
+    "years": 29
+   },
+   "lifetime_tax": 277547,
+   "conversions_total": 474989,
+   "ss_annual": 35712,
+   "fee_rate": 0.00071,
+   "switch": {
+    "tax": 0.0,
+    "exit": 713,
+    "total": 713,
+    "by_product": [
+     {
+      "account": "taxable",
+      "product_id": "BD",
+      "current_value": 281500,
+      "target_value_before_costs": 0.0,
+      "sold": 281500,
+      "bought": 0.0,
+      "gain_fraction": 0.0,
+      "tax_rate": 0.0,
+      "tax": 0.0,
+      "exit": 0.0
+     },
+     {
+      "account": "taxable",
+      "product_id": "EQ",
+      "current_value": 218500,
+      "target_value_before_costs": 360000,
+      "sold": 0.0,
+      "bought": 141500,
+      "gain_fraction": 0.0,
+      "tax_rate": 0.0,
+      "tax": 0.0,
+      "exit": 0.0
+     },
+     {
+      "account": "taxable",
+      "product_id": "XLK",
+      "current_value": 0.0,
+      "target_value_before_costs": 60000,
+      "sold": 0.0,
+      "bought": 60000,
+      "gain_fraction": 0.0,
+      "tax_rate": 0.0,
+      "tax": 0.0,
+      "exit": 0.0
+     },
+     {
+      "account": "taxable",
+      "product_id": "MOM",
+      "current_value": 0.0,
+      "target_value_before_costs": 80000,
+      "sold": 0.0,
+      "bought": 80000,
+      "gain_fraction": 0.0,
+      "tax_rate": 0.0,
+      "tax": 0.0,
+      "exit": 0.0
+     },
+     {
+      "account": "trad_ira",
+      "product_id": "BD",
+      "current_value": 844500,
+      "target_value_before_costs": 0.0,
+      "sold": 844500,
+      "bought": 0.0,
+      "gain_fraction": 0.0,
+      "tax_rate": 0.0,
+      "tax": 0.0,
+      "exit": 0.0
+     },
+     {
+      "account": "trad_ira",
+      "product_id": "EQ",
+      "current_value": 655500,
+      "target_value_before_costs": 0.0,
+      "sold": 655500,
+      "bought": 0.0,
+      "gain_fraction": 0.0,
+      "tax_rate": 0.0,
+      "tax": 0.0,
+      "exit": 0.0
+     },
+     {
+      "account": "trad_ira",
+      "product_id": "LTT",
+      "current_value": 0.0,
+      "target_value_before_costs": 80000,
+      "sold": 0.0,
+      "bought": 80000,
+      "gain_fraction": 0.0,
+      "tax_rate": 0.0,
+      "tax": 0.0,
+      "exit": 0.0
+     },
+     {
+      "account": "trad_ira",
+      "product_id": "MBS",
+      "current_value": 0.0,
+      "target_value_before_costs": 580000,
+      "sold": 0.0,
+      "bought": 580000,
+      "gain_fraction": 0.0,
+      "tax_rate": 0.0,
+      "tax": 0.0,
+      "exit": 0.0
+     },
+     {
+      "account": "trad_ira",
+      "product_id": "IGC",
+      "current_value": 0.0,
+      "target_value_before_costs": 240000,
+      "sold": 0.0,
+      "bought": 240000,
+      "gain_fraction": 0.0,
+      "tax_rate": 0.0,
+      "tax": 0.0,
+      "exit": 0.0
+     },
+     {
+      "account": "trad_ira",
+      "product_id": "INTL",
+      "current_value": 0.0,
+      "target_value_before_costs": 120000,
+      "sold": 0.0,
+      "bought": 120000,
+      "gain_fraction": 0.0,
+      "tax_rate": 0.0,
+      "tax": 0.0,
+      "exit": 0.0
+     },
+     {
+      "account": "trad_ira",
+      "product_id": "EM",
+      "current_value": 0.0,
+      "target_value_before_costs": 180000,
+      "sold": 0.0,
+      "bought": 180000,
+      "gain_fraction": 0.0,
+      "tax_rate": 0.0,
+      "tax": 0.0,
+      "exit": 0.0
+     },
+     {
+      "account": "trad_ira",
+      "product_id": "VAL",
+      "current_value": 0.0,
+      "target_value_before_costs": 120000,
+      "sold": 0.0,
+      "bought": 120000,
+      "gain_fraction": 0.0,
+      "tax_rate": 0.0,
+      "tax": 0.0,
+      "exit": 0.0
+     },
+     {
+      "account": "trad_ira",
+      "product_id": "WORLD",
+      "current_value": 0.0,
+      "target_value_before_costs": 80000,
+      "sold": 0.0,
+      "bought": 80000,
+      "gain_fraction": 0.0,
+      "tax_rate": 0.0,
+      "tax": 0.0,
+      "exit": 0.0
+     },
+     {
+      "account": "trad_ira",
+      "product_id": "MID",
+      "current_value": 0.0,
+      "target_value_before_costs": 100000,
+      "sold": 0.0,
+      "bought": 100000,
+      "gain_fraction": 0.0,
+      "tax_rate": 0.0,
+      "tax": 0.0,
+      "exit": 0.0
+     }
+    ],
+    "accounts_after": {
+     "taxable": 499887,
+     "trad_401k": 0.0,
+     "trad_ira": 1499400,
+     "roth": 0.0
+    }
+   },
+   "withdrawal": "taxable_first",
+   "irmaa_total": 7478
+  }
+ },
+ "ci": {
+  "id": "c0",
+  "label": "Current (CI)",
+  "type": null,
+  "weights": {
+   "EQ": 0.437,
+   "BD": 0.563
+  },
+  "policy": {
+   "ss_claim_age": 66,
+   "spouse_ss_claim_age": 65,
+   "db_election": "annuity",
+   "roth_conversion_bracket": null,
+   "withdrawal": "taxable_first",
+   "text": [
+    "Claim Social Security at 66; spouse claims at 65"
+   ]
+  },
+  "metrics": {
+   "success_probability": 0.4125,
+   "success_lifetime": 0.604,
+   "median_at": {
+    "70": 1509715,
+    "80": 970631,
+    "90": 231743,
+    "95": 0.0
+   },
+   "p10_at": {
+    "70": 1180783,
+    "80": 351423,
+    "90": 0.0,
+    "95": 0.0
+   },
+   "volatility": 0.08595,
+   "expected_net_return": 0.06431,
+   "annualised_return": {
+    "median": 0.06115,
+    "p10": 0.04001,
+    "p90": 0.08177,
+    "mean": 0.06431,
+    "years": 29
+   },
+   "lifetime_tax": 354824,
+   "conversions_total": 0.0,
+   "ss_annual": 26879,
+   "fee_rate": 0.0003,
+   "switch": {
+    "tax": 0.0,
+    "exit": 0.0,
+    "total": 0.0,
+    "by_product": [
+     {
+      "account": "taxable",
+      "product_id": "EQ",
+      "current_value": 218500,
+      "target_value_before_costs": 218500,
+      "sold": 0.0,
+      "bought": 0.0,
+      "gain_fraction": 0.0,
+      "tax_rate": 0.0,
+      "tax": 0.0,
+      "exit": 0.0
+     },
+     {
+      "account": "taxable",
+      "product_id": "BD",
+      "current_value": 281500,
+      "target_value_before_costs": 281500,
+      "sold": 0.0,
+      "bought": 0.0,
+      "gain_fraction": 0.0,
+      "tax_rate": 0.0,
+      "tax": 0.0,
+      "exit": 0.0
+     },
+     {
+      "account": "trad_ira",
+      "product_id": "EQ",
+      "current_value": 655500,
+      "target_value_before_costs": 655500,
+      "sold": 0.0,
+      "bought": 0.0,
+      "gain_fraction": 0.0,
+      "tax_rate": 0.0,
+      "tax": 0.0,
+      "exit": 0.0
+     },
+     {
+      "account": "trad_ira",
+      "product_id": "BD",
+      "current_value": 844500,
+      "target_value_before_costs": 844500,
+      "sold": 0.0,
+      "bought": 0.0,
+      "gain_fraction": 0.0,
+      "tax_rate": 0.0,
+      "tax": 0.0,
+      "exit": 0.0
+     }
+    ],
+    "accounts_after": {
+     "taxable": 500000,
+     "trad_401k": 0.0,
+     "trad_ira": 1500000,
+     "roth": 0.0
+    }
+   },
+   "withdrawal": "taxable_first",
+   "irmaa_total": 14369
+  }
+ },
+ "evaluation_age": 90,
+ "risk_profile": {
+  "source": "advisor",
+  "tolerance": null,
+  "capacity": null,
+  "level": null,
+  "name": "Advisor-set limits",
+  "volatility_band": [
+   0.0,
+   0.12
+  ],
+  "equity_range": [
+   0.4,
+   0.55
+  ],
+  "caps": {
+   "commodity": 0.1,
+   "gold": 0.05,
+   "single_commodity": 0.03
+  },
+  "reasons": [
+   "No questionnaire answers: limits entered directly.",
+   "No equity range given: the pension playbook's 40%-55% for age 66 is used."
+  ]
+ },
+ "suitability": [
+  "Risk limits were entered by the advisor, not from a questionnaire.",
+  "Plan volatility 10.7% is within the profile's cap of 12.0%; equity 55% within 40%-55%; commodities 0% (cap 10%).",
+  "Meets the spending goal in 60% (95% range 58%-62%) of simulated futures (target 85%).",
+  "Weighted fund fees: 0.03% today -> 0.07% a year.",
+  "Stress test (2008-09 financial crisis at retirement, from age 66): success 30% for this plan vs 21% for today's plan (scenario returns not yet verified)."
+ ],
+ "disclosures_n": 6,
+ "advisor_notes": [
+  "Document best interest (Reg BI / PTE 2020-02)",
+  "Roth conversions",
+  "State: Texas",
+  "RMDs"
+ ],
+ "gain_split": {
+  "keep_investments_feasible": false,
+  "keep_investments_why_not": "NO FEASIBLE PLAN - fallback ranking; success 66% < target 85%",
+  "total": 14794.917336961138,
+  "from_retirement_choices": 4115.448613845161,
+  "from_investments": 10679.468723115977
+ },
+ "n_candidates": 384,
+ "stability": {
+  "n_perturbations": 6,
+  "plans_compared": [
+   "EQ 18 / MID 5 / INTL 6 / EM 9 / WORLD 4 / LTT 4 / IGC 12 / MBS 29 / VAL 6 / MOM 4 / XLK 3 \u00b7 SS@70/66, Roth\u219212%",
+   "EQ 4 / DIV 10 / WORLD 13 / BD 25 / MBS 35 / JPN 3 / MOM 10 \u00b7 SS@70/66, Roth\u219212%, WD fill 22%",
+   "Current (CI)"
+  ],
+  "winner": "EQ 18 / MID 5 / INTL 6 / EM 9 / WORLD 4 / LTT 4 / IGC 12 / MBS 29 / VAL 6 / MOM 4 / XLK 3 \u00b7 SS@70/66, Roth\u219212%",
+  "gain_vs_current": {
+   "min": 0.04423958312269938,
+   "median": 0.09900194399231776,
+   "max": 0.17795507382064923
+  },
+  "winner_stays_best": 0.0,
+  "winner_beats_current": 1.0,
+  "winner_mean_rank": null,
+  "winner_fails_target": 1.0,
+  "objective": "ce",
+  "rule": "same as the evaluator: among plans meeting the success target, highest certainty-equivalent spending",
+  "rows": [
+   {
+    "best": null,
+    "winner_rank": null,
+    "winner_success": 0.7205,
+    "winner_p10": 0.0,
+    "ci_p10": 0.0,
+    "winner_objective": 146795.75556512293,
+    "ci_objective": 131846.8143768141,
+    "best_id": null
+   },
+   {
+    "best": null,
+    "winner_rank": null,
+    "winner_success": 0.609,
+    "winner_p10": 0.0,
+    "ci_p10": 0.0,
+    "winner_objective": 137105.91458508596,
+    "ci_objective": 116393.16102301636,
+    "best_id": null
+   },
+   {
+    "best": null,
+    "winner_rank": null,
+    "winner_success": 0.824,
+    "winner_p10": 0.0,
+    "ci_p10": 0.0,
+    "winner_objective": 164744.5579709824,
+    "ci_objective": 154184.52884940742,
+    "best_id": null
+   },
+   {
+    "best": null,
+    "winner_rank": null,
+    "winner_success": 0.774,
+    "winner_p10": 0.0,
+    "ci_p10": 0.0,
+    "winner_objective": 155877.78846239825,
+    "ci_objective": 149273.9702475753,
+    "best_id": null
+   },
+   {
+    "best": null,
+    "winner_rank": null,
+    "winner_success": 0.776,
+    "winner_p10": 0.0,
+    "ci_p10": 0.0,
+    "winner_objective": 156223.06730799403,
+    "ci_objective": 144034.47335131408,
+    "best_id": null
+   },
+   {
+    "best": null,
+    "winner_rank": null,
+    "winner_success": 0.759,
+    "winner_p10": 0.0,
+    "ci_p10": 0.0,
+    "winner_objective": 153390.8457605739,
+    "ci_objective": 135404.33945390853,
+    "best_id": null
+   }
+  ],
+  "winner_id": "c172",
+  "plans_compared_ids": [
+   "c172",
+   "c294",
+   "c0"
+  ]
+ },
+ "validation_vote": [
+  {
+   "model": "normal",
+   "gain": 0.10923415184219754,
+   "ce_rec": 151527.71011357228,
+   "ce_ci": 136605.70210709577,
+   "success_rec": 0.599,
+   "success_ci": 0.405,
+   "p10_rec": 0.0,
+   "p10_ci": 0.0,
+   "clears_hurdle": true
+  },
+  {
+   "model": "student_t",
+   "gain": 0.11035485163148251,
+   "ce_rec": 152056.633371331,
+   "ce_ci": 136944.17883427895,
+   "success_rec": 0.609,
+   "success_ci": 0.404,
+   "p10_rec": 0.0,
+   "p10_ci": 0.0,
+   "clears_hurdle": true
+  },
+  {
+   "model": "bootstrap",
+   "gain": 0.1113224863273854,
+   "ce_rec": 152359.74708057696,
+   "ce_ci": 137097.69122379943,
+   "success_rec": 0.589,
+   "success_ci": 0.357,
+   "p10_rec": 0.0,
+   "p10_ci": 0.0,
+   "clears_hurdle": true
+  },
+  {
+   "model": "garch",
+   "gain": 0.10984065303085266,
+   "ce_rec": 151741.3944555977,
+   "ce_ci": 136723.58643667327,
+   "success_rec": 0.625,
+   "success_ci": 0.40800000000000003,
+   "p10_rec": 0.0,
+   "p10_ci": 0.0,
+   "clears_hurdle": true
+  },
+  {
+   "model": "heston",
+   "gain": 0.13174846827175646,
+   "ce_rec": 154712.83000185312,
+   "ce_ci": 136702.48676201727,
+   "success_rec": 0.644,
+   "success_ci": 0.42000000000000004,
+   "p10_rec": 0.0,
+   "p10_ci": 0.0,
+   "clears_hurdle": true
+  },
+  {
+   "model": "regime",
+   "gain": 0.1066537012774007,
+   "ce_rec": 150342.9403772649,
+   "ce_ci": 135853.64618012423,
+   "success_rec": 0.608,
+   "success_ci": 0.43600000000000005,
+   "p10_rec": 0.0,
+   "p10_ci": 0.0,
+   "clears_hurdle": true
+  },
+  {
+   "model": "merton",
+   "gain": 0.10946411182560789,
+   "ce_rec": 151575.82229857196,
+   "ce_ci": 136620.75292291882,
+   "success_rec": 0.609,
+   "success_ci": 0.43000000000000005,
+   "p10_rec": 0.0,
+   "p10_ci": 0.0,
+   "clears_hurdle": true
+  },
+  {
+   "model": "t_copula",
+   "gain": 0.11064039972803363,
+   "ce_rec": 151656.6545744501,
+   "ce_ci": 136548.83669960755,
+   "success_rec": 0.612,
+   "success_ci": 0.41400000000000003,
+   "p10_rec": 0.0,
+   "p10_ci": 0.0,
+   "clears_hurdle": true
+  }
+ ],
+ "backtest_summary": null,
+ "published_plan_on_client_mix": [],
+ "cand_types": [],
+ "settings": {
+  "n_paths": 2000,
+  "full_step3": true,
+  "equity": "advisor-0-100",
+  "equity_range": [
+   0.4,
+   0.55
+  ],
+  "engine_commit": "b094b98-dirty",
+  "seconds": 59
+ },
+ "n_paths": 2000,
+ "engine_commit": "b094b98-dirty"
+}

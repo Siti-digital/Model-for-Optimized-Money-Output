@@ -1,0 +1,94 @@
+{
+  "_note": "Problem statement section 2.3 reference scenario: about $700,000 across a mutual fund, a fixed annuity, a Traditional IRA, real estate and alternatives. Values, fees, rates and exit charges are from the problem statement; everything else (age 50, California, income, spending, cost bases other than the fund's) is an illustrative assumption listed in options.assumptions.",
+  "id": "reference_2_3",
+  "products_file": "products_reference.json",
+  "name": "Reference 2.3: age 50, California, $700k",
+  "age": 50,
+  "retirement_age": 60,
+  "horizon_age": 90,
+  "annual_spending_real": 60000,
+  "inflation": 0.025,
+  "filing_status": "married_joint",
+  "state": "CA",
+  "state_tax_rate": 0.093,
+  "annual_income": 180000,
+  "annual_401k_contribution": 0,
+  "employer_match": 0,
+  "social_security_fra_benefit": 38000,
+  "ss_claim_age": 67,
+  "db_pension": null,
+  "heir_tax_rate": 0.24,
+  "max_volatility": 0.12,
+  "min_success_probability": 0.85,
+  "max_commodity_weight": 0.15,
+  "max_gold_weight": 0.15,
+  "max_single_commodity_weight": 0.05,
+  "current_portfolio": [
+    {
+      "product_id": "SPF",
+      "value": 50000,
+      "cost_basis": 10000,
+      "account": "taxable"
+    },
+    {
+      "product_id": "FIXA",
+      "value": 100000,
+      "cost_basis": 100000,
+      "account": "taxable"
+    },
+    {
+      "product_id": "BD",
+      "value": 200000,
+      "cost_basis": 200000,
+      "account": "trad_ira"
+    },
+    {
+      "product_id": "REIT",
+      "value": 250000,
+      "cost_basis": 200000,
+      "account": "taxable"
+    },
+    {
+      "product_id": "ALT",
+      "value": 100000,
+      "cost_basis": 90000,
+      "account": "taxable"
+    }
+  ],
+  "options": {
+    "risk_tolerance": "moderate",
+    "liquidity_need_months": 12,
+    "withdrawal_rule": "constant_real",
+    "advisory_fee_ci": 0.0,
+    "advisory_fee_pi": 0.0,
+    "proposed_pi": {
+      "label": "Proposed (2.3): Nasdaq fund, Fidelity annuity, IRA to Roth",
+      "account_weights": {
+        "taxable": {
+          "NDX": 0.1,
+          "FIXA2": 0.2,
+          "REIT": 0.5,
+          "ALT": 0.2
+        },
+        "trad_ira": {
+          "BD": 1.0
+        },
+        "roth": {
+          "BD": 1.0
+        }
+      },
+      "policy": {
+        "roth_convert_now_fraction": 1.0
+      }
+    },
+    "assumptions": [
+      "Age 50, married filing jointly, California (9.3% effective state rate), $180k wages, retire at 60, plan to 90.",
+      "Spending $60k/yr after tax from 60 (today's dollars); Social Security $38k/yr at 67.",
+      "The fixed annuity is held outside the IRA with basis = value (no taxable gain); the switch is a 1035 exchange.",
+      "The Traditional IRA is invested in a bond index fund; the PI converts all of it to Roth in year 1 (tax paid from the taxable account).",
+      "Real estate is modelled with a listed-REIT proxy; alternatives are an equal-thirds crypto/bond/gold sleeve.",
+      "No advisory fee on either side (set options.advisory_fee_pi to test an advisory-program fee)."
+    ],
+    "model_irmaa": true
+  }
+}

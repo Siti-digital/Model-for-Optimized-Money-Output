@@ -1,0 +1,228 @@
+{
+ "case": "B9",
+ "group": "stress",
+ "description": "Conservative client (level 1) holding 60/40",
+ "seconds": 268,
+ "engine_crash": null,
+ "seed": 1234,
+ "owl_dropped": null,
+ "gain_split": {
+  "ce_today": 102618.87097563002,
+  "total_gain": 32022.92653184403,
+  "from_retirement_choices": 2233.5625852157245,
+  "from_investments": 29789.363946628306,
+  "share_from_investments": 0.9302511410693636,
+  "keep_investments_feasible": false,
+  "keep_investments_why_not": "volatility 10.9% > limit 8.0%"
+ },
+ "client": {
+  "age": 50,
+  "retirement_age": 60,
+  "spending": 64000,
+  "total": 700000.0,
+  "risk_level": 1,
+  "equity_range": [
+   0.15,
+   0.35
+  ],
+  "volatility_cap": 0.08
+ },
+ "engine": {
+  "verdict": "switch",
+  "recommended": "CASH 9 / EQ 4 / DIV 6 / BD 24 / MBS 33 / CMD 3 / BND 11 / JPN 3 / CHN 3 / INTLBD 6 \u00b7 SS@70/62, pension J&S 50%, Roth\u219212%",
+  "retirement_choices": [
+   "Claim Social Security at 70; spouse claims at 62",
+   "Pension as a joint-and-50% survivor annuity",
+   "Roth conversions to top of 12% bracket"
+  ],
+  "ce_gain_vs_current": 0.3120568977946449,
+  "switching_cost": 3636,
+  "success": 1.0,
+  "success_current": 0.991,
+  "n_tied": 1,
+  "reason": "It has the best risk-adjusted (certainty-equivalent) spending, and raises certainty-equivalent spending by $32,023/yr (31.2%) over the current portfolio.",
+  "scope": "both",
+  "risk_fit_volatility": 0.051177762201237334,
+  "tie_break": "risk_fit",
+  "gain_range_across_forecasts": {
+   "min": 0.06635302868933612,
+   "median": 0.2717959780279253,
+   "max": 0.6892258672751868
+  },
+  "history": {
+   "windows": [
+    {
+     "years": 1,
+     "n": 133,
+     "share_beating_current": 0.09774436090225563,
+     "median_rec": 0.03325189322107858,
+     "median_current": 0.10362920041361967,
+     "worst_drawdown_rec": -0.13932614379344743,
+     "worst_drawdown_current": -0.20526656322703907
+    },
+    {
+     "years": 3,
+     "n": 109,
+     "share_beating_current": 0.0,
+     "median_rec": 0.0311362066739731,
+     "median_current": 0.08790383711579697,
+     "worst_drawdown_rec": -0.142784222197753,
+     "worst_drawdown_current": -0.20591217562154318
+    },
+    {
+     "years": 5,
+     "n": 85,
+     "share_beating_current": 0.0,
+     "median_rec": 0.018503477029339077,
+     "median_current": 0.08565530168062785,
+     "worst_drawdown_rec": -0.142784222197753,
+     "worst_drawdown_current": -0.20594977060721942
+    },
+    {
+     "years": 10,
+     "n": 25,
+     "share_beating_current": 0.0,
+     "median_rec": 0.030109392046328898,
+     "median_current": 0.09403106778815795,
+     "worst_drawdown_rec": -0.14107920231306437,
+     "worst_drawdown_current": -0.20599887948272222
+    }
+   ],
+   "sharpe": {
+    "sharpe_recommended": 0.6099620847086115,
+    "sharpe_current": 0.8680819999424182,
+    "difference": -0.25811991523380673,
+    "p_value": 0.08,
+    "significant_at_10pct": true,
+    "months": 144
+   }
+  },
+  "glide": false
+ },
+ "ci": {
+  "weights": {
+   "EQ": 0.6000000000000001,
+   "BND": 0.39999999999999997
+  },
+  "equity_share": 0.6000000000000001,
+  "buckets": {
+   "US equity": 0.6,
+   "Core bonds": 0.4
+  },
+  "n_funds": 2,
+  "effective_n": 1.923076923076923,
+  "largest_position": [
+   "EQ",
+   0.6000000000000001
+  ],
+  "fund_fee": 0.0003,
+  "forecast": {
+   "expected_return": 0.067498,
+   "volatility": 0.10908993698049416
+  },
+  "history": {
+   "start": "2007-05",
+   "end": "2026-11",
+   "months": 235,
+   "annual_return": 0.07655981020381408,
+   "volatility": 0.09889574505692088,
+   "max_drawdown": -0.3220885217859173,
+   "worst_12m": -0.2743070561436831,
+   "return_per_vol": 0.7741466547397866
+  }
+ },
+ "pi": {
+  "weights": {
+   "CASH": 0.08600000000000001,
+   "EQ": 0.044,
+   "DIV": 0.057,
+   "BD": 0.23700000000000002,
+   "MBS": 0.327,
+   "CMD": 0.028,
+   "BND": 0.108,
+   "JPN": 0.028,
+   "CHN": 0.029,
+   "INTLBD": 0.056
+  },
+  "equity_share": 0.158,
+  "buckets": {
+   "Core bonds": 0.672,
+   "US equity": 0.101,
+   "Cash": 0.086,
+   "International equity": 0.057,
+   "International bonds": 0.056,
+   "Gold & commodities": 0.028
+  },
+  "n_funds": 10,
+  "effective_n": 5.18435568827506,
+  "largest_position": [
+   "MBS",
+   0.327
+  ],
+  "fund_fee": 0.0008391,
+  "forecast": {
+   "expected_return": 0.06146234,
+   "volatility": 0.051173160998872626
+  },
+  "history": {
+   "start": "2014-12",
+   "end": "2026-11",
+   "months": 144,
+   "annual_return": 0.030762115810712753,
+   "volatility": 0.047727922382324456,
+   "max_drawdown": -0.13708069907347742,
+   "worst_12m": -0.13495082522197333,
+   "return_per_vol": 0.6445307961300487
+  }
+ },
+ "turnover": 0.8480000000000001,
+ "pi_compliance": {
+  "equity_in_range": true,
+  "volatility_under_cap": true,
+  "commodities_under_cap": true,
+  "gold_under_cap": true
+ },
+ "ci_compliance": {
+  "equity_in_range": false,
+  "volatility_under_cap": false,
+  "commodities_under_cap": true,
+  "gold_under_cap": true
+ },
+ "llm_review": {
+  "scores": {
+   "suitability": {
+    "score": 3,
+    "reason": "The proposed portfolio (PI) has an equity share of 15.8%, which is below the client's specified range of 15-35%. While it meets the volatility cap of 8% and is within the risk level 1 profile, the low equity allocation may not adequately support long-term growth given the client's age (50) and retirement horizon (10 years). The portfolio also includes a significant amount in core bonds (67.2%) which could limit growth potential."
+   },
+   "diversification": {
+    "score": 4,
+    "reason": "The PI shows good diversification across asset classes including US equity, international equity, bonds, and commodities. However, it lacks exposure to emerging markets beyond China and Japan, and the allocation to international bonds is relatively small (5.6%). The inclusion of multiple bond categories (MBS, BD, BND) provides some diversification but may be redundant."
+   },
+   "concentration_risk": {
+    "score": 4,
+    "reason": "While there are no extreme concentration risks, the portfolio has a relatively high allocation to mortgage-backed securities (32.7%) and core bonds (23.7%), which could create concentration risk if interest rates rise or if these sectors underperform. The allocation to commodities (2.8%) is minimal, potentially missing out on inflation protection."
+   },
+   "transition": {
+    "score": 3,
+    "reason": "The engine recommends switching with a gain of $32,023/year (31.2%), but the switching cost is $3,636, which represents about 11% of the annual gain. The historical performance shows that the current portfolio outperforms the recommended one in terms of Sharpe ratio (0.87 vs 0.61), suggesting the switch may not be justified. Additionally, the PI's history only covers 12 years, which is shorter than the CI's 19-year history."
+   },
+   "risk_return": {
+    "score": 3,
+    "reason": "The PI has a lower expected return (6.15%) and volatility (5.12%) compared to the current portfolio (6.75% expected return, 10.91% volatility). While the PI's risk-adjusted performance is better according to the engine, the historical data shows that the CI had higher returns with a similar or slightly higher volatility over a longer period. The PI's Sharpe ratio of 0.61 is significantly lower than the CI's 0.87."
+   },
+   "overall": {
+    "score": 3,
+    "reason": "The portfolio meets compliance requirements but falls short in several key areas including equity allocation, risk-return profile, and justification for switching. The low equity exposure and high bond allocation may not align with the client's long-term goals given their age and retirement timeline."
+   }
+  },
+  "weaknesses": [
+   "Equity allocation of only 15.8% is below the client's specified range of 15-35%",
+   "High concentration in mortgage-backed securities (32.7%) and core bonds (23.7%)",
+   "Minimal commodity exposure (2.8%) which may limit inflation protection",
+   "Switching cost ($3,636) represents 11% of annual gain ($32,023)",
+   "PI's historical performance is shorter than CI's (12 years vs 19 years)",
+   "Lower expected return and Sharpe ratio compared to current portfolio"
+  ],
+  "verdict": "approve_with_changes"
+ }
+}

@@ -1,0 +1,1396 @@
+{
+  "_note": "Regional and U.S. factor equity ETFs mapped to J.P. Morgan 2027 LTCMA rows not yet promoted into data/cma.json (method provider). Sector, growth, equal-weight, Nasdaq-100, ESG, international small-cap/dividend, global ex-US and real estate sector products use the CAPM method (beta vs IVV, Yahoo Finance monthly adjusted closes).",
+  "group": "Sector & factor equity",
+  "products": [
+    {
+      "id": "EUR",
+      "name": "Euro area large-cap equity",
+      "category": "International equity",
+      "vehicle": "ETF",
+      "representative_fund": "EZU - iShares MSCI Eurozone ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.1036,
+      "volatility": 0.2269,
+      "expense_ratio": 0.005,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0288,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund EZU (iShares MSCI Eurozone ETF). Expense ratio 0.50% and dividend yield 2.88% (trailing, as shown) per https://stockanalysis.com/etf/ezu/ (data aggregator, not the issuer page; gross/net not split). No load; commission assumed ~0. Return/volatility from J.P. Morgan 2027 LTCMA USD matrix, row 'Euro Area Large Cap' (compound 8.1%, arithmetic 10.36%, volatility 22.69%), pages 68-69, https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/portfolio-insights/ltcma/noindex/ltcma-2027-report.pdf. Row not yet in data/cma.json; correlations borrowed from class eafe. Updated 2026-12-01: expense_ratio = 0.005 (median of 4 sources: https://stockanalysis.com/etf/ezu/, https://finance.yahoo.com/quote/EZU/, https://www.ishares.com/us/products/239644/ishares-msci-emu-etf, https://abc-invest.com/fund/EZU).",
+      "assumptions": {
+        "method": "jpm",
+        "class": "euro_area_large_cap",
+        "note": "J.P. Morgan 2027 LTCMA row 'Euro Area Large Cap' (was provider method with a correlation proxy)"
+      },
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.005,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/ezu/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.005,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/EZU/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.005,
+            "source": "iShares official site",
+            "url": "https://www.ishares.com/us/products/239644/ishares-msci-emu-etf",
+            "host": "ishares.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.005,
+            "source": "ABC Invest [page is on abc-invest.com]",
+            "url": "https://abc-invest.com/fund/EZU",
+            "host": "abc-invest.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 4 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": false,
+          "spread": 0.0
+        }
+      }
+    },
+    {
+      "id": "JPN",
+      "name": "Japan equity",
+      "category": "International equity",
+      "vehicle": "ETF",
+      "representative_fund": "EWJ - iShares MSCI Japan ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.1037,
+      "volatility": 0.1689,
+      "expense_ratio": 0.0049,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.04,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund EWJ (iShares MSCI Japan ETF). Expense ratio 0.49% and dividend yield 4.00% (trailing, as shown) per https://stockanalysis.com/etf/ewj/ (data aggregator, not the issuer page; gross/net not split). No load; commission assumed ~0. Return/volatility from J.P. Morgan 2027 LTCMA USD matrix, row 'Japanese Equity' (compound 9.1%, arithmetic 10.37%, volatility 16.89%), pages 68-69, https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/portfolio-insights/ltcma/noindex/ltcma-2027-report.pdf. Row not yet in data/cma.json; correlations borrowed from class eafe. Updated 2026-12-01: expense_ratio = 0.0049 (median of 4 sources: https://stockanalysis.com/etf/ewj/, https://finance.yahoo.com/quote/EWJ/, https://www.ishares.com/us/products/239665/ishares-msci-japan-etf-ewj, https://www.ishares.com/ch/professionals/en/products/239665/ishares-msci-japan-etf).",
+      "assumptions": {
+        "method": "jpm",
+        "class": "japanese_equity",
+        "note": "J.P. Morgan 2027 LTCMA row 'Japanese Equity' (was provider method with a correlation proxy)"
+      },
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0049,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/ewj/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0049,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/EWJ/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0049,
+            "source": "iShares US Website",
+            "url": "https://www.ishares.com/us/products/239665/ishares-msci-japan-etf-ewj",
+            "host": "ishares.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0049,
+            "source": "iShares CH Website",
+            "url": "https://www.ishares.com/ch/professionals/en/products/239665/ishares-msci-japan-etf",
+            "host": "ishares.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 4 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": false,
+          "spread": 0.0
+        }
+      }
+    },
+    {
+      "id": "UK",
+      "name": "United Kingdom equity",
+      "category": "International equity",
+      "vehicle": "ETF",
+      "representative_fund": "EWU - iShares MSCI United Kingdom ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.079,
+      "volatility": 0.1817,
+      "expense_ratio": 0.005,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0319,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund EWU (iShares MSCI United Kingdom ETF). Expense ratio 0.50% and dividend yield 3.19% (trailing, as shown) per https://stockanalysis.com/etf/ewu/ (data aggregator, not the issuer page; gross/net not split). No load; commission assumed ~0. Return/volatility from J.P. Morgan 2027 LTCMA USD matrix, row 'UK Large Cap' (compound 6.4%, arithmetic 7.9%, volatility 18.17%), pages 68-69, https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/portfolio-insights/ltcma/noindex/ltcma-2027-report.pdf. Row not yet in data/cma.json; correlations borrowed from class eafe. Updated 2026-12-01: expense_ratio = 0.005 (median of 4 sources: https://stockanalysis.com/etf/ewu/, https://finance.yahoo.com/quote/EWU/, https://www.ishares.com/us/products/239690/ishares-msci-united-kingdom-etf, https://www.blackrock.com/us/individual/products/239690/ishares-msci-united-kingdom-etf).",
+      "assumptions": {
+        "method": "jpm",
+        "class": "uk_large_cap",
+        "note": "J.P. Morgan 2027 LTCMA row 'UK Large Cap' (was provider method with a correlation proxy)"
+      },
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.005,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/ewu/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.005,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/EWU/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.005,
+            "source": "iShares MSCI United Kingdom ETF (BlackRock)",
+            "url": "https://www.ishares.com/us/products/239690/ishares-msci-united-kingdom-etf",
+            "host": "ishares.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.005,
+            "source": "BlackRock",
+            "url": "https://www.blackrock.com/us/individual/products/239690/ishares-msci-united-kingdom-etf",
+            "host": "blackrock.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 4 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": false,
+          "spread": 0.0
+        }
+      }
+    },
+    {
+      "id": "CHN",
+      "name": "China equity",
+      "category": "International equity",
+      "vehicle": "ETF",
+      "representative_fund": "MCHI - iShares MSCI China ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.1084,
+      "volatility": 0.2826,
+      "expense_ratio": 0.0059,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0229,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund MCHI (iShares MSCI China ETF). Expense ratio 0.59% and dividend yield 2.29% (trailing, as shown) per https://stockanalysis.com/etf/mchi/ (data aggregator, not the issuer page; gross/net not split). No load; commission assumed ~0. Return/volatility from J.P. Morgan 2027 LTCMA USD matrix, row 'Chinese Domestic Equity' (compound 7.4%, arithmetic 10.84%, volatility 28.26%), pages 68-69, https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/portfolio-insights/ltcma/noindex/ltcma-2027-report.pdf. Row not yet in data/cma.json; correlations borrowed from class em_equity. Approximation: the J.P. Morgan row covers China domestic (A-share) equity while MCHI holds mostly offshore-listed China shares. Updated 2026-12-01: expense_ratio = 0.0059 (median of 4 sources: https://stockanalysis.com/etf/mchi/, https://finance.yahoo.com/quote/MCHI/, https://www.ishares.com/us/products/239619/ishares-msci-china-etf, https://www.econtransition.com/etf/mchi).",
+      "assumptions": {
+        "method": "jpm",
+        "class": "chinese_domestic_equity",
+        "note": "J.P. Morgan 2027 LTCMA row 'Chinese Domestic Equity' (was provider method with a correlation proxy)"
+      },
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0059,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/mchi/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0059,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/MCHI/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0059,
+            "source": "iShares official page",
+            "url": "https://www.ishares.com/us/products/239619/ishares-msci-china-etf",
+            "host": "ishares.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0059,
+            "source": "EconTransition.com",
+            "url": "https://www.econtransition.com/etf/mchi",
+            "host": "econtransition.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 4 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": false,
+          "spread": 0.0
+        }
+      }
+    },
+    {
+      "id": "HKG",
+      "name": "Hong Kong equity",
+      "category": "International equity",
+      "vehicle": "ETF",
+      "representative_fund": "EWH - iShares MSCI Hong Kong ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.0892,
+      "volatility": 0.2127,
+      "expense_ratio": 0.005,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0462,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund EWH (iShares MSCI Hong Kong ETF). Expense ratio 0.50% and dividend yield 4.62% (trailing, as shown) per https://stockanalysis.com/etf/ewh/ (data aggregator, not the issuer page; gross/net not split). No load; commission assumed ~0. Return/volatility from J.P. Morgan 2027 LTCMA USD matrix, row 'Hong Kong Equity' (compound 6.9%, arithmetic 8.92%, volatility 21.27%), pages 68-69, https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/portfolio-insights/ltcma/noindex/ltcma-2027-report.pdf. Row not yet in data/cma.json; correlations borrowed from class em_equity. Updated 2026-12-01: expense_ratio = 0.005 (median of 4 sources: https://stockanalysis.com/etf/ewh/, https://finance.yahoo.com/quote/EWH/, https://www.ishares.com/us/products/239657/ishares-msci-hong-kong-etf-ewh, https://www.blackrock.com/us/individual/products/239657/ishares-msci-hong-kong-etf).",
+      "assumptions": {
+        "method": "jpm",
+        "class": "hong_kong_equity",
+        "note": "J.P. Morgan 2027 LTCMA row 'Hong Kong Equity' (was provider method with a correlation proxy)"
+      },
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.005,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/ewh/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.005,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/EWH/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.005,
+            "source": "iShares summary prospectus",
+            "url": "https://www.ishares.com/us/products/239657/ishares-msci-hong-kong-etf-ewh",
+            "host": "ishares.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.005,
+            "source": "BlackRock prospectus",
+            "url": "https://www.blackrock.com/us/individual/products/239657/ishares-msci-hong-kong-etf",
+            "host": "blackrock.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 4 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": false,
+          "spread": 0.0
+        }
+      }
+    },
+    {
+      "id": "ASXJ",
+      "name": "Asia ex-Japan equity",
+      "category": "International equity",
+      "vehicle": "ETF",
+      "representative_fund": "AAXJ - iShares MSCI All Country Asia ex Japan ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.0914,
+      "volatility": 0.2142,
+      "expense_ratio": 0.0072,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0154,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund AAXJ (iShares MSCI All Country Asia ex Japan ETF). Expense ratio 0.72% and dividend yield 1.54% (trailing, as shown) per https://stockanalysis.com/etf/aaxj/ (data aggregator, not the issuer page; gross/net not split). No load; commission assumed ~0. Return/volatility from J.P. Morgan 2027 LTCMA USD matrix, row 'AC Asia ex-Japan Equity' (compound 7.1%, arithmetic 9.14%, volatility 21.42%), pages 68-69, https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/portfolio-insights/ltcma/noindex/ltcma-2027-report.pdf. Row not yet in data/cma.json; correlations borrowed from class em_equity. Updated 2026-12-01: expense_ratio = 0.0072 (median of 3 sources: https://stockanalysis.com/etf/aaxj/, https://finance.yahoo.com/quote/AAXJ/, https://www.ishares.com/us/literature/fact-sheet/aaxj-ishares-msci-all-country-asia-ex-japan-etf-fund-fact-sheet-en-us.pdf).",
+      "assumptions": {
+        "method": "jpm",
+        "class": "ac_asia_ex_japan_equity",
+        "note": "J.P. Morgan 2027 LTCMA row 'AC Asia ex-Japan Equity' (was provider method with a correlation proxy)"
+      },
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0072,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/aaxj/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0072,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/AAXJ/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0072,
+            "source": "iShares fact sheet",
+            "url": "https://www.ishares.com/us/literature/fact-sheet/aaxj-ishares-msci-all-country-asia-ex-japan-etf-fund-fact-sheet-en-us.pdf",
+            "host": "ishares.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 3 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": false,
+          "spread": 0.0
+        }
+      }
+    },
+    {
+      "id": "VAL",
+      "name": "U.S. value factor equity",
+      "category": "Sector & factor equity",
+      "vehicle": "ETF",
+      "representative_fund": "VLUE - iShares MSCI USA Value Factor ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.1013,
+      "volatility": 0.1916,
+      "expense_ratio": 0.0015,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0171,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund VLUE (iShares MSCI USA Value Factor ETF). Expense ratio 0.15% and dividend yield 1.71% (trailing, as shown) per https://stockanalysis.com/etf/vlue/ (data aggregator, not the issuer page; gross/net not split). No load; commission assumed ~0. Return/volatility from J.P. Morgan 2027 LTCMA USD matrix, row 'U.S. Equity Value Factor' (compound 8.5%, arithmetic 10.13%, volatility 19.16%), pages 68-69, https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/portfolio-insights/ltcma/noindex/ltcma-2027-report.pdf. Row not yet in data/cma.json; correlations borrowed from class us_large_cap. Updated 2026-12-01: expense_ratio = 0.0015 (median of 3 sources: https://stockanalysis.com/etf/vlue/, https://finance.yahoo.com/quote/VLUE/, https://www.blackrock.com/us/individual/products/251616/ishares-msci-usa-value-factor-etf).",
+      "assumptions": {
+        "method": "jpm",
+        "class": "us_equity_value_factor",
+        "note": "J.P. Morgan 2027 LTCMA row 'U.S. Equity Value Factor' (was provider method with a correlation proxy)"
+      },
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0015,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/vlue/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0015,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/VLUE/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0015,
+            "source": "BlackRock Prospectus",
+            "url": "https://www.blackrock.com/us/individual/products/251616/ishares-msci-usa-value-factor-etf",
+            "host": "blackrock.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 3 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": false,
+          "spread": 0.0
+        }
+      }
+    },
+    {
+      "id": "MOM",
+      "name": "U.S. momentum factor equity",
+      "category": "Sector & factor equity",
+      "vehicle": "ETF",
+      "representative_fund": "MTUM - iShares MSCI USA Momentum Factor ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.1006,
+      "volatility": 0.1874,
+      "expense_ratio": 0.0015,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0073,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund MTUM (iShares MSCI USA Momentum Factor ETF). Expense ratio 0.15% and dividend yield 0.73% (trailing, as shown) per https://stockanalysis.com/etf/mtum/ (data aggregator, not the issuer page; gross/net not split). No load; commission assumed ~0. Return/volatility from J.P. Morgan 2027 LTCMA USD matrix, row 'U.S. Equity Momentum Factor' (compound 8.5%, arithmetic 10.06%, volatility 18.74%), pages 68-69, https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/portfolio-insights/ltcma/noindex/ltcma-2027-report.pdf. Row not yet in data/cma.json; correlations borrowed from class us_large_cap. Updated 2026-12-01: expense_ratio = 0.0015 (median of 4 sources: https://stockanalysis.com/etf/mtum/, https://finance.yahoo.com/quote/MTUM/, https://www.ishares.com/us/products/251614/ishares-msci-usa-momentum-factor-etf-mtum, https://www.blackrock.com/ae/intermediaries/products/251614/ishares-msci-usa-momentum-factor-etf).",
+      "assumptions": {
+        "method": "jpm",
+        "class": "us_equity_momentum_factor",
+        "note": "J.P. Morgan 2027 LTCMA row 'U.S. Equity Momentum Factor' (was provider method with a correlation proxy)"
+      },
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0015,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/mtum/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0015,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/MTUM/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0015,
+            "source": "iShares website",
+            "url": "https://www.ishares.com/us/products/251614/ishares-msci-usa-momentum-factor-etf-mtum",
+            "host": "ishares.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0015,
+            "source": "BlackRock website",
+            "url": "https://www.blackrock.com/ae/intermediaries/products/251614/ishares-msci-usa-momentum-factor-etf",
+            "host": "blackrock.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 4 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": false,
+          "spread": 0.0
+        }
+      }
+    },
+    {
+      "id": "QLT",
+      "name": "U.S. quality factor equity",
+      "category": "Sector & factor equity",
+      "vehicle": "ETF",
+      "representative_fund": "QUAL - iShares MSCI USA Quality Factor ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.0874,
+      "volatility": 0.1659,
+      "expense_ratio": 0.0015,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0086,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund QUAL (iShares MSCI USA Quality Factor ETF). Expense ratio 0.15% and dividend yield 0.86% (trailing, as shown) per https://stockanalysis.com/etf/qual/ (data aggregator, not the issuer page; gross/net not split). No load; commission assumed ~0. Return/volatility from J.P. Morgan 2027 LTCMA USD matrix, row 'U.S. Equity Quality Factor' (compound 7.5%, arithmetic 8.74%, volatility 16.59%), pages 68-69, https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/portfolio-insights/ltcma/noindex/ltcma-2027-report.pdf. Row not yet in data/cma.json; correlations borrowed from class us_large_cap. Updated 2026-12-01: expense_ratio = 0.0015 (median of 3 sources: https://stockanalysis.com/etf/qual/, https://finance.yahoo.com/quote/QUAL/, https://www.ishares.com/us/products/256101/ishares-msci-usa-quality-factor-etf).",
+      "assumptions": {
+        "method": "jpm",
+        "class": "us_equity_quality_factor",
+        "note": "J.P. Morgan 2027 LTCMA row 'U.S. Equity Quality Factor' (was provider method with a correlation proxy)"
+      },
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0015,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/qual/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0015,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/QUAL/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0015,
+            "source": "iShares summary prospectus",
+            "url": "https://www.ishares.com/us/products/256101/ishares-msci-usa-quality-factor-etf",
+            "host": "ishares.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 3 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": false,
+          "spread": 0.0
+        }
+      }
+    },
+    {
+      "id": "MVOL",
+      "name": "U.S. minimum volatility equity",
+      "category": "Sector & factor equity",
+      "vehicle": "ETF",
+      "representative_fund": "USMV - iShares MSCI USA Min Vol Factor ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.0852,
+      "volatility": 0.1425,
+      "expense_ratio": 0.0015,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0138,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund USMV (iShares MSCI USA Min Vol Factor ETF). Expense ratio 0.15% and dividend yield 1.38% (trailing, as shown) per https://stockanalysis.com/etf/usmv/ (data aggregator, not the issuer page; gross/net not split). No load; commission assumed ~0. Return/volatility from J.P. Morgan 2027 LTCMA USD matrix, row 'U.S. Equity Minimum Volatility Factor' (compound 7.6%, arithmetic 8.52%, volatility 14.25%), pages 68-69, https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/portfolio-insights/ltcma/noindex/ltcma-2027-report.pdf. Row not yet in data/cma.json; correlations borrowed from class us_large_cap. Updated 2026-12-01: expense_ratio = 0.0015 (median of 3 sources: https://stockanalysis.com/etf/usmv/, https://finance.yahoo.com/quote/USMV/, https://www.ishares.com/us/products/239695/ishares-msci-usa-minimum-volatility-etf).",
+      "assumptions": {
+        "method": "jpm",
+        "class": "us_equity_minimum_volatility_factor",
+        "note": "J.P. Morgan 2027 LTCMA row 'U.S. Equity Minimum Volatility Factor' (was provider method with a correlation proxy)"
+      },
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0015,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/usmv/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0015,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/USMV/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0015,
+            "source": "iShares prospectus",
+            "url": "https://www.ishares.com/us/products/239695/ishares-msci-usa-minimum-volatility-etf",
+            "host": "ishares.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 3 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": false,
+          "spread": 0.0
+        }
+      }
+    },
+    {
+      "id": "XLK",
+      "name": "Technology sector",
+      "category": "Sector & factor equity",
+      "vehicle": "ETF",
+      "representative_fund": "XLK - State Street Technology Select Sector SPDR ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.1014,
+      "volatility": 0.2128,
+      "corr_equity": 0.872,
+      "expense_ratio": 0.0008,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0052,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund XLK (State Street Technology Select Sector SPDR ETF). Expense ratio 0.08% and dividend yield 0.52% per https://stockanalysis.com/etf/xlk/ (data aggregator, not the issuer page; gross/net not split). No load; commission assumed ~0. No published CMA exists: CAPM from Yahoo Finance monthly adjusted closes (2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close) vs IVV, saved in data/market/etf/XLK.csv; expected return = J.P. Morgan cash + beta x (J.P. Morgan U.S. large cap - cash) per data/universe/README.md. Updated 2026-12-01: expense_ratio = 0.0008 (median of 2 sources: https://stockanalysis.com/etf/xlk/, https://finance.yahoo.com/quote/XLK/).",
+      "assumptions": {
+        "method": "capm",
+        "proxy_ticker": "XLK",
+        "history_file": "data/market/etf/XLK.csv",
+        "window": "2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close",
+        "beta": 1.206,
+        "volatility": 0.2128,
+        "corr_us_large_cap": 0.872
+      },
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0008,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/xlk/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0008,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/XLK/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 2 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": true,
+          "spread": 0.0
+        }
+      }
+    },
+    {
+      "id": "XLF",
+      "name": "Financials sector",
+      "category": "Sector & factor equity",
+      "vehicle": "ETF",
+      "representative_fund": "XLF - State Street Financial Select Sector SPDR ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.0898,
+      "volatility": 0.192,
+      "corr_equity": 0.805,
+      "expense_ratio": 0.0008,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0145,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund XLF (State Street Financial Select Sector SPDR ETF). Expense ratio 0.08% and dividend yield 1.45% per https://stockanalysis.com/etf/xlf/ (data aggregator, not the issuer page; gross/net not split). No load; commission assumed ~0. No published CMA exists: CAPM from Yahoo Finance monthly adjusted closes (2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close) vs IVV, saved in data/market/etf/XLF.csv; expected return = J.P. Morgan cash + beta x (J.P. Morgan U.S. large cap - cash) per data/universe/README.md. Updated 2026-12-01: expense_ratio = 0.0008 (median of 2 sources: https://stockanalysis.com/etf/xlf/, https://finance.yahoo.com/quote/XLF/).",
+      "assumptions": {
+        "method": "capm",
+        "proxy_ticker": "XLF",
+        "history_file": "data/market/etf/XLF.csv",
+        "window": "2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close",
+        "beta": 1.006,
+        "volatility": 0.192,
+        "corr_us_large_cap": 0.805
+      },
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0008,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/xlf/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0008,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/XLF/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 2 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": true,
+          "spread": 0.0
+        }
+      }
+    },
+    {
+      "id": "XLV",
+      "name": "Health care sector",
+      "category": "Sector & factor equity",
+      "vehicle": "ETF",
+      "representative_fund": "XLV - State Street Health Care Select Sector SPDR ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.0689,
+      "volatility": 0.1467,
+      "corr_equity": 0.672,
+      "expense_ratio": 0.0008,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0138,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund XLV (State Street Health Care Select Sector SPDR ETF). Expense ratio 0.08% and dividend yield 1.38% per https://stockanalysis.com/etf/xlv/ (data aggregator, not the issuer page; gross/net not split). No load; commission assumed ~0. No published CMA exists: CAPM from Yahoo Finance monthly adjusted closes (2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close) vs IVV, saved in data/market/etf/XLV.csv; expected return = J.P. Morgan cash + beta x (J.P. Morgan U.S. large cap - cash) per data/universe/README.md. Updated 2026-12-01: expense_ratio = 0.0008 (median of 3 sources: https://stockanalysis.com/etf/xlv/, https://finance.yahoo.com/quote/XLV/, https://www.stockrover.com/html_reports/XLV/).",
+      "assumptions": {
+        "method": "capm",
+        "proxy_ticker": "XLV",
+        "history_file": "data/market/etf/XLV.csv",
+        "window": "2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close",
+        "beta": 0.641,
+        "volatility": 0.1467,
+        "corr_us_large_cap": 0.672
+      },
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0008,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/xlv/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0008,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/XLV/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0008,
+            "source": "StockRover",
+            "url": "https://www.stockrover.com/html_reports/XLV/",
+            "host": "stockrover.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 3 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": false,
+          "spread": 0.0
+        }
+      }
+    },
+    {
+      "id": "XLE",
+      "name": "Energy sector",
+      "category": "Sector & factor equity",
+      "vehicle": "ETF",
+      "representative_fund": "XLE - State Street Energy Select Sector SPDR ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.091,
+      "volatility": 0.3039,
+      "corr_equity": 0.52,
+      "expense_ratio": 0.0008,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0247,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund XLE (State Street Energy Select Sector SPDR ETF). Expense ratio 0.08% and dividend yield 2.47% per https://stockanalysis.com/etf/xle/ (data aggregator, not the issuer page; gross/net not split). No load; commission assumed ~0. No published CMA exists: CAPM from Yahoo Finance monthly adjusted closes (2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close) vs IVV, saved in data/market/etf/XLE.csv; expected return = J.P. Morgan cash + beta x (J.P. Morgan U.S. large cap - cash) per data/universe/README.md. Updated 2026-12-01: expense_ratio = 0.0008 (median of 2 sources: https://stockanalysis.com/etf/xle/, https://finance.yahoo.com/quote/XLE/).",
+      "assumptions": {
+        "method": "capm",
+        "proxy_ticker": "XLE",
+        "history_file": "data/market/etf/XLE.csv",
+        "window": "2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close",
+        "beta": 1.027,
+        "volatility": 0.3039,
+        "corr_us_large_cap": 0.52
+      },
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0008,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/xle/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0008,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/XLE/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 2 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": true,
+          "spread": 0.0
+        }
+      }
+    },
+    {
+      "id": "XLI",
+      "name": "Industrials sector",
+      "category": "Sector & factor equity",
+      "vehicle": "ETF",
+      "representative_fund": "XLI - State Street Industrial Select Sector SPDR ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.0937,
+      "volatility": 0.1895,
+      "corr_equity": 0.87,
+      "expense_ratio": 0.0008,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0114,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund XLI (State Street Industrial Select Sector SPDR ETF). Expense ratio 0.08% and dividend yield 1.14% per https://stockanalysis.com/etf/xli/ (data aggregator, not the issuer page; gross/net not split). No load; commission assumed ~0. No published CMA exists: CAPM from Yahoo Finance monthly adjusted closes (2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close) vs IVV, saved in data/market/etf/XLI.csv; expected return = J.P. Morgan cash + beta x (J.P. Morgan U.S. large cap - cash) per data/universe/README.md. Updated 2026-12-01: expense_ratio = 0.0008 (median of 2 sources: https://stockanalysis.com/etf/xli/, https://finance.yahoo.com/quote/XLI/).",
+      "assumptions": {
+        "method": "capm",
+        "proxy_ticker": "XLI",
+        "history_file": "data/market/etf/XLI.csv",
+        "window": "2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close",
+        "beta": 1.073,
+        "volatility": 0.1895,
+        "corr_us_large_cap": 0.87
+      },
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0008,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/xli/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0008,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/XLI/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 2 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": true,
+          "spread": 0.0
+        }
+      }
+    },
+    {
+      "id": "XLY",
+      "name": "Consumer discretionary sector",
+      "category": "Sector & factor equity",
+      "vehicle": "ETF",
+      "representative_fund": "XLY - State Street Consumer Discretionary Select Sector SPDR ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.0993,
+      "volatility": 0.2052,
+      "corr_equity": 0.877,
+      "expense_ratio": 0.0008,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0078,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund XLY (State Street Consumer Discretionary Select Sector SPDR ETF). Expense ratio 0.08% and dividend yield 0.78% per https://stockanalysis.com/etf/xly/ (data aggregator, not the issuer page; gross/net not split). No load; commission assumed ~0. No published CMA exists: CAPM from Yahoo Finance monthly adjusted closes (2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close) vs IVV, saved in data/market/etf/XLY.csv; expected return = J.P. Morgan cash + beta x (J.P. Morgan U.S. large cap - cash) per data/universe/README.md. Updated 2026-12-01: expense_ratio = 0.0008 (median of 2 sources: https://stockanalysis.com/etf/xly/, https://finance.yahoo.com/quote/XLY/).",
+      "assumptions": {
+        "method": "capm",
+        "proxy_ticker": "XLY",
+        "history_file": "data/market/etf/XLY.csv",
+        "window": "2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close",
+        "beta": 1.17,
+        "volatility": 0.2052,
+        "corr_us_large_cap": 0.877
+      },
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0008,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/xly/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0008,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/XLY/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 2 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": true,
+          "spread": 0.0
+        }
+      }
+    },
+    {
+      "id": "XLP",
+      "name": "Consumer staples sector",
+      "category": "Sector & factor equity",
+      "vehicle": "ETF",
+      "representative_fund": "XLP - State Street Consumer Staples Select Sector SPDR ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.0634,
+      "volatility": 0.1352,
+      "corr_equity": 0.62,
+      "expense_ratio": 0.0008,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0237,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund XLP (State Street Consumer Staples Select Sector SPDR ETF). Expense ratio 0.08% and dividend yield 2.37% per https://stockanalysis.com/etf/xlp/ (data aggregator, not the issuer page; gross/net not split). No load; commission assumed ~0. No published CMA exists: CAPM from Yahoo Finance monthly adjusted closes (2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close) vs IVV, saved in data/market/etf/XLP.csv; expected return = J.P. Morgan cash + beta x (J.P. Morgan U.S. large cap - cash) per data/universe/README.md. Updated 2026-12-01: expense_ratio = 0.0008 (median of 3 sources: https://stockanalysis.com/etf/xlp/, https://finance.yahoo.com/quote/XLP/, https://www.econtransition.com/etf/xlp).",
+      "assumptions": {
+        "method": "capm",
+        "proxy_ticker": "XLP",
+        "history_file": "data/market/etf/XLP.csv",
+        "window": "2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close",
+        "beta": 0.545,
+        "volatility": 0.1352,
+        "corr_us_large_cap": 0.62
+      },
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0008,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/xlp/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0008,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/XLP/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0008,
+            "source": "econtransition.com",
+            "url": "https://www.econtransition.com/etf/xlp",
+            "host": "econtransition.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 3 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": false,
+          "spread": 0.0
+        }
+      }
+    },
+    {
+      "id": "XLU",
+      "name": "Utilities sector",
+      "category": "Sector & factor equity",
+      "vehicle": "ETF",
+      "representative_fund": "XLU - State Street Utilities Select Sector SPDR ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.0595,
+      "volatility": 0.1565,
+      "corr_equity": 0.469,
+      "expense_ratio": 0.0008,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0277,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund XLU (State Street Utilities Select Sector SPDR ETF). Expense ratio 0.08% and dividend yield 2.77% per https://stockanalysis.com/etf/xlu/ (data aggregator, not the issuer page; gross/net not split). No load; commission assumed ~0. No published CMA exists: CAPM from Yahoo Finance monthly adjusted closes (2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close) vs IVV, saved in data/market/etf/XLU.csv; expected return = J.P. Morgan cash + beta x (J.P. Morgan U.S. large cap - cash) per data/universe/README.md. Updated 2026-12-01: expense_ratio = 0.0008 (median of 2 sources: https://finance.yahoo.com/quote/XLU/, https://www.stockrover.com/html_reports/XLU/).",
+      "assumptions": {
+        "method": "capm",
+        "proxy_ticker": "XLU",
+        "history_file": "data/market/etf/XLU.csv",
+        "window": "2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close",
+        "beta": 0.477,
+        "volatility": 0.1565,
+        "corr_us_large_cap": 0.469
+      },
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0008,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/XLU/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0008,
+            "source": "StockRover",
+            "url": "https://www.stockrover.com/html_reports/XLU/",
+            "host": "stockrover.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 2 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": true,
+          "spread": 0.0
+        }
+      }
+    },
+    {
+      "id": "XLB",
+      "name": "Materials sector",
+      "category": "Sector & factor equity",
+      "vehicle": "ETF",
+      "representative_fund": "XLB - State Street Materials Select Sector SPDR ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.0882,
+      "volatility": 0.188,
+      "corr_equity": 0.799,
+      "expense_ratio": 0.0008,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0166,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund XLB (State Street Materials Select Sector SPDR ETF). Expense ratio 0.08% and dividend yield 1.66% per https://stockanalysis.com/etf/xlb/ (data aggregator, not the issuer page; gross/net not split). No load; commission assumed ~0. No published CMA exists: CAPM from Yahoo Finance monthly adjusted closes (2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close) vs IVV, saved in data/market/etf/XLB.csv; expected return = J.P. Morgan cash + beta x (J.P. Morgan U.S. large cap - cash) per data/universe/README.md.",
+      "assumptions": {
+        "method": "capm",
+        "proxy_ticker": "XLB",
+        "history_file": "data/market/etf/XLB.csv",
+        "window": "2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close",
+        "beta": 0.977,
+        "volatility": 0.188,
+        "corr_us_large_cap": 0.799
+      }
+    },
+    {
+      "id": "XLRE",
+      "name": "Real estate sector (S&P 500)",
+      "category": "Real estate",
+      "vehicle": "ETF",
+      "representative_fund": "XLRE - State Street Real Estate Select Sector SPDR ETF",
+      "asset_class": "equity",
+      "tax_class": "reit",
+      "expected_return": 0.0799,
+      "volatility": 0.1713,
+      "corr_equity": 0.748,
+      "expense_ratio": 0.0008,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0327,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund XLRE (State Street Real Estate Select Sector SPDR ETF). Expense ratio 0.08% and dividend yield 3.27% per https://stockanalysis.com/etf/xlre/ (data aggregator, not the issuer page; gross/net not split). No load; commission assumed ~0. No published CMA exists: CAPM from Yahoo Finance monthly adjusted closes (2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close) vs IVV, saved in data/market/etf/XLRE.csv; expected return = J.P. Morgan cash + beta x (J.P. Morgan U.S. large cap - cash) per data/universe/README.md.",
+      "assumptions": {
+        "method": "capm",
+        "proxy_ticker": "XLRE",
+        "history_file": "data/market/etf/XLRE.csv",
+        "window": "2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close",
+        "beta": 0.833,
+        "volatility": 0.1713,
+        "corr_us_large_cap": 0.748
+      }
+    },
+    {
+      "id": "XLC",
+      "name": "Communication services sector",
+      "category": "Sector & factor equity",
+      "vehicle": "ETF",
+      "representative_fund": "XLC - State Street Communication Services Select Sector SPDR ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.0891,
+      "volatility": 0.1913,
+      "corr_equity": 0.857,
+      "expense_ratio": 0.0008,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0129,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund XLC (State Street Communication Services Select Sector SPDR ETF). Expense ratio 0.08% and dividend yield 1.29% per https://stockanalysis.com/etf/xlc/ (data aggregator, not the issuer page; gross/net not split). No load; commission assumed ~0. No published CMA exists: CAPM from Yahoo Finance monthly adjusted closes (2018-06 to 2026-10, monthly (100 returns), Yahoo Finance adjusted close) vs IVV, saved in data/market/etf/XLC.csv; expected return = J.P. Morgan cash + beta x (J.P. Morgan U.S. large cap - cash) per data/universe/README.md.",
+      "assumptions": {
+        "method": "capm",
+        "proxy_ticker": "XLC",
+        "history_file": "data/market/etf/XLC.csv",
+        "window": "2018-06 to 2026-10, monthly (100 returns), Yahoo Finance adjusted close",
+        "beta": 0.994,
+        "volatility": 0.1913,
+        "corr_us_large_cap": 0.857
+      }
+    },
+    {
+      "id": "GROW",
+      "name": "U.S. growth equity",
+      "category": "Sector & factor equity",
+      "vehicle": "ETF",
+      "representative_fund": "VUG - Vanguard Morningstar Growth ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.0975,
+      "volatility": 0.1861,
+      "corr_equity": 0.941,
+      "expense_ratio": 0.0003,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0043,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund VUG (Vanguard Morningstar Growth ETF). Expense ratio 0.03% and dividend yield 0.43% per https://stockanalysis.com/etf/vug/ (data aggregator, not the issuer page; gross/net not split). No load; commission assumed ~0. No published CMA exists: CAPM from Yahoo Finance monthly adjusted closes (2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close) vs IVV, saved in data/market/etf/VUG.csv; expected return = J.P. Morgan cash + beta x (J.P. Morgan U.S. large cap - cash) per data/universe/README.md.",
+      "assumptions": {
+        "method": "capm",
+        "proxy_ticker": "VUG",
+        "history_file": "data/market/etf/VUG.csv",
+        "window": "2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close",
+        "beta": 1.139,
+        "volatility": 0.1861,
+        "corr_us_large_cap": 0.941
+      }
+    },
+    {
+      "id": "EQWT",
+      "name": "U.S. equal-weight S&P 500",
+      "category": "Sector & factor equity",
+      "vehicle": "ETF",
+      "representative_fund": "RSP - Invesco S&P 500 Equal Weight ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.0896,
+      "volatility": 0.167,
+      "corr_equity": 0.923,
+      "expense_ratio": 0.002,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0146,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund RSP (Invesco S&P 500 Equal Weight ETF). Expense ratio 0.20% and dividend yield 1.46% per https://stockanalysis.com/etf/rsp/ (data aggregator, not the issuer page; gross/net not split). No load; commission assumed ~0. No published CMA exists: CAPM from Yahoo Finance monthly adjusted closes (2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close) vs IVV, saved in data/market/etf/RSP.csv; expected return = J.P. Morgan cash + beta x (J.P. Morgan U.S. large cap - cash) per data/universe/README.md.",
+      "assumptions": {
+        "method": "capm",
+        "proxy_ticker": "RSP",
+        "history_file": "data/market/etf/RSP.csv",
+        "window": "2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close",
+        "beta": 1.002,
+        "volatility": 0.167,
+        "corr_us_large_cap": 0.923
+      }
+    },
+    {
+      "id": "NDX",
+      "name": "Nasdaq-100",
+      "category": "Sector & factor equity",
+      "vehicle": "ETF",
+      "representative_fund": "QQQ - Invesco QQQ Trust Series I",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.0975,
+      "volatility": 0.1924,
+      "corr_equity": 0.91,
+      "expense_ratio": 0.0018,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0047,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund QQQ (Invesco QQQ Trust Series I). Expense ratio 0.18% and dividend yield 0.47% per https://stockanalysis.com/etf/qqq/ (data aggregator, not the issuer page; gross/net not split). No load; commission assumed ~0. No published CMA exists: CAPM from Yahoo Finance monthly adjusted closes (2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close) vs IVV, saved in data/market/etf/QQQ.csv; expected return = J.P. Morgan cash + beta x (J.P. Morgan U.S. large cap - cash) per data/universe/README.md.",
+      "assumptions": {
+        "method": "capm",
+        "proxy_ticker": "QQQ",
+        "history_file": "data/market/etf/QQQ.csv",
+        "window": "2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close",
+        "beta": 1.139,
+        "volatility": 0.1924,
+        "corr_us_large_cap": 0.91
+      }
+    },
+    {
+      "id": "ESG",
+      "name": "U.S. ESG equity",
+      "category": "Sector & factor equity",
+      "vehicle": "ETF",
+      "representative_fund": "ESGU - iShares ESG Aware MSCI USA ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.0906,
+      "volatility": 0.1578,
+      "corr_equity": 0.997,
+      "expense_ratio": 0.0015,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0097,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund ESGU (iShares ESG Aware MSCI USA ETF). Expense ratio 0.15% and dividend yield 0.97% per https://stockanalysis.com/etf/esgu/ (data aggregator, not the issuer page; gross/net not split). No load; commission assumed ~0. No published CMA exists: CAPM from Yahoo Finance monthly adjusted closes (2016-12 to 2026-10, monthly (118 returns), Yahoo Finance adjusted close) vs IVV, saved in data/market/etf/ESGU.csv; expected return = J.P. Morgan cash + beta x (J.P. Morgan U.S. large cap - cash) per data/universe/README.md.",
+      "assumptions": {
+        "method": "capm",
+        "proxy_ticker": "ESGU",
+        "history_file": "data/market/etf/ESGU.csv",
+        "window": "2016-12 to 2026-10, monthly (118 returns), Yahoo Finance adjusted close",
+        "beta": 1.019,
+        "volatility": 0.1578,
+        "corr_us_large_cap": 0.997
+      }
+    },
+    {
+      "id": "ISC",
+      "name": "International developed small-cap equity",
+      "category": "International equity",
+      "vehicle": "ETF",
+      "representative_fund": "SCZ - iShares MSCI EAFE Small-Cap ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.0845,
+      "volatility": 0.167,
+      "corr_equity": 0.841,
+      "expense_ratio": 0.004,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0332,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund SCZ (iShares MSCI EAFE Small-Cap ETF). Expense ratio 0.40% and dividend yield 3.32% per https://stockanalysis.com/etf/scz/ (data aggregator, not the issuer page; gross/net not split). No load; commission assumed ~0. No published CMA exists: CAPM from Yahoo Finance monthly adjusted closes (2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close) vs IVV, saved in data/market/etf/SCZ.csv; expected return = J.P. Morgan cash + beta x (J.P. Morgan U.S. large cap - cash) per data/universe/README.md.",
+      "assumptions": {
+        "method": "capm",
+        "proxy_ticker": "SCZ",
+        "history_file": "data/market/etf/SCZ.csv",
+        "window": "2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close",
+        "beta": 0.914,
+        "volatility": 0.167,
+        "corr_us_large_cap": 0.841
+      }
+    },
+    {
+      "id": "XUS",
+      "name": "Global ex-U.S. equity",
+      "category": "International equity",
+      "vehicle": "ETF",
+      "representative_fund": "VXUS - Vanguard Total International Stock ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.0792,
+      "volatility": 0.1505,
+      "corr_equity": 0.838,
+      "expense_ratio": 0.0005,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.025,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund VXUS (Vanguard Total International Stock ETF). Expense ratio 0.05% and dividend yield 2.50% per https://stockanalysis.com/etf/vxus/ (data aggregator, not the issuer page; gross/net not split). No load; commission assumed ~0. No published CMA exists: CAPM from Yahoo Finance monthly adjusted closes (2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close) vs IVV, saved in data/market/etf/VXUS.csv; expected return = J.P. Morgan cash + beta x (J.P. Morgan U.S. large cap - cash) per data/universe/README.md.",
+      "assumptions": {
+        "method": "capm",
+        "proxy_ticker": "VXUS",
+        "history_file": "data/market/etf/VXUS.csv",
+        "window": "2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close",
+        "beta": 0.821,
+        "volatility": 0.1505,
+        "corr_us_large_cap": 0.838
+      }
+    },
+    {
+      "id": "IDIV",
+      "name": "International dividend equity",
+      "category": "International equity",
+      "vehicle": "ETF",
+      "representative_fund": "IDV - iShares International Select Dividend ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.0766,
+      "volatility": 0.1694,
+      "corr_equity": 0.704,
+      "expense_ratio": 0.005,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0586,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund IDV (iShares International Select Dividend ETF). Expense ratio 0.50% and dividend yield 5.86% per https://stockanalysis.com/etf/idv/ (data aggregator, not the issuer page; gross/net not split). No load; commission assumed ~0. No published CMA exists: CAPM from Yahoo Finance monthly adjusted closes (2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close) vs IVV, saved in data/market/etf/IDV.csv; expected return = J.P. Morgan cash + beta x (J.P. Morgan U.S. large cap - cash) per data/universe/README.md.",
+      "assumptions": {
+        "method": "capm",
+        "proxy_ticker": "IDV",
+        "history_file": "data/market/etf/IDV.csv",
+        "window": "2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close",
+        "beta": 0.775,
+        "volatility": 0.1694,
+        "corr_us_large_cap": 0.704
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+services:
+  app:
+    build:
+      context: .
+      network: host
+    env_file: .env
+    restart: always
+  caddy:
+    image: caddy:2
+    restart: always
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile
+      - caddy_data:/data
+volumes:
+  caddy_data:

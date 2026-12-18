@@ -1,0 +1,1 @@
+{"case_id": "MM-014", "source_family": "MM", "completeness": "complete", "age": 61, "verdict": "no_plan_meets_target", "engine_equity": 0.46621299043799613, "equity_range": [0.45, 0.6], "published_equity": 0.7, "gap": 0.23378700956200382, "success": 0.739, "n_paths": 2000, "engine_commit": "1d36d11", "seconds": 101}

@@ -1,0 +1,366 @@
+\documentclass[10pt]{article}
+\usepackage{momo}
+\geometry{margin=1.6cm,top=1.8cm,bottom=1.7cm}
+\setdoctitle{Client Proposal}
+\setlength{\parskip}{2.5pt}\linespread{1.0}\selectfont
+\begin{document}
+
+{\color{brand}\rule{\linewidth}{2pt}}\\[1pt]
+{\huge\bfseries Your retirement investment proposal}\\[2pt]
+{\color{muted}\textbf{Prepared for} Raj and Maya Patel (both 50, California) \quad\textbullet\quad \textbf{Prepared by}
+Alex Morgan, financial advisor \quad\textbullet\quad 4 Dec 2026}\\[-3pt]
+{\color{brand}\rule{\linewidth}{0.6pt}}\\[-4pt]
+{\scriptsize\color{muted}Raj and Maya, and Alex Morgan, are fictional people used to illustrate the MOMO (Model for Optimized Money Output) engine. Every
+figure comes from the engine's run of the problem statement's section 2.3 scenario.}
+
+\begin{goodbox}
+\textbf{Our recommendation.} Over the next three tax years, move your \$700,000 into a low-cost mix of index funds,
+part of your real-estate fund and a guaranteed annuity: about \textbf{41\% stocks, 10\% real estate, 36\% bonds and
+14\% in a 5-year guaranteed annuity} (the annuity is a tax-free 1035 exchange of the one you hold). Claim Social Security at 69 or 70 rather than 67 (they score the same;
+with two benefits the higher earner should wait to 70), and convert the IRA to a Roth gradually after you retire,
+inside the 12\% federal bracket. With your \$60,000 a year of spending, this raises
+the chance your money lasts to 90 from \textbf{59\% to 77\%}. It costs about \textbf{\$26,700} once (mostly
+capital-gains tax), and in a typical future you are ahead of today's plan from age 54.
+\textbf{The proposal you were shown} (Nasdaq fund, new annuity, Roth conversion now) costs \$11,700 and moves the
+chance only from 58.7\% to 59.7\%, because it keeps almost the same mix of assets.
+\end{goodbox}
+
+\begin{warnbox}
+\textbf{The honest part.} At \$60,000 a year from 60, no investment plan we tested reaches 85\% (a level many
+planners treat as comfortable: dependable without forcing a needlessly frugal life). The investments are not the
+main limit; the spending is. You can close the gap in several ways; please choose with us:
+
+\vspace{2pt}
+\small
+\begin{tabularx}{\linewidth}{@{}Lrr@{}}
+\toprule
+\textbf{Option (all with the recommended investments)} & \textbf{Chance money lasts to 90} & \textbf{Bad case
+runs out at}\\
+\midrule
+Spend \$60,000 a year (as planned) & 77\% & age 78\\
+Spend \$55,000 a year & 88\% & age 86\\
+Spend \$51,500 a year & 93\% & does not run out\\
+Retire at 62 / at 63 & 89\% / 91\% & age 88 / does not\\
+Save \$15,000 a year more until 60 (if an employer plan is available) & 89\% & age 88\\
+\textbf{Guardrails:} start at \$60,000; cut 10\% after a bad stretch, raise 10\% after a good one & \textbf{96\%} &
+does not run out\\
+\bottomrule
+\end{tabularx}
+\normalsize
+\vspace{2pt}
+Guardrails keep the start date and the starting income, but they are not free: in a typical future spending settles
+near \$50,000 a year from about 70 (never below \$48,900, which is 80\% of the starting \$61,200: your \$60,000 plus
+the faster growth of health costs by 60). ``Bad case'' means 1 future in 10;
+``runs out'' means the investments reach \$0 (Social Security continues).
+\end{warnbox}
+
+\section{Why we are considering a change, and how it fits your goals}
+
+You are ten years from retirement, the last decade in which growth matters most. Today's mix has very little growth
+and a lot of concentrated or locked-up risk: \textbf{36\% (\$250,000) in a single real-estate fund}, \textbf{14\%
+(\$100,000) in an alternatives sleeve} of which a third (about \$33,000) is crypto, a fixed annuity earning 3\% with
+a 1.5\% surrender charge, and only 7\% (\$50,000) in broad stocks. Fees (0.16\% a year) are already low, so the case
+for change is about concentration, growth and liquidity, not fees. Your goal is a dependable after-tax income of
+\$60,000 a year from 60 to 90; the recommendation is built and judged on exactly that: the chance the money lasts,
+with the steadiest income for the risk you are willing to take.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.68\linewidth]{figures/cp_allocation.pdf}
+\caption{Today and the recommended mix once the sales finish in 2028 (about \$686,000 after costs). Without the
+annuity, the funds are about 59\% stocks and real estate and 41\% bonds.}
+\end{figure}
+
+\begin{warnbox}
+\textbf{The cost of staying where you are.} Keeping today's portfolio gives a 59\% chance that the money lasts to 90
+(77\% with the recommendation); in a bad future (1 in 10) it runs out at 76; the typical amount left at 90 is
+\$160,000 instead of \$621,000; and \$250,000 stays in one real-estate fund, \$33,000 in crypto and \$100,000 in an
+annuity earning 3\%.
+\end{warnbox}
+
+\section{Your options side by side}
+
+All three run on the same 2,000 simulated futures from today to 90, with 2026 federal and California tax each year,
+fund fees, Social Security, Medicare and Marketplace premiums. Returns are nominal (before inflation); wealth is in
+today's dollars, after tax.
+
+\begin{table}[H]
+\small
+\begin{tabularx}{\linewidth}{@{}Lrrr@{}}
+\toprule
+ & \textbf{Today} & \textbf{Proposal shown} & \textbf{\color{brand}Recommended}\\
+\midrule
+\textbf{Gross} return assumed, average a year, before fees & 6.3\% & 6.4\% & 7.3\%\\
+Fund fees a year (weighted expense ratio) & 0.16\% & 0.17\% & 0.06\%\\
+Return after fees, average a year & 6.1\% & 6.2\% & 7.2\%\\
+\textbf{Net} growth after fees, taxes and switching cost, typical, 50--60 & 5.3\% & 5.5\% & 6.1\%\\
+Volatility, whole portfolio (swings a year) & 9.2\% & 9.4\% & 8.9\% (funds alone 10.9\%)\\
+Chance the money lasts to 90 / to 95 & 59\% / 52\% & 60\% / 53\% & 77\% / 72\%\\
+If the money runs short: spending unpaid / years short & 14\% / 10 & -- & 13\% / 12\\
+Typical wealth at 60 & \$854,000 & \$851,000 & \$904,000\\
+Typical wealth at 70 & \$485,000 & \$480,000 & \$566,000\\
+Typical wealth at 80 & \$354,000 & \$356,000 & \$592,000\\
+Typical wealth at 90 (left to heirs, after tax) & \$160,000 & \$166,000 & \$621,000\\
+Bad case at 60 / 70 (1 future in 10) & \$561,000 / \$123,000 & \$541,000 / \$98,000 & \$620,000 / \$130,000\\
+Bad case at 80 and 90 & \$0 (runs out at 76) & \$0 & \$0 (runs out at 78)\\
+One-time cost to switch & \$0 & \$11,741 & \$26,709\\
+Total tax over your lifetime (typical) & \$136,238 & \$153,981 & \$142,922\\
+Typical after-tax wealth stays ahead of today's from age & -- (the benchmark) & 89 & 54\\
+\bottomrule
+\end{tabularx}
+\end{table}
+{\footnotesize\color{muted}Notes: returns are nominal; ``net growth'' is the yearly growth of
+after-tax wealth from 50 to 60 in a typical future (no withdrawals yet), after fund fees, tax on dividends and gains,
+and the one-time switching cost. Returns use the median of 11 investment firms' 2026--27 long-term forecasts
+(asset-class assumptions in the appendix). ``Money lasts'' means the investments pay the planned after-tax spending
+every year to that age for the household. The planning age is 90; for a couple of 50 there is a real chance one of
+you lives past it, so we also show 95. The proposal is modelled with the 1.00\% Nasdaq-100 fund it names. The
+gross return and volatility of the recommendation include the guaranteed annuity (14\%, which does not move with
+markets during its term).}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.5\linewidth]{figures/cp_wealth.pdf}
+\caption{Wealth left at each age; in a bad future (black ticks) every option runs out before 80 at \$60,000 a year.}
+\end{figure}
+
+\section{Outcomes across market and retirement scenarios}
+
+\begin{table}[H]
+\small
+\begin{tabularx}{\linewidth}{@{}Lrr@{}}
+\toprule
+\textbf{Scenario (chance the money lasts to 90)} & \textbf{Today} & \textbf{\color{brand}Recommended}\\
+\midrule
+Base case: \$60,000 a year, retire at 60 (proposal shown: 59.7\%) & 59\% & 77\%\\
+Retirement: spend \$55,000 / \$51,500 a year & 76\% / 88\% & 88\% / 93\%\\
+Retirement: retire at 63 instead of 60 & 82\% & 91\%\\
+Longevity: one of you lives to 95 & 52\% & 72\%\\
+Costs: a 1\% advisory fee on the portfolio & 41\% & 60\%\\
+Market: inflation averaging 5\% (1970s-like) & 14\% & 28\%\\
+Market: 2000--02 dot-com crash in the year you retire & 34\% & 53\%\\
+Market: 2008--09 financial crisis in the year you retire & 44\% & 61\%\\
+Market: 2020 pandemic / 2022 rates and inflation shock at retirement & 63\% / 35\% & 80\% / 57\%\\
+\bottomrule
+\end{tabularx}
+\end{table}
+{\footnotesize\color{muted}Ahead of today's plan in every row and under all eight return models tested; ahead in 83\% of
+comparisons under six alternative forecast sets. Crises replay each asset class's actual returns; 2020 beats the base
+case because its crash was followed by a strong recovery within the year.}
+
+\textbf{The trade-offs.} A one-time cost of about \$26,700, a new five-year surrender schedule on the annuity, and
+history: over the last 10--12 years today's portfolio did better (section 7). In a bad future the recommended plan
+still holds a little more at 70 (\$130,000 against \$123,000). What cushions bad years: the guaranteed annuity (14\%), whose value does not move
+with markets during its term to 2032 (it depends on the insurer's ability to pay, and it is savings, not an income
+source); the guardrails rule above; and, at 60, an optional income annuity (below).
+
+\section{Target holdings and what switching costs}
+
+\begin{table}[H]
+\footnotesize
+\begin{tabularx}{\linewidth}{@{}P{2.2cm}LP{1.1cm}rrr@{}}
+\toprule
+\textbf{Account} & \textbf{Fund} & \textbf{Ticker} & \textbf{Amount} & \textbf{Weight} & \textbf{Fee}\\
+\midrule
+Taxable & iShares Core S\&P 500 ETF & IVV & \$118,000 & 17.3\% & 0.03\%\\
+Taxable & Your real-estate fund (part kept) & -- & \$66,000 & 9.6\% & 0.13\%\\
+Taxable & iShares Core S\&P Mid-Cap ETF & IJH & \$39,000 & 5.7\% & 0.05\%\\
+Taxable & iShares Core MSCI Emerging Markets ETF & IEMG & \$36,000 & 5.2\% & 0.09\%\\
+Taxable & Vanguard Total World Stock ETF & VT & \$29,000 & 4.2\% & 0.06\%\\
+Taxable & iShares Core MSCI EAFE ETF & IEFA & \$22,000 & 3.2\% & 0.07\%\\
+Taxable & Vanguard Total International Stock ETF & VXUS & \$20,000 & 2.9\% & 0.05\%\\
+Taxable & iShares MSCI China ETF & MCHI & \$16,000 & 2.3\% & 0.59\%\\
+Taxable & Vanguard Mortgage-Backed Securities ETF & VMBS & \$26,000 & 3.7\% & 0.03\%\\
+Taxable & Core US bond index fund (your bond fund's class) & AGG & \$20,000 & 2.9\% & 0.05\%\\
+Traditional IRA & Vanguard Mortgage-Backed Securities ETF & VMBS & \$164,000 & 24.0\% & 0.03\%\\
+Traditional IRA & iShares 20+ Year Treasury Bond ETF & TLT & \$36,000 & 5.2\% & 0.15\%\\
+Annuity contract & 5-year guaranteed annuity (MYGA), e.g.\ Aspida Synergy Choice 5 (AM Best A$-$), 6.10\% for 5
+years (\$98,500 paid in) & -- & \$93,000 & 13.6\% & 0.00\%\\
+\bottomrule
+\end{tabularx}
+\end{table}
+{\footnotesize Asset location: most bonds (\$200,000) sit in the IRA, where their interest is sheltered, and the stocks
+sit in the taxable account at the lower capital-gains rate; the IRA cannot hold all the bonds, so \$46,000 (AGG and part
+of VMBS) is in the taxable account. Amounts are each holding's share of about \$686,000 after costs, in today's
+dollars, once the sales finish in 2028; about \$1,000 of the S\&P fund is left. The MYGA rate is from our catalogue snapshot and must be confirmed at application; its surrender charge
+runs 9\% to 5\% for five years and is zero from 2032, when it can be moved freely.}
+
+\begin{table}[H]
+\footnotesize
+\begin{tabularx}{\linewidth}{@{}P{3.4cm}rP{3.4cm}L@{}}
+\toprule
+\textbf{Holding today} & \textbf{Value} & \textbf{What we do} & \textbf{Cost and reason}\\
+\midrule
+S\&P 500 mutual fund (taxable) & \$50,000 & sell \$17k in 2026, \$29k in 2027, \$4k in 2028 & \$40,000 gain: \$9,886 tax,
+\$500 exit fee (1\%)\\
+Vanguard fixed annuity & \$100,000 & 1035 exchange into the MYGA & no tax; \$1,500 surrender charge; 6.10\% instead of
+3.00\% guaranteed; the single largest gain in the plan\\
+Bond fund in the IRA & \$200,000 & switch now & no tax inside an IRA; about \$80 of trading spread\\
+Real-estate fund (taxable) & \$250,000 & sell \$140k in 2026, \$74k in 2027; keep about \$36k & gains on the part sold:
+\$12,178 tax\\
+Alternatives sleeve (taxable) & \$100,000 & switch now & \$10,000 gain: \$2,430 tax; removes the crypto\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Total: \$24,494 of tax, \$2,000 of exit charges and \$215 of trading spreads, \textbf{\$26,709}. \textbf{Phased or all
+at once?} Almost a tie. Selling everything now (still with the 1035 exchange) costs \$25,609 and reaches 76.8\%;
+phasing over 2026--28 costs \$1,100 more (the later sales also realise some extra growth) and reaches 77.0\%, and it
+keeps each year's income under the \$250,000 investment-income surtax threshold. The gain over cashing the annuity
+into the funds (73.5\%) comes from the 1035 exchange into the 6.10\% annuity, not from the phasing. We suggest
+phasing; selling now is a sound, simpler alternative. \textbf{Time to break even:} in the simulation, typical after-tax
+wealth recovers the \$26,709 cost and stays ahead of today's plan from 54 (about 4 years). On history, a switch made 3
+or 5 years ago was level with today's portfolio after 23 and 47 months; switches made 1 or 10 years ago had not caught
+up by November 2026.
+
+\textbf{Hidden costs in the proposal shown.} Its Nasdaq-100 fund charges 1.00\% a year (against 0.75\% for the fund it
+replaces), selling the S\&P fund triggers about \$9,700 of tax, and the new annuity restarts a surrender schedule. Our recommendation restarts one too (9\% falling to zero
+by 2032); the difference is what it pays: 6.10\% guaranteed against the proposal's 3.25\%.
+Converting the whole \$200,000 IRA to a Roth this year, on top of \$180,000 of wages, would cost about \$47,000 of
+federal tax (mostly at 22\% and 24\%); converting after you retire keeps all of it inside the 12\% bracket: roughly \$28,000 of federal tax on
+about \$253,000. California taxes the conversion at the same assumed 9.3\%
+either way.
+
+\section{Your retirement income plan}
+
+\begin{table}[H]
+\footnotesize
+\begin{tabularx}{\linewidth}{@{}P{1.6cm}LP{2.6cm}@{}}
+\toprule
+\textbf{When} & \textbf{Action} & \textbf{Who}\\
+\midrule
+by 15 Dec 2026 & Choose a spending option; sign the 1035 exchange and sale orders. 2026 sales must trade by 31 December
+to fall in the 2026 tax year (the exchange is tax-free, so its 2--6 week processing does not matter for tax). & You and
+Alex\\
+Dec 2026 (50) & Sell \$17k S\&P fund, \$140k real estate, the alternatives sleeve; switch the IRA fund; buy the target
+funds; set rebalancing bands (5 points or 25\% of a target). & Alex\\
+Jan 2027 (51) & Sell \$29k S\&P fund and \$74k real estate; review meeting. & Alex\\
+Jan 2028 (52) & Sell the last \$4k of the S\&P fund. & Alex\\
+2032 (56) & MYGA term ends: no surrender charge; reinvest or keep for the retirement bridge. & You and Alex\\
+2036 (60) & Retire. Spending comes from the taxable account first; Marketplace health cover until 65. Roth conversions
+each year: about \$23,000--\$33,000 a year from 60 to 64 (kept under the Marketplace cliff), then about \$108,000 at
+65, which empties the IRA (about \$253,000 in all, today's dollars). Decide on an income annuity. & You,
+Alex, tax adviser\\
+2039 (63) & Income kept below the first Medicare surcharge (IRMAA) tier. & Alex\\
+2041 (65) & Enrol in Medicare. & You\\
+2045 (69) & Claim Social Security (or at 70): about \$44,100 a year at 69 instead of \$38,000 at 67 (+16\% for life, inflation-linked). & You\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\textbf{The years 60 to 69 (no Social Security yet).} About \$61,000 a year comes from the taxable account; the IRA
+holds the bonds and is converted to the Roth. Options we tested to make this stretch sturdier: \textit{(a)} buy a
+lifetime income annuity at 60 with 10--20\% of savings: the chance to 90 rises to 79--80\%, but the bad case at 70
+falls, because the money is spent on the annuity. We recommend guardrails now and deciding on the annuity at 60.
+
+\textbf{An example year: age 61 (2037, today's dollars, typical future).} Roth conversion \$32,600; income counted for
+the Marketplace kept just under the cliff of 400\% of the poverty line (about \$84,600 for two); federal and
+California tax \$6,400; health premium after the credit \$6,200; spending \$61,300 (it includes health costs, which grow
+faster than prices); all paid from the taxable account.
+
+\textbf{Social Security.} We modelled your combined benefit (\$38,000 at 67) because the split between you was not
+given. Claiming at 69 and at 70 score the same (77\% either way; 75\% at 67). For a couple, the usual advice is that
+the higher earner waits until 70, since the survivor keeps the larger benefit; please bring both statements so we can
+set each age. \textbf{Glide path.} We keep the mix steady and rebalance; lowering stocks steadily over ten years scored lower.
+
+\section{Risks, liquidity and trade-offs}
+
+\begin{itemize}
+\item \textbf{Bad years.} In the worst year in 20 the recommended funds can lose about 15\%, roughly \$105,000 on
+\$700,000 (today's mix: 13\%, about \$90,000).
+\item \textbf{Advisory fee.} All figures assume no advisory fee. A fee hurts both plans (see the scenario table); at
+1\% it would use up most of the benefit, so we recommend no more than 0.25--0.50\% (chance to 90: 72\% and 69\%).
+\item \textbf{Liquidity.} Every fund can be sold on any trading day; the MYGA is the one locked-up holding (to 2032).
+Keep 12 months of spending in cash outside this portfolio.
+\item \textbf{Not modelled:} long-term care costs; one of you dying early (benefits are treated as one household
+amount); moving out of California, which could cut the tax on conversions and withdrawals considerably.
+\item \textbf{Suitability.} Your risk profile is moderate; the recommended fund mix (61\% stocks and real estate) is
+inside the 60--75\% band set for a moderate investor of 50, and counting the annuity as safe money, about half the
+total is in stocks and real estate.
+\end{itemize}
+
+\section{What history says}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.46\linewidth]{figures/cp_backtest.pdf}
+\caption{Monthly prices to Nov 2026, \$700,000 start, after fees and tax; switching cost taken at the start. Recommended
+= the index part; the proposal uses the Nasdaq-100 ETF's history (0.20\% fee; with the 1.00\% fund, about 0.06 points a year lower).}
+\end{figure}
+
+The recommended mix did best over 3 and 5 years (9.2\% and 3.4\% a year), but worse than today's over 10 and 12 years
+(6.0\% and 5.9\% against 8.0\% and 7.4\%), mainly because of Bitcoin's exceptional decade and strong real estate; the proposal shown was best over 10 and 12
+years (8.3\% and 7.9\%) and worst over 1 year ($-$0.5\%). No difference is statistically reliable (12 years from
+October 2014: Sharpe-ratio gap p-value 0.26), so the recommendation rests on forward-looking forecasts. \emph{Past performance does not guarantee future
+results.}
+
+\section{When we would change the plan, and what we would do}
+
+\begin{itemize}
+\item Markets fall more than 20\%, or your actual savings at 65 (after tax, in today's money) are below about
+\$517,000, a level only 1 simulated future in 4 falls under: apply the guardrail cut, delay Social Security to 70, and
+re-run the plan before any further sale.
+\item Spending, retirement date, health, a death or divorce, an inheritance, a job loss or a move out of California:
+re-run within a month; new long-term forecasts or a tax-law change: re-run at the January review.
+\end{itemize}
+
+\section{Next steps}
+
+\begin{goodbox}
+\textbf{1.} Choose your spending option (we suggest guardrails from \$60,000). \textbf{2.} Sign the 1035 exchange and
+the sale orders by \textbf{15 December 2026}. \textbf{3.} Bring both Social Security statements to the review meeting
+in January 2027.\\[6pt]
+Client: \rule{4.2cm}{0.4pt} \quad Client: \rule{4.2cm}{0.4pt} \quad Advisor: \rule{4.2cm}{0.4pt} \quad Date:
+\rule{2.2cm}{0.4pt}
+\end{goodbox}
+
+\section*{Appendix: assumptions, glossary and disclosures}
+
+{\footnotesize
+\begin{tabularx}{\linewidth}{@{}Lrrr|Lrrr@{}}
+\toprule
+\textbf{Asset class (fund)} & \textbf{Return} & \textbf{Vol.} & \textbf{Fee} & \textbf{Asset class (fund)} & \textbf{Return} & \textbf{Vol.} & \textbf{Fee}\\
+\midrule
+US large caps (IVV) & 7.6\% & 17.0\% & 0.03\% & Mortgage bonds (VMBS) & 6.1\% & 5.6\% & 0.03\%\\
+US mid caps (IJH) & 9.9\% & 19.2\% & 0.05\% & Long Treasuries (TLT) & 6.8\% & 11.6\% & 0.15\%\\
+Developed intl (IEFA) & 8.7\% & 17.6\% & 0.07\% & Core bonds (AGG; your fund) & 5.6\% & 4.7\% & 0.05\%\\
+Emerging (IEMG) & 9.1\% & 20.6\% & 0.09\% & MYGA (guaranteed) & 6.1\% & 0\% & 0\%\\
+All-world (VT) & 8.7\% & 16.5\% & 0.06\% & Real estate (your fund) & 8.4\% & 17.3\% & 0.13\%\\
+Intl ex-US (VXUS) & 6.9\% & 15.1\% & 0.05\% & Today: S\&P fund & 7.0\% & 15.0\% & 0.75\%\\
+China (MCHI) & 10.8\% & 28.3\% & 0.59\% & Today: alternatives & 5.0\% & 25.0\% & 0.30\%\\
+\bottomrule
+\end{tabularx}
+\vspace{3pt}
+
+\textbf{Assumptions.} Both 50, married filing jointly, California (9.3\% effective state rate), \$180,000 wages,
+retire at 60, plan to 90 (95 shown); \$60,000 a year after tax in today's dollars; Social Security \$38,000 a year at
+67 (household); inflation about 2.5\%; no advisory fee unless stated; the old annuity is held outside the IRA. Product
+values, fees, rates and exit charges are from the problem statement; the rest are stated assumptions. Returns are
+nominal, long-run (10--15 year) medians of 11 firms' forecasts; correlations from J.P.\ Morgan's 2027 assumptions.
+\textbf{Method.} 2,000 simulated futures, year by year from 50 to 90, with 2026 federal tax (IRS Rev.\ Proc.\ 2025-32,
+OBBBA), California tax, required distributions (SECURE 2.0), Social Security, Medicare premiums and surcharges (CMS
+2026) and Marketplace premiums. Results are reproducible (fixed random seed). Back-test: monthly adjusted-close prices
+(Yahoo Finance, labelled unofficial), October 2014 to November 2026; before a fund existed, its index stand-in is used
+(EAFE: EFA; emerging: EEM; China: FXI; mortgage bonds: MBB; ex-US: VEU; the S\&P fund: IVV).
+
+\textbf{Data sources.} IRS (Rev.\ Proc.\ 2025-32, Notice 2025-67, Pub.\ 590-B), California FTB, SSA and CMS 2026
+figures, HHS poverty guidelines; 11 firms' 2026--27 capital market assumptions; fund prospectuses and SEC EDGAR; FRED,
+U.S.\ Treasury, BLS; Yahoo Finance prices (unofficial); a public annuity-rate aggregator; IRS 2026 mortality tables.
+Full list: \texttt{results/sources.csv}.
+
+\textbf{Glossary.} \textit{1035 exchange}: a tax-free swap of one annuity for another (IRC section 1035).
+\textit{MYGA}: a fixed annuity with a rate guaranteed for several years. \textit{RMD}: required minimum distribution
+from IRAs, from 75 for you. \textit{IRMAA}: the Medicare surcharge for higher incomes, set from income two years
+earlier. \textit{ACA cliff}: above 400\% of the poverty line the Marketplace premium credit stops. \textit{Roth
+conversion}: moving IRA money to a Roth, paying income tax now so later withdrawals are tax-free. \textit{Steady
+spending measure}: the fixed yearly spending you would accept in place of the plan's uncertain outcomes (a certainty
+equivalent).
+
+\textbf{Important.} The projections are hypothetical, do not reflect actual investment results and are not guarantees
+of future results. Investing involves risk, including loss of principal. Annuity guarantees depend on the insurer's
+claims-paying ability; a fixed-annuity exchange is a state-regulated insurance sale and must be documented under the
+state's annuity best-interest rules (based on the NAIC Suitability in Annuity Transactions model regulation). This proposal was produced with the momo
+engine and reviewed by the advisor; every figure is traceable to the run and its sources. It illustrates a fictional
+client for a hackathon and is not investment, tax or legal advice.}
+
+\end{document}

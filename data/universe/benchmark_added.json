@@ -1,0 +1,184 @@
+{
+ "_note": "Products added so that every benchmark case's current portfolio uses the product the published case actually describes (see data/benchmark/product_mapping.csv). Named funds use J.P. Morgan class assumptions (gross of fees, engine subtracts the expense ratio); the generic single stock uses CAPM; case-specific annuity and REIT products carry the contract terms the source states.",
+ "group": "Benchmark case holdings",
+ "products": [
+  {
+   "id": "FFFAX",
+   "name": "Fidelity Freedom Income Fund (now Freedom Retirement Fund), 29/46/25 stocks/bonds/cash look-through",
+   "category": "Balanced",
+   "vehicle": "Mutual fund",
+   "representative_fund": "FFFAX - Fidelity Freedom Income Fund (renamed Fidelity Freedom Retirement Fund)",
+   "asset_class": "balanced",
+   "tax_class": "equity",
+   "expense_ratio": 0.0042,
+   "exit_charge": 0,
+   "open_to_new_money": true,
+   "single_commodity": false,
+   "source": "Retrieved 2026-12-04. Expense ratio 0.42% (management fee 0.42%, no 12b-1, other expenses 0.00%) from the May 30 2025 summary prospectus (the fund was renamed Freedom Retirement Fund), SEC EDGAR Fidelity Aberdeen Street Trust CIK 880195, https://www.sec.gov/Archives/edgar/data/880195/000088019525000882/filing9672.htm (found by search; the filing's fund was not opened and checked line by line, so treat as unverified); an older figure of 0.47% is shown at https://minafi.com/funds/fffax. No 2026 prospectus found. Allocation: the 29% stocks / 46% bonds / 25% cash look-through published in the Advicent sample plan the benchmark case PCV-01 comes from (2016, p.79), NOT today's fund allocation, which was not found. Return/volatility/correlations: J.P. Morgan 2027 LTCMA classes via data/cma.json (U.S. large cap 29%, U.S. aggregate 46%, U.S. cash 25%), gross of fees.",
+   "assumptions": {
+    "method": "jpm",
+    "blend": {
+     "us_large_cap": 0.29,
+     "us_aggregate": 0.46,
+     "us_cash": 0.25
+    }
+   },
+   "expected_return": 0.057,
+   "volatility": 0.0595
+  },
+  {
+   "id": "PTTRX",
+   "name": "PIMCO Total Return Fund, Institutional class",
+   "category": "Core bonds",
+   "vehicle": "Mutual fund",
+   "representative_fund": "PTTRX - PIMCO Total Return Fund Institutional Class",
+   "asset_class": "bond",
+   "tax_class": "bond",
+   "expense_ratio": 0.0053,
+   "exit_charge": 0,
+   "open_to_new_money": true,
+   "single_commodity": false,
+   "source": "Retrieved 2026-12-04. Expense ratio 0.53% = median of three conflicting sources: Yahoo Finance net 0.55% (https://finance.yahoo.com/quote/PTTRX?ltr=1), Google Finance 0.53% (https://www.google.com/finance/quote/PTTRX:MUTF), StockAnalysis 0.49% (https://stockanalysis.com/quote/mutf/PTTRX); the 2018 summary prospectus (https://www.sec.gov/Archives/edgar/data/0000810893/000119312518345219/d642294d497k.htm) shows 0.55% including 0.09% interest expense. Interest expense moves year to year; no current prospectus was read. Return/volatility/correlations: J.P. Morgan 2027 LTCMA class us_aggregate (core-plus bond fund treated as the aggregate index; its active credit/duration tilts are not modelled), gross of fees.",
+   "assumptions": {
+    "method": "jpm",
+    "class": "us_aggregate"
+   },
+   "expected_return": 0.0561,
+   "volatility": 0.0468
+  },
+  {
+   "id": "PRPIX",
+   "name": "T. Rowe Price Corporate Income Fund (investor class)",
+   "category": "Core bonds",
+   "vehicle": "Mutual fund",
+   "representative_fund": "PRPIX - T. Rowe Price Corporate Income Fund",
+   "asset_class": "bond",
+   "tax_class": "bond",
+   "expense_ratio": 0.0059,
+   "exit_charge": 0,
+   "open_to_new_money": true,
+   "single_commodity": false,
+   "source": "Retrieved 2026-12-04. Net expense ratio 0.59% (T. Rowe Price's contractual total-expense limit for 1 Oct 2025 to 31 Jul 2027, SEC filing https://www.sec.gov/Archives/edgar/data/0000949820/000199937126015952/ex99-h10.htm; Yahoo Finance lists net 0.59% / gross 0.72%, https://finance.yahoo.com/quote/PRPIX/profile/, as reported by search results; filing not read in full). Return/volatility/correlations: J.P. Morgan 2027 LTCMA class us_ig_corp, gross of fees.",
+   "assumptions": {
+    "method": "jpm",
+    "class": "us_ig_corp"
+   },
+   "expected_return": 0.0597,
+   "volatility": 0.0599
+  },
+  {
+   "id": "CHTRX",
+   "name": "Invesco Charter Fund, Class A (front load)",
+   "category": "Legacy & concentrated",
+   "vehicle": "Mutual fund",
+   "representative_fund": "CHTRX - Invesco Charter Fund Class A",
+   "asset_class": "equity",
+   "tax_class": "equity",
+   "expense_ratio": 0.0101,
+   "exit_charge": 0,
+   "front_load": 0.055,
+   "open_to_new_money": true,
+   "single_commodity": false,
+   "source": "Retrieved 2026-12-04. Expense ratio 1.01% (management 0.62% + 12b-1 0.25% + other; Yahoo Finance and mutualfunds.com, https://finance.yahoo.com/quote/CHTRX, https://www.mutualfunds.com/funds/chtrx-invesco-charter-a/; an earlier prospectus showed 1.03%). Maximum sales charge 5.50% per the 2023 summary prospectus https://www.sec.gov/Archives/edgar/data/105377/000119312523052589/d446283d497k.htm. Class A has no deferred sales charge. Return/volatility/correlations: J.P. Morgan 2027 LTCMA class us_large_cap, gross of fees (the fund's value tilt is not modelled).",
+   "assumptions": {
+    "method": "jpm",
+    "class": "us_large_cap"
+   },
+   "expected_return": 0.0756,
+   "volatility": 0.17
+  },
+  {
+   "id": "STK_GENERIC",
+   "name": "Generic single U.S. large-cap stock (unnamed company, concentrated / legacy position)",
+   "category": "Legacy & concentrated",
+   "vehicle": "Individual stock",
+   "representative_fund": "Generic single U.S. large-cap stock (average of 31 named large caps)",
+   "asset_class": "equity",
+   "tax_class": "equity",
+   "expense_ratio": 0.0,
+   "exit_charge": 0.0,
+   "dividend_yield": 0.0139,
+   "open_to_new_money": false,
+   "single_commodity": false,
+   "source": "Retrieved 2026-12-04. For benchmark cases whose source mentions one stock without naming it. CAPM on a broad single-stock proxy: beta, volatility and correlation with IVV are the simple averages over 31 large-cap U.S. stocks (AAPL MSFT JNJ XOM JPM PG KO PEP WMT HD UNH CVX PFE MRK ABT T VZ INTC CSCO IBM MMM CAT DIS MCD NKE GE KMB WFC BAC LLY ORCL), each estimated from Yahoo Finance monthly adjusted closes 2016-11 to 2026-10 (119 returns, https://query1.finance.yahoo.com/v8/finance/chart/<TICKER>) with the same code as scripts/capm_estimate.py; the five stocks already in the catalogue reproduce their stored figures. Averaging per-stock volatility (not the volatility of an average portfolio) keeps the single-name risk; the 31 names are a convenience sample of mature large caps, not an index, and survivors only. Dividend yield = mean of the dividend yields of STK_AAPL, STK_MSFT, STK_JNJ, STK_XOM, STK_JPM in legacy_concentrated.json. Expense ratio 0; selling realises capital gains (tax engine). Prices of all 31 names saved wide in data/market/etf/STK_GENERIC.csv. Like the named single stocks, correlations with other holdings run only through the market.",
+   "assumptions": {
+    "method": "capm",
+    "proxy_ticker": "STK_GENERIC",
+    "history_file": "data/market/etf/STK_GENERIC.csv",
+    "window": "2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close, mean of 31 stocks",
+    "beta": 0.815,
+    "volatility": 0.2585,
+    "corr_us_large_cap": 0.477
+   },
+   "expected_return": 0.0685,
+   "volatility": 0.2585
+  },
+  {
+   "id": "VA_MM014",
+   "name": "Variable annuity, 5% surrender charge now (benchmark case MM-014), 60/40",
+   "category": "Annuities & insurance",
+   "vehicle": "Variable annuity",
+   "representative_fund": "Generic variable annuity from the Money Makeover case (Jana Purdy and Tim Kramer)",
+   "asset_class": "balanced",
+   "tax_class": "annuity",
+   "expense_ratio": 0.015,
+   "exit_charge": 0.05,
+   "open_to_new_money": false,
+   "single_commodity": false,
+   "source": "Retrieved 2026-12-04. Surrender charge 5% today (it fell from 8% to 5% over the past few years; 'once it hits zero' sell), value $115,000, bought six years earlier: Money Magazine, 'A May-December retirement plan', 19 May 2008, https://web.archive.org/web/2008/http://money.cnn.com/2008/05/16/pf/makeover_june.moneymag/index.htm. The article says only 'high fees': the 1.5% annual charge is the figure of the catalogue's generic VA (a playbook figure, not from the article). The rest of the schedule is not stated, so no surrender_schedule is given. Return/volatility/correlations: J.P. Morgan 2027 LTCMA blend 60% U.S. large cap / 40% U.S. aggregate, the same 60/40 mix as the catalogue's generic VA (no fund line-up is stated in the source), gross of the annual charge.",
+   "assumptions": {
+    "method": "jpm",
+    "blend": {
+     "us_large_cap": 0.6,
+     "us_aggregate": 0.4
+    }
+   },
+   "expected_return": 0.0678,
+   "volatility": 0.1091
+  },
+  {
+   "id": "VA_MM028",
+   "name": "Variable annuity in an IRA, 2.4% a year, out of surrender (benchmark case MM-028), 60/40",
+   "category": "Annuities & insurance",
+   "vehicle": "Variable annuity",
+   "representative_fund": "Generic variable annuity from the Money Makeover case (Susan Berne)",
+   "asset_class": "balanced",
+   "tax_class": "annuity",
+   "expense_ratio": 0.024,
+   "exit_charge": 0,
+   "open_to_new_money": false,
+   "single_commodity": false,
+   "source": "Retrieved 2026-12-04. Annual charge 2.4% 'plus fees for the underlying funds' (the fund fees are not given and are NOT added, so total cost is understated), owned since 2005 so no surrender charge: Money Magazine, 'Age 71, and taking too many risks', 24 Jun 2011, https://web.archive.org/web/2011/http://money.cnn.com/2011/06/24/retirement/money_makeover_risks_berne.moneymag/index.htm. Value $45,000 held in an IRA. Return/volatility/correlations: J.P. Morgan 2027 LTCMA blend 60% U.S. large cap / 40% U.S. aggregate, the same 60/40 mix as the catalogue's generic VA (no fund line-up is stated in the source), gross of the annual charge.",
+   "assumptions": {
+    "method": "jpm",
+    "blend": {
+     "us_large_cap": 0.6,
+     "us_aggregate": 0.4
+    }
+   },
+   "expected_return": 0.0678,
+   "volatility": 0.1091
+  },
+  {
+   "id": "NTREIT_MM028",
+   "name": "Non-traded REIT, 5% yield, 40% loss if sold (benchmark case MM-028)",
+   "category": "Real estate",
+   "vehicle": "Closed-end fund",
+   "representative_fund": "Generic non-traded REIT (unnamed in the source); fee level taken from Blackstone Real Estate Income Trust",
+   "asset_class": "equity",
+   "tax_class": "reit",
+   "expense_ratio": 0.0125,
+   "exit_charge": 0.4,
+   "dividend_yield": 0.05,
+   "open_to_new_money": false,
+   "single_commodity": false,
+   "source": "Retrieved 2026-12-04. From the Money Magazine article 'Age 71, and taking too many risks' (24 Jun 2011, https://web.archive.org/web/2011/http://money.cnn.com/2011/06/24/retirement/money_makeover_risks_berne.moneymag/index.htm): $25,000 bought two years earlier, yield 5%, 'would have to accept a 40% loss' if sold (used as exit_charge 0.40), redemptions limited to 5% of outstanding shares a year (not modelled). The REIT is not named; the 1.25% expense ratio is only BREIT's management fee (percent of net asset value; SEC proxy statement https://www.sec.gov/Archives/edgar/data/1662972/000119312521113310/d129034ddef14a.htm, per search result, performance participation and other fees NOT included), used as a representative lower bound. Vehicle 'Closed-end fund' is the nearest allowed label for an illiquid pooled real-estate vehicle. Return/volatility/correlations: J.P. Morgan 2027 LTCMA class us_core_real_estate (private, appraisal-based real estate), gross of fees.",
+   "assumptions": {
+    "method": "jpm",
+    "class": "us_core_real_estate"
+   },
+   "expected_return": 0.0869,
+   "volatility": 0.114
+  }
+ ]
+}

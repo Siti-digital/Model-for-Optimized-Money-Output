@@ -1,0 +1,88 @@
+{
+  "provider": "AQR Capital Management (Portfolio Solutions Group)",
+  "document": "2026 Capital Market Assumptions for Major Asset Classes (Alternative Thinking, 2026 Issue 1)",
+  "url": "https://www.aqr.com/insights/research/alternative-thinking/2026-capital-market-assumptions-for-major-asset-classes",
+  "as_of": "2025-12-31",
+  "published": "2026-01-14",
+  "horizon": "5 to 10 years",
+  "currency": "USD",
+  "retrieved": "2026-11-30",
+  "return_type": "compound",
+  "real_or_nominal": "real",
+  "inflation_assumption": 0.024,
+  "asset_classes": {
+    "us_large_cap": {
+      "provider_label": "U.S. Large (MSCI, local real return)",
+      "compound": 0.039,
+      "note": "Exhibit A1 'Local Real Return'; real"
+    },
+    "us_small_cap": {
+      "provider_label": "U.S. Small",
+      "compound": 0.051,
+      "note": "Exhibit A1; real"
+    },
+    "eafe": {
+      "provider_label": "Glob. Dev. ex US",
+      "compound": 0.049,
+      "note": "PROXY: global developed ex-U.S. equities (cap-weighted MSCI); Exhibit A1; real"
+    },
+    "em_equity": {
+      "provider_label": "All EM",
+      "compound": 0.051,
+      "note": "Exhibit A1; real"
+    },
+    "ac_world": {
+      "provider_label": "Global All (Ctry)",
+      "compound": 0.042,
+      "note": "Exhibit A1; real"
+    },
+    "us_aggregate": {
+      "provider_label": "U.S. Aggregate",
+      "compound": 0.025,
+      "note": "Exhibit A2 expected local real return; real"
+    },
+    "us_ig_corp": {
+      "provider_label": "U.S. Corp. IG",
+      "compound": 0.028,
+      "note": "Exhibit A3; real"
+    },
+    "us_high_yield": {
+      "provider_label": "U.S. Corp. HY",
+      "compound": 0.027,
+      "note": "Exhibit A3; real"
+    },
+    "em_sovereign": {
+      "provider_label": "EM USD Sov.",
+      "compound": 0.032,
+      "note": "Exhibit A3; real"
+    },
+    "us_cash": {
+      "provider_label": "U.S. cash",
+      "compound": 0.013,
+      "note": "Exhibit 7 expected real return for cash; real"
+    },
+    "commodities": {
+      "provider_label": "Commodities (equal-weighted futures)",
+      "compound": 0.043,
+      "note": "text: long-run ~3% excess return over cash since 1877 plus U.S. real cash return gives 4.3% real"
+    }
+  },
+  "unmapped": [
+    {
+      "provider_label": "U.S. 10-Year government bond",
+      "compound": 0.024,
+      "note": "real, Exhibit A2"
+    },
+    {
+      "provider_label": "Global Aggregate",
+      "compound": 0.02,
+      "note": "real"
+    },
+    {
+      "provider_label": "Eurozone equities",
+      "compound": 0.05,
+      "note": "real"
+    }
+  ],
+  "notes": "All AQR figures are REAL (inflation-adjusted) annual compound returns, local currency (U.S. rows are USD). Add AQR's 2.4% U.S. 10-year forecast inflation for an approximate nominal figure (not done here: not a published number). Forecasts are for 5-10 years. Gold: AQR gives no return estimate (comments only on tail-hedging). No volatility table published; 50% confidence error bars exist in Exhibit 1."
+}

@@ -1,0 +1,259 @@
+round,case_id,holding_as_described,old_product_id,new_product_id,status,note
+1,PCV-01,"cash, money market, checking or savings (generic description)",CASH,CASH,generic-correct,
+1,PCV-01,"Fidelity Freedom Income FFFAX ($45,000, 401k)",EQ 29% + BD 46% + CASH 25% (look-through),FFFAX,added,"FFFAX added (J.P. Morgan blend of the published 29/46/25 look-through; ER 0.42% from the 2025 SEC summary prospectus, unverified line by line)"
+1,PCV-01,"PIMCO Total Return Instl PTTRX ($37,000, 401k)",BD,PTTRX,added,PTTRX added (us_aggregate; ER 0.53% median of conflicting 0.49/0.53/0.55)
+1,PCV-01,"403(b) fixed annuity ($75,000)",MYGA5,MYGA5,exact,existing MYGA5 (type match); source states no rate or surrender terms
+1,PCV-01,"T. Rowe Price Corporate Income ($112,000, Roth IRA)",IGC,PRPIX,added,PRPIX added (us_ig_corp; ER 0.59% net)
+1,PCV-01,"CA Tax-Free Muni Bond Fund ($14,000)",MUNI,MUNI,proxy kept,state-specific muni fund; catalogue has only national MUNI and nothing sourced for a California fund
+1,PCV-01,"Invesco Charter A CHTRX ($21,000, taxable)",ACTV,CHTRX,added,"CHTRX added (us_large_cap; ER 1.01%, 5.50% front load)"
+1,KIT-01,bond funds (generic description),BD,BD,generic-correct,
+1,KIT-01,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+1,KIT-02,bond funds (generic description),BD,BD,generic-correct,
+1,KIT-02,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+1,AAII-01,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+1,AAII-01,bond funds (generic description),BD,BD,generic-correct,
+1,AAII-02,bond funds (generic description),BD,BD,generic-correct,
+1,TRP-01,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+1,TRP-01,bond funds (generic description),BD,BD,generic-correct,
+1,TRP-02,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+1,TRP-02,bond funds (generic description),BD,BD,generic-correct,
+1,RC-01,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+1,RC-01,foreign / international stock funds,INTL,INTL,generic-correct,
+1,RC-01,emerging-market stock funds,EM,EM,generic-correct,
+1,RC-01,REIT holdings,REIT,REIT,generic-correct,
+1,RC-01,bond funds (generic description),BD,BD,generic-correct,
+1,RC-01,"cash, money market, checking or savings (generic description)",CASH,CASH,generic-correct,
+1,LPL-01,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+1,LPL-01,bond funds (generic description),BD,BD,generic-correct,
+1,RM-01,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+1,RM-01,bond funds (generic description),BD,BD,generic-correct,
+1,RM-02,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+1,RM-02,bond funds (generic description),BD,BD,generic-correct,
+2,KIP-001,balanced / unspecified allocation (source gives no fund-level holdings),BAL,BAL,generic-correct,60/40 allocation fund used when the source states no allocation
+2,KIT-101,balanced / unspecified allocation (source gives no fund-level holdings),BAL,BAL,generic-correct,60/40 allocation fund used when the source states no allocation
+2,KIT-106,balanced / unspecified allocation (source gives no fund-level holdings),BAL,BAL,generic-correct,60/40 allocation fund used when the source states no allocation
+2,KIT-110,balanced / unspecified allocation (source gives no fund-level holdings),BAL,BAL,generic-correct,60/40 allocation fund used when the source states no allocation
+2,MM-004,bond funds (generic description),BD,BD,generic-correct,
+2,MM-004,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+2,MM-005,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+2,MM-005,bond funds (generic description),BD,BD,generic-correct,
+2,MM-005,"cash, money market, checking or savings (generic description)",CASH,CASH,generic-correct,
+2,MM-012,"cash, money market, checking or savings (generic description)",CASH,CASH,generic-correct,
+2,MM-012,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+2,MM-013,"cash, money market, checking or savings (generic description)",CASH,CASH,generic-correct,
+2,MM-013,balanced / unspecified allocation (source gives no fund-level holdings),BAL,BAL,generic-correct,60/40 allocation fund used when the source states no allocation
+2,MM-014,"variable annuity, value $115,000, surrender charge now 5%",VA,VA_MM014,added,"case-specific copy of VA with the stated 5% surrender charge; fees remain the VA figure (article says only ""high fees"")"
+2,MM-014,"individual stocks in trading account (about $215,000)",EQ,EQ,proxy kept,"""about 90 funds and stocks"" across many accounts, no single company: a single-stock product would overstate concentration"
+2,MM-014,bond funds (generic description),BD,BD,generic-correct,
+2,MM-018,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+2,MM-018,bond funds (generic description),BD,BD,generic-correct,
+2,MM-018,"cash, money market, checking or savings (generic description)",CASH,CASH,generic-correct,
+2,MM-022,"equity-indexed annuities ($300,000: one in an IRA, one outside)",VA,FIA7,exact,"existing FIA7 (12% cap, 0% floor, 7-year surrender schedule); article gives no cap or surrender terms; 50/50 split is the case-builder assumption"
+2,MM-022,REIT holdings,REIT,REIT,generic-correct,
+2,MM-026,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+2,MM-026,bond funds (generic description),BD,BD,generic-correct,
+2,MM-028,"variable annuity in IRA ($45,000; 2.4% a year plus fund fees; out of surrender)",VA,VA_MM028,added,"case-specific copy of VA: 2.4% charge as stated, no surrender charge; underlying fund fees not stated so not added"
+2,MM-028,"Thrift Savings Plan balance ($17,000)",BAL,BAL,generic-correct,allocation of the TSP money not stated
+2,MM-028,"stocks (about a dozen, $10,000)",EQ,EQ,generic-correct,unnamed
+2,MM-028,"non-traded REIT ($25,000; 5% yield; 40% loss if sold)",REIT,NTREIT_MM028,added,case-specific; ER 1.25% is BREIT management fee only (lower bound)
+2,PLAN-001,"cash, money market, checking or savings (generic description)",CASH,CASH,generic-correct,
+2,PLAN-001,balanced / unspecified allocation (source gives no fund-level holdings),BAL,BAL,generic-correct,60/40 allocation fund used when the source states no allocation
+2,PLAN-002,"cash, money market, checking or savings (generic description)",CASH,CASH,generic-correct,
+2,PLAN-002,balanced / unspecified allocation (source gives no fund-level holdings),BAL,BAL,generic-correct,60/40 allocation fund used when the source states no allocation
+2,SA-001,balanced / unspecified allocation (source gives no fund-level holdings),BAL,BAL,generic-correct,60/40 allocation fund used when the source states no allocation
+2,SA-001,"high-yield savings account ($50,000)",CASH,HYSAV,exact,existing HYSAV
+2,SA-001,gold bullion,GLD,GLD,exact,existing GLD
+2,SA-002,balanced / unspecified allocation (source gives no fund-level holdings),BAL,BAL,generic-correct,60/40 allocation fund used when the source states no allocation
+2,SA-005,balanced / unspecified allocation (source gives no fund-level holdings),BAL,BAL,generic-correct,60/40 allocation fund used when the source states no allocation
+2,SA-006,"cash, money market, checking or savings (generic description)",CASH,CASH,generic-correct,
+2,SA-006,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+2,SA-006,bond funds (generic description),BD,BD,generic-correct,
+2,SA-012,balanced / unspecified allocation (source gives no fund-level holdings),BAL,BAL,generic-correct,60/40 allocation fund used when the source states no allocation
+2,SA-013,"cash, money market, checking or savings (generic description)",CASH,CASH,generic-correct,
+2,SA-013,balanced / unspecified allocation (source gives no fund-level holdings),BAL,BAL,generic-correct,60/40 allocation fund used when the source states no allocation
+2,SA-014,balanced / unspecified allocation (source gives no fund-level holdings),BAL,BAL,generic-correct,60/40 allocation fund used when the source states no allocation
+2,SA-014,"US Series I savings bonds ($25,000)",TIPS,IBOND,exact,existing IBOND
+2,SA-014,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+2,SA-014,"cash, money market, checking or savings (generic description)",CASH,CASH,generic-correct,
+2,SA-015,balanced / unspecified allocation (source gives no fund-level holdings),BAL,BAL,generic-correct,60/40 allocation fund used when the source states no allocation
+2,SA-018,balanced / unspecified allocation (source gives no fund-level holdings),BAL,BAL,generic-correct,60/40 allocation fund used when the source states no allocation
+2,SA-018,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+2,SA-018,"cash, money market, checking or savings (generic description)",CASH,CASH,generic-correct,
+2,SA-022,"CDs ($400,000)",CASH,CD1,exact,"existing CD1; term not stated, 1-year CD chosen (CD5 would lock money for 5 years)"
+2,SA-022,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+2,SA-022,balanced / unspecified allocation (source gives no fund-level holdings),BAL,BAL,generic-correct,60/40 allocation fund used when the source states no allocation
+2,SA-024,balanced / unspecified allocation (source gives no fund-level holdings),BAL,BAL,generic-correct,60/40 allocation fund used when the source states no allocation
+2,SA-024,"high-yield savings account ($50,000)",CASH,HYSAV,exact,existing HYSAV
+2,SA-025,balanced / unspecified allocation (source gives no fund-level holdings),BAL,BAL,generic-correct,60/40 allocation fund used when the source states no allocation
+2,SA-026,balanced / unspecified allocation (source gives no fund-level holdings),BAL,BAL,generic-correct,60/40 allocation fund used when the source states no allocation
+2,SA-028,balanced / unspecified allocation (source gives no fund-level holdings),BAL,BAL,generic-correct,60/40 allocation fund used when the source states no allocation
+2,SA-028,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+2,SA-028,"cash, money market, checking or savings (generic description)",CASH,CASH,generic-correct,
+2,SA-048,balanced / unspecified allocation (source gives no fund-level holdings),BAL,BAL,generic-correct,60/40 allocation fund used when the source states no allocation
+2,SA-055,balanced / unspecified allocation (source gives no fund-level holdings),BAL,BAL,generic-correct,60/40 allocation fund used when the source states no allocation
+2,SA-055,"cash, money market, checking or savings (generic description)",CASH,CASH,generic-correct,
+3,FB-001,balanced / unspecified allocation (source gives no fund-level holdings),BAL,BAL,generic-correct,60/40 allocation fund used when the source states no allocation
+3,FB-002,balanced / unspecified allocation (source gives no fund-level holdings),BAL,BAL,generic-correct,60/40 allocation fund used when the source states no allocation
+3,FB-003,balanced / unspecified allocation (source gives no fund-level holdings),BAL,BAL,generic-correct,60/40 allocation fund used when the source states no allocation
+3,MC-002,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+3,MC-002,mid-cap stock funds,MID,MID,generic-correct,
+3,MC-002,small-cap stock funds,SML,SML,generic-correct,
+3,MC-002,foreign / international stock funds,INTL,INTL,generic-correct,
+3,MC-003,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+3,MC-003,bond funds (generic description),BD,BD,generic-correct,
+3,MC-003,cash (4%),CASH,CASH,generic-correct,
+3,MC-004,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+3,MC-004,foreign / international stock funds,INTL,INTL,generic-correct,
+3,MC-004,bond funds (generic description),BD,BD,generic-correct,
+3,MC-004,"cash, money market, checking or savings (generic description)",CASH,CASH,generic-correct,
+3,MC-005,"Thrift Savings Plan, small-cap / foreign / large-cap / bond funds ($150,000)",SML,SML,generic-correct,"TSP funds not named; mix built from the stated shares (35% small, 35% foreign, 22% large, 8% bonds)"
+3,MC-005,foreign / international stock funds,INTL,INTL,generic-correct,
+3,MC-005,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+3,MC-005,bond funds (generic description),BD,BD,generic-correct,
+3,MC-006,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+3,MC-006,bond funds (generic description),BD,BD,generic-correct,
+3,MC-006,"cash, money market, checking or savings (generic description)",CASH,CASH,generic-correct,
+3,MC-007,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+3,MC-007,"bonds, ""nearly all intermediate"" ($191,000)",ITT,ITT,generic-correct,"intermediate bonds, issuer mix not stated; Treasury intermediate fund used"
+3,MC-007,"cash, money market, checking or savings (generic description)",CASH,CASH,generic-correct,
+3,MM3-002,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+3,MM3-002,bond funds (generic description),BD,BD,generic-correct,
+3,MM3-002,"cash, money market, checking or savings (generic description)",CASH,CASH,generic-correct,
+3,MM3-003,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+3,MM3-003,bond funds (generic description),BD,BD,generic-correct,
+3,MM3-003,"cash, money market, checking or savings (generic description)",CASH,CASH,generic-correct,
+3,MM3-006,international stock funds (45%),INTL,INTL,generic-correct,
+3,MM3-006,"energy funds (20% of $450,000 = $90,000)",EQ,XLE,exact,existing XLE (energy sector)
+3,MM3-006,"other stock funds (15% = $67,500)",EQ,EQ,generic-correct,remaining stock share not itemised
+3,MM3-006,bond funds (generic description),BD,BD,generic-correct,
+3,MM3-009,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+3,MM3-009,bond funds (generic description),BD,BD,generic-correct,
+3,MM3-009,"cash, money market, checking or savings (generic description)",CASH,CASH,generic-correct,
+3,MM3-012,small-cap stock funds,SML,SML,generic-correct,
+3,MM3-012,"cash, money market, checking or savings (generic description)",CASH,CASH,generic-correct,
+3,MM3-014,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+3,MM3-014,bond funds (generic description),BD,BD,generic-correct,
+3,MM3-014,"variable annuities (Roth IRAs 5,500 each; joint $17,500)",VA,VA,exact,existing VA; terms not stated
+3,MM3-014,"emergency cash ($5,000)",CASH,CASH,generic-correct,
+3,MM3-015,"cash, money market, checking or savings (generic description)",CASH,CASH,generic-correct,
+3,MM3-015,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+3,MM3-015,"savings bonds ($6,600)",BD,IBOND,exact,existing IBOND; series (EE or I) not stated
+3,MM3-015,bond funds (generic description),BD,BD,generic-correct,
+3,MM3-016,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+3,MM3-016,bond funds (generic description),BD,BD,generic-correct,
+3,MM3-016,"cash, money market, checking or savings (generic description)",CASH,CASH,generic-correct,
+3,HP-001,balanced / unspecified allocation (source gives no fund-level holdings),BAL,BAL,generic-correct,60/40 allocation fund used when the source states no allocation
+3,VG-001,US stocks (60% of the equity half = 30%),EQ,EQ,generic-correct,
+3,VG-001,international stocks (40% of the equity half = 20%),INTL,INTL,generic-correct,
+3,VG-001,US bonds (70% of the bond half = 35% of portfolio),BD,BD,generic-correct,
+3,VG-002,US stocks (60% of the equity half = 30%),EQ,EQ,generic-correct,
+3,VG-002,international stocks (40% of the equity half = 20%),INTL,INTL,generic-correct,
+3,VG-002,US bonds (70% of the bond half = 35% of portfolio),BD,BD,generic-correct,
+3,VG-003,US stocks (60% of the equity half = 30%),EQ,EQ,generic-correct,
+3,VG-003,international stocks (40% of the equity half = 20%),INTL,INTL,generic-correct,
+3,VG-003,US bonds (70% of the bond half = 35% of portfolio),BD,BD,generic-correct,
+3,VG-004,US stocks (60% of the equity half = 30%),EQ,EQ,generic-correct,
+3,VG-004,international stocks (40% of the equity half = 20%),INTL,INTL,generic-correct,
+3,VG-004,US bonds (70% of the bond half = 35% of portfolio),BD,BD,generic-correct,
+3,VG-005,US stocks (60% of the equity half = 30%),EQ,EQ,generic-correct,
+3,VG-005,international stocks (40% of the equity half = 20%),INTL,INTL,generic-correct,
+3,VG-005,US bonds (70% of the bond half = 35% of portfolio),BD,BD,generic-correct,
+3,TP-001,balanced / unspecified allocation (source gives no fund-level holdings),BAL,BAL,generic-correct,60/40 allocation fund used when the source states no allocation
+3,TP-002,balanced / unspecified allocation (source gives no fund-level holdings),BAL,BAL,generic-correct,60/40 allocation fund used when the source states no allocation
+3,TP-003,balanced / unspecified allocation (source gives no fund-level holdings),BAL,BAL,generic-correct,60/40 allocation fund used when the source states no allocation
+3,TP-004,balanced / unspecified allocation (source gives no fund-level holdings),BAL,BAL,generic-correct,60/40 allocation fund used when the source states no allocation
+3,VG-006,US stocks (60% of the equity half = 30%),EQ,EQ,generic-correct,
+3,VG-006,international stocks (40% of the equity half = 20%),INTL,INTL,generic-correct,
+3,VG-006,US bonds (70% of the bond half = 35% of portfolio),BD,BD,generic-correct,
+3,VG-006,international bonds (30% of the bond half = 15% of portfolio),BD,INTLBD,exact,existing INTLBD (hedged international bond fund); Vanguard papers state 70/30 US/international bonds
+3,VG-007,US stocks (60% of the equity half = 30%),EQ,EQ,generic-correct,
+3,VG-007,international stocks (40% of the equity half = 20%),INTL,INTL,generic-correct,
+3,VG-007,US bonds (70% of the bond half = 35% of portfolio),BD,BD,generic-correct,
+3,VG-007,international bonds (30% of the bond half = 15% of portfolio),BD,INTLBD,exact,existing INTLBD (hedged international bond fund); Vanguard papers state 70/30 US/international bonds
+3,VG-008,US stocks (60% of the equity half = 30%),EQ,EQ,generic-correct,
+3,VG-008,international stocks (40% of the equity half = 20%),INTL,INTL,generic-correct,
+3,VG-008,US bonds (70% of the bond half = 35% of portfolio),BD,BD,generic-correct,
+3,VG-008,international bonds (30% of the bond half = 15% of portfolio),BD,INTLBD,exact,existing INTLBD (hedged international bond fund); Vanguard papers state 70/30 US/international bonds
+3,VG-009,US stocks (60% of the equity half = 30%),EQ,EQ,generic-correct,
+3,VG-009,international stocks (40% of the equity half = 20%),INTL,INTL,generic-correct,
+3,VG-009,US bonds (70% of the bond half = 35% of portfolio),BD,BD,generic-correct,
+3,VG-009,international bonds (30% of the bond half = 15% of portfolio),BD,INTLBD,exact,existing INTLBD (hedged international bond fund); Vanguard papers state 70/30 US/international bonds
+3,VG-010,US stocks (60% of the equity half = 30%),EQ,EQ,generic-correct,
+3,VG-010,international stocks (40% of the equity half = 20%),INTL,INTL,generic-correct,
+3,VG-010,US bonds (70% of the bond half = 35% of portfolio),BD,BD,generic-correct,
+3,VG-010,international bonds (30% of the bond half = 15% of portfolio),BD,INTLBD,exact,existing INTLBD (hedged international bond fund); Vanguard papers state 70/30 US/international bonds
+3,VG-011,US stocks (60% of the equity half = 30%),EQ,EQ,generic-correct,
+3,VG-011,international stocks (40% of the equity half = 20%),INTL,INTL,generic-correct,
+3,VG-011,US bonds (70% of the bond half = 35% of portfolio),BD,BD,generic-correct,
+3,VG-011,international bonds (30% of the bond half = 15% of portfolio),BD,INTLBD,exact,existing INTLBD (hedged international bond fund); Vanguard papers state 70/30 US/international bonds
+3,VG-012,US stocks (60% of the equity half = 30%),EQ,EQ,generic-correct,
+3,VG-012,international stocks (40% of the equity half = 20%),INTL,INTL,generic-correct,
+3,VG-012,US bonds (70% of the bond half = 35% of portfolio),BD,BD,generic-correct,
+3,VG-012,international bonds (30% of the bond half = 15% of portfolio),BD,INTLBD,exact,existing INTLBD (hedged international bond fund); Vanguard papers state 70/30 US/international bonds
+3,VG-013,US stocks (60% of the equity half = 30%),EQ,EQ,generic-correct,
+3,VG-013,international stocks (40% of the equity half = 20%),INTL,INTL,generic-correct,
+3,VG-013,US bonds (70% of the bond half = 35% of portfolio),BD,BD,generic-correct,
+3,VG-013,international bonds (30% of the bond half = 15% of portfolio),BD,INTLBD,exact,existing INTLBD (hedged international bond fund); Vanguard papers state 70/30 US/international bonds
+3,VG-014,US stocks (60% of the equity half = 30%),EQ,EQ,generic-correct,
+3,VG-014,international stocks (40% of the equity half = 20%),INTL,INTL,generic-correct,
+3,VG-014,US bonds (70% of the bond half = 35% of portfolio),BD,BD,generic-correct,
+3,VG-014,international bonds (30% of the bond half = 15% of portfolio),BD,INTLBD,exact,existing INTLBD (hedged international bond fund); Vanguard papers state 70/30 US/international bonds
+3,VG-015,US stocks (60% of the equity half = 30%),EQ,EQ,generic-correct,
+3,VG-015,international stocks (40% of the equity half = 20%),INTL,INTL,generic-correct,
+3,VG-015,US bonds (70% of the bond half = 35% of portfolio),BD,BD,generic-correct,
+3,VG-015,international bonds (30% of the bond half = 15% of portfolio),BD,INTLBD,exact,existing INTLBD (hedged international bond fund); Vanguard papers state 70/30 US/international bonds
+3,VG-016,US stocks (60% of the equity half = 30%),EQ,EQ,generic-correct,
+3,VG-016,international stocks (40% of the equity half = 20%),INTL,INTL,generic-correct,
+3,VG-016,US bonds (70% of the bond half = 35% of portfolio),BD,BD,generic-correct,
+3,VG-016,international bonds (30% of the bond half = 15% of portfolio),BD,INTLBD,exact,existing INTLBD (hedged international bond fund); Vanguard papers state 70/30 US/international bonds
+3,TP-005,balanced / unspecified allocation (source gives no fund-level holdings),BAL,BAL,generic-correct,60/40 allocation fund used when the source states no allocation
+3,TP-006,balanced / unspecified allocation (source gives no fund-level holdings),BAL,BAL,generic-correct,60/40 allocation fund used when the source states no allocation
+3,TP-007,balanced / unspecified allocation (source gives no fund-level holdings),BAL,BAL,generic-correct,60/40 allocation fund used when the source states no allocation
+4,RIJ-001,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+4,RIJ-001,bond funds (generic description),BD,BD,generic-correct,
+4,RIJ-002,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+4,RIJ-002,bond funds (generic description),BD,BD,generic-correct,
+4,RIJ-003,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+4,RIJ-003,bond funds (generic description),BD,BD,generic-correct,
+4,RIJ-004,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+4,RIJ-004,bond funds (generic description),BD,BD,generic-correct,
+4,RIJ-005,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+4,RIJ-005,bond funds (generic description),BD,BD,generic-correct,
+4,RIJ-006,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+4,RIJ-006,bond funds (generic description),BD,BD,generic-correct,
+4,RIJ-007,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+4,RIJ-007,bond funds (generic description),BD,BD,generic-correct,
+4,MJ-001,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+4,MJ-001,bond funds (generic description),BD,BD,generic-correct,
+4,EC-001,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+4,EC-001,bond funds (generic description),BD,BD,generic-correct,
+4,EC-002,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+4,EC-002,bond funds (generic description),BD,BD,generic-correct,
+4,EC-003,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+4,EC-003,bond funds (generic description),BD,BD,generic-correct,
+4,KW-001,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+4,KW-001,"one momentum tech stock (10% of portfolio, $150,000)",EQ,STK_GENERIC,added,"company unnamed: STK_GENERIC (CAPM, mean of 31 large caps)"
+4,KW-001,bond funds (generic description),BD,BD,generic-correct,
+4,KW-002,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+4,KW-002,bond funds (generic description),BD,BD,generic-correct,
+4,IG-001,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+4,IG-001,bond funds (generic description),BD,BD,generic-correct,
+4,IG-001,"cash, money market, checking or savings (generic description)",CASH,CASH,generic-correct,
+4,IG-002,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+4,IG-002,"about $160,000 in one legacy stock (taxable)",EQ,STK_GENERIC,added,"company unnamed: STK_GENERIC; taxable basis also set to the stated 420,000 of 620,000 (pro rata)"
+4,IG-002,bond funds (generic description),BD,BD,generic-correct,
+4,IG-002,"cash, money market, checking or savings (generic description)",CASH,CASH,generic-correct,
+4,FFN-001,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+4,FFN-001,bond funds (generic description),BD,BD,generic-correct,
+4,ERA-001,US stock / equity funds (generic description),EQ,EQ,generic-correct,
+4,ERA-001,bond funds (generic description),BD,BD,generic-correct,
+2,MM-005,"Canadian oil income trust (inside IRAs, amount not stated)",EQ/BD,EQ/BD,proxy kept,amount not stated; OIL exists but no dollar amount can be moved without inventing it
+2,MM-005,currency fund (amount not stated),EQ/BD,EQ/BD,proxy kept,amount not stated; UUP not added
+2,MM-005,"preferred stock (part of two-thirds in bonds and preferred, split not stated)",BD,BD,proxy kept,PREF exists but the preferred share is not stated
+2,MM-028,"single-premium immediate annuity $50,000 paying $4,350 a year (in payment)",(DB pension input),(DB pension input),generic-correct,"not a holding: premium already spent, income is in the DB pension input; SPIA exists"
+2,MM-028,"mother's Kimberly-Clark stock (about $500,000, managed for her mother)",n/a,n/a,generic-correct,not the client's asset: not in the portfolio
+2,MM-014,second variable annuity (value not stated),n/a,n/a,proxy kept,value and surrender terms not stated; not in the portfolio
+1,RC-01,"Husband RSU plan $14,567 (employer stock) and 529 plans",n/a,n/a,proxy kept,excluded from the CI by the case builder; employer company not identified in the extract
+3,FB-001,SPIA / DIA / MYGA recommended by the planners,n/a,n/a,generic-correct,"recommended purchases, not current holdings; SPIA, DIA and MYGA5 exist"
+2,SA-009/SA-017/SA-020/SA-027,"stable value, bitcoin, MYGA holdings in cases without a runnable CI",n/a,SVF/BTC/MYGA5,generic-correct,"no engine_ci, nothing to remap; products exist"
+2,KIP-003,reverse mortgage (HECM),n/a,n/a,generic-correct,not an investment product: not added

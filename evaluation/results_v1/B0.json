@@ -1,0 +1,172 @@
+{
+ "case": "B0",
+ "group": "stress",
+ "description": "Reference couple's own holdings (EQ/BD/VA)",
+ "seconds": 152,
+ "engine_crash": null,
+ "seed": 42,
+ "owl_dropped": null,
+ "gain_split": {
+  "ce_recommended": 146040.98053546375,
+  "ce_today": 111330.59994037391,
+  "ce_today_investments_new_choices": null,
+  "total_gain": 34710.38059508984,
+  "from_retirement_choices": null,
+  "from_investments": null,
+  "share_from_investments": null,
+  "keep_investments_feasible": null,
+  "keep_investments_why_not": null
+ },
+ "client": {
+  "age": 50,
+  "retirement_age": 60,
+  "spending": 64000,
+  "total": 700000,
+  "risk_level": 3,
+  "equity_range": [
+   0.45,
+   0.65
+  ],
+  "volatility_cap": 0.125
+ },
+ "engine": {
+  "verdict": "switch",
+  "recommended": "Glide EQ 21 / MID 6 / INTL 7 / EM 11 / WORLD 4 / LTT 3 / IGC 9 / MBS 25 / VAL 6 / MOM 4 / XLK 4 -> CASH 3 / EQ 12 / DIV 7 / EM 4 / WORLD 6 / SHORT 8 / LTT 3 / BD 10 / MBS 27 / CHN 3 / MVOL 8 / XUS 5 / INTLBD 4 over 10y \u00b7 SS@70/62, pension J&S 50%, Roth\u219222%, WD Owl",
+  "retirement_choices": [
+   "Claim Social Security at 70; spouse claims at 62",
+   "Pension as a joint-and-50% survivor annuity",
+   "Roth conversions to top of 22% bracket",
+   "Withdrawals: 401(k)/IRA amounts from the Owl optimiser, then taxable, then Roth"
+  ],
+  "ce_gain_vs_current": 0.3117775401702669,
+  "switching_cost": 9193,
+  "success": 0.996,
+  "success_current": 0.992,
+  "n_tied": 19,
+  "reason": "It has the best risk-adjusted (certainty-equivalent) spending (19 plans are statistically tied with it after the noise check; it has the lowest switching cost of those), and raises certainty-equivalent spending by $34,710/yr (31.2%) over the current portfolio.",
+  "glide": true
+ },
+ "ci": {
+  "weights": {
+   "EQ": 0.42857142857142855,
+   "BD": 0.35714285714285715,
+   "VA": 0.21428571428571427
+  },
+  "equity_share": 0.5571428571428572,
+  "buckets": {
+   "US equity": 0.4286,
+   "Core bonds": 0.3571,
+   "Annuities & insurance": 0.2143
+  },
+  "n_funds": 3,
+  "effective_n": 2.8000000000000003,
+  "largest_position": [
+   "EQ",
+   0.42857142857142855
+  ],
+  "fund_fee": 0.0034499999999999995,
+  "forecast": {
+   "expected_return": 0.06350928571428571,
+   "volatility": 0.10285165598928186
+  },
+  "history": {
+   "start": "2003-10",
+   "end": "2026-11",
+   "months": 278,
+   "annual_return": 0.07269312562098462,
+   "volatility": 0.08735812637302867,
+   "max_drawdown": -0.3033809668612859,
+   "worst_12m": -0.2587867472122145,
+   "return_per_vol": 0.8321278012600349
+  }
+ },
+ "pi": {
+  "weights": {
+   "EQ": 0.21,
+   "MID": 0.06,
+   "INTL": 0.07,
+   "EM": 0.11,
+   "WORLD": 0.04,
+   "LTT": 0.03,
+   "IGC": 0.09,
+   "MBS": 0.25,
+   "VAL": 0.06,
+   "MOM": 0.04,
+   "XLK": 0.04
+  },
+  "equity_share": 0.63,
+  "buckets": {
+   "Core bonds": 0.37,
+   "US equity": 0.27,
+   "International equity": 0.22,
+   "Sector & factor equity": 0.14
+  },
+  "n_funds": 11,
+  "effective_n": 6.915629322268326,
+  "largest_position": [
+   "MBS",
+   0.25
+  ],
+  "fund_fee": 0.0006929999999999999,
+  "forecast": {
+   "expected_return": 0.0767358,
+   "volatility": 0.1180370727438651
+  },
+  "history": {
+   "start": "2013-05",
+   "end": "2026-11",
+   "months": 163,
+   "annual_return": 0.07852560146135601,
+   "volatility": 0.1010505745107758,
+   "max_drawdown": -0.22261095118748175,
+   "worst_12m": -0.18781860904303993,
+   "return_per_vol": 0.7770920832615575
+  }
+ },
+ "turnover": 0.79,
+ "pi_compliance": {
+  "equity_in_range": true,
+  "volatility_under_cap": true,
+  "commodities_under_cap": true,
+  "gold_under_cap": true
+ },
+ "ci_compliance": {
+  "equity_in_range": true,
+  "volatility_under_cap": true,
+  "commodities_under_cap": true,
+  "gold_under_cap": true
+ },
+ "llm_review": {
+  "scores": {
+   "suitability": {
+    "score": 4,
+    "reason": "The equity share of 63% is within the client's range of 45-65%, and the volatility of 11.8% is slightly above the cap of 12.5%, but the risk-adjusted spending is significantly higher, which justifies the slightly higher volatility."
+   },
+   "diversification": {
+    "score": 4,
+    "reason": "The portfolio is well-diversified with a mix of equities, bonds, and other asset classes, but the effective number of assets (6.9) is relatively low compared to the high number of asset classes."
+   },
+   "concentration_risk": {
+    "score": 4,
+    "reason": "There is no significant concentration risk, but the high weight in mortgage-backed securities (MBS) at 25% could be a concern in certain market conditions."
+   },
+   "transition": {
+    "score": 4,
+    "reason": "The transition is justified by the significant improvement in risk-adjusted spending and the relatively low switching cost of $9,193. However, the high turnover of 79% suggests a significant change from the current portfolio."
+   },
+   "risk_return": {
+    "score": 4,
+    "reason": "The proposed portfolio has a higher expected return (7.67%) and volatility (11.8%) compared to the current portfolio (6.35% and 10.29%, respectively). The historical performance is also slightly better, but the higher volatility needs to be monitored."
+   },
+   "overall": {
+    "score": 4,
+    "reason": "The proposed portfolio offers a significant improvement in risk-adjusted spending and is well-diversified, but the high turnover and concentration in MBS are concerns."
+   }
+  },
+  "weaknesses": [
+   "High turnover (79%) suggests a significant change from the current portfolio, which may not be ideal for a client nearing retirement.",
+   "High concentration in MBS (25%) could pose a risk in certain market conditions."
+  ],
+  "verdict": "approve_with_changes"
+ }
+}

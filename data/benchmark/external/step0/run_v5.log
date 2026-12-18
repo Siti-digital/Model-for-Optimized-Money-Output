@@ -1,0 +1,15 @@
+tests: run separately
+EVAL_DONE
+v3 AAII-01 ok
+v3 AAII-02 ok
+v3 KIT-01 ok
+v3 KIT-02 ok
+v3 LPL-01 ok
+v3 PCV-01 ok
+v3 RC-01 ok
+v3 RM-01 ok
+v3 RM-02 ok
+v3 TRP-01 ok
+v3 TRP-02 ok
+BENCH_DONE
+ALLDONE

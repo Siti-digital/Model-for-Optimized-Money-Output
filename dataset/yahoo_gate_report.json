@@ -1,0 +1,454 @@
+{
+ "generated_at": "2026-11-26T14:38:29+00:00",
+ "rules": {
+  "corr_min": 0.999,
+  "tnx_max_median_abs_pp": 0.05,
+  "max_gap_business_days": 5,
+  "max_abs_monthly_return": 0.5
+ },
+ "anchors": {
+  "^GSPC vs FRED SP500": {
+   "daily_return_corr": 0.9999953140055642,
+   "overlap_days": 2511,
+   "pass": true
+  },
+  "^IXIC vs FRED NASDAQCOM": {
+   "daily_return_corr": 0.9945149906440162,
+   "overlap_days": 14069,
+   "pass": false
+  },
+  "^TNX vs FRED DGS10": {
+   "median_abs_diff_pp": 4.5776367230132564e-07,
+   "scale_used": 1.0,
+   "median_abs_diff_pp_div10": 4.833000011444092,
+   "overlap_days": 16167,
+   "pass": true
+  }
+ },
+ "series": {
+  "^SP500TR": {
+   "role": "S&P 500 total return index",
+   "needed_from": "1990-01-01",
+   "checks": {
+    "feed_integrity": true,
+    "max_gap_business_days": {
+     "value": 4,
+     "pass": true
+    },
+    "extreme_months": {
+     "months": [],
+     "pass": true
+    },
+    "coverage": {
+     "first": "1988-01-04",
+     "last": "2026-11-25",
+     "pass": true
+    },
+    "family_anchor": {
+     "family": "sp500",
+     "pass": true
+    }
+   },
+   "anchor_only": false,
+   "accepted": true,
+   "reasons": []
+  },
+  "SPY": {
+   "role": "S&P 500 ETF (fallback for ^SP500TR)",
+   "needed_from": "1994-01-01",
+   "checks": {
+    "feed_integrity": true,
+    "max_gap_business_days": {
+     "value": 4,
+     "pass": true
+    },
+    "extreme_months": {
+     "months": [],
+     "pass": true
+    },
+    "coverage": {
+     "first": "1993-01-29",
+     "last": "2026-11-25",
+     "pass": true
+    },
+    "family_anchor": {
+     "family": "sp500",
+     "pass": true
+    }
+   },
+   "anchor_only": false,
+   "accepted": true,
+   "reasons": []
+  },
+  "^IXIC": {
+   "role": "NASDAQ Composite price index",
+   "needed_from": "1990-01-01",
+   "checks": {
+    "feed_integrity": true,
+    "max_gap_business_days": {
+     "value": 4,
+     "pass": true
+    },
+    "extreme_months": {
+     "months": [],
+     "pass": true
+    },
+    "coverage": {
+     "first": "1971-02-05",
+     "last": "2026-11-25",
+     "pass": true
+    },
+    "family_anchor": {
+     "family": "nasdaq",
+     "pass": false
+    }
+   },
+   "anchor_only": false,
+   "accepted": false,
+   "reasons": [
+    "Nasdaq anchor failed: ^IXIC daily returns disagree with FRED NASDAQCOM (corr < 0.999)"
+   ]
+  },
+  "QQQ": {
+   "role": "Nasdaq-100 ETF",
+   "needed_from": "2000-01-01",
+   "checks": {
+    "feed_integrity": true,
+    "max_gap_business_days": {
+     "value": 4,
+     "pass": true
+    },
+    "extreme_months": {
+     "months": [],
+     "pass": true
+    },
+    "coverage": {
+     "first": "1999-03-10",
+     "last": "2026-11-25",
+     "pass": true
+    },
+    "family_anchor": {
+     "family": "nasdaq",
+     "pass": false
+    }
+   },
+   "anchor_only": false,
+   "accepted": false,
+   "reasons": [
+    "Nasdaq anchor failed: ^IXIC daily returns disagree with FRED NASDAQCOM (corr < 0.999)"
+   ]
+  },
+  "AGG": {
+   "role": "US aggregate bond ETF",
+   "needed_from": "2004-01-01",
+   "checks": {
+    "feed_integrity": true,
+    "max_gap_business_days": {
+     "value": 2,
+     "pass": true
+    },
+    "extreme_months": {
+     "months": [],
+     "pass": true
+    },
+    "coverage": {
+     "first": "2003-09-29",
+     "last": "2026-11-25",
+     "pass": true
+    },
+    "family_anchor": {
+     "family": "feed",
+     "pass": true
+    }
+   },
+   "anchor_only": false,
+   "accepted": true,
+   "reasons": []
+  },
+  "TLT": {
+   "role": "20+ year Treasury ETF",
+   "needed_from": "2003-01-01",
+   "checks": {
+    "feed_integrity": true,
+    "max_gap_business_days": {
+     "value": 2,
+     "pass": true
+    },
+    "extreme_months": {
+     "months": [],
+     "pass": true
+    },
+    "coverage": {
+     "first": "2002-07-30",
+     "last": "2026-11-25",
+     "pass": true
+    },
+    "family_anchor": {
+     "family": "feed",
+     "pass": true
+    }
+   },
+   "anchor_only": false,
+   "accepted": true,
+   "reasons": []
+  },
+  "GLD": {
+   "role": "Physical gold ETF",
+   "needed_from": "2005-01-01",
+   "checks": {
+    "feed_integrity": true,
+    "max_gap_business_days": {
+     "value": 2,
+     "pass": true
+    },
+    "extreme_months": {
+     "months": [],
+     "pass": true
+    },
+    "coverage": {
+     "first": "2004-11-18",
+     "last": "2026-11-25",
+     "pass": true
+    },
+    "family_anchor": {
+     "family": "feed",
+     "pass": true
+    }
+   },
+   "anchor_only": false,
+   "accepted": true,
+   "reasons": []
+  },
+  "VNQ": {
+   "role": "US REIT ETF",
+   "needed_from": "2005-01-01",
+   "checks": {
+    "feed_integrity": true,
+    "max_gap_business_days": {
+     "value": 2,
+     "pass": true
+    },
+    "extreme_months": {
+     "months": [],
+     "pass": true
+    },
+    "coverage": {
+     "first": "2004-09-29",
+     "last": "2026-11-25",
+     "pass": true
+    },
+    "family_anchor": {
+     "family": "feed",
+     "pass": true
+    }
+   },
+   "anchor_only": false,
+   "accepted": true,
+   "reasons": []
+  },
+  "DBC": {
+   "role": "Broad commodity futures ETF",
+   "needed_from": "2006-03-01",
+   "checks": {
+    "feed_integrity": true,
+    "max_gap_business_days": {
+     "value": 2,
+     "pass": true
+    },
+    "extreme_months": {
+     "months": [],
+     "pass": true
+    },
+    "coverage": {
+     "first": "2006-02-06",
+     "last": "2026-11-25",
+     "pass": true
+    },
+    "family_anchor": {
+     "family": "feed",
+     "pass": true
+    }
+   },
+   "anchor_only": false,
+   "accepted": true,
+   "reasons": []
+  },
+  "EFA": {
+   "role": "Developed ex-US equity ETF",
+   "needed_from": "2002-01-01",
+   "checks": {
+    "feed_integrity": true,
+    "max_gap_business_days": {
+     "value": 2,
+     "pass": true
+    },
+    "extreme_months": {
+     "months": [],
+     "pass": true
+    },
+    "coverage": {
+     "first": "2001-08-27",
+     "last": "2026-11-25",
+     "pass": true
+    },
+    "family_anchor": {
+     "family": "feed",
+     "pass": true
+    }
+   },
+   "anchor_only": false,
+   "accepted": true,
+   "reasons": []
+  },
+  "BTC-USD": {
+   "role": "Bitcoin",
+   "needed_from": "2015-01-01",
+   "checks": {
+    "feed_integrity": true,
+    "max_gap_business_days": {
+     "value": 0,
+     "pass": true
+    },
+    "extreme_months": {
+     "months": [
+      "2017-05-31: +69.6%",
+      "2017-08-31: +63.6%",
+      "2017-11-30: +58.2%",
+      "2019-05-31: +60.2%"
+     ],
+     "pass": false
+    },
+    "coverage": {
+     "first": "2014-09-17",
+     "last": "2026-11-26",
+     "pass": true
+    },
+    "family_anchor": {
+     "family": "feed",
+     "pass": true
+    }
+   },
+   "anchor_only": false,
+   "accepted": false,
+   "reasons": [
+    "4 month(s) beyond +-50% with no logged split"
+   ]
+  },
+  "^VIX": {
+   "role": "CBOE VIX (cross-check for FRED VIXCLS)",
+   "needed_from": "1990-01-01",
+   "checks": {
+    "feed_integrity": true,
+    "max_gap_business_days": {
+     "value": 4,
+     "pass": true
+    },
+    "extreme_months": {
+     "months": [
+      "1997-10-31: +53.2%",
+      "1998-08-31: +78.5%",
+      "2008-09-30: +90.8%",
+      "2008-10-31: +52.0%",
+      "2011-07-31: +52.8%",
+      "2015-08-31: +134.6%",
+      "2018-10-31: +75.2%",
+      "2020-02-29: +112.9%",
+      "2021-11-30: +67.2%",
+      "2022-04-30: +62.5%"
+     ],
+     "pass": false
+    },
+    "coverage": {
+     "first": "1990-01-02",
+     "last": "2026-11-26",
+     "pass": true
+    },
+    "family_anchor": {
+     "family": "feed",
+     "pass": true
+    }
+   },
+   "anchor_only": false,
+   "accepted": false,
+   "reasons": [
+    "10 month(s) beyond +-50% with no logged split"
+   ]
+  },
+  "^GSPC": {
+   "role": "S&P 500 price index (gate anchor vs FRED SP500)",
+   "needed_from": "2017-01-01",
+   "checks": {
+    "feed_integrity": true,
+    "max_gap_business_days": {
+     "value": 1,
+     "pass": true
+    },
+    "extreme_months": {
+     "months": [],
+     "pass": true
+    },
+    "coverage": {
+     "first": "1927-12-30",
+     "last": "2026-11-25",
+     "pass": true
+    },
+    "family_anchor": {
+     "family": "sp500",
+     "pass": true
+    }
+   },
+   "anchor_only": true,
+   "accepted": true,
+   "reasons": []
+  },
+  "^TNX": {
+   "role": "10y Treasury yield x10 (gate anchor vs FRED DGS10)",
+   "needed_from": "2000-01-01",
+   "checks": {
+    "feed_integrity": true,
+    "max_gap_business_days": {
+     "value": 4,
+     "pass": true
+    },
+    "extreme_months": {
+     "months": [],
+     "pass": true
+    },
+    "coverage": {
+     "first": "1962-01-02",
+     "last": "2026-11-25",
+     "pass": true
+    },
+    "family_anchor": {
+     "family": "feed",
+     "pass": true
+    }
+   },
+   "anchor_only": true,
+   "accepted": true,
+   "reasons": []
+  }
+ },
+ "feed_integrity_pass": true,
+ "anchor_scope": {
+  "S&P family (^SP500TR, SPY, ^GSPC)": "^GSPC vs SP500",
+  "Nasdaq family (^IXIC, QQQ)": "^IXIC vs NASDAQCOM",
+  "all other series": "^GSPC vs SP500 and ^TNX vs DGS10 (feed integrity)"
+ },
+ "accepted": [
+  "AGG",
+  "DBC",
+  "EFA",
+  "GLD",
+  "SPY",
+  "TLT",
+  "VNQ",
+  "^SP500TR"
+ ],
+ "rejected": [
+  "BTC-USD",
+  "QQQ",
+  "^IXIC",
+  "^VIX"
+ ]
+}

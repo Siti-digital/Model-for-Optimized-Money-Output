@@ -1,0 +1,32 @@
+{
+  "_note": "How each product id maps onto gated market series for the capital market assumptions (src/cma.py). 'proxy' weights are over snapshot tickers; 'fixed' products credit their own contract rate (persona input) with no market volatility. A product whose proxy failed the Yahoo gate keeps its products.json values and is flagged is_synthetic.",
+  "products": {
+    "EQ":   {"proxy": {"^SP500TR": 1.0}, "fallback_proxy": {"SPY": 1.0}},
+    "BD":   {"proxy": {"AGG": 1.0}},
+    "VA":   {"proxy": {"^SP500TR": 0.6, "AGG": 0.4}, "fallback_proxy": {"SPY": 0.6, "AGG": 0.4}, "share_assumption": "va_equity_share"},
+    "GLD":  {"proxy": {"GLD": 1.0}},
+    "CMD":  {"proxy": {"DBC": 1.0}},
+    "OIL":  {"proxy": {"DBC": 1.0}, "vol_assumption": "oil_volatility"},
+    "NDX":  {"proxy": {"QQQ": 1.0}, "fallback_proxy": {"FRED:NASDAQCOM": 1.0}},
+    "SPF":  {"proxy": {"^SP500TR": 1.0}, "fallback_proxy": {"SPY": 1.0}},
+    "REIT": {"proxy": {"VNQ": 1.0}},
+    "INTL": {"proxy": {"EFA": 1.0}},
+    "LTB":  {"proxy": {"TLT": 1.0}},
+    "ALT":  {"proxy": {"BTC-USD": 0.3333, "TLT": 0.3333, "GLD": 0.3334}},
+    "FIXA": {"fixed": true, "vol_assumption": "fixed_annuity_volatility"},
+    "FIXA2": {"fixed": true, "vol_assumption": "fixed_annuity_volatility"}
+  },
+  "asset_models": {
+    "^SP500TR": {"model": "grinold_kroner", "dividend_ticker": "SPY"},
+    "SPY":      {"model": "grinold_kroner", "dividend_ticker": "SPY"},
+    "QQQ":      {"model": "grinold_kroner", "dividend_ticker": "QQQ"},
+    "FRED:NASDAQCOM": {"model": "grinold_kroner", "dividend_ticker": "FRED:NASDAQCOM"},
+    "EFA":      {"model": "grinold_kroner", "dividend_ticker": "EFA"},
+    "AGG":      {"model": "bond_yield", "yield_series": "DGS10", "credit": true},
+    "TLT":      {"model": "bond_yield", "yield_series": "DGS30", "credit": false},
+    "GLD":      {"model": "gold"},
+    "VNQ":      {"model": "gordon_reit", "dividend_ticker": "VNQ"},
+    "DBC":      {"model": "commodity"},
+    "BTC-USD":  {"model": "crypto_range"}
+  }
+}

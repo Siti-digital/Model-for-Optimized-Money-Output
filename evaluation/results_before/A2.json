@@ -1,0 +1,128 @@
+{
+ "case": "A2",
+ "group": "reference",
+ "description": "CRR low risk tolerance (as profile level 1, conservative)",
+ "seconds": 40,
+ "engine_crash": "Owl did not solve the case (status 'infeasible': No plan satisfies all the constraints. An input has to give: most often a bequest or a spending floor set higher than the assets can support.)",
+ "client": {
+  "age": 65,
+  "retirement_age": 65,
+  "spending": 54000,
+  "total": 350000.0,
+  "risk_level": 1,
+  "equity_range": [
+   0.15,
+   0.35
+  ],
+  "volatility_cap": 0.08
+ },
+ "engine": {
+  "verdict": "no_plan_meets_target",
+  "recommended": "EQ 34 / INTL 15 / EM 6 / SHORT 4 / TIPS 7 / BD 34 \u00b7 SS@64/64, WD fill 12%",
+  "retirement_choices": [
+   "Claim Social Security at 64; spouse claims at 64",
+   "Withdrawals: 401(k)/IRA up to the top of the 12% bracket, then taxable, then Roth"
+  ],
+  "ce_gain_vs_current": 0.0775111320927419,
+  "switching_cost": 140,
+  "success": 0.051,
+  "success_current": 0.0,
+  "n_tied": 0,
+  "reason": "No plan keeps the money lasting to 90 in at least 80% of futures; the plan closest to the target is shown.",
+  "glide": false
+ },
+ "ci": {
+  "weights": {
+   "CASH": 1.0
+  },
+  "equity_share": 0.0,
+  "buckets": {
+   "Cash": 1.0
+  },
+  "n_funds": 1,
+  "effective_n": 1.0,
+  "largest_position": [
+   "CASH",
+   1.0
+  ],
+  "fund_fee": 0.0009,
+  "forecast": {
+   "expected_return": 0.03612,
+   "volatility": 0.00555
+  },
+  "history": {
+   "start": "2007-06",
+   "end": "2026-11",
+   "months": 234,
+   "annual_return": 0.01360431167870435,
+   "volatility": 0.005660769501359308,
+   "max_drawdown": -0.010411448424355596,
+   "worst_12m": -0.0024289788949694024,
+   "return_per_vol": 2.403261902014837
+  }
+ },
+ "pi": {
+  "weights": {
+   "EQ": 0.34,
+   "BD": 0.34,
+   "INTL": 0.15,
+   "TIPS": 0.07,
+   "EM": 0.06,
+   "SHORT": 0.04
+  },
+  "equity_share": 0.55,
+  "buckets": {
+   "Core bonds": 0.45,
+   "US equity": 0.34,
+   "International equity": 0.21
+  },
+  "n_funds": 6,
+  "effective_n": 3.7907505686125846,
+  "largest_position": [
+   "EQ",
+   0.34
+  ],
+  "fund_fee": 0.000396,
+  "forecast": {
+   "expected_return": 0.0683078,
+   "volatility": 0.10061219929824083
+  },
+  "history": {
+   "start": "2007-05",
+   "end": "2026-11",
+   "months": 235,
+   "annual_return": 0.061033504327268506,
+   "volatility": 0.09485824574235309,
+   "max_drawdown": -0.3197969584364855,
+   "worst_12m": -0.27841904163893616,
+   "return_per_vol": 0.6434180165321965
+  }
+ },
+ "turnover": 1.0,
+ "pi_compliance": {
+  "equity_in_range": false,
+  "volatility_under_cap": false,
+  "commodities_under_cap": true,
+  "gold_under_cap": true
+ },
+ "ci_compliance": {
+  "equity_in_range": false,
+  "volatility_under_cap": true,
+  "commodities_under_cap": true,
+  "gold_under_cap": true
+ },
+ "reference": {
+  "source": "CRR advisor survey 2025 (400 advisors), Table 1",
+  "mean": 0.3,
+  "sd": 0.19,
+  "no_stocks_share": 0.08,
+  "morningstar": 0.32,
+  "engine_equity": 0.55,
+  "difference": 0.25000000000000006,
+  "z": 1.3157894736842108,
+  "advisor_percentile_normal": 0.9058776433588418,
+  "within_1sd": false,
+  "vs_morningstar": 0.23000000000000004,
+  "two_bucket_tvd": 0.25000000000000006
+ }
+}

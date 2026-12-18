@@ -1,0 +1,54 @@
+{
+  "provider": "PGIM",
+  "document": "10-Year Strategic Forecast: Capital Market Assumptions, November 2026",
+  "url": "https://www.pgim.com/us/en/individual/insights/market-portfolio/outlooks/capital-market-assumptions",
+  "as_of": "2026-09-30",
+  "published": "2026-11 (November 2026)",
+  "horizon": "10 years",
+  "currency": "USD",
+  "retrieved": "2026-11-30",
+  "return_type": "compound",
+  "real_or_nominal": "nominal",
+  "inflation_assumption": null,
+  "asset_classes": {
+    "us_aggregate": {
+      "provider_label": "U.S. aggregate bonds",
+      "compound": 0.059,
+      "note": "gross of fees; up 1.0 pt vs Q2 2026"
+    },
+    "us_long_treasuries": {
+      "provider_label": "U.S. long Treasury bonds",
+      "compound": 0.079,
+      "note": "gross of fees; up 2.0 pt vs Q2 2026"
+    },
+    "us_high_yield": {
+      "provider_label": "U.S. high yield bonds",
+      "compound": 0.064,
+      "note": "gross of fees; up 0.5 pt vs Q2 2026"
+    },
+    "us_large_cap": {
+      "provider_label": "U.S. large-cap equities",
+      "compound": 0.06,
+      "note": "gross of fees; down 0.5 pt vs Q2 2026"
+    },
+    "em_equity": {
+      "provider_label": "Emerging market equities",
+      "compound": 0.07,
+      "note": "gross of fees; down 0.9 pt vs Q2 2026"
+    }
+  },
+  "unmapped": [
+    {
+      "provider_label": "International equities ex-U.S.",
+      "compound": 0.068,
+      "note": "developed vs total ex-U.S. not stated on page, so not mapped to eafe; down 0.4 pt vs Q2 2026"
+    },
+    {
+      "provider_label": "Global 60/40 portfolio",
+      "compound": 0.062,
+      "volatility": 0.1,
+      "note": "volatility approximate, read from chart per page"
+    }
+  ],
+  "notes": "Only the figures stated in the page text are recorded (geometric, gross of fees). The full asset-class table sits in a downloadable report/data file that was not retrievable; the page does not list cash, TIPS, credit, loans, small cap, REITs, commodities or gold. The earlier 2026 edition (as of 2025-12-31) had a 10-year U.S. inflation forecast of about 2.5% (secondary report; not verified)."
+}

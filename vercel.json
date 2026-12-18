@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "cd web && npm ci",
+  "buildCommand": "cd web && npx vite build",
+  "outputDirectory": "web/dist",
+  "functions": {
+    "api/server.py": { "includeFiles": "{src,data}/**" }
+  },
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/server" }
+  ]
+}

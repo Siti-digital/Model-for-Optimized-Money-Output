@@ -1,0 +1,16 @@
+v3 AAII-01 ok
+v3 AAII-02 ok
+v3 KIT-01 ok
+v3 KIT-02 ok
+v3 LPL-01 ok
+v3 PCV-01 ok
+v3 RC-01 ok
+v3 RM-01 ok
+v3 RM-02 ok
+v3 TRP-01 ok
+v3 TRP-02 ok
+BENCH_DONE
+EVAL_DONE
+FAILED tests/test_step8.py::Step8Test::test_evaluator_settings_reach_the_trace
+1 failed, 202 passed, 1 skipped, 92 subtests passed in 395.82s (0:06:35)
+ALLDONE

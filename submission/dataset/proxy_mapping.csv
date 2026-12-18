@@ -1,0 +1,119 @@
+product_id,name,history_source,stand_in_before_inception,first_month,last_month,months
+CASH,Cash / T-bill ETF,SGOV,BIL,2007-06,2026-11,234
+EQ,US large-cap equity index fund,IVV,,2000-06,2026-11,318
+MID,US mid-cap equity index fund,IJH,,2000-06,2026-11,318
+SML,US small-cap equity index fund,IJR,,2000-06,2026-11,318
+DIV,US dividend equity fund,SCHD,,2011-11,2026-11,181
+ACTV,"Legacy actively managed large-cap fund (Class A, front load)",MFEGX,,1993-10,2026-11,398
+INTL,Developed international equity,IEFA,EFA,2001-09,2026-11,303
+EM,Emerging markets equity,IEMG,EEM,2003-05,2026-11,283
+WORLD,All-world equity,VT,,2008-07,2026-11,221
+REIT,US REITs,VNQ,,2004-10,2026-11,266
+SHORT,Short-term gov/credit bond fund,BSV,,2007-05,2026-11,235
+ITT,Intermediate Treasury fund,IEF,,2002-08,2026-11,292
+LTT,Long Treasury fund,TLT,,2002-08,2026-11,292
+TIPS,TIPS fund,SCHP,TIP,2004-01,2026-11,275
+BD,Core US aggregate bond fund,AGG,,2003-10,2026-11,278
+IGC,Investment-grade corporate bond fund,LQD,,2002-08,2026-11,292
+MBS,Mortgage-backed (securitized) bond fund,VMBS,MBB,2007-04,2026-11,236
+HY,High-yield bond fund,USHY,HYG,2007-05,2026-11,235
+LOAN,Senior (leveraged) loan fund,BKLN,,2011-04,2026-11,188
+EMB,EM sovereign debt (USD),EMB,,2008-01,2026-11,227
+MUNI,National municipal bond fund,MUB,,2007-10,2026-11,230
+BAL,60/40 allocation fund,AOR,,2008-12,2026-11,216
+TDF,Legacy target-date 2035 fund,VTTHX,,2003-11,2026-11,277
+GLD,Physical gold ETF,IAU,,2005-02,2026-11,262
+CMD,"Broad commodity fund (1940-Act, no K-1)",PDBC,,2014-12,2026-11,144
+OIL,WTI crude oil fund (K-1 pool),USO,,2006-05,2026-11,247
+VA,Legacy variable annuity (60/40),blend 60% IVV / 40% AGG,,2003-10,2026-11,278
+BND,Vanguard Total Bond Market ETF,BND,,2007-05,2026-11,235
+SCHB,Schwab U.S. Broad Market ETF,SCHB,,2009-12,2026-11,204
+BTC,Spot bitcoin ETF,IBIT,BTC-USD,2014-10,2026-11,146
+ETH,Spot ether ETF,ETHA,ETH-USD,2017-12,2026-11,108
+SILVER,Physical silver ETF,SLV,,2006-05,2026-11,247
+COPPER,Copper futures fund (K-1 pool),CPER,,2011-12,2026-11,180
+AGRI,Agriculture futures fund (K-1 pool),DBA,,2007-02,2026-11,238
+BCOM,Broad commodity futures fund (K-1 pool),DBC,,2006-03,2026-11,249
+INFRA,Listed global infrastructure,IGF,,2008-01,2026-11,227
+MLP,"Midstream MLP fund (C-corp, 1099)",AMLP,,2010-09,2026-11,195
+INTLREIT,International real estate (ex-U.S. REITs),VNQI,,2010-12,2026-11,192
+LPE,Listed private equity,PSP,,2006-11,2026-11,241
+BDC,Business development companies (private credit),BIZD,,2013-03,2026-11,165
+MFUT,Managed futures (trend following replica),DBMF,,2019-06,2026-11,90
+MARB,Merger arbitrage,MNA,,2009-12,2026-11,204
+COVCALL,Covered-call equity income,JEPI,,2020-06,2026-11,78
+VAGLWB,Variable annuity with lifetime withdrawal rider (60/40),blend 60% IVV / 40% AGG,,2003-10,2026-11,278
+VALOW,"Low-cost variable annuity, no surrender charge (60/40)",blend 60% IVV / 40% AGG,,2003-10,2026-11,278
+MYGA5,5-year multi-year guaranteed annuity (MYGA),contractual rate,,,,0
+FIA7,"Fixed indexed annuity, 7-year, S&P 500 annual point-to-point cap",contractual rate,,,,0
+RILA10,"Registered index-linked annuity (RILA), 10% buffer, 1-year S&P 500",contractual rate,,,,0
+SPIA,"Single premium immediate annuity (life only, age 65 male)",contractual rate,,,,0
+DIA,"Deferred income annuity / QLAC (buy at 60, income from 75)",contractual rate,,,,0
+VALEG,"Legacy variable annuity, year 4 of surrender schedule (60/40)",blend 60% IVV / 40% AGG,,2003-10,2026-11,278
+FFFAX,"Fidelity Freedom Income Fund (now Freedom Retirement Fund), 29/46/25 stocks/bonds/cash look-through",FFFAX,,1996-11,2026-11,361
+PTTRX,"PIMCO Total Return Fund, Institutional class",PTTRX,,1990-02,2026-11,442
+PRPIX,T. Rowe Price Corporate Income Fund (investor class),PRPIX,,1995-11,2026-11,373
+CHTRX,"Invesco Charter Fund, Class A (front load)",CHTRX,,1990-02,2026-11,442
+STK_GENERIC,"Generic single U.S. large-cap stock (unnamed company, concentrated / legacy position)",no history,,,,0
+VA_MM014,"Variable annuity, 5% surrender charge now (benchmark case MM-014), 60/40",no history,,,,0
+VA_MM028,"Variable annuity in an IRA, 2.4% a year, out of surrender (benchmark case MM-028), 60/40",no history,,,,0
+NTREIT_MM028,"Non-traded REIT, 5% yield, 40% loss if sold (benchmark case MM-028)",no history,,,,0
+EUR,Euro area large-cap equity,EZU,,2000-08,2026-11,316
+JPN,Japan equity,EWJ,,1996-04,2026-11,368
+UK,United Kingdom equity,EWU,,1996-04,2026-11,368
+CHN,China equity,MCHI,FXI,2004-11,2026-11,265
+HKG,Hong Kong equity,EWH,,1996-04,2026-11,368
+ASXJ,Asia ex-Japan equity,AAXJ,,2008-09,2026-11,219
+VAL,U.S. value factor equity,VLUE,IWD,2000-06,2026-11,318
+MOM,U.S. momentum factor equity,MTUM,,2013-05,2026-11,163
+QLT,U.S. quality factor equity,QUAL,,2013-08,2026-11,160
+MVOL,U.S. minimum volatility equity,USMV,,2011-11,2026-11,181
+XLK,Technology sector,XLK,,1999-01,2026-11,335
+XLF,Financials sector,XLF,,1999-01,2026-11,335
+XLV,Health care sector,XLV,,1999-01,2026-11,335
+XLE,Energy sector,XLE,,1999-01,2026-11,335
+XLI,Industrials sector,XLI,,1999-01,2026-11,335
+XLY,Consumer discretionary sector,XLY,,1999-01,2026-11,335
+XLP,Consumer staples sector,XLP,,1999-01,2026-11,335
+XLU,Utilities sector,XLU,,1999-01,2026-11,335
+XLB,Materials sector,XLB,,1999-01,2026-11,335
+XLRE,Real estate sector (S&P 500),XLRE,,2015-11,2026-11,133
+XLC,Communication services sector,XLC,,2018-07,2026-11,101
+GROW,U.S. growth equity,VUG,,2004-02,2026-11,274
+EQWT,U.S. equal-weight S&P 500,RSP,,2003-06,2026-11,282
+NDX,Nasdaq-100,QQQ,,1999-04,2026-11,332
+ESG,U.S. ESG equity,ESGU,,2017-01,2026-11,119
+ISC,International developed small-cap equity,SCZ,,2008-01,2026-11,227
+XUS,Global ex-U.S. equity,VXUS,VEU,2007-04,2026-11,236
+IDIV,International dividend equity,IDV,,2007-07,2026-11,233
+INTLBD,International bond fund (USD-hedged),BNDX,BWX,2007-11,2026-11,229
+WGOV,World government bond fund (unhedged),BWX,,2007-11,2026-11,229
+LCORP,Long-term corporate bond fund,VCLT,,2009-12,2026-11,204
+LGOVCR,Long-term government/credit bond fund,BLV,,2007-05,2026-11,235
+EMLOC,Emerging-market local-currency bond fund,EMLC,,2010-08,2026-11,196
+EMCORP,Emerging-market corporate bond fund,CEMB,,2012-05,2026-11,175
+HYMUNI,High-yield municipal bond fund,HYD,,2009-03,2026-11,213
+ULTRA,Ultra-short / enhanced cash bond fund,JPST,BIL,2007-06,2026-11,234
+PREF,Preferred stock fund,PFF,,2007-04,2026-11,236
+CONV,Convertible bond fund,CWB,,2009-05,2026-11,211
+STTIPS,Short-term TIPS fund,VTIP,,2012-11,2026-11,169
+STMUNI,Short-term municipal bond fund,SUB,,2008-12,2026-11,216
+CD1,1-year certificate of deposit (national average),contractual rate,,,,0
+CD5,5-year certificate of deposit (national average),contractual rate,,,,0
+HYSAV,High-yield online savings account,contractual rate,,,,0
+IBOND,Series I savings bond,contractual rate,,,,0
+TB4,4-week Treasury bill,contractual rate,,,,0
+TB52,52-week Treasury bill,contractual rate,,,,0
+SVF,Stable value fund,contractual rate,,,,0
+AGTHX,"Growth Fund of America, Class A (front load)",AGTHX,,1990-02,2026-11,442
+GFACX,"Growth Fund of America, Class C (level load, CDSC)",GFACX,,2001-04,2026-11,308
+ABNDX,"Bond Fund of America, Class A (front load)",ABNDX,,1990-02,2026-11,442
+BFACX,"Bond Fund of America, Class C (level load, CDSC)",BFACX,,2001-04,2026-11,308
+MDIDX,"MFS International Diversification, Class A (active intl)",MDIDX,,2004-10,2026-11,266
+MEDAX,"MFS Emerging Markets Debt, Class A (high-cost active bond)",MEDAX,,1998-04,2026-11,344
+SWEEP,"Broker bank-deposit cash sweep (Merrill Lynch Bank Deposit Program, Tier 1)",contractual rate,,,,0
+STK_AAPL,"Apple Inc. common stock (concentrated / employer-stock position, Information Technology)",AAPL,,1990-02,2026-11,442
+STK_MSFT,"Microsoft Corp. common stock (concentrated / employer-stock position, Information Technology)",MSFT,,1990-02,2026-11,442
+STK_JNJ,"Johnson & Johnson common stock (concentrated / employer-stock position, Health Care)",JNJ,,1990-02,2026-11,442
+STK_XOM,"Exxon Mobil Corp. common stock (concentrated / employer-stock position, Energy)",XOM,,1990-02,2026-11,442
+STK_JPM,"JPMorgan Chase & Co. common stock (concentrated / employer-stock position, Financials)",JPM,,1990-02,2026-11,442

@@ -1,0 +1,116 @@
+{
+  "_note": "Products approved from the AI assistant's proposals. Each carries its per-source numbers in `sources`.",
+  "group": "Added by the AI assistant (approved proposals)",
+  "products": [
+    {
+      "id": "BND",
+      "name": "Vanguard Total Bond Market ETF",
+      "category": "Core bonds",
+      "vehicle": "ETF",
+      "representative_fund": "BND - Vanguard Total Bond Market ETF",
+      "asset_class": "bond",
+      "tax_class": "bond",
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Added through the AI assistant; expense_ratio median of 3 sources. URLs: https://workplace.vanguard.com/investments/product-details/fund/0928, https://stockanalysis.com/etf/bnd/, https://finance.yahoo.com/quote/BND/. Return/volatility: J.P. Morgan 2027 LTCMA class us_aggregate. No load assumed unless front_load is listed; commission assumed ~0.",
+      "assumptions": {
+        "method": "jpm",
+        "class": "us_aggregate"
+      },
+      "expense_ratio": 0.0003,
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0003,
+            "source": "Vanguard summary prospectus",
+            "url": "https://workplace.vanguard.com/investments/product-details/fund/0928",
+            "retrieved": "2026-11-30",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0003,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/bnd/",
+            "retrieved": "2026-11-30",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0003,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/BND/",
+            "retrieved": "2026-11-30",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 3 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": false,
+          "spread": 0.0
+        }
+      },
+      "expected_return": 0.057,
+      "volatility": 0.0468
+    },
+    {
+      "id": "SCHB",
+      "name": "Schwab U.S. Broad Market ETF",
+      "category": "US equity",
+      "vehicle": "ETF",
+      "representative_fund": "SCHB - Schwab U.S. Broad Market ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Added through the AI assistant; expense_ratio median of 3 sources. URLs: https://stockanalysis.com/etf/schb/, https://finance.yahoo.com/quote/SCHB/, https://www.schwab.wallst.com/prospect/research/etfs/summary.asp?symbol=SCHB. Return/volatility: J.P. Morgan 2027 LTCMA class us_large_cap. No load assumed unless front_load is listed; commission assumed ~0.",
+      "assumptions": {
+        "method": "jpm",
+        "class": "us_large_cap"
+      },
+      "expense_ratio": 0.0003,
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0003,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/schb/",
+            "retrieved": "2026-11-30",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0003,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/SCHB/",
+            "retrieved": "2026-11-30",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0003,
+            "source": "Schwab Asset Management",
+            "url": "https://www.schwab.wallst.com/prospect/research/etfs/summary.asp?symbol=SCHB",
+            "retrieved": "2026-11-30",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 3 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": false,
+          "spread": 0.0
+        }
+      },
+      "expected_return": 0.0895,
+      "volatility": 0.1796
+    }
+  ]
+}

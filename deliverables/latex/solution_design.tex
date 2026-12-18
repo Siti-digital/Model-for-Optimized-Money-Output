@@ -1,0 +1,174 @@
+\documentclass[10pt]{article}
+\usepackage{momo}
+\setdoctitle{Plan and Solution Design}
+\begin{document}
+
+{\color{brand}\rule{\linewidth}{2pt}}\\[2pt]
+{\Huge\bfseries Plan and Solution Design}\\[3pt]
+{\large\color{muted} MOMO (Model for Optimized Money Output): an advisor workstation that decides whether a client should move from the Current
+Investment (CI) to a Proposed Investment (PI), and shows the full working}\\[-2pt]
+{\color{brand}\rule{\linewidth}{0.6pt}}
+
+\begin{keybox}
+\textbf{The question we answer.} Is the proposed portfolio really better for this client once taxes, surrender
+charges, fees, risk, retirement income and the years from 60 to 90 are all counted? If not, what is the best plan
+that is actually available? momo answers with a recommendation (switch, switch part, or keep), the steps to get
+there, and every number behind it. It works for any new client and any proposed portfolio; nothing is fixed to the
+section 2.3 example.
+\end{keybox}
+
+\section{Advisor solution design}
+
+An advisor opens a client, enters (or imports) the facts and current holdings, presses \emph{Run analysis} and gets,
+about two minutes later, a recommendation they can defend in a client meeting. Each of the eight engine steps has its
+own screen, so the advisor (or a compliance reviewer) can check any figure. The same run produces the client
+report.
+
+\begin{figure}[H]
+\centering
+\screenpair{figures/ui_home.jpg}{figures/ui_recommendation.jpg}
+\caption{Left: the practice view, one row per household with its latest analysis. Right: the recommendation for the
+section 2.3 client, with today's mix against the recommended one and the three actions that matter.}
+\end{figure}
+
+\begin{table}[H]
+\small
+\begin{tabularx}{\linewidth}{@{}P{3.1cm}L@{}}
+\toprule
+\textbf{Advisor task} & \textbf{What momo gives them}\\
+\midrule
+Capture the client & Age, retirement age, planning horizon, filing status and state, income, spending need,
+Social Security, pensions, savings, risk answers, liquidity need, and every holding with account type, value and cost
+basis. A proposed portfolio can be entered as well.\\
+Check the market view & Expected returns, volatilities and correlations for all 118 products, with the source of
+each number (Market \& research screen).\\
+Run and read the verdict & One recommendation, the actions by year, the gain in risk-adjusted spending, costs, and
+the chance the money lasts to 90; the plan is compared with today's and with the client's own proposal.\\
+Test what-ifs & Spend less, retire later, keep one fund, cap one fund, change a retirement choice. Each what-if is
+scored by the engine on fresh simulated futures.\\
+Explain and document & Client report, notes and disclosures (FINRA Rule 2330 annuity comparison, Reg BI
+alternatives), full JSON trace, and a dated history of every analysis.\\
+Ask the copilot & A chat assistant that can run the engine tools and explain results. It cannot change client data
+without the advisor's approval, and every number it writes is checked against the run.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{The engine: eight steps}
+
+\begin{figure}[H]
+\centering
+\engineflow
+\caption{The pipeline. Every candidate plan, today's portfolio and the client's proposal go through the same steps
+on the same simulated futures, so the comparison is fair.}
+\end{figure}
+
+\begin{table}[H]
+\small
+\begin{tabularx}{\linewidth}{@{}P{2.6cm}L@{}}
+\toprule
+\textbf{Step} & \textbf{What it does and why}\\
+\midrule
+1 Risk profile & Combines willingness (questionnaire) with ability (horizon, income cover, liquidity) into limits: a
+volatility cap, a stock-share band, commodity and single-asset caps, and a success target.\\
+2 Market view & Median of 11 firms' long-term capital market assumptions (J.P.\ Morgan, Vanguard, BlackRock and
+others); products covered by only one firm are anchored to the consensus of the closest well-covered class.\\
+3 Candidate mixes & Resampled efficient frontier inside the client's band, house models, mean-CVaR mixes,
+transition-aware mixes that sell little, and glide paths.\\
+4 Retirement choices & Each mix is paired with Social Security claiming ages, pension election, Roth conversion
+bracket and withdrawal order (32 combinations here). A lifetime annuity is tested when the client asks for it.\\
+5 Switching cost & For every holding: tax on gains sold in taxable accounts, surrender charges, 1035 exchange for
+annuities, tax-free moves inside IRAs. Options per holding: switch, phase, partly switch, retain.\\
+6 Simulation & 2,000 paired futures, year by year to the horizon: returns and inflation drawn together, 2026 federal
+tax and state tax, RMDs, IRMAA, ACA premiums before 65, Social Security, fees.\\
+7 Evaluator & Rejects plans that break a hard limit, then ranks the rest (rule below). Plans within simulation
+noise are tied; the tie goes to the one closest to the client's risk level.\\
+8 Recommendation & Actions by year, back-test on history, crisis replays (2000--02, 2008--09, 2020, 2022),
+robustness under other forecasts and return models, suitability notes and disclosures.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{How we decide the best overall outcome}
+
+\begin{goodbox}
+\textbf{Rule.} (1) A plan must pass every hard limit: risk within the profile's cap, stock share inside the band, the
+money lasting to the planning horizon in at least the target share of futures (85\% by default), and the commodity
+caps. (2) Among those, the best plan is the one with the highest \emph{risk-adjusted spending}: the steady yearly
+spending, in today's dollars, that the client would accept in place of the uncertain spending and end wealth the plan
+produces (a certainty equivalent with risk aversion 3; wealth left at the horizon is counted after the heirs' tax).
+(3) We switch only if the gain beats today's plan by more than 2\% after all switching costs. Otherwise we keep
+today's portfolio.
+\end{goodbox}
+
+Why this rule: a single number that already contains return, risk, taxes, fees and timing lets the advisor compare
+plans of different shapes, and an advisor can explain it in one sentence (``the plan is worth this much steady
+spending to you''). The hard limits come first so that no amount of expected money can buy a plan the client should
+not hold. If no plan passes, momo says so plainly, recommends the plan that comes closest, and shows what would close
+the gap (spend less, retire later, save more).
+
+\section{Required data elements and proposed data sources}
+
+\begin{table}[H]
+\small
+\begin{tabularx}{\linewidth}{@{}P{3.2cm}LP{4.6cm}@{}}
+\toprule
+\textbf{Data element} & \textbf{Used for} & \textbf{Source (public, no login)}\\
+\midrule
+Client facts and holdings & every step & entered by the advisor; personas are illustrative and labelled\\
+Expected returns, risk, correlations & steps 2--3, 6 & 11 firms' 2026--27 long-term capital market assumptions\\
+Product fees, surrender schedules & steps 3, 5, 6 & fund prospectuses, SEC EDGAR fee tables, annuity contracts\\
+Price history (monthly) & back-test, crisis replays & Yahoo Finance adjusted close (unofficial, labelled)\\
+Rates and inflation & simulation, annuity pricing & FRED, U.S.\ Treasury, BLS CPI, BEA\\
+Federal tax 2026 & simulation, switch cost & IRS Rev.\ Proc.\ 2025-32 (brackets), Notice 2025-67 (plan limits)\\
+State tax & simulation & state revenue departments (50 states plus DC)\\
+Social Security & claiming choices & SSA 2026 bend points, COLA and taxable maximum\\
+Medicare and ACA & costs before and after 65 & CMS 2026 IRMAA tiers; ACA benchmark premiums\\
+Mortality & annuity pricing, couples & IRS 2026 mortality tables (Notice 2025-40)\\
+Annuity quotes & annuity option & published SPIA payout rates\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Where a value could not be confirmed from a primary source, it is marked unverified, and assumptions are listed with
+every analysis. Synthetic data appears only in tests and is labelled as such.
+
+\section{Representative business scenario (problem statement, section 2.3)}
+
+A married client, 50, in California, holds \$700,000: an S\&P 500 mutual fund (\$50k), a Vanguard fixed annuity
+(\$100k), a bond fund inside a Traditional IRA (\$200k), real estate (\$250k) and an alternatives sleeve (\$100k).
+The proposal on the table swaps the fund for a Nasdaq-100 fund and the annuity for a Fidelity annuity, and converts
+the IRA to a Roth. We assumed (and list) retirement at 60, \$60,000 a year of after-tax spending, and Social Security
+of \$38,000 a year at 67.
+
+\begin{table}[H]
+\small
+\begin{tabularx}{\linewidth}{@{}Xrrr@{}}
+\toprule
+ & \textbf{Today (CI)} & \textbf{Proposal (PI)} & \textbf{momo's plan}\\
+\midrule
+Chance the money lasts to 90 & 59\% & 60\% & 77\%\\
+Typical wealth at 70 / 90 (today's \$) & \$485k / \$160k & \$480k / \$166k & \$566k / \$621k\\
+One-time switching cost & \$0 & \$11,741 & \$26,709\\
+Fund fees a year & 0.16\% & 0.17\% & 0.06\%\\
+Risk-adjusted spending gain vs today & -- & small & +\$8,662 a year\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\textbf{Outcome.} The proposal barely changes anything, because it keeps the same mix of assets. momo recommends a
+broad, low-cost mix (about 41\% stocks, 10\% real estate, 36\% bonds) plus a tax-free 1035 exchange of the annuity
+into a 6.1\% guaranteed annuity (14\%), claiming Social Security at 69, and Roth conversions up to the 12\% bracket from
+60, with the taxable sales spread over 2026--28. Even so, no plan reaches the 85\% target at \$60,000 a year; momo says
+so and shows that about \$51,500 a year reaches 93\% (or a guardrails spending rule, 96\%). The full proposal is in the Client
+Proposal document.
+
+\section{Guardrails}
+
+All numbers come from deterministic code and public data; no language model makes a recommendation. The copilot
+uses a locally hosted model by default or Amazon Bedrock (the live demo uses Bedrock, with fictional clients only), only calls approved engine tools, cannot edit client records without the advisor's
+approval, and any figure it writes that does not match the run is flagged. Client data stays in the firm's own
+database; personas in this submission are fictional. Historical results are shown as evidence, never as a promise.
+AI-assisted development is disclosed in the README and the Technical Report.
+
+\end{document}

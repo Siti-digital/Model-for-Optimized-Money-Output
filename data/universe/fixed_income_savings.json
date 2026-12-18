@@ -1,0 +1,475 @@
+{
+  "_note": "Fixed-income funds and bank & government savings products. Fund returns from J.P. Morgan 2027 LTCMA classes/rows (rows not in data/cma.json are used with method 'provider'); savings products use published contractual rates. Fees from stockanalysis.com (aggregator). All retrieved 2026-11-30.",
+  "group": "Fixed income & savings",
+  "products": [
+    {
+      "id": "INTLBD",
+      "name": "International bond fund (USD-hedged)",
+      "category": "International bonds",
+      "vehicle": "ETF",
+      "representative_fund": "BNDX - Vanguard Total International Bond ETF",
+      "asset_class": "bond",
+      "tax_class": "bond",
+      "expense_ratio": 0.0007,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Expense ratio 0.07% (gross=net, no waiver noted) per https://stockanalysis.com/etf/bndx/ (aggregator, not issuer page). No load, commission assumed ~0. Return/volatility: J.P. Morgan 2027 LTCMA, USD matrix (pages 68-69), row 'World ex-U.S. Government Bonds hedged' (not in data/cma.json); BNDX also holds non-US corporates, so the row is an approximation.",
+      "assumptions": {
+        "method": "jpm",
+        "class": "world_ex_us_government_bonds_hedged",
+        "note": "J.P. Morgan 2027 LTCMA row 'World ex-U.S. Government Bonds hedged' (was provider method with a correlation proxy)"
+      },
+      "expected_return": 0.0487,
+      "volatility": 0.0393
+    },
+    {
+      "id": "WGOV",
+      "name": "World government bond fund (unhedged)",
+      "category": "International bonds",
+      "vehicle": "ETF",
+      "representative_fund": "BWX - SPDR Bloomberg International Treasury Bond ETF",
+      "asset_class": "bond",
+      "tax_class": "bond",
+      "expense_ratio": 0.0035,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Expense ratio 0.35% (gross=net, no waiver noted) per https://stockanalysis.com/etf/bwx/ (aggregator, not issuer page). No load, commission assumed ~0. BWX holds non-US developed-market government bonds in local currencies. Return/volatility: J.P. Morgan 2027 LTCMA, USD matrix (pages 68-69), row 'World ex-U.S. Government Bonds' (unhedged: compound 5.10, arithmetic 5.48, vol 9.03; not in data/cma.json).",
+      "assumptions": {
+        "method": "jpm",
+        "class": "world_ex_us_government_bonds",
+        "note": "J.P. Morgan 2027 LTCMA row 'World ex-U.S. Government Bonds' (was provider method with a correlation proxy)"
+      },
+      "expected_return": 0.0548,
+      "volatility": 0.0903
+    },
+    {
+      "id": "LCORP",
+      "name": "Long-term corporate bond fund",
+      "category": "Credit",
+      "vehicle": "ETF",
+      "representative_fund": "VCLT - Vanguard Long-Term Corporate Bond ETF",
+      "asset_class": "bond",
+      "tax_class": "bond",
+      "expense_ratio": 0.0003,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Expense ratio 0.03% (gross=net, no waiver noted) per https://stockanalysis.com/etf/vclt/ (aggregator, not issuer page). No load, commission assumed ~0. J.P. Morgan 2027 LTCMA, USD matrix (pages 68-69), row 'U.S. Long Corporate Bonds' (not in data/cma.json).",
+      "assumptions": {
+        "method": "jpm",
+        "class": "us_long_corporate_bonds",
+        "note": "J.P. Morgan 2027 LTCMA row 'U.S. Long Corporate Bonds' (was provider method with a correlation proxy)"
+      },
+      "expected_return": 0.0726,
+      "volatility": 0.1197
+    },
+    {
+      "id": "LGOVCR",
+      "name": "Long-term government/credit bond fund",
+      "category": "Core bonds",
+      "vehicle": "ETF",
+      "representative_fund": "BLV - Vanguard Long-Term Bond ETF",
+      "asset_class": "bond",
+      "tax_class": "bond",
+      "expense_ratio": 0.0003,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Expense ratio 0.03% (gross=net, no waiver noted) per https://stockanalysis.com/etf/blv/ (aggregator, not issuer page). No load, commission assumed ~0. J.P. Morgan 2027 LTCMA, USD matrix (pages 68-69), row 'U.S. Long Duration Government/Credit' (not in data/cma.json).",
+      "assumptions": {
+        "method": "jpm",
+        "class": "us_long_duration_government_credit",
+        "note": "J.P. Morgan 2027 LTCMA row 'U.S. Long Duration Government/Credit' (was provider method with a correlation proxy)"
+      },
+      "expected_return": 0.0708,
+      "volatility": 0.1122
+    },
+    {
+      "id": "EMLOC",
+      "name": "Emerging-market local-currency bond fund",
+      "category": "International bonds",
+      "vehicle": "ETF",
+      "representative_fund": "EMLC - VanEck J.P. Morgan EM Local Currency Bond ETF",
+      "asset_class": "bond",
+      "tax_class": "bond",
+      "expense_ratio": 0.003,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Expense ratio 0.30% (gross=net, no waiver noted) per https://stockanalysis.com/etf/emlc/ (aggregator, not issuer page). No load, commission assumed ~0. J.P. Morgan 2027 LTCMA, USD matrix (pages 68-69), row 'Emerging Markets Local Currency Debt' (not in data/cma.json). Foreign tax credits ignored.",
+      "assumptions": {
+        "method": "jpm",
+        "class": "emerging_markets_local_currency_debt",
+        "note": "J.P. Morgan 2027 LTCMA row 'Emerging Markets Local Currency Debt' (was provider method with a correlation proxy)"
+      },
+      "expected_return": 0.0796,
+      "volatility": 0.1199
+    },
+    {
+      "id": "EMCORP",
+      "name": "Emerging-market corporate bond fund",
+      "category": "International bonds",
+      "vehicle": "ETF",
+      "representative_fund": "CEMB - iShares J.P. Morgan EM Corporate Bond ETF",
+      "asset_class": "bond",
+      "tax_class": "bond",
+      "expense_ratio": 0.005,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Expense ratio 0.50% (gross=net, no waiver noted) per https://stockanalysis.com/etf/cemb/ (aggregator, not issuer page). No load, commission assumed ~0. J.P. Morgan 2027 LTCMA, USD matrix (pages 68-69), row 'Emerging Markets Corporate Bonds' (not in data/cma.json).",
+      "assumptions": {
+        "method": "jpm",
+        "class": "emerging_markets_corporate_bonds",
+        "note": "J.P. Morgan 2027 LTCMA row 'Emerging Markets Corporate Bonds' (was provider method with a correlation proxy)"
+      },
+      "expected_return": 0.0656,
+      "volatility": 0.0751
+    },
+    {
+      "id": "HYMUNI",
+      "name": "High-yield municipal bond fund",
+      "category": "Municipal bonds",
+      "vehicle": "ETF",
+      "representative_fund": "HYD - VanEck High Yield Muni ETF",
+      "asset_class": "bond",
+      "tax_class": "muni",
+      "expense_ratio": 0.0032,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Expense ratio 0.32% (gross=net, no waiver noted) per https://stockanalysis.com/etf/hyd/ (aggregator, not issuer page). No load, commission assumed ~0. J.P. Morgan 2027 LTCMA, USD matrix (pages 68-69), row 'U.S. Muni High Yield' (not in data/cma.json). Interest federally tax-exempt; some holdings may be AMT/in-state.",
+      "assumptions": {
+        "method": "jpm",
+        "class": "us_muni_high_yield",
+        "note": "J.P. Morgan 2027 LTCMA row 'U.S. Muni High Yield' (was provider method with a correlation proxy)"
+      },
+      "expected_return": 0.0605,
+      "volatility": 0.0863
+    },
+    {
+      "id": "ULTRA",
+      "name": "Ultra-short / enhanced cash bond fund",
+      "category": "Cash",
+      "vehicle": "ETF",
+      "representative_fund": "JPST - JPMorgan Ultra-Short Income ETF",
+      "asset_class": "bond",
+      "tax_class": "bond",
+      "expense_ratio": 0.0018,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Expense ratio 0.18% (gross=net, no waiver noted) per https://stockanalysis.com/etf/jpst/ (aggregator, not issuer page). No load, commission assumed ~0. Duration under 1 year. CAPM rejected (beta ~0, history too short in bond-market regimes); instead a 50/50 blend of J.P. Morgan U.S. cash and U.S. Short Duration Government/Credit - our look-through approximation, not a J.P. Morgan row.",
+      "assumptions": {
+        "method": "jpm",
+        "blend": {
+          "us_cash": 0.5,
+          "us_short_gov_credit": 0.5
+        }
+      },
+      "expected_return": 0.0381,
+      "volatility": 0.0096
+    },
+    {
+      "id": "PREF",
+      "name": "Preferred stock fund",
+      "category": "Credit",
+      "vehicle": "ETF",
+      "representative_fund": "PFF - iShares Preferred and Income Securities ETF",
+      "asset_class": "bond",
+      "tax_class": "equity",
+      "expense_ratio": 0.0045,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Expense ratio 0.45% (gross=net, no waiver noted) per https://stockanalysis.com/etf/pff/ (aggregator, not issuer page). No load, commission assumed ~0. Dividend yield 5.95% from the same page (not labelled trailing). ASSUMPTION: dividends mostly qualified, so tax_class = equity; the true qualified share is below 100% (REIT/bank-trust preferreds are ordinary). Beta/volatility from monthly Yahoo Finance adjusted closes via scripts/capm_estimate.py.",
+      "assumptions": {
+        "method": "capm",
+        "proxy_ticker": "PFF",
+        "history_file": "data/market/etf/PFF.csv",
+        "window": "2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close",
+        "beta": 0.505,
+        "volatility": 0.1021,
+        "corr_us_large_cap": 0.761
+      },
+      "expected_return": 0.061,
+      "volatility": 0.1021,
+      "dividend_yield": 0.0595
+    },
+    {
+      "id": "CONV",
+      "name": "Convertible bond fund",
+      "category": "Credit",
+      "vehicle": "ETF",
+      "representative_fund": "CWB - SPDR Bloomberg Convertible Securities ETF",
+      "asset_class": "bond",
+      "tax_class": "bond",
+      "expense_ratio": 0.004,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Expense ratio 0.40% (gross=net, no waiver noted) per https://stockanalysis.com/etf/cwb/ (aggregator, not issuer page). No load, commission assumed ~0. J.P. Morgan 2027 LTCMA, USD matrix (pages 68-69), row 'Global Convertible Bonds hedged' (compound 7.50, arithmetic 8.11, vol 11.53); CWB is mostly US-issuer converts so the global hedged row is an approximation. tax_class bond is conservative (coupons ordinary; some dividends qualified). Updated 2026-12-01: expense_ratio = 0.004 (median of 3 sources: https://stockanalysis.com/etf/cwb/, https://finance.yahoo.com/quote/CWB/, https://wholefinance.com/etf/CWB).",
+      "assumptions": {
+        "method": "jpm",
+        "class": "global_convertible_bonds_hedged",
+        "note": "J.P. Morgan 2027 LTCMA row 'Global Convertible Bonds hedged' (was provider method with a correlation proxy)"
+      },
+      "expected_return": 0.0811,
+      "volatility": 0.1153,
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.004,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/cwb/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.004,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/CWB/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.004,
+            "source": "wholefinance.com",
+            "url": "https://wholefinance.com/etf/CWB",
+            "host": "wholefinance.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 3 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": false,
+          "spread": 0.0
+        }
+      }
+    },
+    {
+      "id": "STTIPS",
+      "name": "Short-term TIPS fund",
+      "category": "Core bonds",
+      "vehicle": "ETF",
+      "representative_fund": "VTIP - Vanguard Short-Term Inflation-Protected Securities ETF",
+      "asset_class": "bond",
+      "tax_class": "bond",
+      "expense_ratio": 0.0003,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Expense ratio 0.03% (gross=net, no waiver noted) per https://stockanalysis.com/etf/vtip/ (aggregator, not issuer page). No load, commission assumed ~0. Mapped to J.P. Morgan TIPS class (broad TIPS, longer duration than VTIP's ~2.5 years), so volatility is overstated; no short-TIPS row exists in the LTCMA.",
+      "assumptions": {
+        "method": "jpm",
+        "class": "tips"
+      },
+      "expected_return": 0.0526,
+      "volatility": 0.058
+    },
+    {
+      "id": "STMUNI",
+      "name": "Short-term municipal bond fund",
+      "category": "Municipal bonds",
+      "vehicle": "ETF",
+      "representative_fund": "SUB - iShares Short-Term National Muni Bond ETF",
+      "asset_class": "bond",
+      "tax_class": "muni",
+      "expense_ratio": 0.0007,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Expense ratio 0.07% (gross=net, no waiver noted) per https://stockanalysis.com/etf/sub/ (aggregator, not issuer page). No load, commission assumed ~0. Mapped to J.P. Morgan U.S. Muni 1-15 Yr Blend; SUB (1-3 yr, higher quality) has lower duration, so return and volatility are likely overstated.",
+      "assumptions": {
+        "method": "jpm",
+        "class": "us_muni"
+      },
+      "expected_return": 0.0448,
+      "volatility": 0.0417
+    },
+    {
+      "id": "CD1",
+      "name": "1-year certificate of deposit (national average)",
+      "category": "Bank & government savings",
+      "vehicle": "Bank deposit",
+      "representative_fund": "Generic 12-month CD",
+      "asset_class": "bond",
+      "tax_class": "bond",
+      "expense_ratio": 0.0,
+      "exit_charge": 0.0045,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "https://www.fdic.gov/national-rates-and-rate-caps (national rates as of Nov 16, 2026: savings 0.39%, 12-month CD 1.81%, 60-month CD 1.44%). Retrieved 2026-11-30. FDIC insured to $250,000.",
+      "assumptions": {
+        "method": "contractual",
+        "rate": 0.0181,
+        "volatility": 0.0,
+        "correlation_proxy": "us_cash",
+        "note": "FDIC national average 12-month CD rate. Early-withdrawal penalty assumed 90 days of interest (typical bank term for CDs of about 1 year; varies by bank, not sourced to a specific bank): 0.0181 x 90/365 = 0.0045."
+      },
+      "expected_return": 0.0181,
+      "volatility": 0.0,
+      "guarantee": {
+        "rate": 0.0181,
+        "years": 1
+      }
+    },
+    {
+      "id": "CD5",
+      "name": "5-year certificate of deposit (national average)",
+      "category": "Bank & government savings",
+      "vehicle": "Bank deposit",
+      "representative_fund": "Generic 60-month CD",
+      "asset_class": "bond",
+      "tax_class": "bond",
+      "expense_ratio": 0.0,
+      "exit_charge": 0.0071,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "https://www.fdic.gov/national-rates-and-rate-caps (national rates as of Nov 16, 2026: savings 0.39%, 12-month CD 1.81%, 60-month CD 1.44%). Retrieved 2026-11-30. FDIC insured to $250,000.",
+      "assumptions": {
+        "method": "contractual",
+        "rate": 0.0144,
+        "volatility": 0.0,
+        "correlation_proxy": "us_cash",
+        "note": "FDIC national average 60-month CD rate. Early-withdrawal penalty ASSUMED 180 days of interest (common for long CDs; banks range about 150-365 days, not sourced to one bank): 0.0144 x 180/365 = 0.0071. National average is well below top rates; shopping around typically earns more."
+      },
+      "expected_return": 0.0144,
+      "volatility": 0.0,
+      "guarantee": {
+        "rate": 0.0144,
+        "years": 5
+      }
+    },
+    {
+      "id": "HYSAV",
+      "name": "High-yield online savings account",
+      "category": "Bank & government savings",
+      "vehicle": "Bank deposit",
+      "representative_fund": "Ally Bank Online Savings Account",
+      "asset_class": "bond",
+      "tax_class": "bond",
+      "expense_ratio": 0.0,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "https://www.ally.com/bank/online-savings-account/ (APY 3.20% as of 11/24/2026, variable, $0 minimum, no monthly fee). Retrieved 2026-11-30. FDIC insured to $250,000.",
+      "assumptions": {
+        "method": "contractual",
+        "rate": 0.032,
+        "volatility": 0.0,
+        "correlation_proxy": "us_cash",
+        "note": "Ally published APY 3.20%; variable rate, can change any time. No withdrawal penalty."
+      },
+      "expected_return": 0.032,
+      "volatility": 0.0
+    },
+    {
+      "id": "IBOND",
+      "name": "Series I savings bond",
+      "category": "Bank & government savings",
+      "vehicle": "Savings bond",
+      "representative_fund": "U.S. Series I Savings Bond (TreasuryDirect)",
+      "asset_class": "bond",
+      "tax_class": "bond",
+      "expense_ratio": 0.0,
+      "exit_charge": 0.0096,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "https://www.treasurydirect.gov/savings-bonds/i-bonds/i-bonds-interest-rates/ (composite 5.51%, fixed 1.40%, inflation 2.04% semiannual, bonds issued Nov 2026-Apr 2027). Retrieved 2026-11-30.",
+      "assumptions": {
+        "method": "contractual",
+        "rate": 0.0384,
+        "volatility": 0.0,
+        "correlation_proxy": "us_cash",
+        "note": "Forward-looking rate = fixed 1.40% + J.P. Morgan 2027 LTCMA U.S. inflation 2.40% (about 3.84%); the current composite 5.51% is temporary because the inflation part resets every 6 months, so it is NOT used. Redeeming before 5 years forfeits the last 3 months of interest: 0.0384 x 3/12 = 0.0096. Cannot be redeemed in the first 12 months (TreasuryDirect rule, not on the cited rates page). Interest is exempt from state and local income tax (federal ordinary, deferrable to redemption); the engine's tax_class bond taxes it as ordinary at all levels, so after-tax return is understated for high-tax states. Purchase limit $10,000 per person per year (not modelled)."
+      },
+      "expected_return": 0.0384,
+      "volatility": 0.0,
+      "guarantee": {
+        "fixed_rate": 0.014,
+        "composite_now": 0.0551,
+        "years": 30
+      }
+    },
+    {
+      "id": "TB4",
+      "name": "4-week Treasury bill",
+      "category": "Bank & government savings",
+      "vehicle": "Savings bond",
+      "representative_fund": "U.S. 4-week Treasury bill (TreasuryDirect)",
+      "asset_class": "bond",
+      "tax_class": "bond",
+      "expense_ratio": 0.0,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_bill_rates&field_tdr_date_value_month=202611 (11/27/2026: 4-week coupon equivalent 4.19%, bank discount 4.12%). Retrieved 2026-11-30.",
+      "assumptions": {
+        "method": "contractual",
+        "rate": 0.0419,
+        "volatility": 0.0,
+        "correlation_proxy": "us_cash",
+        "note": "Daily Treasury bill rate, coupon-equivalent yield, held to maturity. Interest exempt from state and local income tax (engine taxes it as ordinary; slightly understates after-tax). Rate is today's and rolls at new rates; the J.P. Morgan cash assumption is 3.2%."
+      },
+      "expected_return": 0.0419,
+      "volatility": 0.0
+    },
+    {
+      "id": "TB52",
+      "name": "52-week Treasury bill",
+      "category": "Bank & government savings",
+      "vehicle": "Savings bond",
+      "representative_fund": "U.S. 52-week Treasury bill (TreasuryDirect)",
+      "asset_class": "bond",
+      "tax_class": "bond",
+      "expense_ratio": 0.0,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_bill_rates&field_tdr_date_value_month=202611 (11/27/2026: 52-week coupon equivalent 4.60%, bank discount 4.39%). Retrieved 2026-11-30.",
+      "assumptions": {
+        "method": "contractual",
+        "rate": 0.046,
+        "volatility": 0.0,
+        "correlation_proxy": "us_cash",
+        "note": "Daily Treasury bill rate, coupon-equivalent, held to maturity. Can be sold before maturity in the market at small price risk (volatility shown 0 on hold-to-maturity basis). Interest exempt from state and local tax."
+      },
+      "expected_return": 0.046,
+      "volatility": 0.0
+    },
+    {
+      "id": "SVF",
+      "name": "Stable value fund",
+      "category": "Cash",
+      "vehicle": "Collective trust",
+      "representative_fund": "Vanguard Retirement Savings Trust (fund 0034)",
+      "asset_class": "bond",
+      "tax_class": "bond",
+      "expense_ratio": 0.0044,
+      "exit_charge": 0.0,
+      "open_to_new_money": false,
+      "single_commodity": false,
+      "source": "https://workplace.vanguard.com/content/dam/inst/iig-transformation/trust-financial-documents/Retirement_Savings_Trust_pdf.pdf (fact sheet 06/30/2026: expense ratio 0.44%, one-year return net of expenses 2.73%, 3-year 2.54%). Retrieved 2026-11-30.",
+      "assumptions": {
+        "method": "contractual",
+        "rate": 0.0317,
+        "volatility": 0.0,
+        "correlation_proxy": "us_cash",
+        "note": "Rate 3.17% = 2.73% one-year net return + 0.44% expense ratio added back (expense_ratio field then charges it). Only a trailing return is published; no current crediting rate is on the fact sheet. Available only inside employer defined-contribution plans (not open to retail new money outside a plan); 90-day equity-wash rule when moving to short-term bond/money-market options. Interest-like income taxed as ordinary at withdrawal in the plan."
+      },
+      "expected_return": 0.0317,
+      "volatility": 0.0
+    }
+  ]
+}

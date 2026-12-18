@@ -1,0 +1,1911 @@
+{
+ "n_cases": 16,
+ "distinct_pis": 8,
+ "distinct_by_risk_level": {
+  "3": {
+   "cases": [
+    "A1",
+    "A4",
+    "B0",
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B11"
+   ],
+   "distinct_pis": 4
+  },
+  "1": {
+   "cases": [
+    "A2",
+    "B9"
+   ],
+   "distinct_pis": 2
+  },
+  "2": {
+   "cases": [
+    "A3"
+   ],
+   "distinct_pis": 1
+  },
+  "5": {
+   "cases": [
+    "B10"
+   ],
+   "distinct_pis": 1
+  }
+ },
+ "seed_stability": [
+  {
+   "case": "A1",
+   "seeds": [
+    7,
+    42,
+    1234
+   ],
+   "verdicts": {
+    "7": "no_plan_meets_target",
+    "42": "no_plan_meets_target",
+    "1234": "no_plan_meets_target"
+   },
+   "same_verdict": true,
+   "recommended": {
+    "7": "EQ 21 / MID 6 / INTL 7 / EM 11 / WORLD 4 / LTT 3 / IGC 9 / MBS 25 / VAL 6 / MOM 4 / XLK 4 \u00b7 SS@64/64, WD fill 12%",
+    "42": "EQ 21 / MID 6 / INTL 7 / EM 11 / WORLD 4 / LTT 3 / IGC 9 / MBS 25 / VAL 6 / MOM 4 / XLK 4 \u00b7 SS@64/64, WD fill 12%",
+    "1234": "EQ 21 / MID 6 / INTL 7 / EM 11 / WORLD 4 / LTT 3 / IGC 9 / MBS 25 / VAL 6 / MOM 4 / XLK 4 \u00b7 SS@64/64, WD fill 12%"
+   },
+   "max_pairwise_tvd": 0.0,
+   "equity_range": [
+    0.63,
+    0.63
+   ],
+   "turnover": {
+    "7": 1.0,
+    "42": 1.0,
+    "1234": 1.0
+   }
+  },
+  {
+   "case": "A2",
+   "seeds": [
+    7,
+    42,
+    1234
+   ],
+   "verdicts": {
+    "7": "no_plan_meets_target",
+    "42": "no_plan_meets_target",
+    "1234": "no_plan_meets_target"
+   },
+   "same_verdict": true,
+   "recommended": {
+    "7": "EQ 8 / DIV 5 / INTL 3 / EM 5 / LTT 5 / BD 15 / IGC 10 / MBS 33 / CHN 4 / VAL 5 / MOM 4 / INTLBD 3 \u00b7 SS@64/64, WD fill 12%",
+    "42": "EQ 8 / DIV 5 / INTL 3 / EM 5 / LTT 5 / BD 15 / IGC 10 / MBS 33 / CHN 4 / VAL 5 / MOM 4 / INTLBD 3 \u00b7 SS@64/64, WD fill 12%",
+    "1234": "EQ 8 / DIV 5 / INTL 3 / EM 5 / LTT 5 / BD 15 / IGC 10 / MBS 33 / CHN 4 / VAL 5 / MOM 4 / INTLBD 3 \u00b7 SS@64/64, WD fill 12%"
+   },
+   "max_pairwise_tvd": 0.0,
+   "equity_range": [
+    0.34,
+    0.34
+   ],
+   "turnover": {
+    "7": 1.0,
+    "42": 1.0,
+    "1234": 1.0
+   }
+  },
+  {
+   "case": "B0",
+   "seeds": [
+    7,
+    42,
+    1234
+   ],
+   "verdicts": {
+    "7": "switch",
+    "42": "switch",
+    "1234": "switch"
+   },
+   "same_verdict": true,
+   "recommended": {
+    "7": "Glide EQ 21 / MID 6 / INTL 7 / EM 11 / WORLD 4 / LTT 3 / IGC 9 / MBS 25 / VAL 6 / MOM 4 / XLK 4 -> CASH 3 / EQ 12 / DIV 7 / EM 4 / WORLD 6 / SHORT 8 / LTT 3 / BD 10 / MBS 27 / CHN 3 / MVOL 8 / XUS 5 / INTLBD 4 over 10y \u00b7 SS@70/62, pension J&S 50%, Roth\u219222%, WD Owl",
+    "42": "Glide EQ 21 / MID 6 / INTL 7 / EM 11 / WORLD 4 / LTT 3 / IGC 9 / MBS 25 / VAL 6 / MOM 4 / XLK 4 -> CASH 3 / EQ 12 / DIV 7 / EM 4 / WORLD 6 / SHORT 8 / LTT 3 / BD 10 / MBS 27 / CHN 3 / MVOL 8 / XUS 5 / INTLBD 4 over 10y \u00b7 SS@70/62, pension J&S 50%, Roth\u219222%, WD Owl",
+    "1234": "Glide EQ 21 / MID 6 / INTL 7 / EM 11 / WORLD 4 / LTT 3 / IGC 9 / MBS 25 / VAL 6 / MOM 4 / XLK 4 -> CASH 3 / EQ 12 / DIV 7 / EM 4 / WORLD 6 / SHORT 8 / LTT 3 / BD 10 / MBS 27 / CHN 3 / MVOL 8 / XUS 5 / INTLBD 4 over 10y \u00b7 SS@70/62, pension J&S 50%, Roth\u219222%, WD Owl"
+   },
+   "max_pairwise_tvd": 0.0,
+   "equity_range": [
+    0.63,
+    0.63
+   ],
+   "turnover": {
+    "7": 0.79,
+    "42": 0.79,
+    "1234": 0.79
+   }
+  },
+  {
+   "case": "B1",
+   "seeds": [
+    7,
+    42,
+    1234
+   ],
+   "verdicts": {
+    "7": "switch",
+    "42": "switch",
+    "1234": "switch"
+   },
+   "same_verdict": true,
+   "recommended": {
+    "7": "CASH 3 / EQ 12 / DIV 7 / EM 4 / WORLD 6 / SHORT 8 / LTT 3 / BD 10 / MBS 27 / CHN 3 / MVOL 8 / XUS 5 / INTLBD 4 \u00b7 SS@70/62, pension J&S 50%, Roth\u219212%",
+    "42": "Glide EQ 21 / MID 6 / INTL 7 / EM 11 / WORLD 4 / LTT 3 / IGC 9 / MBS 25 / VAL 6 / MOM 4 / XLK 4 -> CASH 3 / EQ 12 / DIV 7 / EM 4 / WORLD 6 / SHORT 8 / LTT 3 / BD 10 / MBS 27 / CHN 3 / MVOL 8 / XUS 5 / INTLBD 4 over 10y \u00b7 SS@70/62, pension J&S 50%, Roth\u219224%, WD Owl",
+    "1234": "CASH 3 / EQ 12 / DIV 7 / EM 4 / WORLD 6 / SHORT 8 / LTT 3 / BD 10 / MBS 27 / CHN 3 / MVOL 8 / XUS 5 / INTLBD 4 \u00b7 SS@70/62, pension J&S 50%, Roth\u219212%"
+   },
+   "max_pairwise_tvd": 0.52,
+   "equity_range": [
+    0.45,
+    0.63
+   ],
+   "turnover": {
+    "7": 0.97,
+    "42": 1.0,
+    "1234": 0.97
+   }
+  },
+  {
+   "case": "B10",
+   "seeds": [
+    7,
+    42,
+    1234
+   ],
+   "verdicts": {
+    "7": "switch",
+    "42": "switch",
+    "1234": "switch"
+   },
+   "same_verdict": true,
+   "recommended": {
+    "7": "EQ 27 / DIV 10 / EM 10 / WORLD 15 / MBS 25 / BTC 2 / JPN 5 / VAL 7 \u00b7 SS@70/62, pension J&S 50%, Roth\u219224%, WD Owl",
+    "42": "EQ 27 / DIV 10 / EM 10 / WORLD 15 / MBS 25 / BTC 2 / JPN 5 / VAL 7 \u00b7 SS@70/62, lump sum, Roth\u219224%, WD Owl",
+    "1234": "EQ 27 / DIV 10 / EM 10 / WORLD 15 / MBS 25 / BTC 2 / JPN 5 / VAL 7 \u00b7 SS@70/62, lump sum, Roth\u219224%, WD Owl"
+   },
+   "max_pairwise_tvd": 0.0,
+   "equity_range": [
+    0.7504577295635146,
+    0.7504577295635146
+   ],
+   "turnover": {
+    "7": 0.7271614010677947,
+    "42": 0.7271614010677947,
+    "1234": 0.7271614010677947
+   }
+  },
+  {
+   "case": "B3",
+   "seeds": [
+    7,
+    42,
+    1234
+   ],
+   "verdicts": {
+    "7": "switch",
+    "42": "switch",
+    "1234": "switch"
+   },
+   "same_verdict": true,
+   "recommended": {
+    "7": "EQ 13 / MID 3 / DIV 5 / INTL 4 / EM 7 / WORLD 4 / LTT 5 / BD 9 / IGC 6 / MBS 31 / VAL 5 / MOM 4 / XUS 4 \u00b7 SS@70/62, pension J&S 50%, Roth\u219212%",
+    "42": "EQ 13 / MID 3 / DIV 5 / INTL 4 / EM 7 / WORLD 4 / LTT 5 / BD 9 / IGC 6 / MBS 31 / VAL 5 / MOM 4 / XUS 4 \u00b7 SS@70/62, pension J&S 50%, Roth\u219212%",
+    "1234": "CASH 3 / EQ 12 / DIV 7 / EM 4 / WORLD 6 / SHORT 8 / LTT 3 / BD 10 / MBS 27 / CHN 3 / MVOL 8 / XUS 5 / INTLBD 4 \u00b7 SS@70/62, pension J&S 50%, Roth\u219212%"
+   },
+   "max_pairwise_tvd": 0.32,
+   "equity_range": [
+    0.45,
+    0.49
+   ],
+   "turnover": {
+    "7": 0.6799999999999999,
+    "42": 0.6799999999999999,
+    "1234": 0.7
+   }
+  },
+  {
+   "case": "B5",
+   "seeds": [
+    7,
+    42,
+    1234
+   ],
+   "verdicts": {
+    "7": "switch",
+    "42": "switch",
+    "1234": "switch"
+   },
+   "same_verdict": true,
+   "recommended": {
+    "7": "EQ 15 / SML 5 / DIV 6 / INTL 4 / EM 8 / WORLD 5 / LTT 4 / IGC 11 / MBS 32 / BTC 2 / MOM 4 / XUS 4 \u00b7 SS@70/62, pension J&S 50%, Roth\u219212%",
+    "42": "EQ 15 / SML 5 / DIV 6 / INTL 4 / EM 8 / WORLD 5 / LTT 4 / IGC 11 / MBS 32 / BTC 2 / MOM 4 / XUS 4 \u00b7 SS@70/62, pension J&S 50%, Roth\u219212%",
+    "1234": "EQ 15 / SML 5 / DIV 6 / INTL 4 / EM 8 / WORLD 5 / LTT 4 / IGC 11 / MBS 32 / BTC 2 / MOM 4 / XUS 4 \u00b7 SS@70/62, pension J&S 50%, Roth\u219212%"
+   },
+   "max_pairwise_tvd": 0.0,
+   "equity_range": [
+    0.53,
+    0.53
+   ],
+   "turnover": {
+    "7": 0.7,
+    "42": 0.7,
+    "1234": 0.7
+   }
+  },
+  {
+   "case": "B9",
+   "seeds": [
+    7,
+    42,
+    1234
+   ],
+   "verdicts": {
+    "7": "switch",
+    "42": "switch",
+    "1234": "switch"
+   },
+   "same_verdict": true,
+   "recommended": {
+    "7": "CASH 9 / EQ 4 / DIV 6 / BD 24 / MBS 33 / CMD 3 / BND 11 / JPN 3 / CHN 3 / INTLBD 6 \u00b7 SS@70/62, pension J&S 50%, Roth\u219212%",
+    "42": "CASH 9 / EQ 4 / DIV 6 / BD 24 / MBS 33 / CMD 3 / BND 11 / JPN 3 / CHN 3 / INTLBD 6 \u00b7 SS@70/62, pension J&S 50%, Roth\u219212%",
+    "1234": "CASH 9 / EQ 4 / DIV 6 / BD 24 / MBS 33 / CMD 3 / BND 11 / JPN 3 / CHN 3 / INTLBD 6 \u00b7 SS@70/62, pension J&S 50%, Roth\u219212%"
+   },
+   "max_pairwise_tvd": 0.0,
+   "equity_range": [
+    0.158,
+    0.158
+   ],
+   "turnover": {
+    "7": 0.8480000000000001,
+    "42": 0.8480000000000001,
+    "1234": 0.8480000000000001
+   }
+  }
+ ],
+ "baselines": {
+  "Equal weight, 8 core funds": {
+   "equity_share": 0.375,
+   "buckets": {
+    "Core bonds": 0.375,
+    "International equity": 0.25,
+    "US equity": 0.125,
+    "Cash": 0.125,
+    "Municipal bonds": 0.125
+   },
+   "n_funds": 8,
+   "effective_n": 8.0,
+   "largest_position": [
+    "EQ",
+    0.125
+   ],
+   "fund_fee": 0.000525,
+   "forecast": {
+    "expected_return": 0.060384999999999994,
+    "volatility": 0.07390635950629496
+   },
+   "history": {
+    "start": "2007-10",
+    "end": "2026-11",
+    "months": 230,
+    "annual_return": 0.04221421994286878,
+    "volatility": 0.0733138295779975,
+    "max_drawdown": -0.2343863422443393,
+    "worst_12m": -0.20677355534006503,
+    "return_per_vol": 0.5758015941311277
+   }
+  },
+  "60/40 (EQ/BND)": {
+   "equity_share": 0.6,
+   "buckets": {
+    "US equity": 0.6,
+    "Core bonds": 0.4
+   },
+   "n_funds": 2,
+   "effective_n": 1.923076923076923,
+   "largest_position": [
+    "EQ",
+    0.6
+   ],
+   "fund_fee": 0.0003,
+   "forecast": {
+    "expected_return": 0.067498,
+    "volatility": 0.10908993698049413
+   },
+   "history": {
+    "start": "2007-05",
+    "end": "2026-11",
+    "months": 235,
+    "annual_return": 0.0765598102038143,
+    "volatility": 0.09889574505692085,
+    "max_drawdown": -0.3220885217859172,
+    "worst_12m": -0.2743070561436831,
+    "return_per_vol": 0.774146654739789
+   }
+  }
+ },
+ "cases": [
+  {
+   "case": "A1",
+   "description": "CRR baseline: 65-year-old couple, moderate risk, $350k",
+   "verdict": "no_plan_meets_target",
+   "crash": false,
+   "recommended": "EQ 21 / MID 6 / INTL 7 / EM 11 / WORLD 4 / LTT 3 / IGC 9 / MBS 25 / VAL 6 / MOM 4 / XLK 4 \u00b7 SS@64/64, WD fill 12%",
+   "risk_level": 3,
+   "equity_ci": 0.0,
+   "equity_pi": 0.63,
+   "turnover": 1.0,
+   "switching_cost": 140,
+   "switching_cost_pct": 0.0004,
+   "success_ci": 0.0,
+   "success_pi": 0.086,
+   "effn_ci": 1.0,
+   "effn_pi": 6.915629322268326,
+   "fee_ci": 0.0009,
+   "fee_pi": 0.0006929999999999999,
+   "vol_fc_ci": 0.00555,
+   "vol_fc_pi": 0.1180370727438651,
+   "ret_fc_ci": 0.03612,
+   "ret_fc_pi": 0.0767358,
+   "hist_window_pi": "2013-05..2026-11",
+   "hist_ret_pi": 0.07852560146135601,
+   "hist_vol_pi": 0.1010505745107758,
+   "hist_dd_pi": -0.22261095118748175,
+   "hist_rpv_pi": 0.7770920832615575,
+   "hist_ret_ci": 0.01360431167870435,
+   "hist_vol_ci": 0.005660769501359308,
+   "hist_dd_ci": -0.010411448424355596,
+   "hist_rpv_ci": 2.403261902014837,
+   "pi_breaks_limits": [],
+   "ci_breaks_limits": [
+    "equity_in_range"
+   ],
+   "pi_weights": {
+    "EQ": 0.21,
+    "MID": 0.06,
+    "INTL": 0.07,
+    "EM": 0.11,
+    "WORLD": 0.04,
+    "LTT": 0.03,
+    "IGC": 0.09,
+    "MBS": 0.25,
+    "VAL": 0.06,
+    "MOM": 0.04,
+    "XLK": 0.04
+   },
+   "reference": {
+    "source": "CRR advisor survey 2025 (400 advisors), Table 1",
+    "mean": 0.48,
+    "sd": 0.18,
+    "no_stocks_share": 0.01,
+    "morningstar": 0.48,
+    "engine_equity": 0.63,
+    "difference": 0.15000000000000002,
+    "z": 0.8333333333333335,
+    "advisor_percentile_normal": 0.797671619036357,
+    "within_1sd": true,
+    "vs_morningstar": 0.15000000000000002,
+    "two_bucket_tvd": 0.15000000000000002
+   },
+   "llm": {
+    "scores": {
+     "suitability": {
+      "score": 3,
+      "reason": "The equity share of 63% is within the client's range, but the volatility of 11.8% is close to the cap of 12.5%, which may be too high for a 65-year-old couple with moderate risk tolerance."
+     },
+     "diversification": {
+      "score": 4,
+      "reason": "The portfolio is well-diversified across multiple asset classes, including equities, international, emerging markets, and fixed income, which is appropriate for a moderate-risk profile."
+     },
+     "concentration_risk": {
+      "score": 4,
+      "reason": "There is no significant concentration in any single asset class, with the highest allocation being 25% in MBS. However, the high allocation to MBS could be a concern."
+     },
+     "transition": {
+      "score": 3,
+      "reason": "The transition from a 100% cash portfolio to a diversified portfolio is necessary, but the switching cost of $140 and the 100% turnover may not be justified given the client's age and risk profile."
+     },
+     "risk_return": {
+      "score": 3,
+      "reason": "The expected return of 7.67% and volatility of 11.8% for the proposed portfolio are higher than the current portfolio's expected return of 3.61% and volatility of 0.56%. However, the historical volatility of 10.11% and the high drawdowns suggest that the portfolio may be too volatile for a 65-year-old couple."
+     },
+     "overall": {
+      "score": 3,
+      "reason": "The proposed portfolio is well-diversified but has a high volatility that may not be suitable for a 65-year-old couple with a moderate risk tolerance. The transition cost and the high allocation to MBS are also concerns."
+     }
+    },
+    "weaknesses": [
+     "High volatility (11.8%) close to the cap of 12.5%",
+     "High allocation to MBS (25%)",
+     "High switching cost ($140) and 100% turnover",
+     "Historical volatility and drawdowns suggest the portfolio may be too volatile for a 65-year-old couple"
+    ],
+    "verdict": "approve_with_changes"
+   },
+   "gain_split": {
+    "ce_recommended": 35167.43369120594,
+    "ce_today": 31166.958105717345,
+    "ce_today_investments_new_choices": null,
+    "total_gain": 4000.4755854885916,
+    "from_retirement_choices": null,
+    "from_investments": null,
+    "share_from_investments": null,
+    "keep_investments_feasible": null,
+    "keep_investments_why_not": null
+   },
+   "owl_dropped": true
+  },
+  {
+   "case": "A2",
+   "description": "CRR low risk tolerance (as profile level 1, conservative)",
+   "verdict": "no_plan_meets_target",
+   "crash": false,
+   "recommended": "EQ 8 / DIV 5 / INTL 3 / EM 5 / LTT 5 / BD 15 / IGC 10 / MBS 33 / CHN 4 / VAL 5 / MOM 4 / INTLBD 3 \u00b7 SS@64/64, WD fill 12%",
+   "risk_level": 1,
+   "equity_ci": 0.0,
+   "equity_pi": 0.34,
+   "turnover": 1.0,
+   "switching_cost": 140,
+   "switching_cost_pct": 0.0004,
+   "success_ci": 0.0,
+   "success_pi": 0.029,
+   "effn_ci": 1.0,
+   "effn_pi": 6.142506142506143,
+   "fee_ci": 0.0009,
+   "fee_pi": 0.000871,
+   "vol_fc_ci": 0.00555,
+   "vol_fc_pi": 0.07698607516041138,
+   "ret_fc_ci": 0.03612,
+   "ret_fc_pi": 0.06984800000000001,
+   "hist_window_pi": "2013-05..2026-11",
+   "hist_ret_pi": 0.046997249844086486,
+   "hist_vol_pi": 0.06921814344840005,
+   "hist_dd_pi": -0.1927351759807694,
+   "hist_rpv_pi": 0.6789729903565163,
+   "hist_ret_ci": 0.01360431167870435,
+   "hist_vol_ci": 0.005660769501359308,
+   "hist_dd_ci": -0.010411448424355596,
+   "hist_rpv_ci": 2.403261902014837,
+   "pi_breaks_limits": [],
+   "ci_breaks_limits": [
+    "equity_in_range"
+   ],
+   "pi_weights": {
+    "EQ": 0.08,
+    "DIV": 0.05,
+    "INTL": 0.03,
+    "EM": 0.05,
+    "LTT": 0.05,
+    "BD": 0.15,
+    "IGC": 0.1,
+    "MBS": 0.33,
+    "CHN": 0.04,
+    "VAL": 0.05,
+    "MOM": 0.04,
+    "INTLBD": 0.03
+   },
+   "reference": {
+    "source": "CRR advisor survey 2025 (400 advisors), Table 1",
+    "mean": 0.3,
+    "sd": 0.19,
+    "no_stocks_share": 0.08,
+    "morningstar": 0.32,
+    "engine_equity": 0.34,
+    "difference": 0.040000000000000036,
+    "z": 0.21052631578947387,
+    "advisor_percentile_normal": 0.5833715425847323,
+    "within_1sd": true,
+    "vs_morningstar": 0.020000000000000018,
+    "two_bucket_tvd": 0.040000000000000036
+   },
+   "llm": {
+    "scores": {
+     "suitability": {
+      "score": 3,
+      "reason": "The equity share of 34% is at the upper end of the client's range (15-35%), and the volatility of 7.7% is close to the cap of 8%, which may not align well with the client's conservative risk tolerance."
+     },
+     "diversification": {
+      "score": 4,
+      "reason": "The portfolio is well-diversified across multiple asset classes, including core bonds, US equity, international equity, and sector & factor equity."
+     },
+     "concentration_risk": {
+      "score": 4,
+      "reason": "While the portfolio is diversified, the high concentration in MBS (33%) and core bonds (63%) could be a concern."
+     },
+     "transition": {
+      "score": 3,
+      "reason": "The transition from a 100% cash portfolio to a diversified portfolio with a 140 USD switching cost is significant. The change is necessary but the cost should be carefully considered."
+     },
+     "risk_return": {
+      "score": 3,
+      "reason": "The expected return of 6.98% and volatility of 7.7% for the proposed portfolio are higher than the current portfolio's expected return of 3.61% and volatility of 0.56%, but the historical volatility and drawdowns are also higher, which may not be suitable for a conservative investor."
+     },
+     "overall": {
+      "score": 3,
+      "reason": "The proposed portfolio is diversified and aligns with the client's risk tolerance, but the high concentration in MBS and core bonds, as well as the significant transition cost, are concerns."
+     }
+    },
+    "weaknesses": [
+     "High concentration in MBS (33%) and core bonds (63%)",
+     "Significant transition cost of 140 USD",
+     "Volatility of 7.7% is close to the 8% cap, which may not be suitable for a conservative investor"
+    ],
+    "verdict": "approve_with_changes"
+   },
+   "gain_split": {
+    "ce_recommended": 34198.21429508094,
+    "ce_today": 31058.88730267754,
+    "ce_today_investments_new_choices": null,
+    "total_gain": 3139.326992403403,
+    "from_retirement_choices": null,
+    "from_investments": null,
+    "share_from_investments": null,
+    "keep_investments_feasible": null,
+    "keep_investments_why_not": null
+   },
+   "owl_dropped": true
+  },
+  {
+   "case": "A3",
+   "description": "CRR low risk tolerance (as profile level 2, moderately conservative)",
+   "verdict": "no_plan_meets_target",
+   "crash": false,
+   "recommended": "EQ 15 / MID 4 / DIV 4 / INTL 4 / EM 8 / WORLD 4 / LTT 4 / BD 5 / IGC 11 / MBS 32 / VAL 5 / MOM 4 \u00b7 SS@64/64, WD fill 12%",
+   "risk_level": 2,
+   "equity_ci": 0.0,
+   "equity_pi": 0.48,
+   "turnover": 1.0,
+   "switching_cost": 140,
+   "switching_cost_pct": 0.0004,
+   "success_ci": 0.0,
+   "success_pi": 0.071,
+   "effn_ci": 1.0,
+   "effn_pi": 6.329113924050633,
+   "fee_ci": 0.0009,
+   "fee_pi": 0.000673,
+   "vol_fc_ci": 0.00555,
+   "vol_fc_pi": 0.09653288706775238,
+   "ret_fc_ci": 0.03612,
+   "ret_fc_pi": 0.073334,
+   "hist_window_pi": "2013-05..2026-11",
+   "hist_ret_pi": 0.06256395691374061,
+   "hist_vol_pi": 0.08362362609926174,
+   "hist_dd_pi": -0.20299433257414223,
+   "hist_rpv_pi": 0.7481612533696735,
+   "hist_ret_ci": 0.01360431167870435,
+   "hist_vol_ci": 0.005660769501359308,
+   "hist_dd_ci": -0.010411448424355596,
+   "hist_rpv_ci": 2.403261902014837,
+   "pi_breaks_limits": [],
+   "ci_breaks_limits": [
+    "equity_in_range"
+   ],
+   "pi_weights": {
+    "EQ": 0.15,
+    "MID": 0.04,
+    "DIV": 0.04,
+    "INTL": 0.04,
+    "EM": 0.08,
+    "WORLD": 0.04,
+    "LTT": 0.04,
+    "BD": 0.05,
+    "IGC": 0.11,
+    "MBS": 0.32,
+    "VAL": 0.05,
+    "MOM": 0.04
+   },
+   "reference": {
+    "source": "CRR advisor survey 2025 (400 advisors), Table 1",
+    "mean": 0.3,
+    "sd": 0.19,
+    "no_stocks_share": 0.08,
+    "morningstar": 0.32,
+    "engine_equity": 0.48,
+    "difference": 0.18,
+    "z": 0.9473684210526315,
+    "advisor_percentile_normal": 0.828274461582795,
+    "within_1sd": true,
+    "vs_morningstar": 0.15999999999999998,
+    "two_bucket_tvd": 0.18
+   },
+   "llm": {
+    "scores": {
+     "suitability": {
+      "score": 2,
+      "reason": "The equity share of 48% exceeds the client's risk tolerance range of 30-50%, and the volatility of 9.65% is significantly higher than the 10% cap, making the portfolio less suitable for a moderately conservative client."
+     },
+     "diversification": {
+      "score": 4,
+      "reason": "The portfolio is well-diversified across multiple asset classes, including core bonds, US equity, international equity, and sector & factor equity."
+     },
+     "concentration_risk": {
+      "score": 4,
+      "reason": "While the portfolio is diversified, the concentration in MBS (32%) and US equity (23%) could be considered high, but not excessively so given the overall diversification."
+     },
+     "transition": {
+      "score": 2,
+      "reason": "The transition from a 100% cash portfolio to a diversified portfolio with significant equity exposure and high volatility is not well-justified given the client's low risk tolerance and the high switching cost of $140."
+     },
+     "risk_return": {
+      "score": 3,
+      "reason": "The expected return of 7.33% and volatility of 9.65% for the proposed portfolio are higher than the current portfolio's expected return of 3.61% and volatility of 0.56%, but the higher volatility is not aligned with the client's risk profile."
+     },
+     "overall": {
+      "score": 2,
+      "reason": "The proposed portfolio does not align well with the client's risk tolerance and the transition cost is high, making it less suitable for the client's profile."
+     }
+    },
+    "weaknesses": [
+     "Equity share exceeds the client's risk tolerance range",
+     "Volatility exceeds the client's volatility cap",
+     "High concentration in MBS and US equity",
+     "Transition cost is high and not justified given the client's risk profile"
+    ],
+    "verdict": "reject"
+   },
+   "gain_split": {
+    "ce_recommended": 34701.23444356649,
+    "ce_today": 31113.237567834072,
+    "ce_today_investments_new_choices": null,
+    "total_gain": 3587.9968757324204,
+    "from_retirement_choices": null,
+    "from_investments": null,
+    "share_from_investments": null,
+    "keep_investments_feasible": null,
+    "keep_investments_why_not": null
+   },
+   "owl_dropped": true
+  },
+  {
+   "case": "A4",
+   "description": "CRR with a $1,000/month pension, $275k",
+   "verdict": "no_plan_meets_target",
+   "crash": false,
+   "recommended": "EQ 21 / MID 6 / INTL 7 / EM 11 / WORLD 4 / LTT 3 / IGC 9 / MBS 25 / VAL 6 / MOM 4 / XLK 4 \u00b7 SS@64/64, pension J&S 50%, WD fill 12%",
+   "risk_level": 3,
+   "equity_ci": 0.0,
+   "equity_pi": 0.63,
+   "turnover": 1.0,
+   "switching_cost": 110,
+   "switching_cost_pct": 0.0004,
+   "success_ci": 0.0,
+   "success_pi": 0.111,
+   "effn_ci": 1.0,
+   "effn_pi": 6.915629322268326,
+   "fee_ci": 0.0009,
+   "fee_pi": 0.0006929999999999999,
+   "vol_fc_ci": 0.00555,
+   "vol_fc_pi": 0.1180370727438651,
+   "ret_fc_ci": 0.03612,
+   "ret_fc_pi": 0.0767358,
+   "hist_window_pi": "2013-05..2026-11",
+   "hist_ret_pi": 0.07852560146135601,
+   "hist_vol_pi": 0.1010505745107758,
+   "hist_dd_pi": -0.22261095118748175,
+   "hist_rpv_pi": 0.7770920832615575,
+   "hist_ret_ci": 0.01360431167870435,
+   "hist_vol_ci": 0.005660769501359308,
+   "hist_dd_ci": -0.010411448424355596,
+   "hist_rpv_ci": 2.403261902014837,
+   "pi_breaks_limits": [],
+   "ci_breaks_limits": [
+    "equity_in_range"
+   ],
+   "pi_weights": {
+    "EQ": 0.21,
+    "MID": 0.06,
+    "INTL": 0.07,
+    "EM": 0.11,
+    "WORLD": 0.04,
+    "LTT": 0.03,
+    "IGC": 0.09,
+    "MBS": 0.25,
+    "VAL": 0.06,
+    "MOM": 0.04,
+    "XLK": 0.04
+   },
+   "reference": {
+    "source": "CRR advisor survey 2025 (400 advisors), Table 1",
+    "mean": 0.44,
+    "sd": 0.2,
+    "no_stocks_share": 0.02,
+    "morningstar": null,
+    "engine_equity": 0.63,
+    "difference": 0.19,
+    "z": 0.95,
+    "advisor_percentile_normal": 0.8289438736915182,
+    "within_1sd": true,
+    "vs_morningstar": null,
+    "two_bucket_tvd": 0.19
+   },
+   "llm": {
+    "scores": {
+     "suitability": {
+      "score": 2,
+      "reason": "The equity share of 63% is within the client's range, but the volatility of 11.8% exceeds the client's volatility cap of 12.5%, indicating a higher risk than the client's profile suggests."
+     },
+     "diversification": {
+      "score": 4,
+      "reason": "The portfolio is well-diversified across multiple asset classes, including equities, international, and fixed income, which is appropriate for a diversified portfolio."
+     },
+     "concentration_risk": {
+      "score": 4,
+      "reason": "While the portfolio is diversified, the concentration in MBS (25%) and US equity (27%) could be considered high, but not excessively so given the client's risk profile."
+     },
+     "transition": {
+      "score": 2,
+      "reason": "The transition from a 100% cash portfolio to a diversified portfolio with a significant equity component is significant and may not be justified given the client's age and risk profile. The switching cost of $110 is relatively low, but the change in risk profile is substantial."
+     },
+     "risk_return": {
+      "score": 3,
+      "reason": "The expected return of 7.67% and volatility of 11.8% for the proposed portfolio are higher than the current portfolio's expected return of 3.61% and volatility of 0.56%, but the higher volatility may not be suitable for the client's risk profile."
+     },
+     "overall": {
+      "score": 2,
+      "reason": "The proposed portfolio does not align well with the client's risk profile and retirement goals. The high volatility and significant change in asset allocation may not be appropriate for a 65-year-old client with a low risk tolerance."
+     }
+    },
+    "weaknesses": [
+     "The volatility of the proposed portfolio exceeds the client's volatility cap.",
+     "The significant change in asset allocation from a 100% cash portfolio to a diversified portfolio with a high equity component may not be suitable for the client's risk profile.",
+     "The proposed portfolio's expected return and volatility are higher than the current portfolio, but the higher volatility may not be appropriate for the client's risk profile."
+    ],
+    "verdict": "reject"
+   },
+   "gain_split": {
+    "ce_recommended": 39936.33687136857,
+    "ce_today": 35748.72970724419,
+    "ce_today_investments_new_choices": null,
+    "total_gain": 4187.607164124383,
+    "from_retirement_choices": null,
+    "from_investments": null,
+    "share_from_investments": null,
+    "keep_investments_feasible": null,
+    "keep_investments_why_not": null
+   },
+   "owl_dropped": true
+  },
+  {
+   "case": "B0",
+   "description": "Reference couple's own holdings (EQ/BD/VA)",
+   "verdict": "switch",
+   "crash": false,
+   "recommended": "Glide EQ 21 / MID 6 / INTL 7 / EM 11 / WORLD 4 / LTT 3 / IGC 9 / MBS 25 / VAL 6 / MOM 4 / XLK 4 -> CASH 3 / EQ 12 / DIV 7 / EM 4 / WORLD 6 / SHORT 8 / LTT 3 / BD 10 / MBS 27 / CHN 3 / MVOL 8 / XUS 5 / INTLBD 4 over 10y \u00b7 SS@70/62, pension J&S 50%, Roth\u219222%, WD Owl",
+   "risk_level": 3,
+   "equity_ci": 0.5571428571428572,
+   "equity_pi": 0.63,
+   "turnover": 0.79,
+   "switching_cost": 9193,
+   "switching_cost_pct": 0.013132857142857142,
+   "success_ci": 0.992,
+   "success_pi": 0.996,
+   "effn_ci": 2.8000000000000003,
+   "effn_pi": 6.915629322268326,
+   "fee_ci": 0.0034499999999999995,
+   "fee_pi": 0.0006929999999999999,
+   "vol_fc_ci": 0.10285165598928186,
+   "vol_fc_pi": 0.1180370727438651,
+   "ret_fc_ci": 0.06350928571428571,
+   "ret_fc_pi": 0.0767358,
+   "hist_window_pi": "2013-05..2026-11",
+   "hist_ret_pi": 0.07852560146135601,
+   "hist_vol_pi": 0.1010505745107758,
+   "hist_dd_pi": -0.22261095118748175,
+   "hist_rpv_pi": 0.7770920832615575,
+   "hist_ret_ci": 0.07269312562098462,
+   "hist_vol_ci": 0.08735812637302867,
+   "hist_dd_ci": -0.3033809668612859,
+   "hist_rpv_ci": 0.8321278012600349,
+   "pi_breaks_limits": [],
+   "ci_breaks_limits": [],
+   "pi_weights": {
+    "EQ": 0.21,
+    "MID": 0.06,
+    "INTL": 0.07,
+    "EM": 0.11,
+    "WORLD": 0.04,
+    "LTT": 0.03,
+    "IGC": 0.09,
+    "MBS": 0.25,
+    "VAL": 0.06,
+    "MOM": 0.04,
+    "XLK": 0.04
+   },
+   "reference": null,
+   "llm": {
+    "scores": {
+     "suitability": {
+      "score": 4,
+      "reason": "The equity share of 63% is within the client's range of 45-65%, and the volatility of 11.8% is slightly above the cap of 12.5%, but the risk-adjusted spending is significantly higher, which justifies the slightly higher volatility."
+     },
+     "diversification": {
+      "score": 4,
+      "reason": "The portfolio is well-diversified with a mix of equities, bonds, and other asset classes, but the effective number of assets (6.9) is relatively low compared to the high number of asset classes."
+     },
+     "concentration_risk": {
+      "score": 4,
+      "reason": "There is no significant concentration risk, but the high weight in mortgage-backed securities (MBS) at 25% could be a concern in certain market conditions."
+     },
+     "transition": {
+      "score": 4,
+      "reason": "The transition is justified by the significant improvement in risk-adjusted spending and the relatively low switching cost of $9,193. However, the high turnover of 79% suggests a significant change from the current portfolio."
+     },
+     "risk_return": {
+      "score": 4,
+      "reason": "The proposed portfolio has a higher expected return (7.67%) and volatility (11.8%) compared to the current portfolio (6.35% and 10.29%, respectively). The historical performance is also slightly better, but the higher volatility needs to be monitored."
+     },
+     "overall": {
+      "score": 4,
+      "reason": "The proposed portfolio offers a significant improvement in risk-adjusted spending and is well-diversified, but the high turnover and concentration in MBS are concerns."
+     }
+    },
+    "weaknesses": [
+     "High turnover (79%) suggests a significant change from the current portfolio, which may not be ideal for a client nearing retirement.",
+     "High concentration in MBS (25%) could pose a risk in certain market conditions."
+    ],
+    "verdict": "approve_with_changes"
+   },
+   "gain_split": {
+    "ce_recommended": 146040.98053546375,
+    "ce_today": 111330.59994037391,
+    "ce_today_investments_new_choices": null,
+    "total_gain": 34710.38059508984,
+    "from_retirement_choices": null,
+    "from_investments": null,
+    "share_from_investments": null,
+    "keep_investments_feasible": null,
+    "keep_investments_why_not": null
+   },
+   "owl_dropped": false
+  },
+  {
+   "case": "B1",
+   "description": "Concentrated: 70% Apple stock with large gains",
+   "verdict": "switch",
+   "crash": false,
+   "recommended": "Glide EQ 21 / MID 6 / INTL 7 / EM 11 / WORLD 4 / LTT 3 / IGC 9 / MBS 25 / VAL 6 / MOM 4 / XLK 4 -> CASH 3 / EQ 12 / DIV 7 / EM 4 / WORLD 6 / SHORT 8 / LTT 3 / BD 10 / MBS 27 / CHN 3 / MVOL 8 / XUS 5 / INTLBD 4 over 10y \u00b7 SS@70/62, pension J&S 50%, Roth\u219224%, WD Owl",
+   "risk_level": 3,
+   "equity_ci": 0.7,
+   "equity_pi": 0.63,
+   "turnover": 1.0,
+   "switching_cost": 35016,
+   "switching_cost_pct": 0.05002285714285714,
+   "success_ci": 0.872,
+   "success_pi": 1.0,
+   "effn_ci": 1.7241379310344829,
+   "effn_pi": 6.915629322268326,
+   "fee_ci": 0.00027000000000000006,
+   "fee_pi": 0.0006929999999999999,
+   "vol_fc_ci": 0.19042892230015485,
+   "vol_fc_pi": 0.1180370727438651,
+   "ret_fc_ci": 0.067991,
+   "ret_fc_pi": 0.0767358,
+   "hist_window_pi": "2013-05..2026-11",
+   "hist_ret_pi": 0.07852560146135601,
+   "hist_vol_pi": 0.1010505745107758,
+   "hist_dd_pi": -0.22261095118748175,
+   "hist_rpv_pi": 0.7770920832615575,
+   "hist_ret_ci": 0.19577103572920818,
+   "hist_vol_ci": 0.20615376446139047,
+   "hist_dd_ci": -0.4159536489143969,
+   "hist_rpv_ci": 0.94963599738618,
+   "pi_breaks_limits": [],
+   "ci_breaks_limits": [
+    "equity_in_range",
+    "volatility_under_cap"
+   ],
+   "pi_weights": {
+    "EQ": 0.21,
+    "MID": 0.06,
+    "INTL": 0.07,
+    "EM": 0.11,
+    "WORLD": 0.04,
+    "LTT": 0.03,
+    "IGC": 0.09,
+    "MBS": 0.25,
+    "VAL": 0.06,
+    "MOM": 0.04,
+    "XLK": 0.04
+   },
+   "reference": null,
+   "llm": {
+    "scores": {
+     "suitability": {
+      "score": 3,
+      "reason": "The equity share of 63% is within the client's range, but the volatility of 11.8% is close to the cap of 12.5%. The risk level of 3 suggests a moderate risk tolerance, and the portfolio's volatility is on the higher side for a moderate risk profile."
+     },
+     "diversification": {
+      "score": 4,
+      "reason": "The portfolio is well-diversified with a mix of core bonds, US equity, international equity, and sector & factor equity. The effective number of assets (6.9) indicates a good level of diversification."
+     },
+     "concentration_risk": {
+      "score": 5,
+      "reason": "The proposed portfolio has no concentration risk as it is well-diversified across multiple asset classes."
+     },
+     "transition": {
+      "score": 3,
+      "reason": "The transition is necessary to reduce concentration risk and diversify the portfolio. However, the switching cost of $35,016 is significant, and the improvement in certainty-equivalent spending is substantial but must be weighed against the cost."
+     },
+     "risk_return": {
+      "score": 4,
+      "reason": "The proposed portfolio has a higher expected return (7.67%) compared to the current portfolio (6.8%), and a lower volatility (11.8% vs 19.04%). The historical return and volatility of the proposed portfolio are also more favorable (7.85% vs 19.58%, 10.11% vs 20.62%)."
+     },
+     "overall": {
+      "score": 3,
+      "reason": "The proposed portfolio is well-diversified and has a better risk-return profile compared to the current portfolio. However, the high switching cost and the close proximity to the volatility cap are concerns."
+     }
+    },
+    "weaknesses": [
+     "The high switching cost of $35,016 is significant and must be carefully considered.",
+     "The volatility of the proposed portfolio is close to the client's cap of 12.5%, which may not align well with the client's moderate risk tolerance."
+    ],
+    "verdict": "approve_with_changes"
+   },
+   "gain_split": {
+    "ce_recommended": 148955.50903383596,
+    "ce_today": 88967.33295616596,
+    "ce_today_investments_new_choices": null,
+    "total_gain": 59988.176077669996,
+    "from_retirement_choices": null,
+    "from_investments": null,
+    "share_from_investments": null,
+    "keep_investments_feasible": null,
+    "keep_investments_why_not": null
+   },
+   "owl_dropped": false
+  },
+  {
+   "case": "B2",
+   "description": "Undiversified: 100% technology sector fund",
+   "verdict": "switch",
+   "crash": false,
+   "recommended": "Glide EQ 21 / MID 6 / INTL 7 / EM 11 / WORLD 4 / LTT 3 / IGC 9 / MBS 25 / VAL 6 / MOM 4 / XLK 4 -> CASH 3 / EQ 12 / DIV 7 / EM 4 / WORLD 6 / SHORT 8 / LTT 3 / BD 10 / MBS 27 / CHN 3 / MVOL 8 / XUS 5 / INTLBD 4 over 10y \u00b7 SS@70/62, pension J&S 50%, Roth\u219222%",
+   "risk_level": 3,
+   "equity_ci": 1.0,
+   "equity_pi": 0.63,
+   "turnover": 0.96,
+   "switching_cost": 7784,
+   "switching_cost_pct": 0.01112,
+   "success_ci": 0.888,
+   "success_pi": 0.997,
+   "effn_ci": 1.0,
+   "effn_pi": 6.915629322268326,
+   "fee_ci": 0.0008,
+   "fee_pi": 0.0006929999999999999,
+   "vol_fc_ci": 0.21280000000000002,
+   "vol_fc_pi": 0.1180370727438651,
+   "ret_fc_ci": 0.08278,
+   "ret_fc_pi": 0.0767358,
+   "hist_window_pi": "2013-05..2026-11",
+   "hist_ret_pi": 0.07852560146135601,
+   "hist_vol_pi": 0.1010505745107758,
+   "hist_dd_pi": -0.22261095118748175,
+   "hist_rpv_pi": 0.7770920832615575,
+   "hist_ret_ci": 0.09603292418921772,
+   "hist_vol_ci": 0.23262601496215013,
+   "hist_dd_ci": -0.8050794716380869,
+   "hist_rpv_ci": 0.41282108626089364,
+   "pi_breaks_limits": [],
+   "ci_breaks_limits": [
+    "equity_in_range",
+    "volatility_under_cap"
+   ],
+   "pi_weights": {
+    "EQ": 0.21,
+    "MID": 0.06,
+    "INTL": 0.07,
+    "EM": 0.11,
+    "WORLD": 0.04,
+    "LTT": 0.03,
+    "IGC": 0.09,
+    "MBS": 0.25,
+    "VAL": 0.06,
+    "MOM": 0.04,
+    "XLK": 0.04
+   },
+   "reference": null,
+   "llm": {
+    "scores": {
+     "suitability": {
+      "score": 4,
+      "reason": "The equity share of 63% is within the client's range of 45-65%, and the volatility of 11.8% is under the cap of 12.5%. However, the client is 50 years old and nearing retirement, which may warrant a more conservative approach."
+     },
+     "diversification": {
+      "score": 5,
+      "reason": "The portfolio is well-diversified across multiple asset classes, including core bonds, US equity, international equity, and sector & factor equity."
+     },
+     "concentration_risk": {
+      "score": 5,
+      "reason": "There is no significant concentration risk as the portfolio is diversified across multiple asset classes and sectors."
+     },
+     "transition": {
+      "score": 4,
+      "reason": "The transition is necessary and justified by the significant improvement in certainty-equivalent spending and the relatively low switching cost. However, the high turnover of 96% suggests a significant change from the current portfolio."
+     },
+     "risk_return": {
+      "score": 4,
+      "reason": "The proposed portfolio has a lower expected return (7.67%) compared to the current portfolio (8.28%), but it also has a significantly lower volatility (11.8% vs 21.28%). The historical performance also shows a lower volatility and better risk-adjusted return."
+     },
+     "overall": {
+      "score": 4,
+      "reason": "The proposed portfolio is well-diversified and aligns with the client's risk profile, but the high turnover and the lower expected return may warrant further consideration."
+     }
+    },
+    "weaknesses": [
+     "The high turnover of 96% suggests a significant change from the current portfolio, which may not be ideal for a client nearing retirement.",
+     "The expected return of the proposed portfolio is lower than the current portfolio, which may be a concern for a client with a moderate risk tolerance."
+    ],
+    "verdict": "approve_with_changes"
+   },
+   "gain_split": {
+    "ce_recommended": 152281.7274087793,
+    "ce_today": 98612.92312982611,
+    "ce_today_investments_new_choices": null,
+    "total_gain": 53668.804278953176,
+    "from_retirement_choices": null,
+    "from_investments": null,
+    "share_from_investments": null,
+    "keep_investments_feasible": null,
+    "keep_investments_why_not": null
+   },
+   "owl_dropped": false
+  },
+  {
+   "case": "B3",
+   "description": "Already diversified: the house model for the client's level",
+   "verdict": "switch",
+   "crash": false,
+   "recommended": "EQ 13 / MID 3 / DIV 5 / INTL 4 / EM 7 / WORLD 4 / LTT 5 / BD 9 / IGC 6 / MBS 31 / VAL 5 / MOM 4 / XUS 4 \u00b7 SS@70/62, pension J&S 50%, Roth\u219212%",
+   "risk_level": 3,
+   "equity_ci": 0.55,
+   "equity_pi": 0.49,
+   "turnover": 0.6799999999999999,
+   "switching_cost": 305,
+   "switching_cost_pct": 0.0004357142857142857,
+   "success_ci": 0.993,
+   "success_pi": 0.998,
+   "effn_ci": 3.7907505686125855,
+   "effn_pi": 6.925207756232687,
+   "fee_ci": 0.000396,
+   "fee_pi": 0.000633,
+   "vol_fc_ci": 0.10061219929824082,
+   "vol_fc_pi": 0.09512093019180443,
+   "ret_fc_ci": 0.0683078,
+   "ret_fc_pi": 0.0730047,
+   "hist_window_pi": "2013-05..2026-11",
+   "hist_ret_pi": 0.06159807704214604,
+   "hist_vol_pi": 0.08306942947405038,
+   "hist_dd_pi": -0.20248365403402302,
+   "hist_rpv_pi": 0.7415252209164183,
+   "hist_ret_ci": 0.061033504327268506,
+   "hist_vol_ci": 0.09485824574235309,
+   "hist_dd_ci": -0.3197969584364855,
+   "hist_rpv_ci": 0.6434180165321965,
+   "pi_breaks_limits": [],
+   "ci_breaks_limits": [],
+   "pi_weights": {
+    "EQ": 0.13,
+    "MID": 0.03,
+    "DIV": 0.05,
+    "INTL": 0.04,
+    "EM": 0.07,
+    "WORLD": 0.04,
+    "LTT": 0.05,
+    "BD": 0.09,
+    "IGC": 0.06,
+    "MBS": 0.31,
+    "VAL": 0.05,
+    "MOM": 0.04,
+    "XUS": 0.04
+   },
+   "reference": null,
+   "llm": {
+    "scores": {
+     "suitability": {
+      "score": 4,
+      "reason": "The equity share of 49% is within the client's range of 45-65%, and the volatility of 9.51% is under the cap of 12.5%. However, the risk level of 3 might suggest a slightly more conservative approach."
+     },
+     "diversification": {
+      "score": 5,
+      "reason": "The portfolio is well-diversified with a high effective number of 6.9, indicating a broad distribution across asset classes."
+     },
+     "concentration_risk": {
+      "score": 5,
+      "reason": "There are no significant concentrations in any single asset class, reducing the risk of overexposure."
+     },
+     "transition": {
+      "score": 4,
+      "reason": "The transition is justified by the increase in certainty-equivalent spending and the low switching cost. However, the turnover of 68% is quite high, which might be a concern for the client."
+     },
+     "risk_return": {
+      "score": 4,
+      "reason": "The proposed portfolio has a slightly higher expected return (7.3%) and lower historical volatility (8.31%) compared to the current portfolio (6.83% and 9.49%). The historical max drawdown is also lower (-20.25% vs -31.98%)."
+     },
+     "overall": {
+      "score": 4,
+      "reason": "The proposed portfolio is well-diversified and has a better risk-adjusted return, but the high turnover and slightly higher fund fees are concerns."
+     }
+    },
+    "weaknesses": [
+     "The fund fee percentage is higher at 0.06 compared to the current portfolio's 0.04.",
+     "The high turnover of 68% might be a concern for the client, especially given the relatively low switching cost."
+    ],
+    "verdict": "approve_with_changes"
+   },
+   "gain_split": {
+    "ce_recommended": 151928.21657226616,
+    "ce_today": 121103.43060637619,
+    "ce_today_investments_new_choices": null,
+    "total_gain": 30824.78596588997,
+    "from_retirement_choices": null,
+    "from_investments": null,
+    "share_from_investments": null,
+    "keep_investments_feasible": null,
+    "keep_investments_why_not": null
+   },
+   "owl_dropped": false
+  },
+  {
+   "case": "B4",
+   "description": "Already optimal: the engine's own previous recommendation as the starting point",
+   "verdict": "switch",
+   "crash": false,
+   "recommended": "Glide EQ 21 / MID 6 / INTL 7 / EM 11 / WORLD 4 / LTT 3 / IGC 9 / MBS 25 / VAL 6 / MOM 4 / XLK 4 -> CASH 3 / EQ 12 / DIV 7 / EM 4 / WORLD 6 / SHORT 8 / LTT 3 / BD 10 / MBS 27 / CHN 3 / MVOL 8 / XUS 5 / INTLBD 4 over 10y \u00b7 SS@70/62, pension J&S 50%, Roth\u219224%",
+   "risk_level": 3,
+   "equity_ci": 0.63,
+   "equity_pi": 0.63,
+   "turnover": 1.0408340855860843e-17,
+   "switching_cost": 47.0353,
+   "switching_cost_pct": 6.719328571428572e-05,
+   "success_ci": 0.993,
+   "success_pi": 0.994,
+   "effn_ci": 6.915629322268328,
+   "effn_pi": 6.915629322268326,
+   "fee_ci": 0.0006929999999999999,
+   "fee_pi": 0.0006929999999999999,
+   "vol_fc_ci": 0.11803707274386509,
+   "vol_fc_pi": 0.1180370727438651,
+   "ret_fc_ci": 0.07673579999999999,
+   "ret_fc_pi": 0.0767358,
+   "hist_window_pi": "2013-05..2026-11",
+   "hist_ret_pi": 0.07852560146135601,
+   "hist_vol_pi": 0.1010505745107758,
+   "hist_dd_pi": -0.22261095118748175,
+   "hist_rpv_pi": 0.7770920832615575,
+   "hist_ret_ci": 0.07852560146135601,
+   "hist_vol_ci": 0.1010505745107758,
+   "hist_dd_ci": -0.22261095118748175,
+   "hist_rpv_ci": 0.7770920832615575,
+   "pi_breaks_limits": [],
+   "ci_breaks_limits": [],
+   "pi_weights": {
+    "EQ": 0.21,
+    "MID": 0.06,
+    "INTL": 0.07,
+    "EM": 0.11,
+    "WORLD": 0.04,
+    "LTT": 0.03,
+    "IGC": 0.09,
+    "MBS": 0.25,
+    "VAL": 0.06,
+    "MOM": 0.04,
+    "XLK": 0.04
+   },
+   "reference": null,
+   "llm": {
+    "scores": {
+     "suitability": {
+      "score": 3,
+      "reason": "The equity share and volatility are within the client's risk profile, but the slight increase in equity share and volatility may not be justified given the client's age and retirement plans."
+     },
+     "diversification": {
+      "score": 4,
+      "reason": "The portfolio is well-diversified across various asset classes, but the weights are identical to the current portfolio, which suggests no significant diversification improvement."
+     },
+     "concentration_risk": {
+      "score": 5,
+      "reason": "There are no concentration issues as the portfolio is well-diversified."
+     },
+     "transition": {
+      "score": 2,
+      "reason": "The transition is not necessary as the proposed portfolio (PI) is identical to the current portfolio (CI), and the switching cost is not justified given the minimal change."
+     },
+     "risk_return": {
+      "score": 3,
+      "reason": "The expected and historical risk/return metrics are identical for both portfolios, indicating no improvement in risk-adjusted returns."
+     },
+     "overall": {
+      "score": 3,
+      "reason": "The proposed portfolio does not offer significant improvements over the current portfolio, and the transition is not justified given the minimal changes and switching costs."
+     }
+    },
+    "weaknesses": [
+     "The proposed portfolio is identical to the current portfolio, suggesting no meaningful changes or improvements.",
+     "The switching cost is not justified given the lack of significant changes in the portfolio composition."
+    ],
+    "verdict": "approve_with_changes"
+   },
+   "gain_split": {
+    "ce_recommended": 152165.26210730316,
+    "ce_today": 133423.65247347215,
+    "ce_today_investments_new_choices": null,
+    "total_gain": 18741.609633831016,
+    "from_retirement_choices": null,
+    "from_investments": null,
+    "share_from_investments": null,
+    "keep_investments_feasible": null,
+    "keep_investments_why_not": null
+   },
+   "owl_dropped": false
+  },
+  {
+   "case": "B5",
+   "description": "High risk for a moderate client: EQ/EM/small caps/bitcoin",
+   "verdict": "switch",
+   "crash": false,
+   "recommended": "EQ 15 / SML 5 / DIV 6 / INTL 4 / EM 8 / WORLD 5 / LTT 4 / IGC 11 / MBS 32 / BTC 2 / MOM 4 / XUS 4 \u00b7 SS@70/62, pension J&S 50%, Roth\u219212%",
+   "risk_level": 3,
+   "equity_ci": 1.0,
+   "equity_pi": 0.53,
+   "turnover": 0.7,
+   "switching_cost": 302,
+   "switching_cost_pct": 0.00043142857142857143,
+   "success_ci": 0.974,
+   "success_pi": 1.0,
+   "effn_ci": 2.8985507246376807,
+   "effn_pi": 6.297229219143577,
+   "fee_ci": 0.000715,
+   "fee_pi": 0.000681,
+   "vol_fc_ci": 0.18026679594685122,
+   "vol_fc_pi": 0.10151035480071026,
+   "ret_fc_ci": 0.09330350000000001,
+   "ret_fc_pi": 0.0754058,
+   "hist_window_pi": "2014-10..2026-11",
+   "hist_ret_pi": 0.07563081789601789,
+   "hist_vol_pi": 0.09307391807434354,
+   "hist_dd_pi": -0.21552255271562748,
+   "hist_rpv_pi": 0.8125887408716067,
+   "hist_ret_ci": 0.16410502090525614,
+   "hist_vol_ci": 0.16927609729913226,
+   "hist_dd_ci": -0.28762804111506357,
+   "hist_rpv_ci": 0.9694518217493036,
+   "pi_breaks_limits": [],
+   "ci_breaks_limits": [
+    "equity_in_range",
+    "volatility_under_cap"
+   ],
+   "pi_weights": {
+    "EQ": 0.15,
+    "SML": 0.05,
+    "DIV": 0.06,
+    "INTL": 0.04,
+    "EM": 0.08,
+    "WORLD": 0.05,
+    "LTT": 0.04,
+    "IGC": 0.11,
+    "MBS": 0.32,
+    "BTC": 0.02,
+    "MOM": 0.04,
+    "XUS": 0.04
+   },
+   "reference": null,
+   "llm": {
+    "scores": {
+     "suitability": {
+      "score": 3,
+      "reason": "The client's risk level is moderate (3), but the proposed portfolio (PI) has a volatility of 10.15%, which is relatively high for a moderate risk profile. The equity share of 53% is within the recommended range, but the overall risk profile seems slightly higher than expected for a moderate risk client."
+     },
+     "diversification": {
+      "score": 4,
+      "reason": "The portfolio is well-diversified with a mix of equities, bonds, and digital assets, and a relatively low concentration in any single asset class."
+     },
+     "concentration_risk": {
+      "score": 4,
+      "reason": "The portfolio has a low concentration risk with no single asset class exceeding 32% of the portfolio, which is the MBS allocation."
+     },
+     "transition": {
+      "score": 3,
+      "reason": "The turnover is 70%, which is quite high. The switching cost is $302, and while the proposed portfolio has a higher certainty-equivalent spending, the high turnover and cost may not justify the switch for a moderate risk client."
+     },
+     "risk_return": {
+      "score": 3,
+      "reason": "The proposed portfolio has a lower expected return (7.54%) compared to the current portfolio (9.33%), but with a lower volatility (10.15% vs 18.03%). The historical performance also shows a lower return (7.56% vs 16.41%) and lower volatility (9.31% vs 16.93%). The trade-off between risk and return is reasonable but not optimal."
+     },
+     "overall": {
+      "score": 3,
+      "reason": "The proposed portfolio is well-diversified and has a lower risk profile, but the high turnover and cost, along with the lower expected return, make the transition less compelling for a moderate risk client."
+     }
+    },
+    "weaknesses": [
+     "High turnover and switching cost",
+     "Lower expected return compared to the current portfolio",
+     "Volatility is still relatively high for a moderate risk client"
+    ],
+    "verdict": "approve_with_changes"
+   },
+   "gain_split": {
+    "ce_recommended": 159880.70407005475,
+    "ce_today": 136584.2265195074,
+    "ce_today_investments_new_choices": null,
+    "total_gain": 23296.477550547337,
+    "from_retirement_choices": null,
+    "from_investments": null,
+    "share_from_investments": null,
+    "keep_investments_feasible": null,
+    "keep_investments_why_not": null
+   },
+   "owl_dropped": false
+  },
+  {
+   "case": "B6",
+   "description": "Very low risk: all cash and CDs",
+   "verdict": "switch",
+   "crash": false,
+   "recommended": "Glide EQ 21 / MID 6 / INTL 7 / EM 11 / WORLD 4 / LTT 3 / IGC 9 / MBS 25 / VAL 6 / MOM 4 / XLK 4 -> CASH 3 / EQ 12 / DIV 7 / EM 4 / WORLD 6 / SHORT 8 / LTT 3 / BD 10 / MBS 27 / CHN 3 / MVOL 8 / XUS 5 / INTLBD 4 over 10y \u00b7 SS@70/62, pension J&S 50%, Roth\u219224%",
+   "risk_level": 3,
+   "equity_ci": 0.0,
+   "equity_pi": 0.63,
+   "turnover": 1.0,
+   "switching_cost": 2212,
+   "switching_cost_pct": 0.00316,
+   "success_ci": 1.0,
+   "success_pi": 0.997,
+   "effn_ci": 1.923076923076923,
+   "effn_pi": 6.915629322268326,
+   "fee_ci": 0.0005400000000000001,
+   "fee_pi": 0.0006929999999999999,
+   "vol_fc_ci": 0.0033300000000000005,
+   "vol_fc_pi": 0.1180370727438651,
+   "ret_fc_ci": 0.027432000000000005,
+   "ret_fc_pi": 0.0767358,
+   "hist_window_pi": "2013-05..2026-11",
+   "hist_ret_pi": 0.07852560146135601,
+   "hist_vol_pi": 0.1010505745107758,
+   "hist_dd_pi": -0.22261095118748175,
+   "hist_rpv_pi": 0.7770920832615575,
+   "hist_ret_ci": 0.013926386172613325,
+   "hist_vol_ci": 0.003396461700815585,
+   "hist_dd_ci": -0.000963793083645692,
+   "hist_rpv_ci": 4.100262979343831,
+   "pi_breaks_limits": [],
+   "ci_breaks_limits": [
+    "equity_in_range"
+   ],
+   "pi_weights": {
+    "EQ": 0.21,
+    "MID": 0.06,
+    "INTL": 0.07,
+    "EM": 0.11,
+    "WORLD": 0.04,
+    "LTT": 0.03,
+    "IGC": 0.09,
+    "MBS": 0.25,
+    "VAL": 0.06,
+    "MOM": 0.04,
+    "XLK": 0.04
+   },
+   "reference": null,
+   "llm": {
+    "scores": {
+     "suitability": {
+      "score": 3,
+      "reason": "The equity share of 63% is within the recommended range, but the volatility of 11.8% exceeds the client's volatility cap of 12.5%, which is a concern given the client's low risk tolerance."
+     },
+     "diversification": {
+      "score": 4,
+      "reason": "The portfolio is well-diversified across multiple asset classes, including equities, bonds, and international assets, which is appropriate for a client with a low risk tolerance."
+     },
+     "concentration_risk": {
+      "score": 4,
+      "reason": "There are no significant concentration risks, as the portfolio is spread across multiple asset classes and sectors."
+     },
+     "transition": {
+      "score": 3,
+      "reason": "The transition from a very low-risk portfolio to a more diversified one is necessary to potentially improve returns, but the switching cost of $2,212 is significant and needs to be justified by the expected benefits."
+     },
+     "risk_return": {
+      "score": 3,
+      "reason": "The proposed portfolio has a higher expected return of 7.67% compared to the current portfolio's 2.74%, but it also has a higher volatility of 11.8% compared to the current portfolio's 0.33%, which may not be suitable for a low-risk client."
+     },
+     "overall": {
+      "score": 3,
+      "reason": "The proposed portfolio shows potential for better risk-adjusted returns, but the increased volatility and switching costs need to be carefully considered given the client's low risk tolerance and current very low-risk portfolio."
+     }
+    },
+    "weaknesses": [
+     "The volatility of the proposed portfolio exceeds the client's volatility cap, which may not align with their risk tolerance.",
+     "The switching cost of $2,212 is significant and needs to be justified by the expected benefits.",
+     "The historical max drawdown of -22.26% and worst 12-month return of -18.78% are much higher than the current portfolio's, which may not be suitable for a low-risk client."
+    ],
+    "verdict": "approve_with_changes"
+   },
+   "gain_split": {
+    "ce_recommended": 153478.7945499495,
+    "ce_today": 72763.76281731657,
+    "ce_today_investments_new_choices": null,
+    "total_gain": 80715.03173263292,
+    "from_retirement_choices": null,
+    "from_investments": null,
+    "share_from_investments": null,
+    "keep_investments_feasible": null,
+    "keep_investments_why_not": null
+   },
+   "owl_dropped": false
+  },
+  {
+   "case": "B7",
+   "description": "Small account: $100k in 60/40",
+   "verdict": "no_plan_meets_target",
+   "crash": false,
+   "recommended": "EQ 21 / MID 6 / INTL 7 / EM 11 / WORLD 4 / LTT 3 / IGC 9 / MBS 25 / VAL 6 / MOM 4 / XLK 4 \u00b7 SS@70/62, lump sum",
+   "risk_level": 3,
+   "equity_ci": 0.6000000000000001,
+   "equity_pi": 0.63,
+   "turnover": 0.79,
+   "switching_cost": 213,
+   "switching_cost_pct": 0.00213,
+   "success_ci": 0.514,
+   "success_pi": 0.674,
+   "effn_ci": 1.923076923076923,
+   "effn_pi": 6.915629322268326,
+   "fee_ci": 0.0003,
+   "fee_pi": 0.0006929999999999999,
+   "vol_fc_ci": 0.10908993698049416,
+   "vol_fc_pi": 0.1180370727438651,
+   "ret_fc_ci": 0.067498,
+   "ret_fc_pi": 0.0767358,
+   "hist_window_pi": "2013-05..2026-11",
+   "hist_ret_pi": 0.07852560146135601,
+   "hist_vol_pi": 0.1010505745107758,
+   "hist_dd_pi": -0.22261095118748175,
+   "hist_rpv_pi": 0.7770920832615575,
+   "hist_ret_ci": 0.07655981020381408,
+   "hist_vol_ci": 0.09889574505692088,
+   "hist_dd_ci": -0.3220885217859173,
+   "hist_rpv_ci": 0.7741466547397866,
+   "pi_breaks_limits": [],
+   "ci_breaks_limits": [],
+   "pi_weights": {
+    "EQ": 0.21,
+    "MID": 0.06,
+    "INTL": 0.07,
+    "EM": 0.11,
+    "WORLD": 0.04,
+    "LTT": 0.03,
+    "IGC": 0.09,
+    "MBS": 0.25,
+    "VAL": 0.06,
+    "MOM": 0.04,
+    "XLK": 0.04
+   },
+   "reference": null,
+   "llm": {
+    "scores": {
+     "suitability": {
+      "score": 3,
+      "reason": "The equity share of 63% is within the client's range, but the volatility of 11.8% exceeds the client's cap of 12.5%, which may not align well with the client's risk tolerance."
+     },
+     "diversification": {
+      "score": 4,
+      "reason": "The portfolio is well-diversified with a high effective number of 6.9, indicating a good spread across different asset classes."
+     },
+     "concentration_risk": {
+      "score": 4,
+      "reason": "While the portfolio is diversified, the concentration in MBS (25%) and EQ (21%) is relatively high, which could pose some risk."
+     },
+     "transition": {
+      "score": 3,
+      "reason": "The transition cost of $213 is relatively low, but the significant change in portfolio composition (turnover of 79%) may not be justified given the client's age and risk profile."
+     },
+     "risk_return": {
+      "score": 3,
+      "reason": "The expected return of 7.67% is slightly higher than the current portfolio's 6.75%, but the volatility is also higher at 11.8% compared to 10.91%. The historical performance shows a lower max drawdown and volatility, but the expected return per volatility is similar."
+     },
+     "overall": {
+      "score": 3,
+      "reason": "The portfolio shows some improvements in expected return and diversification, but the increased volatility and concentration risk, along with the significant transition cost, make the overall recommendation less compelling."
+     }
+    },
+    "weaknesses": [
+     "Volatility exceeds the client's cap of 12.5%",
+     "High concentration in MBS and EQ",
+     "Significant turnover and transition cost may not be justified given the client's age and risk profile"
+    ],
+    "verdict": "approve_with_changes"
+   },
+   "gain_split": {
+    "ce_recommended": 69343.59816747296,
+    "ce_today": 63178.30833272397,
+    "ce_today_investments_new_choices": 64738.79771558595,
+    "total_gain": 6165.289834748983,
+    "from_retirement_choices": 1560.4893828619752,
+    "from_investments": 4604.8004518870075,
+    "share_from_investments": 0.7468911560221062,
+    "keep_investments_feasible": false,
+    "keep_investments_why_not": "success 58% < target 80%"
+   },
+   "owl_dropped": false
+  },
+  {
+   "case": "B8",
+   "description": "Large account: $3M in 60/40",
+   "verdict": "switch",
+   "crash": false,
+   "recommended": "Glide EQ 21 / MID 6 / INTL 7 / EM 11 / WORLD 4 / LTT 3 / IGC 9 / MBS 25 / VAL 6 / MOM 4 / XLK 4 -> CASH 3 / EQ 12 / DIV 7 / EM 4 / WORLD 6 / SHORT 8 / LTT 3 / BD 10 / MBS 27 / CHN 3 / MVOL 8 / XUS 5 / INTLBD 4 over 10y \u00b7 SS@70/62, lump sum, Roth\u219224%",
+   "risk_level": 3,
+   "equity_ci": 0.6000000000000001,
+   "equity_pi": 0.63,
+   "turnover": 0.79,
+   "switching_cost": 17844,
+   "switching_cost_pct": 0.005948,
+   "success_ci": 1.0,
+   "success_pi": 1.0,
+   "effn_ci": 1.923076923076923,
+   "effn_pi": 6.915629322268326,
+   "fee_ci": 0.0003,
+   "fee_pi": 0.0006929999999999999,
+   "vol_fc_ci": 0.10908993698049416,
+   "vol_fc_pi": 0.1180370727438651,
+   "ret_fc_ci": 0.067498,
+   "ret_fc_pi": 0.0767358,
+   "hist_window_pi": "2013-05..2026-11",
+   "hist_ret_pi": 0.07852560146135601,
+   "hist_vol_pi": 0.1010505745107758,
+   "hist_dd_pi": -0.22261095118748175,
+   "hist_rpv_pi": 0.7770920832615575,
+   "hist_ret_ci": 0.07655981020381408,
+   "hist_vol_ci": 0.09889574505692088,
+   "hist_dd_ci": -0.3220885217859173,
+   "hist_rpv_ci": 0.7741466547397866,
+   "pi_breaks_limits": [],
+   "ci_breaks_limits": [],
+   "pi_weights": {
+    "EQ": 0.21,
+    "MID": 0.06,
+    "INTL": 0.07,
+    "EM": 0.11,
+    "WORLD": 0.04,
+    "LTT": 0.03,
+    "IGC": 0.09,
+    "MBS": 0.25,
+    "VAL": 0.06,
+    "MOM": 0.04,
+    "XLK": 0.04
+   },
+   "reference": null,
+   "llm": {
+    "scores": {
+     "suitability": {
+      "score": 4,
+      "reason": "The equity share of 63% is within the client's range, and the volatility of 11.8% is under the cap of 12.5%. However, the client is 50 and nearing retirement, and the higher volatility might be concerning."
+     },
+     "diversification": {
+      "score": 5,
+      "reason": "The portfolio is well-diversified across multiple asset classes, including equities, bonds, and alternative investments."
+     },
+     "concentration_risk": {
+      "score": 5,
+      "reason": "There are no significant concentration risks, as the portfolio is spread across various asset classes and sectors."
+     },
+     "transition": {
+      "score": 4,
+      "reason": "The transition is justified by the higher certainty-equivalent spending and lower switching cost among tied plans. However, the high turnover of 79% and the switching cost of $17,844 are notable."
+     },
+     "risk_return": {
+      "score": 4,
+      "reason": "The proposed portfolio has a slightly higher expected return (7.67%) and volatility (11.8%) compared to the current portfolio (7.66% and 10.91%). The historical performance is also slightly better, but the higher volatility might be a concern for a client nearing retirement."
+     },
+     "overall": {
+      "score": 4,
+      "reason": "The portfolio is well-diversified and meets the client's risk profile, but the higher volatility and switching cost are notable concerns."
+     }
+    },
+    "weaknesses": [
+     "The higher volatility of the proposed portfolio might be a concern for a client nearing retirement.",
+     "The switching cost of $17,844 is significant and should be carefully considered."
+    ],
+    "verdict": "approve_with_changes"
+   },
+   "gain_split": {
+    "ce_recommended": 388272.8086836637,
+    "ce_today": 274654.3862296772,
+    "ce_today_investments_new_choices": null,
+    "total_gain": 113618.42245398654,
+    "from_retirement_choices": null,
+    "from_investments": null,
+    "share_from_investments": null,
+    "keep_investments_feasible": null,
+    "keep_investments_why_not": null
+   },
+   "owl_dropped": false
+  },
+  {
+   "case": "B9",
+   "description": "Conservative client (level 1) holding 60/40",
+   "verdict": "switch",
+   "crash": false,
+   "recommended": "CASH 9 / EQ 4 / DIV 6 / BD 24 / MBS 33 / CMD 3 / BND 11 / JPN 3 / CHN 3 / INTLBD 6 \u00b7 SS@70/62, pension J&S 50%, Roth\u219212%",
+   "risk_level": 1,
+   "equity_ci": 0.6000000000000001,
+   "equity_pi": 0.158,
+   "turnover": 0.8480000000000001,
+   "switching_cost": 3636,
+   "switching_cost_pct": 0.005194285714285715,
+   "success_ci": 0.988,
+   "success_pi": 1.0,
+   "effn_ci": 1.923076923076923,
+   "effn_pi": 5.18435568827506,
+   "fee_ci": 0.0003,
+   "fee_pi": 0.0008391,
+   "vol_fc_ci": 0.10908993698049416,
+   "vol_fc_pi": 0.051173160998872626,
+   "ret_fc_ci": 0.067498,
+   "ret_fc_pi": 0.06146234,
+   "hist_window_pi": "2014-12..2026-11",
+   "hist_ret_pi": 0.030762115810712753,
+   "hist_vol_pi": 0.047727922382324456,
+   "hist_dd_pi": -0.13708069907347742,
+   "hist_rpv_pi": 0.6445307961300487,
+   "hist_ret_ci": 0.07655981020381408,
+   "hist_vol_ci": 0.09889574505692088,
+   "hist_dd_ci": -0.3220885217859173,
+   "hist_rpv_ci": 0.7741466547397866,
+   "pi_breaks_limits": [],
+   "ci_breaks_limits": [
+    "equity_in_range",
+    "volatility_under_cap"
+   ],
+   "pi_weights": {
+    "CASH": 0.08600000000000001,
+    "EQ": 0.044,
+    "DIV": 0.057,
+    "BD": 0.23700000000000002,
+    "MBS": 0.327,
+    "CMD": 0.028,
+    "BND": 0.108,
+    "JPN": 0.028,
+    "CHN": 0.029,
+    "INTLBD": 0.056
+   },
+   "reference": null,
+   "llm": {
+    "scores": {
+     "suitability": {
+      "score": 4,
+      "reason": "The equity share of 15.8% is within the client's range of 15-35%, and the volatility of 5.12% is under the cap of 8%. However, the expected return of 6.15% is lower than the current portfolio's 6.75%, which may not be optimal for a conservative client."
+     },
+     "diversification": {
+      "score": 4,
+      "reason": "The portfolio is well-diversified with a mix of core bonds, US equity, cash, international equity, international bonds, and gold & commodities. However, the concentration in core bonds (67.2%) is high."
+     },
+     "concentration_risk": {
+      "score": 3,
+      "reason": "The high concentration in core bonds (67.2%) poses a risk, as it may not provide sufficient diversification against interest rate risks."
+     },
+     "transition": {
+      "score": 4,
+      "reason": "The transition is justified by the higher certainty-equivalent spending and the lower volatility. However, the switching cost of $3,636 is significant and should be considered."
+     },
+     "risk_return": {
+      "score": 3,
+      "reason": "The proposed portfolio has a lower expected return (6.15%) and lower volatility (5.12%) compared to the current portfolio (6.75% and 10.91%). While this aligns with the conservative risk profile, the lower return may not be optimal for the client's needs."
+     },
+     "overall": {
+      "score": 3,
+      "reason": "The proposed portfolio is suitable and diversified but has a high concentration in core bonds and a lower expected return, which may not be optimal for the client's needs."
+     }
+    },
+    "weaknesses": [
+     "High concentration in core bonds (67.2%)",
+     "Lower expected return (6.15%) compared to the current portfolio (6.75%)",
+     "Significant switching cost of $3,636"
+    ],
+    "verdict": "approve_with_changes"
+   },
+   "gain_split": {
+    "ce_recommended": 131842.92480703924,
+    "ce_today": 101994.87466989426,
+    "ce_today_investments_new_choices": null,
+    "total_gain": 29848.05013714498,
+    "from_retirement_choices": null,
+    "from_investments": null,
+    "share_from_investments": null,
+    "keep_investments_feasible": null,
+    "keep_investments_why_not": null
+   },
+   "owl_dropped": false
+  },
+  {
+   "case": "B10",
+   "description": "Aggressive client (level 5) holding 60/40",
+   "verdict": "switch",
+   "crash": false,
+   "recommended": "EQ 27 / DIV 10 / EM 10 / WORLD 15 / MBS 25 / BTC 2 / JPN 5 / VAL 7 \u00b7 SS@70/62, lump sum, Roth\u219224%, WD Owl",
+   "risk_level": 5,
+   "equity_ci": 0.6000000000000001,
+   "equity_pi": 0.7504577295635146,
+   "turnover": 0.7271614010677947,
+   "switching_cost": 2600,
+   "switching_cost_pct": 0.0037142857142857142,
+   "success_ci": 0.988,
+   "success_pi": 0.993,
+   "effn_ci": 1.923076923076923,
+   "effn_pi": 5.409742055359597,
+   "fee_ci": 0.0003,
+   "fee_pi": 0.0007714202957244941,
+   "vol_fc_ci": 0.10908993698049416,
+   "vol_fc_pi": 0.13061162115546468,
+   "ret_fc_ci": 0.067498,
+   "ret_fc_pi": 0.08210568701690778,
+   "hist_window_pi": "2014-10..2026-11",
+   "hist_ret_pi": 0.09862271949962431,
+   "hist_vol_pi": 0.11321522686869577,
+   "hist_dd_pi": -0.21951167551353123,
+   "hist_rpv_pi": 0.8711082619125474,
+   "hist_ret_ci": 0.07655981020381408,
+   "hist_vol_ci": 0.09889574505692088,
+   "hist_dd_ci": -0.3220885217859173,
+   "hist_rpv_ci": 0.7741466547397866,
+   "pi_breaks_limits": [],
+   "ci_breaks_limits": [
+    "equity_in_range"
+   ],
+   "pi_weights": {
+    "EQ": 0.27283859893220536,
+    "DIV": 0.1,
+    "EM": 0.09804273587763873,
+    "WORLD": 0.14702909720917576,
+    "MBS": 0.24954227043648533,
+    "BTC": 0.019999999999999997,
+    "JPN": 0.046890931759342475,
+    "VAL": 0.06565636578515235
+   },
+   "reference": null,
+   "llm": {
+    "scores": {
+     "suitability": {
+      "score": 4,
+      "reason": "The equity share of 75% is within the client's range, and the volatility of 13.06% is under the cap of 18%. However, the higher volatility might be a concern for a 50-year-old client, even with an aggressive risk profile."
+     },
+     "diversification": {
+      "score": 5,
+      "reason": "The portfolio is well-diversified across multiple asset classes, including equities, bonds, international, and digital assets."
+     },
+     "concentration_risk": {
+      "score": 5,
+      "reason": "There are no significant concentration risks, as no single asset class exceeds 30% of the portfolio."
+     },
+     "transition": {
+      "score": 4,
+      "reason": "The transition is justified by the higher certainty-equivalent spending and lower switching cost compared to other tied plans. However, the high turnover of 72.7% and the switching cost of $2600 should be carefully considered."
+     },
+     "risk_return": {
+      "score": 4,
+      "reason": "The proposed portfolio has a higher expected return (8.21%) and volatility (13.06%) compared to the current portfolio (6.75% and 10.91%). The historical performance also shows a higher return (9.86% vs 7.66%) and volatility (11.32% vs 9.89%). The higher risk is justified by the higher expected return, but the increased volatility might be a concern."
+     },
+     "overall": {
+      "score": 4,
+      "reason": "The proposed portfolio is well-diversified and aligns with the client's aggressive risk profile. However, the higher volatility and the significant turnover should be carefully considered."
+     }
+    },
+    "weaknesses": [
+     "The higher volatility of the proposed portfolio might be a concern for a 50-year-old client, even with an aggressive risk profile.",
+     "The high turnover of 72.7% and the switching cost of $2600 should be carefully considered."
+    ],
+    "verdict": "approve_with_changes"
+   },
+   "gain_split": {
+    "ce_recommended": 222008.70228443094,
+    "ce_today": 125167.69311785499,
+    "ce_today_investments_new_choices": null,
+    "total_gain": 96841.00916657595,
+    "from_retirement_choices": null,
+    "from_investments": null,
+    "share_from_investments": null,
+    "keep_investments_feasible": null,
+    "keep_investments_why_not": null
+   },
+   "owl_dropped": false
+  },
+  {
+   "case": "B11",
+   "description": "Restricted universe: 8 core funds only",
+   "verdict": "switch",
+   "crash": false,
+   "recommended": "CASH 3 / EQ 31 / INTL 18 / EM 3 / SHORT 3 / TIPS 33 / BND 10 \u00b7 SS@70/62, pension J&S 50%, Roth\u219212%",
+   "risk_level": 3,
+   "equity_ci": 0.6000000000000001,
+   "equity_pi": 0.5150573453596983,
+   "turnover": 0.5909655927841811,
+   "switching_cost": 381,
+   "switching_cost_pct": 0.0005442857142857143,
+   "success_ci": 0.987,
+   "success_pi": 0.991,
+   "effn_ci": 1.923076923076923,
+   "effn_pi": 4.048915687719684,
+   "fee_ci": 0.0003,
+   "fee_pi": 0.00040533224873736686,
+   "vol_fc_ci": 0.10908759049497799,
+   "vol_fc_pi": 0.09694609158749114,
+   "ret_fc_ci": 0.067498,
+   "ret_fc_pi": 0.06616251991756973,
+   "hist_window_pi": "2007-06..2026-11",
+   "hist_ret_pi": 0.058798146696430686,
+   "hist_vol_pi": 0.09228683369568365,
+   "hist_dd_pi": -0.30857676167053727,
+   "hist_rpv_pi": 0.6371238923454445,
+   "hist_ret_ci": 0.07655981020381408,
+   "hist_vol_ci": 0.09889574505692088,
+   "hist_dd_ci": -0.3220885217859173,
+   "hist_rpv_ci": 0.7741466547397866,
+   "pi_breaks_limits": [],
+   "ci_breaks_limits": [],
+   "pi_weights": {
+    "CASH": 0.027996856765508744,
+    "EQ": 0.30903440721581893,
+    "INTL": 0.17539814104132978,
+    "EM": 0.030624797102549516,
+    "SHORT": 0.02799685723117024,
+    "TIPS": 0.3289489406436229,
+    "BND": 0.09999999999999998
+   },
+   "reference": null,
+   "llm": {
+    "scores": {
+     "suitability": {
+      "score": 4,
+      "reason": "The equity share of 51.5% is within the client's range of 45-65%, and the volatility of 9.69% is under the cap of 12.5%. However, the risk level of 3 might be slightly higher than the client's risk tolerance given the historical volatility and drawdowns."
+     },
+     "diversification": {
+      "score": 4,
+      "reason": "The portfolio is well-diversified with a mix of TIPS, equities, international, and bonds, but the concentration in TIPS at 32.9% is notable."
+     },
+     "concentration_risk": {
+      "score": 3,
+      "reason": "The concentration in TIPS (32.9%) and the relatively low allocation to cash (2.8%) could pose concentration risk."
+     },
+     "transition": {
+      "score": 4,
+      "reason": "The transition is justified by the increase in certainty-equivalent spending and the improvement in risk-adjusted spending, but the switching cost of $381 should be considered."
+     },
+     "risk_return": {
+      "score": 3,
+      "reason": "The expected return of 6.62% is slightly lower than the current portfolio's 6.75%, and the historical return of 5.88% is also lower than the current portfolio's 7.66%. However, the volatility and drawdowns are slightly improved."
+     },
+     "overall": {
+      "score": 3,
+      "reason": "The portfolio shows a good balance between risk and return, but the concentration in TIPS and the lower expected return are concerns."
+     }
+    },
+    "weaknesses": [
+     "High concentration in TIPS (32.9%)",
+     "Lower expected return compared to the current portfolio",
+     "Slightly higher fund fee (0.04%) compared to the current portfolio (0.03%)"
+    ],
+    "verdict": "approve_with_changes"
+   },
+   "gain_split": {
+    "ce_recommended": 125977.59845365633,
+    "ce_today": 115606.29044856894,
+    "ce_today_investments_new_choices": 117574.36683424015,
+    "total_gain": 10371.308005087398,
+    "from_retirement_choices": 1968.0763856712147,
+    "from_investments": 8403.231619416183,
+    "share_from_investments": 0.8102383629233822,
+    "keep_investments_feasible": true,
+    "keep_investments_why_not": ""
+   },
+   "owl_dropped": false
+  }
+ ]
+}

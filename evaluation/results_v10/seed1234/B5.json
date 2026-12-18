@@ -1,0 +1,231 @@
+{
+ "case": "B5",
+ "group": "stress",
+ "description": "High risk for a moderate client: EQ/EM/small caps/bitcoin",
+ "seconds": 243,
+ "engine_crash": null,
+ "seed": 1234,
+ "owl_dropped": null,
+ "gain_split": {
+  "ce_today": 138658.99218690977,
+  "total_gain": 23698.96952509426,
+  "from_retirement_choices": 2549.351753836905,
+  "from_investments": 21149.617771257355,
+  "share_from_investments": 0.8924277382129439,
+  "keep_investments_feasible": false,
+  "keep_investments_why_not": "volatility 18.0% > limit 12.5%"
+ },
+ "client": {
+  "age": 50,
+  "retirement_age": 60,
+  "spending": 64000,
+  "total": 700000.0,
+  "risk_level": 3,
+  "equity_range": [
+   0.45,
+   0.65
+  ],
+  "volatility_cap": 0.125
+ },
+ "engine": {
+  "verdict": "switch",
+  "recommended": "EQ 15 / SML 5 / DIV 6 / INTL 4 / EM 8 / WORLD 5 / LTT 4 / IGC 11 / MBS 32 / BTC 2 / MOM 4 / XUS 4 \u00b7 SS@70/62, pension J&S 50%, Roth\u219212%",
+  "retirement_choices": [
+   "Claim Social Security at 70; spouse claims at 62",
+   "Pension as a joint-and-50% survivor annuity",
+   "Roth conversions to top of 12% bracket"
+  ],
+  "ce_gain_vs_current": 0.17091548951364427,
+  "switching_cost": 302,
+  "success": 0.998,
+  "success_current": 0.972,
+  "n_tied": 1,
+  "reason": "It has the best risk-adjusted (certainty-equivalent) spending, and raises certainty-equivalent spending by $23,699/yr (17.1%) over the current portfolio.",
+  "scope": "both",
+  "risk_fit_volatility": 0.08328225388319613,
+  "tie_break": "risk_fit",
+  "gain_range_across_forecasts": {
+   "min": -0.01842305174260861,
+   "median": 0.12303738592773839,
+   "max": 0.4953572001821094
+  },
+  "history": {
+   "windows": [
+    {
+     "years": 1,
+     "n": 135,
+     "share_beating_current": 0.2222222222222222,
+     "median_rec": 0.09265725994664553,
+     "median_current": 0.18048731028697906,
+     "worst_drawdown_rec": -0.21783302594513365,
+     "worst_drawdown_current": -0.29103203926560806
+    },
+    {
+     "years": 3,
+     "n": 111,
+     "share_beating_current": 0.0,
+     "median_rec": 0.10455741933084006,
+     "median_current": 0.22064477708394992,
+     "worst_drawdown_rec": -0.2212114769067638,
+     "worst_drawdown_current": -0.37065096630625305
+    },
+    {
+     "years": 5,
+     "n": 87,
+     "share_beating_current": 0.0,
+     "median_rec": 0.07210895292575104,
+     "median_current": 0.18422397530662105,
+     "worst_drawdown_rec": -0.22123507276472065,
+     "worst_drawdown_current": -0.37066587031324294
+    },
+    {
+     "years": 10,
+     "n": 27,
+     "share_beating_current": 0.0,
+     "median_rec": 0.08887566081424114,
+     "median_current": 0.22025893349050651,
+     "worst_drawdown_rec": -0.22127763214938234,
+     "worst_drawdown_current": -0.37066587031324294
+    }
+   ],
+   "sharpe": {
+    "sharpe_recommended": 0.840044670454772,
+    "sharpe_current": 0.9533544380198125,
+    "difference": -0.11330976756504041,
+    "p_value": 0.281,
+    "significant_at_10pct": false,
+    "months": 146
+   }
+  },
+  "glide": false
+ },
+ "ci": {
+  "weights": {
+   "EQ": 0.5,
+   "EM": 0.25,
+   "SML": 0.15000000000000002,
+   "BTC": 0.09999999999999999
+  },
+  "equity_share": 1.0,
+  "buckets": {
+   "US equity": 0.65,
+   "International equity": 0.25,
+   "Digital assets": 0.1
+  },
+  "n_funds": 4,
+  "effective_n": 2.8985507246376807,
+  "largest_position": [
+   "EQ",
+   0.5
+  ],
+  "fund_fee": 0.000715,
+  "forecast": {
+   "expected_return": 0.09330350000000001,
+   "volatility": 0.18026679594685122
+  },
+  "history": {
+   "start": "2014-10",
+   "end": "2026-11",
+   "months": 146,
+   "annual_return": 0.16410502090525614,
+   "volatility": 0.16927609729913226,
+   "max_drawdown": -0.28762804111506357,
+   "worst_12m": -0.2442905237257924,
+   "return_per_vol": 0.9694518217493036
+  }
+ },
+ "pi": {
+  "weights": {
+   "EQ": 0.15,
+   "SML": 0.05,
+   "DIV": 0.06,
+   "INTL": 0.04,
+   "EM": 0.08,
+   "WORLD": 0.05,
+   "LTT": 0.04,
+   "IGC": 0.11,
+   "MBS": 0.32,
+   "BTC": 0.02,
+   "MOM": 0.04,
+   "XUS": 0.04
+  },
+  "equity_share": 0.53,
+  "buckets": {
+   "Core bonds": 0.47,
+   "US equity": 0.26,
+   "International equity": 0.21,
+   "Sector & factor equity": 0.04,
+   "Digital assets": 0.02
+  },
+  "n_funds": 12,
+  "effective_n": 6.297229219143577,
+  "largest_position": [
+   "MBS",
+   0.32
+  ],
+  "fund_fee": 0.000681,
+  "forecast": {
+   "expected_return": 0.0754058,
+   "volatility": 0.10151035480071026
+  },
+  "history": {
+   "start": "2014-10",
+   "end": "2026-11",
+   "months": 146,
+   "annual_return": 0.07563081789601789,
+   "volatility": 0.09307391807434354,
+   "max_drawdown": -0.21552255271562748,
+   "worst_12m": -0.192089439140122,
+   "return_per_vol": 0.8125887408716067
+  }
+ },
+ "turnover": 0.7,
+ "pi_compliance": {
+  "equity_in_range": true,
+  "volatility_under_cap": true,
+  "commodities_under_cap": true,
+  "gold_under_cap": true
+ },
+ "ci_compliance": {
+  "equity_in_range": false,
+  "volatility_under_cap": false,
+  "commodities_under_cap": true,
+  "gold_under_cap": true
+ },
+ "llm_review": {
+  "scores": {
+   "suitability": {
+    "score": 2,
+    "reason": "The portfolio recommends 53% equity, which is above the client's specified range of 45-65%, and includes high-risk assets like Bitcoin (2%) and small caps (5%). The client is 50 years old with retirement at 60, yet the risk level is set at 3 (moderate), suggesting a conservative profile. However, the recommended portfolio's volatility (10.15%) is well within the cap of 12.5%, but the equity allocation and asset mix are inconsistent with a moderate risk tolerance."
+   },
+   "diversification": {
+    "score": 3,
+    "reason": "The portfolio includes a wide range of asset classes including US equities, international equities, emerging markets, bonds (MBS), factor-based strategies (MOM), and digital assets. However, the inclusion of Bitcoin (2%) and small caps (5%) introduces significant non-traditional risk that may not be well diversified for a moderate-risk client."
+   },
+   "concentration_risk": {
+    "score": 3,
+    "reason": "While there is no single asset class dominating the portfolio, the inclusion of Bitcoin (2%) and small-cap equities (5%) introduces concentration risk in volatile, non-traditional assets. The portfolio also includes a significant allocation to MBS (32%), which may be considered concentrated if not properly diversified."
+   },
+   "transition": {
+    "score": 2,
+    "reason": "The engine claims a 17.1% increase in certainty-equivalent spending, but the switching cost is $302, and the historical performance of the recommended portfolio shows no consistent outperformance over the current one (e.g., 0% share beating current at 3, 5, and 10-year windows). The transition does not appear to be justified by strong evidence of improved risk-adjusted returns."
+   },
+   "risk_return": {
+    "score": 2,
+    "reason": "The recommended portfolio has a lower expected return (7.54%) compared to the current portfolio (9.33%), but also a lower volatility (10.15% vs. 18.03%). However, the Sharpe ratio of the recommended portfolio (0.84) is significantly lower than the current one (0.95), indicating worse risk-adjusted performance."
+   },
+   "overall": {
+    "score": 2,
+    "reason": "The portfolio fails to align with the client's moderate risk profile, especially given the high equity allocation and inclusion of volatile assets like Bitcoin. The transition is not clearly supported by historical or forecast data, and the risk-adjusted returns are inferior."
+   }
+  },
+  "weaknesses": [
+   "High equity allocation (53%) exceeds the client\u2019s specified range of 45-65% and is inconsistent with a moderate risk profile.",
+   "Inclusion of Bitcoin (2%) introduces significant non-traditional, high-volatility exposure inappropriate for a moderate-risk client.",
+   "Small-cap equity (5%) adds to concentration risk without clear diversification benefits.",
+   "MBS allocation at 32% may be overly concentrated and not well diversified.",
+   "No evidence of outperformance over the current portfolio in any time window, despite a claimed 17.1% spending gain."
+  ],
+  "verdict": "reject"
+ }
+}

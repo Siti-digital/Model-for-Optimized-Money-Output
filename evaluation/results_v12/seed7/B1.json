@@ -1,0 +1,221 @@
+{
+ "case": "B1",
+ "group": "stress",
+ "description": "Concentrated: 70% Apple stock with large gains",
+ "seconds": 97,
+ "engine_crash": null,
+ "seed": 7,
+ "owl_dropped": null,
+ "gain_split": {
+  "ce_today": 89467.71343361231,
+  "total_gain": 56438.47660315933,
+  "from_retirement_choices": 2347.919827419275,
+  "from_investments": 54090.55677574006,
+  "share_from_investments": 0.9583985966891274,
+  "keep_investments_feasible": false,
+  "keep_investments_why_not": "volatility 19.0% > limit 12.5%"
+ },
+ "client": {
+  "age": 50,
+  "retirement_age": 60,
+  "spending": 64000,
+  "total": 700000.0,
+  "risk_level": 3,
+  "equity_range": [
+   0.45,
+   0.65
+  ],
+  "volatility_cap": 0.125
+ },
+ "engine": {
+  "verdict": "switch",
+  "recommended": "EQ 8 / DIV 10 / WORLD 14 / BD 19 / MBS 35 / JPN 3 / MVOL 10 \u00b7 SS@70/62, pension J&S 50%, Roth\u219212%",
+  "retirement_choices": [
+   "Claim Social Security at 70; spouse claims at 62",
+   "Pension as a joint-and-50% survivor annuity",
+   "Roth conversions to top of 12% bracket"
+  ],
+  "ce_gain_vs_current": 0.6308250701526908,
+  "switching_cost": 35016,
+  "success": 1.0,
+  "success_current": 0.871,
+  "n_tied": 16,
+  "reason": "It has the best risk-adjusted (certainty-equivalent) spending (16 plans are statistically tied with it after the noise check; it is the one closest to the risk level at which this client's risk-adjusted spending peaks, volatility 8.6%), and raises certainty-equivalent spending by $56,438/yr (63.1%) over the current portfolio.",
+  "scope": "both",
+  "risk_fit_volatility": 0.08555315643027638,
+  "tie_break": "risk_fit",
+  "gain_range_across_forecasts": {
+   "min": 0.3436808933671902,
+   "median": 0.5752513677412876,
+   "max": 0.9312718415329384
+  },
+  "history": {
+   "windows": [
+    {
+     "years": 1,
+     "n": 152,
+     "share_beating_current": 0.11842105263157894,
+     "median_rec": 0.015029470545416923,
+     "median_current": 0.2097842071601086,
+     "worst_drawdown_rec": -0.21470232522193822,
+     "worst_drawdown_current": -0.23087890252724097
+    },
+    {
+     "years": 3,
+     "n": 128,
+     "share_beating_current": 0.0,
+     "median_rec": 0.037907757146700805,
+     "median_current": 0.1668883386296246,
+     "worst_drawdown_rec": -0.21470232522193822,
+     "worst_drawdown_current": -0.23087890252724097
+    },
+    {
+     "years": 5,
+     "n": 104,
+     "share_beating_current": 0.0,
+     "median_rec": 0.04256376680405338,
+     "median_current": 0.2111006088465035,
+     "worst_drawdown_rec": -0.2068716085459984,
+     "worst_drawdown_current": -0.23087890252724097
+    },
+    {
+     "years": 10,
+     "n": 44,
+     "share_beating_current": 0.0,
+     "median_rec": 0.04833777679052442,
+     "median_current": 0.19497353767800762,
+     "worst_drawdown_rec": -0.17727225521942536,
+     "worst_drawdown_current": -0.23087890252724097
+    }
+   ],
+   "sharpe": {
+    "sharpe_recommended": 0.8349117471342671,
+    "sharpe_current": 1.0574492090476428,
+    "difference": -0.22253746191337576,
+    "p_value": 0.331,
+    "significant_at_10pct": false,
+    "months": 163
+   }
+  },
+  "glide": false
+ },
+ "ci": {
+  "weights": {
+   "STK_AAPL": 0.7,
+   "CASH": 0.30000000000000004
+  },
+  "equity_share": 0.7,
+  "buckets": {
+   "Legacy & concentrated": 0.7,
+   "Cash": 0.3
+  },
+  "n_funds": 2,
+  "effective_n": 1.7241379310344829,
+  "largest_position": [
+   "STK_AAPL",
+   0.7
+  ],
+  "fund_fee": 0.00027000000000000006,
+  "forecast": {
+   "expected_return": 0.067991,
+   "volatility": 0.19042892230015485
+  },
+  "history": {
+   "start": "2007-06",
+   "end": "2026-11",
+   "months": 234,
+   "annual_return": 0.19577103572920818,
+   "volatility": 0.20615376446139047,
+   "max_drawdown": -0.4159536489143969,
+   "worst_12m": -0.4159536489143969,
+   "return_per_vol": 0.94963599738618
+  }
+ },
+ "pi": {
+  "weights": {
+   "EQ": 0.08263711343752421,
+   "DIV": 0.09999999999999999,
+   "WORLD": 0.14342120732131708,
+   "BD": 0.19211742791439115,
+   "MBS": 0.35,
+   "JPN": 0.032933328208204264,
+   "MVOL": 0.09889092311856328
+  },
+  "equity_share": 0.45788257208560884,
+  "buckets": {
+   "Core bonds": 0.5421,
+   "US equity": 0.1826,
+   "International equity": 0.1764,
+   "Sector & factor equity": 0.0989
+  },
+  "n_funds": 7,
+  "effective_n": 4.815293523608185,
+  "largest_position": [
+   "MBS",
+   0.35
+  ],
+  "fund_fee": 0.0006431887796964106,
+  "forecast": {
+   "expected_return": 0.07161501788676426,
+   "volatility": 0.08522230250141104
+  },
+  "history": {
+   "start": "2011-11",
+   "end": "2026-11",
+   "months": 181,
+   "annual_return": 0.06467000585108917,
+   "volatility": 0.06920083924413387,
+   "max_drawdown": -0.17325676987231242,
+   "worst_12m": -0.14445033985953282,
+   "return_per_vol": 0.9345263230542573
+  }
+ },
+ "turnover": 1.0,
+ "pi_compliance": {
+  "equity_in_range": true,
+  "volatility_under_cap": true,
+  "commodities_under_cap": true,
+  "gold_under_cap": true
+ },
+ "ci_compliance": {
+  "equity_in_range": false,
+  "volatility_under_cap": false,
+  "commodities_under_cap": true,
+  "gold_under_cap": true
+ },
+ "llm_review": {
+  "scores": {
+   "suitability": {
+    "score": 3,
+    "reason": "The proposed portfolio (PI) has an equity share of 45.8%, which is within the client's specified range of 45-65%, and volatility of 8.52% is below the cap of 12.5%. However, the client's current portfolio is heavily concentrated in Apple (70% equity), and while the PI reduces concentration, it still maintains a relatively high equity allocation for a 50-year-old nearing retirement age with a moderate risk tolerance (level 3). The PI's expected return of 7.16% vs. CI's 6.8% is slightly higher, but the client's risk profile suggests a more conservative approach might be warranted."
+   },
+   "diversification": {
+    "score": 4,
+    "reason": "The PI shows good diversification across asset classes including US equity (EQ), international equity (WORLD), bonds (BD, MBS), dividend stocks (DIV), and factor-based strategies (MVOL). However, the allocation to JPN (3.3%) and SS@70/62 pension strategy are relatively small components, and the portfolio still lacks broad exposure to sectors like utilities or real estate investment trusts (REITs) that could further enhance diversification."
+   },
+   "concentration_risk": {
+    "score": 4,
+    "reason": "While the PI significantly reduces concentration risk compared to the current portfolio (which is 70% Apple), it still contains some notable concentrations. For example, the allocation to MBS (35%) and BD (19.2%) are relatively high, and the inclusion of MVOL (9.9%) introduces factor exposure that may not be fully diversified across all risk factors."
+   },
+   "transition": {
+    "score": 3,
+    "reason": "The engine recommends switching based on a 63.1% increase in certainty-equivalent spending ($56,438/yr), but the switching cost is $35,016, which represents approximately 5% of the client's total portfolio value. The historical performance shows that the current portfolio has beaten the recommended one in most time windows (e.g., 10-year window shows 0% share beating current). Additionally, the Sharpe ratio of the current portfolio (1.057) is higher than the recommended one (0.835), indicating better risk-adjusted returns. The transition may not be justified given these factors."
+   },
+   "risk_return": {
+    "score": 4,
+    "reason": "The PI has a lower volatility (8.52%) and expected return (7.16%) compared to the current portfolio (volatility: 19.04%, return: 6.8%). Historically, the current portfolio had an annual return of 19.58% with a volatility of 20.62%, which is significantly higher than the PI's historical performance (6.47% annual return, 6.92% volatility). While the PI offers more stability, it also implies lower long-term growth potential."
+   },
+   "overall": {
+    "score": 3,
+    "reason": "The PI improves diversification and reduces concentration risk compared to the current portfolio, but the transition cost is substantial relative to the client's portfolio size. The expected return of the PI is only slightly higher than the CI, while its volatility is lower. However, the historical performance of the CI outperforms the PI in most time windows, suggesting that the switch may not be optimal for this client."
+   }
+  },
+  "weaknesses": [
+   "High allocation to MBS (35%) and BD (19.2%) may introduce concentration risk in fixed income.",
+   "Relatively low allocation to JPN (3.3%) and lack of REIT exposure limits geographic and sector diversification.",
+   "Switching cost ($35,016) is significant relative to the client's portfolio size (~5%).",
+   "Historical performance shows current portfolio outperforms recommended one in multiple time windows."
+  ],
+  "verdict": "approve_with_changes"
+ }
+}

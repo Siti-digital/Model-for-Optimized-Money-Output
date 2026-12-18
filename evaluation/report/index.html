@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio engine validation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE: formal validation memo, clinical, findings first
+   IDEA: an auditor's report: verdict table up front, evidence after
+   PICTURE: the reliability verdict table, then the study's own charts
+   COLOUR and TYPE: black on white, one green for pass and one red for not established; Inter
+   LAYOUT: single 760px column, sticky section links above 900px */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111214);--ink:light-dark(#141518,#e9eaee);--mute:light-dark(#5b5f69,#a2a6b0);--line:light-dark(#e3e4e8,#2b2d33);--soft:light-dark(#f6f7f9,#1a1b1f);--ok:light-dark(#0f7a43,#4fd18b);--no:light-dark(#b42318,#ff8a80);--warn:light-dark(#9a5b00,#f2b34c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+main{max-width:760px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,16px) 80px}
+h1{font-size:clamp(30px,5vw,42px);line-height:1.08;margin:0 0 14px;text-wrap:balance;letter-spacing:-.01em}
+h2{font-size:21px;line-height:1.25;margin:48px 0 10px;text-wrap:balance}
+p,li{max-width:70ch}.mute{color:var(--mute)}.small{font-size:14px}
+.lede{font-size:18px;color:var(--ink)}
+nav.scroll{display:flex;gap:6px;overflow-x:auto;padding:10px 0;margin:22px 0 4px;border-block:1px solid var(--line);background:var(--bg)}
+nav.scroll a{flex:none;font-size:14px;color:var(--mute);text-decoration:none;padding:6px 10px;border-radius:6px}
+nav.scroll a:hover,nav.scroll a:focus-visible{color:var(--ink);background:var(--soft)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:2}}
+html{scroll-padding-top:72px}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:14px 0 6px}
+th,td{text-align:left;padding:9px 10px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;font-size:13px;color:var(--mute)}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.verdict td:last-child{font-weight:600}
+.ok{color:var(--ok)}.no{color:var(--no)}.warn{color:var(--warn)}
+figure{margin:20px 0 8px}figure img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:8px;background:#fff}
+figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+.box{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:18px 0}
+.box p{margin:.3em 0}
+ol li,ul li{margin:.35em 0}
+code{font:14px/1.4 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+pre{overflow-x:auto;background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:14px;font-size:13px}
+.scroll{overflow-x:auto}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<main>
+<p class="mute small">Independent validation study · December 2026</p>
+<h1>The engine's maths and risk limits hold up; its client-specific choice is not yet shown to be good</h1>
+<p class="lede">We tested the proposed portfolios for 16 clients against exact solvers, a survey of 400 advisors, simple baselines and 19 years of real fund history. Three defects were found and fixed. What remains open is personalisation: 9 of 16 clients got the same portfolio, and on real history it does no better per unit of risk than a plain 60/40.</p>
+
+<table class="verdict stack">
+<thead><tr><th>Part of the engine</th><th>Evidence</th><th>Verdict</th></tr></thead>
+<tbody>
+<tr><td>Optimiser maths</td><td>Matches an exact solver on 5 public benchmarks to 1e-7</td><td class="ok">Reliable</td></tr>
+<tr><td>Risk limits</td><td>0 of 16 portfolios break a limit (after fix 2)</td><td class="ok">Reliable</td></tr>
+<tr><td>Verdict stability</td><td>8 of 8 clients keep their verdict under 3 sets of simulated futures</td><td class="ok">Reliable</td></tr>
+<tr><td>Portfolio stability</td><td>6 of 8 keep the same portfolio; 2 move by 32–52%</td><td class="warn">Mostly</td></tr>
+<tr><td>Best portfolio for this client</td><td>Within advisor norms, but generic, stock-heavy, and no better than 60/40 on history</td><td class="no">Not established</td></tr>
+</tbody></table>
+<p class="small mute">There is no independent ground truth for the right portfolio for a given client. Every comparison below is against a reference, not a correct answer. We built no reference portfolios and present none as ground truth.</p>
+
+<nav class="scroll" aria-label="Sections">
+<a href="#solver">Solver</a><a href="#survey">Advisors</a><a href="#history">History</a><a href="#changes">Unneeded changes</a><a href="#personal">Personalisation</a><a href="#stability">Stability</a><a href="#fixes">Fixes</a><a href="#ai">AI reviewer</a><a href="#weak">Weaknesses</a><a href="#plan">Plan</a><a href="#method">Method</a>
+</nav>
+
+<h2 id="solver">The optimiser solves its problem exactly</h2>
+<p>We used the OR-Library benchmarks (Hang Seng 31, DAX 85, FTSE 89, S&amp;P 98 and Nikkei 225 assets) and checked 15 frontier points each against quadprog, an exact convex solver. The engine's return shortfall was at most 3.5e-8 of the frontier's range. Its weights differed by at most 0.03%, and the minimum-variance portfolio matched to 0.16%.</p>
+<p>The only failures came from the point-solver at the degenerate minimum-variance end of each frontier. The engine computes that portfolio with a separate solve, which matches.</p>
+
+<h2 id="survey">Against 400 advisors: in range, but consistently high in stocks</h2>
+<figure><img src="survey_reference.png" alt="Engine stock share against the advisor mean and one standard deviation for four survey couples" width="1100" height="540"><figcaption>Center for Retirement Research survey (Aubry &amp; Yin 2025), Table 1: the same 65-year-old couple under four variations.</figcaption></figure>
+<div class="scroll"><table>
+<thead><tr><th>Case</th><th class="n">Engine</th><th class="n">Advisors</th><th class="n">z</th><th class="n">Percentile</th></tr></thead>
+<tbody>
+<tr><td>A1 moderate, $350k</td><td class="n">63%</td><td class="n">48% ± 18</td><td class="n">0.83</td><td class="n">80th</td></tr>
+<tr><td>A2 low risk as level 1</td><td class="n">34%</td><td class="n">30% ± 19</td><td class="n">0.21</td><td class="n">58th</td></tr>
+<tr><td>A3 low risk as level 2</td><td class="n">48%</td><td class="n">30% ± 19</td><td class="n">0.95</td><td class="n">83rd</td></tr>
+<tr><td>A4 with $1,000/mo pension</td><td class="n">63%</td><td class="n">44% ± 20</td><td class="n">0.95</td><td class="n">83rd</td></tr>
+</tbody></table></div>
+<p>All four are within one standard deviation and all four are above the mean. The pension does not move the engine: advisors cut stocks by 4 points, the engine gives the same 63%.</p>
+<p>The engine also says no plan meets this couple's spending target (best success rate 9%). That is arithmetically right: spending of $54k a year against $24k of Social Security means withdrawing $30k a year from $350k, an 8.6% rate. The advisors gave an allocation regardless.</p>
+
+<h2 id="history">On real history, the plans match 60/40 per unit of risk and fall less</h2>
+<figure><img src="history_return_per_vol.png" alt="Return per unit of volatility on real monthly history for current and proposed portfolios, with 60/40 and equal-weight baselines" width="1100" height="590"><figcaption>Monthly fund history to November 2026, net of fund fees. The all-cash starting portfolios (A1–A4, B6) score high only because their volatility is near zero.</figcaption></figure>
+<div class="scroll"><table>
+<thead><tr><th>Portfolio</th><th class="n">Return / volatility</th><th class="n">Worst fall</th></tr></thead>
+<tbody>
+<tr><td>Engine, moderate (9 clients)</td><td class="n">0.78</td><td class="n">−22%</td></tr>
+<tr><td>60/40 baseline</td><td class="n">0.77</td><td class="n">−32%</td></tr>
+<tr><td>Equal weight, 8 core funds</td><td class="n">0.58</td><td class="n">−23%</td></tr>
+<tr><td>Engine, conservative (A2, B9)</td><td class="n">0.64–0.68</td><td class="n">−14% to −19%</td></tr>
+<tr><td>Engine, aggressive (B10)</td><td class="n">0.87</td><td class="n">−22%</td></tr>
+</tbody></table></div>
+<p>For the client limited to the 8 core funds (B11), the plan scored 0.64 against 0.77 for what the client already held. The engine had claimed a 9% gain, most of it from the investments. One history cannot prove the engine better or worse, but it gives no sign that it is better.</p>
+
+<h2 id="changes">Portfolios that need no change</h2>
+<figure><img src="turnover.png" alt="Share of each portfolio traded by the engine" width="1100" height="540"><figcaption>B4 starts from the engine's own earlier recommendation and is now left untouched (0%).</figcaption></figure>
+<ul>
+<li><b>B4, the engine's own earlier plan:</b> before the fixes it traded 52% at $2,100 although an equally good plan cost $47; now it trades nothing.</li>
+<li><b>B3, the house model:</b> 68% traded at $305; on history the plan improved (0.64 → 0.74).</li>
+<li><b>Still wrong:</b> B4 is labelled “switch” with a +14% gain while nothing is traded. The gain comes from the retirement choices, and the label should say so.</li>
+</ul>
+
+<h2 id="personal">Personalisation: 8 distinct portfolios for 16 clients</h2>
+<p>12 clients are at risk level 3 and received 4 distinct portfolios. The same 63%-stock portfolio went to 9 of them: ages 50 and 65, $100k to $3M, starting from all cash, 100% one tech fund or 70% Apple. Only the risk level clearly changes the answer.</p>
+<figure><img src="gain_split.png" alt="Split of the claimed gain into retirement choices and investments for two clients" width="1100" height="560"><figcaption>The gain could be split for only 2 of 16 clients: only these had the engine's “keep the investments” alternative. In both, 75–81% came from the investments.</figcaption></figure>
+
+<h2 id="stability">Stability across simulated futures</h2>
+<figure><img src="seed_stability.png" alt="Largest difference between portfolios across three simulation seeds, per client" width="1100" height="500"><figcaption>Seeds 7, 42 and 1234. No verdict changed.</figcaption></figure>
+<p>Six clients got the same portfolio under every seed. B1 (70% Apple) moved by up to 52%, with stocks between 45% and 63%. B3 moved by 32%. In both, several plans are close, and the random futures decide among them.</p>
+
+<h2 id="fixes">Defects found and fixed</h2>
+<ol>
+<li><b>Crash:</b> the withdrawal optimiser crashed the run when the client's plan was infeasible (all four survey couples). The engine now drops that strategy, records why, and continues.</li>
+<li><b>Risk limits broken:</b> when no plan met the spending target, the fallback picked a plan outside the risk limits. A2 had 55% stocks and 10.1% volatility, against limits of 35% and 8%. It now picks the best plan within the limits (A2: 34%, 7.7%) and says spending, retirement date or savings must change.</li>
+<li><b>Costly tie-break:</b> ties between statistically equal plans went to a costly plan; they now go to the cheapest plan to switch to.</li>
+</ol>
+<p class="small mute">Regression tests in <code>tests/test_fallback_fixes.py</code>; the full suite of 165 tests passes.</p>
+
+<h2 id="ai">The AI reviewer is not evidence</h2>
+<p>A local language model reviewed each case. It approved 14 with changes and rejected 2 (A3, A4).</p>
+<p>Both rejections rested on the claim that the portfolio exceeded the volatility cap, and so did a warning on B6. Our own recheck shows none of the three does. For B4 it called a $47 switching cost “not justified”, when nothing was traded. Its scores are given no weight here.</p>
+
+<h2 id="weak">Weaknesses, most important first</h2>
+<ol>
+<li>Little personalisation: the plan barely responds to age, account size, a pension or the starting holdings.</li>
+<li>More stocks than advisors: the 80th–83rd advisor percentile for three of four survey couples.</li>
+<li>The in-model gain is not confirmed by real history: the plans match 60/40 per unit of risk, and B11 does worse.</li>
+<li>“Switch” can mean nothing is traded, and the gain could be split by source for only 2 of 16 cases.</li>
+<li>For 2 of 8 clients the plan depends on the random futures.</li>
+</ol>
+<div class="box"><p><b>Use it as:</b> a well-built, limit-respecting starting point for an advisor's review.</p><p><b>Not as:</b> a client-specific answer, until personalisation and the history gap are addressed.</p></div>
+
+<h2 id="plan">Plan to close the gaps</h2>
+<p><b>The main cause, found in the code:</b> within a risk level, plans are ranked by certainty-equivalent spending with a risk aversion fixed by that level. The consensus forecasts give stocks a large premium, so the riskiest candidate in the band nearly always wins. For every moderate client that is 11.8% volatility against the 12.5% cap, and 63% stocks against a 65% maximum. Age, wealth, pension and spending need only move the risk level, never the choice inside the band. This one cause explains both the identical portfolios and the high stock share.</p>
+<p>The four phases, their acceptance tests and the decisions needed are in <code>docs/IMPROVEMENT_PLAN.md</code>.</p>
+
+<h2 id="method">Method</h2>
+<div class="scroll"><table>
+<thead><tr><th>Question</th><th>Reference</th><th>Independent?</th></tr></thead>
+<tbody>
+<tr><td>Solver correct?</td><td>Exact QP on OR-Library benchmarks</td><td>Yes</td></tr>
+<tr><td>Stock share sensible?</td><td>CRR survey of 400 advisors; Morningstar at 65</td><td>Yes, but opinions</td></tr>
+<tr><td>Better than simple?</td><td>Equal weight; 60/40</td><td>Yes</td></tr>
+<tr><td>Good on real data?</td><td>Monthly fund history 2007–2026</td><td>Out-of-model, one path</td></tr>
+<tr><td>Limits respected?</td><td>Our own recheck from the policy</td><td>Yes</td></tr>
+<tr><td>Unneeded change?</td><td>Already-suitable starting points</td><td>Constructed</td></tr>
+<tr><td>Stable?</td><td>Seeds 7, 42, 1234</td><td>Internal only</td></tr>
+</tbody></table></div>
+<p>No public dataset pairs real client portfolios with expert replacements; the nine sources we assessed are listed in <code>evaluation/DATASETS.md</code>. All code is in <code>evaluation/</code>, separate from the engine, and the full write-up is <code>evaluation/REPORT.md</code>.</p>
+<pre>V=~/.local/share/momo-app/venv/bin/python
+$V evaluation/frontier_check.py
+$V evaluation/run_evaluation.py
+$V evaluation/run_evaluation.py --seed 7 --cases A1,A2,B0,B1,B3,B5,B9,B10
+$V evaluation/run_evaluation.py --llm-only
+$V evaluation/aggregate.py</pre>
+</main>
+</body>
+</html>

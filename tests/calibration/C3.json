@@ -1,0 +1,88 @@
+{
+  "id": "C3",
+  "title": "Taxable fund with mixed lots (one at a loss, one high basis, one very low basis); proposed: a low-cost ETF",
+  "why": "Sell the loss and high-basis lots (little or negative tax), keep the very low-basis lot (stepped up at death).",
+  "expected": {
+    "holding": "taxable:OLDIDX",
+    "verdict": [
+      "partial"
+    ]
+  },
+  "products_extra": [
+    {
+      "id": "OLDIDX",
+      "name": "Older large-cap index fund (0.20%)",
+      "category": "US equity",
+      "vehicle": "Mutual fund",
+      "representative_fund": "Generic 0.20% large-cap index fund",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expense_ratio": 0.002,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0111,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "assumptions": {
+        "method": "jpm",
+        "class": "us_large_cap"
+      },
+      "source": "calibration case"
+    }
+  ],
+  "target": {
+    "EQ": 1.0
+  },
+  "persona": {
+    "inflation": 0.024,
+    "filing_status": "married_joint",
+    "state": "CA",
+    "state_tax_rate": 0.093,
+    "max_volatility": 0.2,
+    "min_success_probability": 0.8,
+    "heir_tax_rate": 0.22,
+    "horizon_age": 95,
+    "risk_answers": null,
+    "equity_min": 0.0,
+    "equity_max": 1.0,
+    "max_commodity_weight": 0.1,
+    "max_gold_weight": 0.05,
+    "max_single_commodity_weight": 0.03,
+    "name": "C3 mixed lots",
+    "age": 72,
+    "retirement_age": 65,
+    "annual_spending_real": 40000,
+    "social_security_fra_benefit": 40000,
+    "ss_claim_age": 67,
+    "current_portfolio": [
+      {
+        "product_id": "OLDIDX",
+        "value": 600000,
+        "cost_basis": 240000,
+        "account": "taxable",
+        "lots": [
+          {
+            "value": 150000,
+            "basis": 190000,
+            "acquired": "2022-01-10"
+          },
+          {
+            "value": 150000,
+            "basis": 145000,
+            "acquired": "2021-06-01"
+          },
+          {
+            "value": 300000,
+            "basis": 30000,
+            "acquired": "1998-03-01"
+          }
+        ]
+      },
+      {
+        "product_id": "BD",
+        "value": 200000,
+        "cost_basis": 200000,
+        "account": "trad_ira"
+      }
+    ]
+  }
+}

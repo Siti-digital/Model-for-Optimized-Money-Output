@@ -1,0 +1,230 @@
+{
+ "case": "B0",
+ "group": "stress",
+ "description": "Reference couple's own holdings (EQ/BD/VA)",
+ "seconds": 125,
+ "engine_crash": null,
+ "seed": 7,
+ "owl_dropped": null,
+ "gain_split": {
+  "ce_today": 111962.0315377221,
+  "total_gain": 32756.208449271595,
+  "from_retirement_choices": 2528.7230401332345,
+  "from_investments": 30227.48540913836,
+  "share_from_investments": 0.9228017172973673,
+  "keep_investments_feasible": true,
+  "keep_investments_why_not": ""
+ },
+ "client": {
+  "age": 50,
+  "retirement_age": 60,
+  "spending": 64000,
+  "total": 700000,
+  "risk_level": 3,
+  "equity_range": [
+   0.45,
+   0.65
+  ],
+  "volatility_cap": 0.125
+ },
+ "engine": {
+  "verdict": "switch",
+  "recommended": "EQ 13 / MID 3 / DIV 5 / INTL 4 / EM 7 / WORLD 4 / LTT 5 / BD 9 / IGC 6 / MBS 31 / VAL 5 / MOM 4 / XUS 4 \u00b7 SS@70/62, pension J&S 50%, Roth\u219212%, WD Owl",
+  "retirement_choices": [
+   "Claim Social Security at 70; spouse claims at 62",
+   "Pension as a joint-and-50% survivor annuity",
+   "Roth conversions to top of 12% bracket",
+   "Withdrawals: 401(k)/IRA amounts from the Owl optimiser, then taxable, then Roth"
+  ],
+  "ce_gain_vs_current": 0.2925653277221521,
+  "switching_cost": 9919,
+  "success": 0.997,
+  "success_current": 0.991,
+  "n_tied": 11,
+  "reason": "It has the best risk-adjusted (certainty-equivalent) spending (11 plans are statistically tied with it after the noise check; it is the one closest to the risk level at which this client's risk-adjusted spending peaks, volatility 9.2%), and raises certainty-equivalent spending by $32,756/yr (29.3%) over the current portfolio.",
+  "scope": "both",
+  "risk_fit_volatility": 0.09185123264750096,
+  "tie_break": "risk_fit",
+  "gain_range_across_forecasts": {
+   "min": 0.10673768545659312,
+   "median": 0.27124969428138557,
+   "max": 0.52732274903906
+  },
+  "history": {
+   "windows": [
+    {
+     "years": 1,
+     "n": 152,
+     "share_beating_current": 0.07894736842105263,
+     "median_rec": 0.06264692372801128,
+     "median_current": 0.0977831480680249,
+     "worst_drawdown_rec": -0.21349510385411907,
+     "worst_drawdown_current": -0.20147071764055235
+    },
+    {
+     "years": 3,
+     "n": 128,
+     "share_beating_current": 0.0,
+     "median_rec": 0.05351465062376681,
+     "median_current": 0.07392501762126191,
+     "worst_drawdown_rec": -0.21349510385411907,
+     "worst_drawdown_current": -0.20199642128141437
+    },
+    {
+     "years": 5,
+     "n": 104,
+     "share_beating_current": 0.0,
+     "median_rec": 0.049528911219353655,
+     "median_current": 0.07596897635319722,
+     "worst_drawdown_rec": -0.20972734385041958,
+     "worst_drawdown_current": -0.20201003153792763
+    },
+    {
+     "years": 10,
+     "n": 44,
+     "share_beating_current": 0.0,
+     "median_rec": 0.050685525552653155,
+     "median_current": 0.07646977719967063,
+     "worst_drawdown_rec": -0.2050520075960618,
+     "worst_drawdown_current": -0.2020279698403049
+    }
+   ],
+   "sharpe": {
+    "sharpe_recommended": 0.7610541660061597,
+    "sharpe_current": 0.91599389266129,
+    "difference": -0.15493972665513034,
+    "p_value": 0.028,
+    "significant_at_10pct": true,
+    "months": 163
+   }
+  },
+  "glide": false
+ },
+ "ci": {
+  "weights": {
+   "EQ": 0.42857142857142855,
+   "BD": 0.35714285714285715,
+   "VA": 0.21428571428571427
+  },
+  "equity_share": 0.5571428571428572,
+  "buckets": {
+   "US equity": 0.4286,
+   "Core bonds": 0.3571,
+   "Annuities & insurance": 0.2143
+  },
+  "n_funds": 3,
+  "effective_n": 2.8000000000000003,
+  "largest_position": [
+   "EQ",
+   0.42857142857142855
+  ],
+  "fund_fee": 0.0034499999999999995,
+  "forecast": {
+   "expected_return": 0.06350928571428571,
+   "volatility": 0.10285165598928186
+  },
+  "history": {
+   "start": "2003-10",
+   "end": "2026-11",
+   "months": 278,
+   "annual_return": 0.07269312562098462,
+   "volatility": 0.08735812637302867,
+   "max_drawdown": -0.3033809668612859,
+   "worst_12m": -0.2587867472122145,
+   "return_per_vol": 0.8321278012600349
+  }
+ },
+ "pi": {
+  "weights": {
+   "EQ": 0.13,
+   "MID": 0.03,
+   "DIV": 0.05,
+   "INTL": 0.04,
+   "EM": 0.07,
+   "WORLD": 0.04,
+   "LTT": 0.05,
+   "BD": 0.09,
+   "IGC": 0.06,
+   "MBS": 0.31,
+   "VAL": 0.05,
+   "MOM": 0.04,
+   "XUS": 0.04
+  },
+  "equity_share": 0.49,
+  "buckets": {
+   "Core bonds": 0.51,
+   "US equity": 0.21,
+   "International equity": 0.19,
+   "Sector & factor equity": 0.09
+  },
+  "n_funds": 13,
+  "effective_n": 6.925207756232687,
+  "largest_position": [
+   "MBS",
+   0.31
+  ],
+  "fund_fee": 0.000633,
+  "forecast": {
+   "expected_return": 0.0730047,
+   "volatility": 0.09512093019180443
+  },
+  "history": {
+   "start": "2013-05",
+   "end": "2026-11",
+   "months": 163,
+   "annual_return": 0.06159807704214604,
+   "volatility": 0.08306942947405038,
+   "max_drawdown": -0.20248365403402302,
+   "worst_12m": -0.17722201467820708,
+   "return_per_vol": 0.7415252209164183
+  }
+ },
+ "turnover": 0.78,
+ "pi_compliance": {
+  "equity_in_range": true,
+  "volatility_under_cap": true,
+  "commodities_under_cap": true,
+  "gold_under_cap": true
+ },
+ "ci_compliance": {
+  "equity_in_range": true,
+  "volatility_under_cap": true,
+  "commodities_under_cap": true,
+  "gold_under_cap": true
+ },
+ "llm_review": {
+  "scores": {
+   "suitability": {
+    "score": 4,
+    "reason": "The proposed portfolio (PI) has an equity share of 49% which is within the client's specified range of 45-65%, and volatility of 9.51% is below the cap of 12.5%. However, the risk level is 3, and while the PI's risk-adjusted spending peaks at a volatility of 9.2%, the PI's actual volatility (9.51%) is slightly above that optimal point, suggesting a marginal over-allocation to risk."
+   },
+   "diversification": {
+    "score": 4,
+    "reason": "The portfolio shows good diversification across asset classes including US equity (EQ), international equity (INTL), emerging markets (EM), and various bond categories (BD, MBS, LTT). However, the inclusion of multiple factor/sector equity funds (MOM, VAL) and a high allocation to MBS (31%) may introduce some overlap in exposure and reduce clarity in diversification."
+   },
+   "concentration_risk": {
+    "score": 5,
+    "reason": "No significant concentration risk is evident. The portfolio is well-diversified across multiple asset classes, regions, and factors, with no single holding exceeding 10% of the total portfolio value."
+   },
+   "transition": {
+    "score": 3,
+    "reason": "The engine recommends switching with a gain of $32,756/year (29.3%), but the switching cost is $9,919, which is significant relative to the gain. The historical performance shows that the current portfolio outperforms the recommended one in most time windows, and the Sharpe ratio of the current portfolio (0.916) is higher than the recommended (0.761), indicating a potential overpayment for the switch."
+   },
+   "risk_return": {
+    "score": 3,
+    "reason": "The PI has a lower expected return (7.3%) compared to the CI (7.35%), but also a lower volatility (9.51% vs. 8.74%). However, the historical performance of the PI shows a lower annual return (6.16%) and higher max drawdown (-20.25%) than the CI (7.27%, -30.34%), indicating underperformance in real-world conditions."
+   },
+   "overall": {
+    "score": 3,
+    "reason": "While the PI meets the client's risk parameters, it does not significantly outperform the current portfolio in historical or expected returns, and the switching cost is high relative to the gain. The transition may not be justified given the marginal improvement in risk-adjusted returns."
+   }
+  },
+  "weaknesses": [
+   "High allocation to MBS (31%) which increases interest rate sensitivity and may not align with the client's retirement horizon.",
+   "Inclusion of multiple factor/sector equity funds (MOM, VAL) that could introduce overlap in exposure and complicate diversification.",
+   "Switching cost ($9,919) is significant relative to the gain ($32,756/year), raising questions about whether the change is economically justified.",
+   "Historical performance of PI shows lower returns and higher drawdowns compared to CI, despite a slightly higher volatility."
+  ],
+  "verdict": "approve_with_changes"
+ }
+}

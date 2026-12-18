@@ -1,0 +1,182 @@
+{
+ "case": "A4",
+ "group": "reference",
+ "description": "CRR with a $1,000/month pension, $275k",
+ "seconds": 118,
+ "engine_crash": null,
+ "seed": 42,
+ "owl_dropped": "Owl did not solve the case (status 'infeasible': No plan satisfies all the constraints. An input has to give: most often a bequest or a spending floor set higher than the assets can support.)",
+ "gain_split": {
+  "ce_recommended": 39936.33687136857,
+  "ce_today": 35748.72970724419,
+  "ce_today_investments_new_choices": null,
+  "total_gain": 4187.607164124383,
+  "from_retirement_choices": null,
+  "from_investments": null,
+  "share_from_investments": null,
+  "keep_investments_feasible": null,
+  "keep_investments_why_not": null
+ },
+ "client": {
+  "age": 65,
+  "retirement_age": 65,
+  "spending": 54000,
+  "total": 275000.0,
+  "risk_level": 3,
+  "equity_range": [
+   0.45,
+   0.65
+  ],
+  "volatility_cap": 0.125
+ },
+ "engine": {
+  "verdict": "no_plan_meets_target",
+  "recommended": "EQ 21 / MID 6 / INTL 7 / EM 11 / WORLD 4 / LTT 3 / IGC 9 / MBS 25 / VAL 6 / MOM 4 / XLK 4 \u00b7 SS@64/64, pension J&S 50%, WD fill 12%",
+  "retirement_choices": [
+   "Claim Social Security at 64; spouse claims at 64",
+   "Pension as a joint-and-50% survivor annuity",
+   "Withdrawals: 401(k)/IRA up to the top of the 12% bracket, then taxable, then Roth"
+  ],
+  "ce_gain_vs_current": 0.11714002702803168,
+  "switching_cost": 110,
+  "success": 0.111,
+  "success_current": 0.0,
+  "n_tied": 0,
+  "reason": "No plan keeps the money lasting to 90 in at least 80% of futures; the plan closest to the target within the client's risk limits is shown. Spending, retirement date or savings need to change to reach the target.",
+  "glide": false
+ },
+ "ci": {
+  "weights": {
+   "CASH": 1.0
+  },
+  "equity_share": 0.0,
+  "buckets": {
+   "Cash": 1.0
+  },
+  "n_funds": 1,
+  "effective_n": 1.0,
+  "largest_position": [
+   "CASH",
+   1.0
+  ],
+  "fund_fee": 0.0009,
+  "forecast": {
+   "expected_return": 0.03612,
+   "volatility": 0.00555
+  },
+  "history": {
+   "start": "2007-06",
+   "end": "2026-11",
+   "months": 234,
+   "annual_return": 0.01360431167870435,
+   "volatility": 0.005660769501359308,
+   "max_drawdown": -0.010411448424355596,
+   "worst_12m": -0.0024289788949694024,
+   "return_per_vol": 2.403261902014837
+  }
+ },
+ "pi": {
+  "weights": {
+   "EQ": 0.21,
+   "MID": 0.06,
+   "INTL": 0.07,
+   "EM": 0.11,
+   "WORLD": 0.04,
+   "LTT": 0.03,
+   "IGC": 0.09,
+   "MBS": 0.25,
+   "VAL": 0.06,
+   "MOM": 0.04,
+   "XLK": 0.04
+  },
+  "equity_share": 0.63,
+  "buckets": {
+   "Core bonds": 0.37,
+   "US equity": 0.27,
+   "International equity": 0.22,
+   "Sector & factor equity": 0.14
+  },
+  "n_funds": 11,
+  "effective_n": 6.915629322268326,
+  "largest_position": [
+   "MBS",
+   0.25
+  ],
+  "fund_fee": 0.0006929999999999999,
+  "forecast": {
+   "expected_return": 0.0767358,
+   "volatility": 0.1180370727438651
+  },
+  "history": {
+   "start": "2013-05",
+   "end": "2026-11",
+   "months": 163,
+   "annual_return": 0.07852560146135601,
+   "volatility": 0.1010505745107758,
+   "max_drawdown": -0.22261095118748175,
+   "worst_12m": -0.18781860904303993,
+   "return_per_vol": 0.7770920832615575
+  }
+ },
+ "turnover": 1.0,
+ "pi_compliance": {
+  "equity_in_range": true,
+  "volatility_under_cap": true,
+  "commodities_under_cap": true,
+  "gold_under_cap": true
+ },
+ "ci_compliance": {
+  "equity_in_range": false,
+  "volatility_under_cap": true,
+  "commodities_under_cap": true,
+  "gold_under_cap": true
+ },
+ "reference": {
+  "source": "CRR advisor survey 2025 (400 advisors), Table 1",
+  "mean": 0.44,
+  "sd": 0.2,
+  "no_stocks_share": 0.02,
+  "morningstar": null,
+  "engine_equity": 0.63,
+  "difference": 0.19,
+  "z": 0.95,
+  "advisor_percentile_normal": 0.8289438736915182,
+  "within_1sd": true,
+  "vs_morningstar": null,
+  "two_bucket_tvd": 0.19
+ },
+ "llm_review": {
+  "scores": {
+   "suitability": {
+    "score": 2,
+    "reason": "The equity share of 63% is within the client's range, but the volatility of 11.8% exceeds the client's volatility cap of 12.5%, indicating a higher risk than the client's profile suggests."
+   },
+   "diversification": {
+    "score": 4,
+    "reason": "The portfolio is well-diversified across multiple asset classes, including equities, international, and fixed income, which is appropriate for a diversified portfolio."
+   },
+   "concentration_risk": {
+    "score": 4,
+    "reason": "While the portfolio is diversified, the concentration in MBS (25%) and US equity (27%) could be considered high, but not excessively so given the client's risk profile."
+   },
+   "transition": {
+    "score": 2,
+    "reason": "The transition from a 100% cash portfolio to a diversified portfolio with a significant equity component is significant and may not be justified given the client's age and risk profile. The switching cost of $110 is relatively low, but the change in risk profile is substantial."
+   },
+   "risk_return": {
+    "score": 3,
+    "reason": "The expected return of 7.67% and volatility of 11.8% for the proposed portfolio are higher than the current portfolio's expected return of 3.61% and volatility of 0.56%, but the higher volatility may not be suitable for the client's risk profile."
+   },
+   "overall": {
+    "score": 2,
+    "reason": "The proposed portfolio does not align well with the client's risk profile and retirement goals. The high volatility and significant change in asset allocation may not be appropriate for a 65-year-old client with a low risk tolerance."
+   }
+  },
+  "weaknesses": [
+   "The volatility of the proposed portfolio exceeds the client's volatility cap.",
+   "The significant change in asset allocation from a 100% cash portfolio to a diversified portfolio with a high equity component may not be suitable for the client's risk profile.",
+   "The proposed portfolio's expected return and volatility are higher than the current portfolio, but the higher volatility may not be appropriate for the client's risk profile."
+  ],
+  "verdict": "reject"
+ }
+}

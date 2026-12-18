@@ -1,0 +1,371 @@
+{
+  "_note": "Every number the engine uses that has no data source. All are is_synthetic=true and are listed in every result's provenance block. Change a value here, never in src/.",
+  "assumptions": [
+    {
+      "id": "buyback_yield",
+      "value": 0.01,
+      "unit": "per year",
+      "is_synthetic": true,
+      "used_by": "cma.advanced equity (Grinold-Kroner)",
+      "rationale": "Net buyback yield of US large caps. S&P publishes gross buybacks but not a free official net series; 1% is a conservative mid-point of the commonly cited 0.5-2% range."
+    },
+    {
+      "id": "valuation_change",
+      "value": 0.0,
+      "unit": "per year",
+      "is_synthetic": true,
+      "used_by": "cma.advanced equity (Grinold-Kroner)",
+      "rationale": "Change in P/E assumed zero unless ENABLE_ACADEMIC=1 (then CAPE-based)."
+    },
+    {
+      "id": "real_growth_window_years",
+      "value": 30,
+      "unit": "years",
+      "is_synthetic": true,
+      "used_by": "cma.advanced equity",
+      "rationale": "Window for the BEA real GDP per capita growth average."
+    },
+    {
+      "id": "loss_given_default",
+      "value": 0.6,
+      "unit": "fraction",
+      "is_synthetic": true,
+      "used_by": "cma.advanced bonds",
+      "rationale": "Expected default loss = corporate OAS x this factor, as the brief specifies (spread x LGD). 0.6 = 40% recovery."
+    },
+    {
+      "id": "aggregate_corporate_share",
+      "value": 0.25,
+      "unit": "fraction",
+      "is_synthetic": true,
+      "used_by": "cma.advanced bonds",
+      "rationale": "Share of investment-grade corporates in a US aggregate bond fund (the rest Treasuries/agency MBS, no default loss)."
+    },
+    {
+      "id": "gold_real_return",
+      "value": 0.005,
+      "unit": "per year",
+      "is_synthetic": true,
+      "used_by": "cma.advanced gold",
+      "rationale": "Long-run real return of gold near zero; 0.5% used."
+    },
+    {
+      "id": "commodity_roll_return",
+      "value": -0.01,
+      "unit": "per year",
+      "is_synthetic": true,
+      "used_by": "cma.advanced commodities",
+      "rationale": "Futures roll (contango) drag on a broad commodity index."
+    },
+    {
+      "id": "crypto_scenario_low",
+      "value": -0.3,
+      "unit": "per year",
+      "is_synthetic": true,
+      "used_by": "cma.advanced crypto",
+      "rationale": "Crypto has no point forecast; scenario range only. The engine simulates at the T-bill rate and tests both ends of the range."
+    },
+    {
+      "id": "crypto_scenario_high",
+      "value": 0.3,
+      "unit": "per year",
+      "is_synthetic": true,
+      "used_by": "cma.advanced crypto",
+      "rationale": "Upper end of the crypto scenario range."
+    },
+    {
+      "id": "va_equity_share",
+      "value": 0.6,
+      "unit": "fraction",
+      "is_synthetic": true,
+      "used_by": "cma mapping VA",
+      "rationale": "Legacy variable annuity sub-accounts modelled as 60/40 equity/bond (matches products.json note)."
+    },
+    {
+      "id": "ci_cutoff",
+      "value": "2017-12-31",
+      "unit": "date",
+      "is_synthetic": true,
+      "used_by": "cma.simple, backtest",
+      "rationale": "Problem-statement design: the CI is formed as a normal firm would in 2018, with data up to 2017 only."
+    },
+    {
+      "id": "oil_volatility",
+      "value": 0.35,
+      "unit": "per year",
+      "is_synthetic": true,
+      "used_by": "cma mapping OIL",
+      "rationale": "No gated single-oil series is in the Yahoo list; WTI volatility from the commodities playbook (~35%)."
+    },
+    {
+      "id": "fixed_annuity_volatility",
+      "value": 0.0,
+      "unit": "per year",
+      "is_synthetic": true,
+      "used_by": "cma mapping FIXA",
+      "rationale": "Fixed annuity credits its contract rate; no market volatility (credit risk of the insurer not modelled)."
+    },
+    {
+      "id": "ledoit_wolf_target",
+      "value": "scaled identity",
+      "unit": "-",
+      "is_synthetic": true,
+      "used_by": "cma covariance",
+      "rationale": "Ledoit-Wolf (2004) shrinkage toward a scaled identity on standardised returns (shrinks correlations toward zero)."
+    },
+    {
+      "id": "bootstrap_block_months",
+      "value": [
+        36,
+        60
+      ],
+      "unit": "months",
+      "is_synthetic": true,
+      "used_by": "scenarios.bootstrap",
+      "rationale": "Block length drawn uniformly from 3-5 years (spec 1.6) to keep crash sequences and cross-asset timing."
+    },
+    {
+      "id": "garch_default",
+      "value": {
+        "alpha": 0.08,
+        "beta": 0.9
+      },
+      "unit": "-",
+      "is_synthetic": true,
+      "used_by": "scenarios.garch",
+      "rationale": "Used only when the arch fit fails or a product has no history; typical monthly equity GARCH(1,1) persistence."
+    },
+    {
+      "id": "heston",
+      "value": {
+        "kappa": 3.0,
+        "xi": 0.5,
+        "rho": -0.7
+      },
+      "unit": "annual",
+      "is_synthetic": true,
+      "used_by": "scenarios.heston",
+      "rationale": "Mean reversion 3/yr, vol of variance 0.5, leverage correlation -0.7: common equity-index calibrations. theta = CMA variance."
+    },
+    {
+      "id": "merton_jump",
+      "value": {
+        "lambda_per_year": 0.25,
+        "mean": -0.1,
+        "std": 0.08
+      },
+      "unit": "-",
+      "is_synthetic": true,
+      "used_by": "scenarios.merton",
+      "rationale": "One equity crash-type jump every ~4 years averaging -10%; diffusion vol reduced so total variance equals the CMA's."
+    },
+    {
+      "id": "t_copula_dof",
+      "value": 5,
+      "unit": "degrees of freedom",
+      "is_synthetic": true,
+      "used_by": "scenarios.t_copula",
+      "rationale": "nu=5 gives the joint fat tails (co-crashes) typical of multi-asset monthly returns."
+    },
+    {
+      "id": "regime_states",
+      "value": 2,
+      "unit": "states",
+      "is_synthetic": true,
+      "used_by": "scenarios.regime",
+      "rationale": "Calm / stress HMM fitted by EM on S&P 500 monthly total returns; volatility multipliers applied to every risky product."
+    },
+    {
+      "id": "nasdaq_dividend_yield",
+      "value": 0.007,
+      "unit": "per year",
+      "is_synthetic": true,
+      "used_by": "Nasdaq proxy (FRED NASDAQCOM price return + yield/12), Grinold-Kroner for NDX",
+      "rationale": "NASDAQCOM is a price index. QQQ/^IXIC failed the Yahoo gate, so total return = official FRED price return + an assumed 0.7% dividend yield (Nasdaq Composite has historically yielded about 0.6-1%)."
+    },
+    {
+      "id": "transaction_cost",
+      "value": 0.001,
+      "unit": "fraction of amount traded",
+      "is_synthetic": true,
+      "used_by": "backtest, funds switching cost",
+      "rationale": "Half bid-ask spread + market impact for liquid ETFs/mutual funds, 10 bp per trade (spec 3.7 1/2 s V)."
+    },
+    {
+      "id": "default_advisory_fee",
+      "value": 0.0,
+      "unit": "per year",
+      "is_synthetic": true,
+      "used_by": "backtest, funds TCO",
+      "rationale": "No advisory fee unless the persona sets one (options.advisory_fee_ci / advisory_fee_pi; the NY advisory-program persona uses 1% on the proposal). The client proposal shows the result at 0.25%, 0.5% and 1%."
+    },
+    {
+      "id": "decision_ce_hurdle",
+      "value": 0.02,
+      "unit": "relative gain",
+      "is_synthetic": true,
+      "used_by": "decision",
+      "rationale": "Spec 5.5: switch only if certainty-equivalent spending rises by at least 2%. Override with options.ce_hurdle."
+    },
+    {
+      "id": "decision_model_share",
+      "value": 0.8,
+      "unit": "share of scenario models",
+      "is_synthetic": true,
+      "used_by": "decision",
+      "rationale": "Spec 5.5: net benefit must be positive in at least 80% of scenario models."
+    },
+    {
+      "id": "decision_ruin_tolerance_se",
+      "value": 1.0,
+      "unit": "Monte Carlo standard errors",
+      "is_synthetic": true,
+      "used_by": "decision",
+      "rationale": "'Ruin not higher' allows one Monte Carlo standard error of the ruin estimate, so simulation noise alone cannot block or force a switch."
+    },
+    {
+      "id": "sensitivity_steps",
+      "value": {
+        "return_pp": 0.01,
+        "inflation_pp": 0.01,
+        "spending_rel": 0.1,
+        "fee_pp": 0.0025,
+        "state_tax_pp": 0.02,
+        "horizon_years": 5
+      },
+      "unit": "-",
+      "is_synthetic": true,
+      "used_by": "decision.sensitivity",
+      "rationale": "One realistic step per input (spec 6, tornado)."
+    },
+    {
+      "id": "milp",
+      "value": {
+        "alpha": 0.95,
+        "lambda": 1.0,
+        "lambda_from_gamma": true,
+        "scenarios": 800,
+        "fixed_cost_per_holding": 25.0,
+        "min_horizon_years": 10,
+        "max_product_weight": 0.5
+      },
+      "unit": "-",
+      "is_synthetic": true,
+      "used_by": "optimizer_cvar.mean_cvar_milp",
+      "rationale": "CVaR at 95%; risk weight lambda = max(1, gamma - 1) from the persona's risk aversion; 800 scenarios (HiGHS solves in under a second); a $25 fixed ticket cost per holding touched; buy-and-hold horizon = years to retirement but at least 10; no product above 50% of the portfolio (concentration limit, Reg BI suitability) and equity within the playbook's age band."
+    },
+    {
+      "id": "bl_market_weights",
+      "value": {
+        "equity": 0.6,
+        "bond": 0.4
+      },
+      "unit": "-",
+      "is_synthetic": true,
+      "used_by": "optimizer_cvar.black_litterman",
+      "rationale": "Equilibrium (prior) weights for Black-Litterman: a 60/40 market portfolio split over the proxies in each class; delta 2.5, tau 0.05 (He-Litterman)."
+    },
+    {
+      "id": "crra_gamma_by_max_volatility",
+      "value": [
+        [
+          0.08,
+          5.0
+        ],
+        [
+          0.12,
+          3.0
+        ],
+        [
+          1.0,
+          2.0
+        ]
+      ],
+      "unit": "[vol ceiling, gamma]",
+      "is_synthetic": true,
+      "used_by": "risk CE spending, decision hurdle",
+      "rationale": "Last of four rules for risk aversion (src/risk.crra_for), used only when the earlier ones do not apply: (1) the persona's own crra_gamma; (2) the questionnaire risk level 1-5 -> 5 / 4 / 3 / 2.5 / 2 (interpolated on the average answer); (3) the stated tolerance conservative / moderate / aggressive -> 5 / 3 / 2 (what the five personas use); (4) this volatility band: <= 8% -> 5, <= 12% -> 3, else 2."
+    },
+    {
+      "id": "ruin_target_for_sustainable_spending",
+      "value": 0.1,
+      "unit": "probability",
+      "is_synthetic": true,
+      "used_by": "risk.sustainable_spending",
+      "rationale": "Spec 2: highest spending with P(ruin) <= 10%."
+    },
+    {
+      "id": "inflation_ar1_window_start",
+      "value": "1990-01-31",
+      "unit": "date",
+      "is_synthetic": true,
+      "used_by": "scenarios.inflation_ar1",
+      "rationale": "AR(1) of annual CPI-U inflation (BLS) estimated from this date; mean set to T10YIE breakeven."
+    },
+    {
+      "id": "crra_gamma_by_risk_level",
+      "value": {
+        "1": 5.0,
+        "2": 4.0,
+        "3": 3.0,
+        "4": 2.5,
+        "5": 2.0
+      },
+      "unit": "gamma",
+      "is_synthetic": true,
+      "used_by": "risk CE spending (src/risk.py CRRA_BY_LEVEL)",
+      "rationale": "Risk aversion by questionnaire risk level; see crra_gamma_by_max_volatility for the full order of rules."
+    },
+    {
+      "id": "crra_gamma_by_tolerance",
+      "value": {
+        "conservative": 5.0,
+        "moderate": 3.0,
+        "aggressive": 2.0
+      },
+      "unit": "gamma",
+      "is_synthetic": true,
+      "used_by": "risk CE spending (src/risk.py CRRA_BY_TOLERANCE)",
+      "rationale": "Risk aversion by stated risk tolerance; the five personas use this rule."
+    },
+    {
+      "id": "inflation_model",
+      "value": {
+        "mean": "T10YIE breakeven (about 2.5%)",
+        "volatility": 0.0187,
+        "persistence": 0.72
+      },
+      "unit": "per year",
+      "is_synthetic": false,
+      "used_by": "engine inflation paths",
+      "rationale": "Yearly inflation is random around the 10-year breakeven, AR(1) fitted to BLS CPI-U from 1990 (see inflation_ar1_window_start), correlated with returns."
+    },
+    {
+      "id": "simulation_paths",
+      "value": {
+        "main_run": 2000,
+        "per_return_model_rows": 1000,
+        "convergence_check": [
+          500,
+          1000,
+          2000,
+          4000
+        ],
+        "seed": 42,
+        "antithetic": true
+      },
+      "unit": "futures",
+      "is_synthetic": true,
+      "used_by": "engine, results file",
+      "rationale": "2,000 paired (antithetic) futures for each analysis; the results-file rows re-run each of eight return models on 1,000 fresh futures. Fixed seed: results are reproducible."
+    },
+    {
+      "id": "mortality_table",
+      "value": "IRS 2026 mortality tables (Notice 2025-40), dataset/irs_mortality_2026.csv",
+      "unit": "q(x)",
+      "is_synthetic": false,
+      "used_by": "couples (first death per future), annuity pricing",
+      "rationale": "Official IRS table for 2026; unisex fallback when sex is not given."
+    }
+  ]
+}

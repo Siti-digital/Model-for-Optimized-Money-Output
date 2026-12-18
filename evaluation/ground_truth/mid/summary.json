@@ -1,0 +1,715 @@
+{
+ "engine_run": "runs_v12",
+ "stock_share": {
+  "n": 39,
+  "mean_abs_gap_pts": 11.5,
+  "median_abs_gap_pts": 10.0,
+  "mean_signed_gap_pts (published - engine)": 5.1,
+  "within_5_pts": 12,
+  "within_10_pts": 20,
+  "within_15_pts": 32,
+  "published_above_engine": 25,
+  "published_below_engine": 12,
+  "published_inside_engine_band": 16,
+  "published_above_band": 7,
+  "published_below_band": 4,
+  "n_with_band": 27,
+  "engine_at_band_floor": 16,
+  "weak_excluded": [
+   "KW-001",
+   "KW-002",
+   "RIJ-001",
+   "RIJ-006"
+  ],
+  "groups": {
+   "RIJ-A&L": [
+    "RIJ-002",
+    "RIJ-003",
+    "RIJ-004",
+    "RIJ-005"
+   ],
+   "RIJ-Knestor": [
+    "RIJ-006",
+    "RIJ-007"
+   ]
+  },
+  "complete_cases": {
+   "n": 17,
+   "mean_abs_gap_pts": 10.6
+  },
+  "partial_cases": {
+   "n": 20,
+   "mean_abs_gap_pts": 13.1
+  },
+  "mean_abs_gap_if_engine_picked_best_point_in_its_band_pts": 3.4,
+  "by_age_signed_gap_pts": {
+   "50-59": {
+    "n": 8,
+    "mean": 1.7
+   },
+   "60-64": {
+    "n": 11,
+    "mean": 8.0
+   },
+   "65+": {
+    "n": 5,
+    "mean": 8.2
+   },
+   "<50": {
+    "n": 5,
+    "mean": 14.7
+   }
+  }
+ },
+ "pick": "mid",
+ "annuity_chosen": [
+  "EC-001",
+  "EC-003",
+  "FFN-001",
+  "HP-001",
+  "KW-001",
+  "KW-002",
+  "MC-004",
+  "MM-022",
+  "MM-028",
+  "MM3-002",
+  "PLAN-002",
+  "SA-005",
+  "SA-013",
+  "SA-015",
+  "SA-022",
+  "SA-024",
+  "SA-025",
+  "SA-055",
+  "TP-001",
+  "TP-003",
+  "TP-006",
+  "TP-007",
+  "VG-003",
+  "VG-007",
+  "VG-008",
+  "VG-009",
+  "VG-010"
+ ],
+ "n_engine_runs": 89,
+ "allocation_split": {
+  "n": 22,
+  "mean_share_to_move_pts": 15.9,
+  "median_share_to_move_pts": 13.6,
+  "mean_gap_pts": {
+   "stocks": 5.3,
+   "bonds": -9.2,
+   "cash": 2.6,
+   "other": 1.3
+  },
+  "cases": [
+   [
+    "MM-005",
+    0.1068
+   ],
+   [
+    "MM-013",
+    0.1692
+   ],
+   [
+    "MM-014",
+    0.235
+   ],
+   [
+    "MM-018",
+    0.0767
+   ],
+   [
+    "PLAN-002",
+    0.0941
+   ],
+   [
+    "FB-003",
+    0.45
+   ],
+   [
+    "MC-003",
+    0.06
+   ],
+   [
+    "MC-004",
+    0.25
+   ],
+   [
+    "MC-007",
+    0.2
+   ],
+   [
+    "MM3-002",
+    0.2
+   ],
+   [
+    "MM3-003",
+    0.0316
+   ],
+   [
+    "MM3-006",
+    0.24
+   ],
+   [
+    "MM3-012",
+    0.1349
+   ],
+   [
+    "MM3-014",
+    0.025
+   ],
+   [
+    "EC-003",
+    0.1365
+   ],
+   [
+    "ERA-001",
+    0.345
+   ],
+   [
+    "MJ-001",
+    0.0767
+   ],
+   [
+    "RIJ-002",
+    0.07
+   ],
+   [
+    "RIJ-003",
+    0.24
+   ],
+   [
+    "RIJ-004",
+    0.26
+   ],
+   [
+    "RIJ-005",
+    0.06
+   ],
+   [
+    "RIJ-007",
+    0.0457
+   ]
+  ]
+ },
+ "social_security": {
+  "n": 35,
+  "mean_abs_years": 2.18,
+  "median_abs_years": 2,
+  "within_1_year": 15,
+  "exact": 11,
+  "couples": 24,
+  "couples_published_same_age": 11,
+  "couples_engine_same_age": 2,
+  "cases": [
+   {
+    "case_id": "KIP-001",
+    "published": [
+     67,
+     67
+    ],
+    "engine": [
+     62,
+     70
+    ],
+    "mean_abs_years": 4,
+    "compare": "pair (sorted)",
+    "published_same_age_couple": true,
+    "engine_same_age_couple": false
+   },
+   {
+    "case_id": "MM-014",
+    "published": [
+     66,
+     null
+    ],
+    "engine": [
+     66,
+     67
+    ],
+    "mean_abs_years": 0,
+    "compare": "primary only",
+    "published_same_age_couple": false,
+    "engine_same_age_couple": true
+   },
+   {
+    "case_id": "SA-012",
+    "published": [
+     70,
+     null
+    ],
+    "engine": [
+     70,
+     null
+    ],
+    "mean_abs_years": 0,
+    "compare": "pair (sorted)",
+    "published_same_age_couple": false,
+    "engine_same_age_couple": false
+   },
+   {
+    "case_id": "FB-001",
+    "published": [
+     66,
+     62
+    ],
+    "engine": [
+     70,
+     62
+    ],
+    "mean_abs_years": 2,
+    "compare": "pair (sorted)",
+    "published_same_age_couple": false,
+    "engine_same_age_couple": false
+   },
+   {
+    "case_id": "FB-002",
+    "published": [
+     66,
+     62
+    ],
+    "engine": [
+     70,
+     62
+    ],
+    "mean_abs_years": 2,
+    "compare": "pair (sorted)",
+    "published_same_age_couple": false,
+    "engine_same_age_couple": false
+   },
+   {
+    "case_id": "FB-003",
+    "published": [
+     70,
+     70
+    ],
+    "engine": [
+     70,
+     62
+    ],
+    "mean_abs_years": 4,
+    "compare": "pair (sorted)",
+    "published_same_age_couple": true,
+    "engine_same_age_couple": false
+   },
+   {
+    "case_id": "MC-007",
+    "published": [
+     62,
+     null
+    ],
+    "engine": [
+     63,
+     62
+    ],
+    "mean_abs_years": 1,
+    "compare": "primary only",
+    "published_same_age_couple": false,
+    "engine_same_age_couple": true
+   },
+   {
+    "case_id": "TP-001",
+    "published": [
+     70,
+     70
+    ],
+    "engine": [
+     65,
+     70
+    ],
+    "mean_abs_years": 2.5,
+    "compare": "pair (sorted)",
+    "published_same_age_couple": true,
+    "engine_same_age_couple": false
+   },
+   {
+    "case_id": "TP-002",
+    "published": [
+     70,
+     null
+    ],
+    "engine": [
+     70,
+     null
+    ],
+    "mean_abs_years": 0,
+    "compare": "pair (sorted)",
+    "published_same_age_couple": false,
+    "engine_same_age_couple": false
+   },
+   {
+    "case_id": "TP-003",
+    "published": [
+     70,
+     70
+    ],
+    "engine": [
+     65,
+     70
+    ],
+    "mean_abs_years": 2.5,
+    "compare": "pair (sorted)",
+    "published_same_age_couple": true,
+    "engine_same_age_couple": false
+   },
+   {
+    "case_id": "TP-004",
+    "published": [
+     70,
+     65.5
+    ],
+    "engine": [
+     70,
+     63
+    ],
+    "mean_abs_years": 1.25,
+    "compare": "pair (sorted)",
+    "published_same_age_couple": false,
+    "engine_same_age_couple": false
+   },
+   {
+    "case_id": "VG-001",
+    "published": [
+     69,
+     null
+    ],
+    "engine": [
+     69,
+     null
+    ],
+    "mean_abs_years": 0,
+    "compare": "pair (sorted)",
+    "published_same_age_couple": false,
+    "engine_same_age_couple": false
+   },
+   {
+    "case_id": "VG-011",
+    "published": [
+     62,
+     null
+    ],
+    "engine": [
+     69,
+     null
+    ],
+    "mean_abs_years": 7,
+    "compare": "pair (sorted)",
+    "published_same_age_couple": false,
+    "engine_same_age_couple": false
+   },
+   {
+    "case_id": "VG-012",
+    "published": [
+     62,
+     62
+    ],
+    "engine": [
+     62,
+     70
+    ],
+    "mean_abs_years": 4,
+    "compare": "pair (sorted)",
+    "published_same_age_couple": true,
+    "engine_same_age_couple": false
+   },
+   {
+    "case_id": "VG-013",
+    "published": [
+     67,
+     62
+    ],
+    "engine": [
+     62,
+     70
+    ],
+    "mean_abs_years": 1.5,
+    "compare": "pair (sorted)",
+    "published_same_age_couple": false,
+    "engine_same_age_couple": false
+   },
+   {
+    "case_id": "VG-014",
+    "published": [
+     62,
+     62
+    ],
+    "engine": [
+     70,
+     62
+    ],
+    "mean_abs_years": 4,
+    "compare": "pair (sorted)",
+    "published_same_age_couple": true,
+    "engine_same_age_couple": false
+   },
+   {
+    "case_id": "VG-015",
+    "published": [
+     67,
+     62
+    ],
+    "engine": [
+     66,
+     70
+    ],
+    "mean_abs_years": 3.5,
+    "compare": "pair (sorted)",
+    "published_same_age_couple": false,
+    "engine_same_age_couple": false
+   },
+   {
+    "case_id": "VG-016",
+    "published": [
+     70,
+     67
+    ],
+    "engine": [
+     66,
+     70
+    ],
+    "mean_abs_years": 0.5,
+    "compare": "pair (sorted)",
+    "published_same_age_couple": false,
+    "engine_same_age_couple": false
+   },
+   {
+    "case_id": "EC-001",
+    "published": [
+     65,
+     65
+    ],
+    "engine": [
+     65,
+     70
+    ],
+    "mean_abs_years": 2.5,
+    "compare": "pair (sorted)",
+    "published_same_age_couple": true,
+    "engine_same_age_couple": false
+   },
+   {
+    "case_id": "EC-002",
+    "published": [
+     67,
+     67
+    ],
+    "engine": [
+     70,
+     62
+    ],
+    "mean_abs_years": 4,
+    "compare": "pair (sorted)",
+    "published_same_age_couple": true,
+    "engine_same_age_couple": false
+   },
+   {
+    "case_id": "EC-003",
+    "published": [
+     65,
+     65
+    ],
+    "engine": [
+     65,
+     70
+    ],
+    "mean_abs_years": 2.5,
+    "compare": "pair (sorted)",
+    "published_same_age_couple": true,
+    "engine_same_age_couple": false
+   },
+   {
+    "case_id": "ERA-001",
+    "published": [
+     63,
+     67
+    ],
+    "engine": [
+     70,
+     62
+    ],
+    "mean_abs_years": 2,
+    "compare": "pair (sorted)",
+    "published_same_age_couple": false,
+    "engine_same_age_couple": false
+   },
+   {
+    "case_id": "FFN-001",
+    "published": [
+     70,
+     null
+    ],
+    "engine": [
+     70,
+     null
+    ],
+    "mean_abs_years": 0,
+    "compare": "pair (sorted)",
+    "published_same_age_couple": false,
+    "engine_same_age_couple": false
+   },
+   {
+    "case_id": "IG-001",
+    "published": [
+     70,
+     67
+    ],
+    "engine": [
+     70,
+     62
+    ],
+    "mean_abs_years": 2.5,
+    "compare": "pair (sorted)",
+    "published_same_age_couple": false,
+    "engine_same_age_couple": false
+   },
+   {
+    "case_id": "IG-002",
+    "published": [
+     70,
+     70
+    ],
+    "engine": [
+     70,
+     70
+    ],
+    "mean_abs_years": 0,
+    "compare": "pair (sorted)",
+    "published_same_age_couple": true,
+    "engine_same_age_couple": true
+   },
+   {
+    "case_id": "MJ-001",
+    "published": [
+     67,
+     67
+    ],
+    "engine": [
+     67,
+     67
+    ],
+    "mean_abs_years": 0,
+    "compare": "pair (sorted)",
+    "published_same_age_couple": true,
+    "engine_same_age_couple": true
+   },
+   {
+    "case_id": "KIT-01",
+    "published": [
+     70.0,
+     null
+    ],
+    "engine": [
+     62.0,
+     null
+    ],
+    "mean_abs_years": 8.0,
+    "compare": "primary only (round 1)"
+   },
+   {
+    "case_id": "AAII-01",
+    "published": [
+     70.0,
+     null
+    ],
+    "engine": [
+     69.0,
+     null
+    ],
+    "mean_abs_years": 1.0,
+    "compare": "primary only (round 1)"
+   },
+   {
+    "case_id": "AAII-02",
+    "published": [
+     70.0,
+     null
+    ],
+    "engine": [
+     62.0,
+     null
+    ],
+    "mean_abs_years": 8.0,
+    "compare": "primary only (round 1)"
+   },
+   {
+    "case_id": "TRP-01",
+    "published": [
+     70.0,
+     null
+    ],
+    "engine": [
+     70.0,
+     null
+    ],
+    "mean_abs_years": 0.0,
+    "compare": "primary only (round 1)"
+   },
+   {
+    "case_id": "TRP-02",
+    "published": [
+     70.0,
+     null
+    ],
+    "engine": [
+     70.0,
+     null
+    ],
+    "mean_abs_years": 0.0,
+    "compare": "primary only (round 1)"
+   },
+   {
+    "case_id": "PCV-01",
+    "published": [
+     65.0,
+     null
+    ],
+    "engine": [
+     70.0,
+     null
+    ],
+    "mean_abs_years": 5.0,
+    "compare": "primary only (round 1)"
+   },
+   {
+    "case_id": "RC-01",
+    "published": [
+     70.0,
+     null
+    ],
+    "engine": [
+     70.0,
+     null
+    ],
+    "mean_abs_years": 0.0,
+    "compare": "primary only (round 1)"
+   },
+   {
+    "case_id": "RM-01",
+    "published": [
+     70.0,
+     null
+    ],
+    "engine": [
+     70.0,
+     null
+    ],
+    "mean_abs_years": 0.0,
+    "compare": "primary only (round 1)"
+   },
+   {
+    "case_id": "RM-02",
+    "published": [
+     70.0,
+     null
+    ],
+    "engine": [
+     69.0,
+     null
+    ],
+    "mean_abs_years": 1.0,
+    "compare": "primary only (round 1)"
+   }
+  ]
+ }
+}

@@ -1,0 +1,77 @@
+{
+  "_note": "ILLUSTRATIVE persona: moderate 55-year-old in Florida holding a legacy variable annuity; proposal surrenders it into an index portfolio (classic replacement case: surrender charge vs lower fees).",
+  "id": "preretiree_55_fl_annuity",
+  "products_file": "products.json",
+  "name": "Single, 55, Florida, moderate, variable-annuity replacement",
+  "age": 55,
+  "retirement_age": 63,
+  "horizon_age": 93,
+  "annual_spending_real": 55000,
+  "inflation": 0.025,
+  "filing_status": "single",
+  "state": "FL",
+  "state_tax_rate": 0.0,
+  "annual_income": 120000,
+  "annual_401k_contribution": 31000,
+  "employer_match": 4000,
+  "social_security_fra_benefit": 31000,
+  "ss_claim_age": 67,
+  "db_pension": {
+    "annual_benefit": 12000,
+    "start_age": 65,
+    "lump_sum": 140000,
+    "cola": false
+  },
+  "heir_tax_rate": 0.22,
+  "max_volatility": 0.11,
+  "min_success_probability": 0.85,
+  "max_commodity_weight": 0.08,
+  "max_gold_weight": 0.05,
+  "max_single_commodity_weight": 0.02,
+  "current_portfolio": [
+    {
+      "product_id": "VA",
+      "value": 220000,
+      "cost_basis": 220000,
+      "account": "trad_ira"
+    },
+    {
+      "product_id": "EQ",
+      "value": 90000,
+      "cost_basis": 55000,
+      "account": "taxable"
+    },
+    {
+      "product_id": "BD",
+      "value": 150000,
+      "cost_basis": 150000,
+      "account": "trad_401k"
+    },
+    {
+      "product_id": "EQ",
+      "value": 110000,
+      "cost_basis": 110000,
+      "account": "trad_401k"
+    }
+  ],
+  "options": {
+    "risk_tolerance": "moderate",
+    "liquidity_need_months": 12,
+    "withdrawal_rule": "rmd_based",
+    "proposed_pi": {
+      "label": "Proposed: surrender the variable annuity into EQ 60 / BD 40 inside the IRA",
+      "account_weights": {
+        "trad_ira": {
+          "EQ": 0.6,
+          "BD": 0.4
+        }
+      },
+      "policy": {}
+    },
+    "assumptions": [
+      "Single, 55, Florida (no state income tax), retiring at 63 with a $12k/yr DB pension from 65.",
+      "The variable annuity sits inside the IRA, so surrendering it is tax-free but pays the 6% surrender charge."
+    ],
+    "model_irmaa": true
+  }
+}

@@ -1,0 +1,172 @@
+file,column,description,unit,source,role
+prices_daily.csv,ticker,"Yahoo symbol; ^ = index, -USD = crypto spot",text,Yahoo Finance via yfinance (adjusted for splits and distributions),core
+prices_daily.csv,date,Trading date,YYYY-MM-DD,Yahoo Finance via yfinance (adjusted for splits and distributions),core
+prices_daily.csv,close,"Closing price (split-adjusted, not dividend-adjusted); with dividends gives yield",USD,Yahoo Finance via yfinance (adjusted for splits and distributions),core
+prices_daily.csv,adj_close,Close adjusted for splits and reinvested distributions (total-return series),USD,Yahoo Finance via yfinance (adjusted for splits and distributions),core
+prices_daily.csv,dividends,Cash dividend / income distribution per share on ex-date,USD per share,Yahoo Finance via yfinance (adjusted for splits and distributions),core
+prices_daily.csv,cap_gains,Capital-gain distribution per share (mutual funds/ETFs); drives taxable-account tax drag,USD per share,Yahoo Finance via yfinance (adjusted for splits and distributions),core
+prices_monthly.csv,ticker,Yahoo symbol,text,derived,core
+prices_monthly.csv,asset_group,"Universe bucket: equity_us, equity_intl, active_mf, balanced, bonds, cash, real_estate, commodities, crypto, indices",category,project classification,core
+prices_monthly.csv,month_end,Calendar month end,YYYY-MM-DD,derived,core
+prices_monthly.csv,adj_close,Last adjusted close of the month,USD,derived,core
+prices_monthly.csv,total_return,"Monthly total return incl. distributions; input to back-tests, bootstrap MC, volatility, correlations, drawdowns",decimal,derived,core
+prices_monthly.csv,price_return,Monthly price-only return; total minus price = income yield,decimal,derived,core
+prices_monthly.csv,dividends,Income distributions paid in the month,USD per share,derived,core
+prices_monthly.csv,cap_gains,Capital-gain distributions paid in the month,USD per share,derived,core
+prices_monthly.csv,trading_days,Trading days observed (data-quality check),count,derived,optional
+fund_fees.csv,ticker,Share-class ticker (join key to prices),text,"SEC DERA Mutual Fund Prospectus Risk/Return Summary data sets (XBRL, N-1A filings)",core
+fund_fees.csv,class_id,SEC share-class contract id (C000...),text,"SEC DERA Mutual Fund Prospectus Risk/Return Summary data sets (XBRL, N-1A filings)",core
+fund_fees.csv,series_id,SEC series (fund) id (S000...),text,"SEC DERA Mutual Fund Prospectus Risk/Return Summary data sets (XBRL, N-1A filings)",core
+fund_fees.csv,fund_name,Fund (series) name,text,"SEC DERA Mutual Fund Prospectus Risk/Return Summary data sets (XBRL, N-1A filings)",core
+fund_fees.csv,share_class,"Share class name (A, C, Admiral, ...)",text,"SEC DERA Mutual Fund Prospectus Risk/Return Summary data sets (XBRL, N-1A filings)",core
+fund_fees.csv,registrant,Filing registrant (fund trust),text,"SEC DERA Mutual Fund Prospectus Risk/Return Summary data sets (XBRL, N-1A filings)",optional
+fund_fees.csv,form,"Form type of the source filing (485BPOS, 497K, ...)",text,"SEC DERA Mutual Fund Prospectus Risk/Return Summary data sets (XBRL, N-1A filings)",optional
+fund_fees.csv,filed,Filing date of the prospectus used,YYYYMMDD,"SEC DERA Mutual Fund Prospectus Risk/Return Summary data sets (XBRL, N-1A filings)",core
+fund_fees.csv,fees_asof,Period date of the fee table,YYYYMMDD,"SEC DERA Mutual Fund Prospectus Risk/Return Summary data sets (XBRL, N-1A filings)",core
+fund_fees.csv,accession,EDGAR accession number; cite as the source of each fee,text,"SEC DERA Mutual Fund Prospectus Risk/Return Summary data sets (XBRL, N-1A filings)",core
+fund_fees.csv,in_universe,1 if ticker is in the engine's product universe,flag,project,core
+fund_fees.csv,is_synthetic,0 = real filed data (problem statement requires synthetic labelling),flag,project,core
+fund_fees.csv,expense_ratio,"Annual cost the investor pays: net ratio if the fund reports a waiver, else gross. Main fee input to the engine",decimal fraction of assets,"SEC DERA Mutual Fund Prospectus Risk/Return Summary data sets (XBRL, N-1A filings)",core
+fund_fees.csv,expense_ratio_gross,Total annual fund operating expenses (gross) [XBRL tag ExpensesOverAssets],decimal fraction of assets / amount,"SEC DERA Mutual Fund Prospectus Risk/Return Summary data sets (XBRL, N-1A filings)",core
+fund_fees.csv,expense_ratio_net,Total annual operating expenses after waivers (what investor pays) [XBRL tag NetExpensesOverAssets],decimal fraction of assets / amount,"SEC DERA Mutual Fund Prospectus Risk/Return Summary data sets (XBRL, N-1A filings)",core
+fund_fees.csv,management_fee,Management (advisory) fee [XBRL tag ManagementFeesOverAssets],decimal fraction of assets / amount,"SEC DERA Mutual Fund Prospectus Risk/Return Summary data sets (XBRL, N-1A filings)",core
+fund_fees.csv,fee_12b1,12b-1 distribution and service fee [XBRL tag DistributionAndService12b1FeesOverAssets],decimal fraction of assets / amount,"SEC DERA Mutual Fund Prospectus Risk/Return Summary data sets (XBRL, N-1A filings)",core
+fund_fees.csv,other_expenses,Other operating expenses [XBRL tag OtherExpensesOverAssets],decimal fraction of assets / amount,"SEC DERA Mutual Fund Prospectus Risk/Return Summary data sets (XBRL, N-1A filings)",optional
+fund_fees.csv,acquired_fund_fees,Fees of underlying funds (fund-of-funds) [XBRL tag AcquiredFundFeesAndExpensesOverAssets],decimal fraction of assets / amount,"SEC DERA Mutual Fund Prospectus Risk/Return Summary data sets (XBRL, N-1A filings)",optional
+fund_fees.csv,fee_waiver,Contractual fee waiver / reimbursement (negative) [XBRL tag FeeWaiverOrReimbursementOverAssets],decimal fraction of assets / amount,"SEC DERA Mutual Fund Prospectus Risk/Return Summary data sets (XBRL, N-1A filings)",optional
+fund_fees.csv,front_load_max,Maximum front-end sales charge on purchases [XBRL tag MaximumSalesChargeImposedOnPurchasesOverOfferingPrice],decimal fraction of assets / amount,"SEC DERA Mutual Fund Prospectus Risk/Return Summary data sets (XBRL, N-1A filings)",core
+fund_fees.csv,cdsc_max,Maximum contingent deferred sales charge (exit fee) [XBRL tag MaximumDeferredSalesChargeOverOfferingPrice],decimal fraction of assets / amount,"SEC DERA Mutual Fund Prospectus Risk/Return Summary data sets (XBRL, N-1A filings)",core
+fund_fees.csv,redemption_fee,Short-term redemption fee [XBRL tag RedemptionFeeOverRedemption],decimal fraction of assets / amount,"SEC DERA Mutual Fund Prospectus Risk/Return Summary data sets (XBRL, N-1A filings)",core
+fund_fees.csv,account_fee_max_usd,Maximum annual account fee [XBRL tag MaximumAccountFee],USD,"SEC DERA Mutual Fund Prospectus Risk/Return Summary data sets (XBRL, N-1A filings)",optional
+fund_fees.csv,turnover,Portfolio turnover rate; proxy for capital-gain distribution drag [XBRL tag PortfolioTurnoverRate],decimal fraction of assets / amount,"SEC DERA Mutual Fund Prospectus Risk/Return Summary data sets (XBRL, N-1A filings)",core
+fund_fees.csv,cost_10k_1y_usd,"Prospectus cost example: $ paid on $10,000 over 1 year [XBRL tag ExpenseExampleYear01]",USD,"SEC DERA Mutual Fund Prospectus Risk/Return Summary data sets (XBRL, N-1A filings)",optional
+fund_fees.csv,cost_10k_3y_usd,Prospectus cost example over 3 years [XBRL tag ExpenseExampleYear03],USD,"SEC DERA Mutual Fund Prospectus Risk/Return Summary data sets (XBRL, N-1A filings)",optional
+fund_fees.csv,cost_10k_5y_usd,Prospectus cost example over 5 years [XBRL tag ExpenseExampleYear05],USD,"SEC DERA Mutual Fund Prospectus Risk/Return Summary data sets (XBRL, N-1A filings)",optional
+fund_fees.csv,cost_10k_10y_usd,Prospectus cost example over 10 years [XBRL tag ExpenseExampleYear10],USD,"SEC DERA Mutual Fund Prospectus Risk/Return Summary data sets (XBRL, N-1A filings)",optional
+fund_fees.csv,ret_10y_after_tax_dist,"Prospectus average annual return, 10y, after tax distributions (validates mutual-fund vs ETF tax-drag model)",decimal,"SEC DERA Mutual Fund Prospectus Risk/Return Summary data sets (XBRL, N-1A filings)",optional
+fund_fees.csv,ret_10y_after_tax_dist_sale,"Prospectus average annual return, 10y, after tax distributions sale (validates mutual-fund vs ETF tax-drag model)",decimal,"SEC DERA Mutual Fund Prospectus Risk/Return Summary data sets (XBRL, N-1A filings)",optional
+fund_fees.csv,ret_10y_before_tax,"Prospectus average annual return, 10y, before tax (validates mutual-fund vs ETF tax-drag model)",decimal,"SEC DERA Mutual Fund Prospectus Risk/Return Summary data sets (XBRL, N-1A filings)",optional
+fund_fees.csv,ret_1y_after_tax_dist,"Prospectus average annual return, 1y, after tax distributions (validates mutual-fund vs ETF tax-drag model)",decimal,"SEC DERA Mutual Fund Prospectus Risk/Return Summary data sets (XBRL, N-1A filings)",optional
+fund_fees.csv,ret_1y_after_tax_dist_sale,"Prospectus average annual return, 1y, after tax distributions sale (validates mutual-fund vs ETF tax-drag model)",decimal,"SEC DERA Mutual Fund Prospectus Risk/Return Summary data sets (XBRL, N-1A filings)",optional
+fund_fees.csv,ret_1y_before_tax,"Prospectus average annual return, 1y, before tax (validates mutual-fund vs ETF tax-drag model)",decimal,"SEC DERA Mutual Fund Prospectus Risk/Return Summary data sets (XBRL, N-1A filings)",optional
+fund_fees.csv,ret_5y_after_tax_dist,"Prospectus average annual return, 5y, after tax distributions (validates mutual-fund vs ETF tax-drag model)",decimal,"SEC DERA Mutual Fund Prospectus Risk/Return Summary data sets (XBRL, N-1A filings)",optional
+fund_fees.csv,ret_5y_after_tax_dist_sale,"Prospectus average annual return, 5y, after tax distributions sale (validates mutual-fund vs ETF tax-drag model)",decimal,"SEC DERA Mutual Fund Prospectus Risk/Return Summary data sets (XBRL, N-1A filings)",optional
+fund_fees.csv,ret_5y_before_tax,"Prospectus average annual return, 5y, before tax (validates mutual-fund vs ETF tax-drag model)",decimal,"SEC DERA Mutual Fund Prospectus Risk/Return Summary data sets (XBRL, N-1A filings)",optional
+fund_fees.csv,returns_asof,Period end of prospectus returns,YYYYMMDD,"SEC DERA Mutual Fund Prospectus Risk/Return Summary data sets (XBRL, N-1A filings)",optional
+rates_daily.csv,date,Business day,YYYY-MM-DD,"FRED, Federal Reserve Bank of St. Louis",core
+macro_monthly.csv,date,Month end (daily/weekly series: last observation of month),YYYY-MM-DD,"FRED, Federal Reserve Bank of St. Louis",core
+macro_monthly.csv,AAA,Moody's Seasoned Aaa Corporate Bond Yield. Use: corporate default spread for bond expected return; stress regimes,Percent,"FRED, Federal Reserve Bank of St. Louis",optional
+macro_monthly.csv,BAA,Moody's Seasoned Baa Corporate Bond Yield. Use: corporate default spread for bond expected return; stress regimes,Percent,"FRED, Federal Reserve Bank of St. Louis",optional
+rates_daily.csv,BAMLC0A0CM,ICE BofA US Corporate Index Option-Adjusted Spread. Use: corporate default spread for bond expected return; stress regimes,Percent,"FRED, Federal Reserve Bank of St. Louis",core
+macro_monthly.csv,BAMLC0A0CM,ICE BofA US Corporate Index Option-Adjusted Spread. Use: corporate default spread for bond expected return; stress regimes,Percent,"FRED, Federal Reserve Bank of St. Louis",core
+rates_daily.csv,BAMLC0A0CMEY,ICE BofA US Corporate Index Effective Yield. Use: corporate default spread for bond expected return; stress regimes,Percent,"FRED, Federal Reserve Bank of St. Louis",optional
+macro_monthly.csv,BAMLC0A0CMEY,ICE BofA US Corporate Index Effective Yield. Use: corporate default spread for bond expected return; stress regimes,Percent,"FRED, Federal Reserve Bank of St. Louis",optional
+rates_daily.csv,BAMLH0A0HYM2,ICE BofA US High Yield Index Option-Adjusted Spread. Use: corporate default spread for bond expected return; stress regimes,Percent,"FRED, Federal Reserve Bank of St. Louis",core
+macro_monthly.csv,BAMLH0A0HYM2,ICE BofA US High Yield Index Option-Adjusted Spread. Use: corporate default spread for bond expected return; stress regimes,Percent,"FRED, Federal Reserve Bank of St. Louis",core
+rates_daily.csv,BAMLH0A0HYM2EY,ICE BofA US High Yield Index Effective Yield. Use: corporate default spread for bond expected return; stress regimes,Percent,"FRED, Federal Reserve Bank of St. Louis",optional
+macro_monthly.csv,BAMLH0A0HYM2EY,ICE BofA US High Yield Index Effective Yield. Use: corporate default spread for bond expected return; stress regimes,Percent,"FRED, Federal Reserve Bank of St. Louis",optional
+macro_monthly.csv,CSUSHPINSA,S&P Cotality Case-Shiller U.S. National Home Price Index. Use: volatility regime / housing / mortgage context,Index Jan 2000=100,"FRED, Federal Reserve Bank of St. Louis",optional
+rates_daily.csv,DFF,"Federal Funds Effective Rate. Use: risk-free rate, yield curve for bond pricing (duration/convexity), Vasicek/CIR calibration",Percent,"FRED, Federal Reserve Bank of St. Louis",core
+macro_monthly.csv,DFF,"Federal Funds Effective Rate. Use: risk-free rate, yield curve for bond pricing (duration/convexity), Vasicek/CIR calibration",Percent,"FRED, Federal Reserve Bank of St. Louis",core
+rates_daily.csv,DFII10,"Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed. Use: real yields and inflation expectations for TIPS and real-return assumptions",Percent,"FRED, Federal Reserve Bank of St. Louis",core
+macro_monthly.csv,DFII10,"Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed. Use: real yields and inflation expectations for TIPS and real-return assumptions",Percent,"FRED, Federal Reserve Bank of St. Louis",core
+rates_daily.csv,DFII30,"Market Yield on U.S. Treasury Securities at 30-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed. Use: real yields and inflation expectations for TIPS and real-return assumptions",Percent,"FRED, Federal Reserve Bank of St. Louis",optional
+macro_monthly.csv,DFII30,"Market Yield on U.S. Treasury Securities at 30-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed. Use: real yields and inflation expectations for TIPS and real-return assumptions",Percent,"FRED, Federal Reserve Bank of St. Louis",optional
+rates_daily.csv,DFII5,"Market Yield on U.S. Treasury Securities at 5-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed. Use: real yields and inflation expectations for TIPS and real-return assumptions",Percent,"FRED, Federal Reserve Bank of St. Louis",core
+macro_monthly.csv,DFII5,"Market Yield on U.S. Treasury Securities at 5-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed. Use: real yields and inflation expectations for TIPS and real-return assumptions",Percent,"FRED, Federal Reserve Bank of St. Louis",core
+rates_daily.csv,DGS1,"Market Yield on U.S. Treasury Securities at 1-Year Constant Maturity, Quoted on an Investment Basis. Use: risk-free rate, yield curve for bond pricing (duration/convexity), Vasicek/CIR calibration",Percent,"FRED, Federal Reserve Bank of St. Louis",core
+macro_monthly.csv,DGS1,"Market Yield on U.S. Treasury Securities at 1-Year Constant Maturity, Quoted on an Investment Basis. Use: risk-free rate, yield curve for bond pricing (duration/convexity), Vasicek/CIR calibration",Percent,"FRED, Federal Reserve Bank of St. Louis",core
+rates_daily.csv,DGS10,"Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis. Use: risk-free rate, yield curve for bond pricing (duration/convexity), Vasicek/CIR calibration",Percent,"FRED, Federal Reserve Bank of St. Louis",core
+macro_monthly.csv,DGS10,"Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis. Use: risk-free rate, yield curve for bond pricing (duration/convexity), Vasicek/CIR calibration",Percent,"FRED, Federal Reserve Bank of St. Louis",core
+rates_daily.csv,DGS2,"Market Yield on U.S. Treasury Securities at 2-Year Constant Maturity, Quoted on an Investment Basis. Use: risk-free rate, yield curve for bond pricing (duration/convexity), Vasicek/CIR calibration",Percent,"FRED, Federal Reserve Bank of St. Louis",core
+macro_monthly.csv,DGS2,"Market Yield on U.S. Treasury Securities at 2-Year Constant Maturity, Quoted on an Investment Basis. Use: risk-free rate, yield curve for bond pricing (duration/convexity), Vasicek/CIR calibration",Percent,"FRED, Federal Reserve Bank of St. Louis",core
+rates_daily.csv,DGS30,"Market Yield on U.S. Treasury Securities at 30-Year Constant Maturity, Quoted on an Investment Basis. Use: risk-free rate, yield curve for bond pricing (duration/convexity), Vasicek/CIR calibration",Percent,"FRED, Federal Reserve Bank of St. Louis",core
+macro_monthly.csv,DGS30,"Market Yield on U.S. Treasury Securities at 30-Year Constant Maturity, Quoted on an Investment Basis. Use: risk-free rate, yield curve for bond pricing (duration/convexity), Vasicek/CIR calibration",Percent,"FRED, Federal Reserve Bank of St. Louis",core
+rates_daily.csv,DGS3MO,"Market Yield on U.S. Treasury Securities at 3-Month Constant Maturity, Quoted on an Investment Basis. Use: risk-free rate, yield curve for bond pricing (duration/convexity), Vasicek/CIR calibration",Percent,"FRED, Federal Reserve Bank of St. Louis",core
+macro_monthly.csv,DGS3MO,"Market Yield on U.S. Treasury Securities at 3-Month Constant Maturity, Quoted on an Investment Basis. Use: risk-free rate, yield curve for bond pricing (duration/convexity), Vasicek/CIR calibration",Percent,"FRED, Federal Reserve Bank of St. Louis",core
+rates_daily.csv,DGS5,"Market Yield on U.S. Treasury Securities at 5-Year Constant Maturity, Quoted on an Investment Basis. Use: risk-free rate, yield curve for bond pricing (duration/convexity), Vasicek/CIR calibration",Percent,"FRED, Federal Reserve Bank of St. Louis",core
+macro_monthly.csv,DGS5,"Market Yield on U.S. Treasury Securities at 5-Year Constant Maturity, Quoted on an Investment Basis. Use: risk-free rate, yield curve for bond pricing (duration/convexity), Vasicek/CIR calibration",Percent,"FRED, Federal Reserve Bank of St. Louis",core
+macro_monthly.csv,HQMCB10YR,10-Year High Quality Market (HQM) Corporate Bond Spot Rate. Use: IRS 417(e)-style corporate curve for pension lump-sum vs annuity valuation,Percent,"FRED, Federal Reserve Bank of St. Louis",core
+macro_monthly.csv,HQMCB20YR,20-Year High Quality Market (HQM) Corporate Bond Spot Rate. Use: IRS 417(e)-style corporate curve for pension lump-sum vs annuity valuation,Percent,"FRED, Federal Reserve Bank of St. Louis",core
+macro_monthly.csv,HQMCB2YR,2-Year High Quality Market (HQM) Corporate Bond Spot Rate. Use: IRS 417(e)-style corporate curve for pension lump-sum vs annuity valuation,Percent,"FRED, Federal Reserve Bank of St. Louis",optional
+macro_monthly.csv,HQMCB30YR,30-Year High Quality Market (HQM) Corporate Bond Spot Rate. Use: IRS 417(e)-style corporate curve for pension lump-sum vs annuity valuation,Percent,"FRED, Federal Reserve Bank of St. Louis",core
+macro_monthly.csv,HQMCB5YR,5-Year High Quality Market (HQM) Corporate Bond Spot Rate. Use: IRS 417(e)-style corporate curve for pension lump-sum vs annuity valuation,Percent,"FRED, Federal Reserve Bank of St. Louis",optional
+macro_monthly.csv,MORTGAGE30US,30-Year Fixed Rate Mortgage Average in the United States. Use: volatility regime / housing / mortgage context,Percent,"FRED, Federal Reserve Bank of St. Louis",optional
+rates_daily.csv,T10YIE,10-Year Breakeven Inflation Rate. Use: real yields and inflation expectations for TIPS and real-return assumptions,Percent,"FRED, Federal Reserve Bank of St. Louis",core
+macro_monthly.csv,T10YIE,10-Year Breakeven Inflation Rate. Use: real yields and inflation expectations for TIPS and real-return assumptions,Percent,"FRED, Federal Reserve Bank of St. Louis",core
+rates_daily.csv,T5YIE,5-Year Breakeven Inflation Rate. Use: real yields and inflation expectations for TIPS and real-return assumptions,Percent,"FRED, Federal Reserve Bank of St. Louis",core
+macro_monthly.csv,T5YIE,5-Year Breakeven Inflation Rate. Use: real yields and inflation expectations for TIPS and real-return assumptions,Percent,"FRED, Federal Reserve Bank of St. Louis",core
+rates_daily.csv,T5YIFR,"5-Year, 5-Year Forward Inflation Expectation Rate. Use: real yields and inflation expectations for TIPS and real-return assumptions",Percent,"FRED, Federal Reserve Bank of St. Louis",optional
+macro_monthly.csv,T5YIFR,"5-Year, 5-Year Forward Inflation Expectation Rate. Use: real yields and inflation expectations for TIPS and real-return assumptions",Percent,"FRED, Federal Reserve Bank of St. Louis",optional
+macro_monthly.csv,TB3MS,"3-Month Treasury Bill Secondary Market Rate, Discount Basis. Use: risk-free rate, yield curve for bond pricing (duration/convexity), Vasicek/CIR calibration",Percent,"FRED, Federal Reserve Bank of St. Louis",core
+macro_monthly.csv,UNRATE,Unemployment Rate. Use: recession flag for regime labelling; unemployment,Percent,"FRED, Federal Reserve Bank of St. Louis",optional
+macro_monthly.csv,USREC,NBER based Recession Indicators for the United States from the Period following the Peak through the Trough. Use: recession flag for regime labelling; unemployment,+1 or 0,"FRED, Federal Reserve Bank of St. Louis",core
+rates_daily.csv,VIXCLS,CBOE Volatility Index: VIX. Use: volatility regime / housing / mortgage context,Index,"FRED, Federal Reserve Bank of St. Louis",core
+macro_monthly.csv,VIXCLS,CBOE Volatility Index: VIX. Use: volatility regime / housing / mortgage context,Index,"FRED, Federal Reserve Bank of St. Louis",core
+macro_monthly.csv,cpi_u_nsa,CUUR0000SA0: deflator to real dollars; inflation assumption,index 1982-84=100,BLS Consumer Price Index (public API v2),core
+macro_monthly.csv,cpi_u_sa,CUSR0000SA0: smoothed headline,index 1982-84=100,BLS Consumer Price Index (public API v2),optional
+macro_monthly.csv,cpi_core_nsa,CUUR0000SA0L1E: underlying inflation trend,index 1982-84=100,BLS Consumer Price Index (public API v2),core
+macro_monthly.csv,cpi_w_nsa,CWUR0000SA0: Social Security COLA indexation,index 1982-84=100,BLS Consumer Price Index (public API v2),core
+macro_monthly.csv,cpi_medical_nsa,CUUR0000SAM: retiree health-cost inflation sensitivity,index 1982-84=100,BLS Consumer Price Index (public API v2),optional
+macro_monthly.csv,pce_price_index,PCE chain price index (Fed's inflation target measure),index 2017=100,BEA NIPA Table 2.8.4,optional
+macro_monthly.csv,pce_core_price_index,Core PCE price index (ex food & energy),index 2017=100,BEA NIPA Table 2.8.4,optional
+gdp_quarterly.csv,quarter,Quarter,YYYYQn,BEA NIPA Table 1.1.1,core
+gdp_quarterly.csv,real_gdp_growth_saar,"Real GDP growth, seasonally adjusted annual rate; growth input to Grinold-Kroner and regime labelling",decimal,BEA NIPA Table 1.1.1,optional
+shiller_monthly.csv,month_end,Month end,YYYY-MM-DD,"Robert J. Shiller, Online Data (ie_data.xls)",core
+shiller_monthly.csv,sp_price,S&P Composite price (monthly average of daily closes),index points,"Robert J. Shiller, Online Data (ie_data.xls)",core
+shiller_monthly.csv,sp_dividend,Trailing 12m dividends; D/P = Grinold-Kroner income term,index points,"Robert J. Shiller, Online Data (ie_data.xls)",core
+shiller_monthly.csv,sp_earnings,Trailing 12m earnings; real EPS growth term,index points,"Robert J. Shiller, Online Data (ie_data.xls)",core
+shiller_monthly.csv,cpi,CPI-U used by Shiller,index,"Robert J. Shiller, Online Data (ie_data.xls)",core
+shiller_monthly.csv,gs10,10-year Treasury yield,decimal,"Robert J. Shiller, Online Data (ie_data.xls)",core
+shiller_monthly.csv,cape,Cyclically adjusted P/E (P/E10); valuation-change term,ratio,"Robert J. Shiller, Online Data (ie_data.xls)",core
+shiller_monthly.csv,tr_cape,Total-return CAPE (adjusts for payout changes),ratio,"Robert J. Shiller, Online Data (ie_data.xls)",optional
+shiller_monthly.csv,excess_cape_yield,1/CAPE minus real 10y yield; equity risk premium proxy,decimal,"Robert J. Shiller, Online Data (ie_data.xls)",optional
+shiller_monthly.csv,bond_total_return_index,Shiller monthly total bond return index,index,"Robert J. Shiller, Online Data (ie_data.xls)",optional
+damodaran_annual.csv,year,Calendar year (1928+),year,"Aswath Damodaran, NYU Stern, Historical Returns on Stocks, Bonds and Bills",core
+damodaran_annual.csv,sp500_total_return,Annual return: S&P 500 incl. dividends. Long history for 2000/2008/2022-style stress tests and bootstrap,decimal,"Aswath Damodaran, NYU Stern, Historical Returns on Stocks, Bonds and Bills",core
+damodaran_annual.csv,us_small_cap_return,Annual return: US small cap (bottom decile). Long history for 2000/2008/2022-style stress tests and bootstrap,decimal,"Aswath Damodaran, NYU Stern, Historical Returns on Stocks, Bonds and Bills",optional
+damodaran_annual.csv,tbill_3m_return,Annual return: 3-month T-bill. Long history for 2000/2008/2022-style stress tests and bootstrap,decimal,"Aswath Damodaran, NYU Stern, Historical Returns on Stocks, Bonds and Bills",core
+damodaran_annual.csv,tbond_10y_return,Annual return: 10-year T-bond. Long history for 2000/2008/2022-style stress tests and bootstrap,decimal,"Aswath Damodaran, NYU Stern, Historical Returns on Stocks, Bonds and Bills",core
+damodaran_annual.csv,baa_corp_bond_return,Annual return: Baa corporate bond. Long history for 2000/2008/2022-style stress tests and bootstrap,decimal,"Aswath Damodaran, NYU Stern, Historical Returns on Stocks, Bonds and Bills",core
+damodaran_annual.csv,real_estate_return,Annual return: US home prices (Shiller-based). Long history for 2000/2008/2022-style stress tests and bootstrap,decimal,"Aswath Damodaran, NYU Stern, Historical Returns on Stocks, Bonds and Bills",optional
+damodaran_annual.csv,gold_return,Annual return: Gold price. Long history for 2000/2008/2022-style stress tests and bootstrap,decimal,"Aswath Damodaran, NYU Stern, Historical Returns on Stocks, Bonds and Bills",core
+ff_factors_monthly.csv,month_end,Month end (1926-07+),YYYY-MM-DD,Kenneth R. French Data Library (Tuck/Dartmouth),core
+ff_factors_monthly.csv,mkt_rf,US market excess return; equity premium and fund beta,decimal,Kenneth R. French Data Library (Tuck/Dartmouth),core
+ff_factors_monthly.csv,smb,Size factor (small minus big),decimal,Kenneth R. French Data Library (Tuck/Dartmouth),optional
+ff_factors_monthly.csv,hml,Value factor (high minus low B/M),decimal,Kenneth R. French Data Library (Tuck/Dartmouth),optional
+ff_factors_monthly.csv,rmw,Profitability factor (1963+),decimal,Kenneth R. French Data Library (Tuck/Dartmouth),optional
+ff_factors_monthly.csv,cma,Investment factor (1963+),decimal,Kenneth R. French Data Library (Tuck/Dartmouth),optional
+ff_factors_monthly.csv,rf,1-month T-bill return (risk-free rate),decimal,Kenneth R. French Data Library (Tuck/Dartmouth),core
+damodaran_implied_erp.csv,year,"Calendar year (1960+), values at year end",year,"Aswath Damodaran, NYU Stern, Implied Equity Risk Premiums (histimpl.xls)",core
+damodaran_implied_erp.csv,sp500_level,S&P 500 index level at year end,index points,"Aswath Damodaran, NYU Stern, Implied Equity Risk Premiums (histimpl.xls)",core
+damodaran_implied_erp.csv,earnings,S&P 500 trailing 12m earnings,index points,"Aswath Damodaran, NYU Stern, Implied Equity Risk Premiums (histimpl.xls)",core
+damodaran_implied_erp.csv,dividends,S&P 500 trailing 12m dividends,index points,"Aswath Damodaran, NYU Stern, Implied Equity Risk Premiums (histimpl.xls)",core
+damodaran_implied_erp.csv,dividends_plus_buybacks,Dividends plus net buybacks (total cash returned),index points,"Aswath Damodaran, NYU Stern, Implied Equity Risk Premiums (histimpl.xls)",core
+damodaran_implied_erp.csv,earnings_yield,Earnings / price,decimal,"Aswath Damodaran, NYU Stern, Implied Equity Risk Premiums (histimpl.xls)",core
+damodaran_implied_erp.csv,dividend_yield,Dividends / price; Grinold-Kroner income term,decimal,"Aswath Damodaran, NYU Stern, Implied Equity Risk Premiums (histimpl.xls)",core
+damodaran_implied_erp.csv,buyback_yield,(Dividends+buybacks - dividends) / price; Grinold-Kroner buyback term (derived),decimal,"Aswath Damodaran, NYU Stern, Implied Equity Risk Premiums (histimpl.xls)",core
+damodaran_implied_erp.csv,cash_yield,Total cash yield (dividends + buybacks) / price (derived),decimal,"Aswath Damodaran, NYU Stern, Implied Equity Risk Premiums (histimpl.xls)",core
+damodaran_implied_erp.csv,earnings_growth,Year-on-year change in earnings; real EPS growth term (deflate with CPI),decimal,"Aswath Damodaran, NYU Stern, Implied Equity Risk Premiums (histimpl.xls)",core
+damodaran_implied_erp.csv,dividend_growth,Year-on-year change in dividends,decimal,"Aswath Damodaran, NYU Stern, Implied Equity Risk Premiums (histimpl.xls)",optional
+damodaran_implied_erp.csv,tbill_rate,3-month T-bill rate at year end,decimal,"Aswath Damodaran, NYU Stern, Implied Equity Risk Premiums (histimpl.xls)",optional
+damodaran_implied_erp.csv,tbond_rate,10-year T-bond rate at year end,decimal,"Aswath Damodaran, NYU Stern, Implied Equity Risk Premiums (histimpl.xls)",optional
+damodaran_implied_erp.csv,implied_erp_fcfe,Damodaran implied equity risk premium (FCFE model); cross-check for CMA,decimal,"Aswath Damodaran, NYU Stern, Implied Equity Risk Premiums (histimpl.xls)",core
+damodaran_implied_erp.csv,implied_erp_ddm,Implied premium from dividend discount model,decimal,"Aswath Damodaran, NYU Stern, Implied Equity Risk Premiums (histimpl.xls)",optional
+damodaran_implied_erp.csv,analyst_growth_estimate,Consensus analyst earnings growth estimate,decimal,"Aswath Damodaran, NYU Stern, Implied Equity Risk Premiums (histimpl.xls)",optional
+damodaran_implied_erp.csv,smoothed_growth,Damodaran smoothed long-run growth,decimal,"Aswath Damodaran, NYU Stern, Implied Equity Risk Premiums (histimpl.xls)",optional
+fund_fees_manual.csv,ticker,Ticker of an exchange-traded trust or commodity pool with no N-1A fee table,text,"Sponsor fact sheet / prospectus, entered by hand (data/manual_fees.csv)",core
+fund_fees_manual.csv,fund_name,Product name,text,"Sponsor fact sheet / prospectus, entered by hand (data/manual_fees.csv)",core
+fund_fees_manual.csv,sponsor,Sponsor / issuer,text,"Sponsor fact sheet / prospectus, entered by hand (data/manual_fees.csv)",core
+fund_fees_manual.csv,structure,"Legal structure (UIT, grantor trust, commodity pool)",text,"Sponsor fact sheet / prospectus, entered by hand (data/manual_fees.csv)",core
+fund_fees_manual.csv,tax_class,"Engine tax class: equity, collectible (28% max LTCG), sec1256 (60/40 futures, K-1)",category,"Sponsor fact sheet / prospectus, entered by hand (data/manual_fees.csv)",core
+fund_fees_manual.csv,expense_ratio,Total annual expense ratio (sponsor figure),decimal,"Sponsor fact sheet / prospectus, entered by hand (data/manual_fees.csv)",core
+fund_fees_manual.csv,front_load_max,Front-end sales charge (0 for exchange-traded products),decimal,"Sponsor fact sheet / prospectus, entered by hand (data/manual_fees.csv)",core
+fund_fees_manual.csv,cdsc_max,Deferred sales charge (0 for exchange-traded products),decimal,"Sponsor fact sheet / prospectus, entered by hand (data/manual_fees.csv)",core
+fund_fees_manual.csv,fee_12b1,12b-1 fee,decimal,"Sponsor fact sheet / prospectus, entered by hand (data/manual_fees.csv)",core
+fund_fees_manual.csv,redemption_fee,Redemption fee,decimal,"Sponsor fact sheet / prospectus, entered by hand (data/manual_fees.csv)",core
+fund_fees_manual.csv,source_url,Page the expense ratio was read from,URL,"Sponsor fact sheet / prospectus, entered by hand (data/manual_fees.csv)",core
+fund_fees_manual.csv,checked_on,Date the figure was checked,YYYY-MM-DD,"Sponsor fact sheet / prospectus, entered by hand (data/manual_fees.csv)",core
+fund_fees_manual.csv,verified,1 = a team member checked the figure against the source,flag,"Sponsor fact sheet / prospectus, entered by hand (data/manual_fees.csv)",core
+fund_fees_manual.csv,notes,"Fee or tax caveats (waivers, K-1, contango)",text,"Sponsor fact sheet / prospectus, entered by hand (data/manual_fees.csv)",optional
+fund_fees_manual.csv,is_synthetic,0 = real sponsor-published figure,flag,"Sponsor fact sheet / prospectus, entered by hand (data/manual_fees.csv)",core
+fund_fees_manual.csv,entry_method,manual (vs SEC XBRL in fund_fees.csv),text,"Sponsor fact sheet / prospectus, entered by hand (data/manual_fees.csv)",core

@@ -1,0 +1,5 @@
+{
+ "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS30&file_type=json",
+ "retrieved_at": "2026-11-26T14:20:27+00:00",
+ "sha256": "740fba3f1868d20cb094f55ed299c7ea258d9761072a4cbefc13a2cd314fe95b"
+}

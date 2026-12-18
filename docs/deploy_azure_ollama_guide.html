@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Putting Momo on the internet</title>
+<style>
+  @page { size: A4; margin: 16mm 15mm 16mm 15mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; color: #1f2933; font-size: 11pt; line-height: 1.45; margin: 0; }
+  h1 { font-size: 26pt; margin: 0 0 6px; color: #12355b; }
+  h2 { font-size: 17pt; color: #12355b; margin: 0 0 8px; padding-bottom: 4px; border-bottom: 3px solid #f2b134; }
+  h3 { font-size: 12.5pt; margin: 14px 0 4px; color: #12355b; }
+  p { margin: 6px 0; }
+  .page { page-break-after: auto; margin-bottom: 18px; }
+  .cover { page-break-after: always !important; }
+  h2 { page-break-after: avoid; break-after: avoid; } h3 { break-after: avoid; }
+  .box, table, tr, ol.steps > li, .fig { break-inside: avoid; }
+  .page:last-child { page-break-after: auto; }
+  .cover { text-align: center; padding-top: 10px; }
+  .cover .sub { font-size: 14pt; color: #52606d; margin-bottom: 20px; }
+  .who { display: inline-block; font-size: 9pt; font-weight: 700; padding: 2px 9px; border-radius: 10px; margin-left: 6px; vertical-align: middle; }
+  .you { background: #dbeafe; color: #1e40af; }
+  .time { background: #fef3c7; color: #92400e; }
+  .box { border-radius: 10px; padding: 10px 14px; margin: 10px 0; }
+  .tip { background: #ecfdf5; border-left: 6px solid #10b981; }
+  .warn { background: #fef2f2; border-left: 6px solid #ef4444; }
+  .idea { background: #eff6ff; border-left: 6px solid #3b82f6; }
+  .box b.t { display: block; margin-bottom: 2px; }
+  ol.steps { padding-left: 0; list-style: none; counter-reset: s; margin: 6px 0; }
+  ol.steps > li { counter-increment: s; position: relative; padding-left: 36px; margin: 7px 0; }
+  ol.steps > li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 25px; height: 25px; border-radius: 50%; background: #12355b; color: #fff; font-weight: 700; text-align: center; line-height: 25px; font-size: 10.5pt; }
+  code { font-family: "DejaVu Sans Mono", Consolas, monospace; font-size: 9.5pt; background: #f1f5f9; padding: 1px 4px; border-radius: 4px; }
+  pre { font-family: "DejaVu Sans Mono", Consolas, monospace; font-size: 9pt; background: #0f172a; color: #e2e8f0; padding: 10px 12px; border-radius: 8px; white-space: pre-wrap; word-break: break-all; margin: 6px 0; page-break-inside: avoid; }
+  pre .c { color: #94a3b8; }
+  table { border-collapse: collapse; width: 100%; margin: 8px 0; font-size: 10.5pt; }
+  th, td { border: 1px solid #cbd5e1; padding: 5px 8px; text-align: left; vertical-align: top; }
+  th { background: #f1f5f9; }
+  .fig { text-align: center; margin: 10px 0; page-break-inside: avoid; }
+  .fig .cap { font-size: 9pt; color: #64748b; margin-top: 2px; }
+  .toc li { margin: 3px 0; }
+  .check li { list-style: none; margin: 4px 0; }
+  .check li::before { content: "☐ "; font-size: 13pt; }
+  .small { font-size: 9.5pt; color: #52606d; }
+</style>
+</head>
+<body>
+
+<!-- ============ COVER ============ -->
+<div class="page cover">
+  <h1>Putting Momo on the Internet</h1>
+  <div class="sub">A step-by-step guide, explained simply<br>using <b>Azure for Students</b> and <b>Ollama Cloud</b></div>
+
+  <div class="fig">
+  <svg width="460" height="246" viewBox="0 0 560 300" xmlns="http://www.w3.org/2000/svg" font-family="Arial">
+    <!-- old -->
+    <rect x="10" y="40" width="220" height="200" rx="16" fill="#fff7ed" stroke="#f59e0b" stroke-width="3"/>
+    <text x="120" y="70" text-anchor="middle" font-size="16" font-weight="bold" fill="#92400e">Today</text>
+    <rect x="65" y="95" width="110" height="80" rx="8" fill="#334155"/>
+    <rect x="75" y="105" width="90" height="55" rx="4" fill="#60a5fa"/>
+    <rect x="105" y="175" width="30" height="15" fill="#334155"/>
+    <rect x="85" y="190" width="70" height="8" rx="3" fill="#334155"/>
+    <text x="120" y="225" text-anchor="middle" font-size="12" fill="#92400e">Runs on one borrowed</text>
+    <text x="120" y="240" text-anchor="middle" font-size="12" fill="#92400e">GPU computer at college</text>
+    <!-- arrow -->
+    <path d="M245 140 L310 140" stroke="#12355b" stroke-width="6" marker-end="url(#a)"/>
+    <defs><marker id="a" markerWidth="10" markerHeight="10" refX="6" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#12355b"/></marker></defs>
+    <!-- new -->
+    <rect x="330" y="40" width="220" height="200" rx="16" fill="#eff6ff" stroke="#3b82f6" stroke-width="3"/>
+    <text x="440" y="70" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">After this guide</text>
+    <ellipse cx="420" cy="135" rx="55" ry="32" fill="#fff" stroke="#93c5fd" stroke-width="3"/>
+    <ellipse cx="465" cy="125" rx="40" ry="28" fill="#fff" stroke="#93c5fd" stroke-width="3"/>
+    <ellipse cx="445" cy="150" rx="60" ry="25" fill="#fff" stroke="#93c5fd" stroke-width="3"/>
+    <text x="443" y="146" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">the cloud</text>
+    <text x="440" y="210" text-anchor="middle" font-size="12" fill="#1e40af">Runs on the internet,</text>
+    <text x="440" y="225" text-anchor="middle" font-size="12" fill="#1e40af">anyone can open it any time</text>
+  </svg>
+  </div>
+
+  <div class="box idea" style="text-align:left; max-width: 520px; margin: 10px auto;">
+    <b class="t">What you need before you start</b>
+    <ul style="margin:4px 0 0 18px; padding:0">
+      <li>Your college email address (to prove you are a student)</li>
+      <li>A laptop with a web browser and a terminal (Windows, Mac or Linux all work)</li>
+      <li>About 1½ to 2 hours</li>
+      <li>No credit card</li>
+    </ul>
+  </div>
+
+  <div style="text-align:left; max-width:520px; margin: 0 auto;">
+    <h3>What's inside</h3>
+    <ol class="toc">
+      <li>The big picture: what we are building</li>
+      <li>Step 1: Get Azure for Students (your free cloud money)</li>
+      <li>Step 2: Get an Ollama Cloud key (the AI brain)</li>
+      <li>Step 3: Rent a computer in the cloud (a "VM")</li>
+      <li>Step 4: Give your computer a name</li>
+      <li>Step 5: Talk to your cloud computer</li>
+      <li>Step 6: Install Docker</li>
+      <li>Step 7: Bring the Momo code over</li>
+      <li>Step 8: Write the secret settings file</li>
+      <li>Step 9: Switch it on!</li>
+      <li>Step 10: Check that everything works</li>
+      <li>Looking after it: updates, saving money, fixing problems</li>
+    </ol>
+  </div>
+</div>
+
+<!-- ============ BIG PICTURE ============ -->
+<div class="page">
+  <h2>The big picture: what are we building?</h2>
+  <p>Right now Momo lives on one big college computer with a powerful graphics card (a <b>GPU</b>). That computer is borrowed, so one day Momo will lose its home. We are going to move Momo to the internet, where it can live on its own.</p>
+  <p>Think of Momo like a <b>shop</b>. A shop needs four things:</p>
+
+  <div class="fig">
+  <svg width="640" height="330" viewBox="0 0 640 330" xmlns="http://www.w3.org/2000/svg" font-family="Arial">
+    <defs><marker id="b" markerWidth="10" markerHeight="10" refX="7" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+    <!-- visitor -->
+    <circle cx="60" cy="120" r="22" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+    <rect x="35" y="145" width="50" height="55" rx="12" fill="#fbbf24"/>
+    <text x="60" y="225" text-anchor="middle" font-size="12" font-weight="bold">Visitor</text>
+    <text x="60" y="240" text-anchor="middle" font-size="10" fill="#475569">(opens the website)</text>
+    <path d="M95 160 L165 160" stroke="#475569" stroke-width="3" marker-end="url(#b)"/>
+    <!-- azure building -->
+    <rect x="175" y="40" width="250" height="240" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
+    <text x="300" y="64" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">Your Azure computer (VM)</text>
+    <text x="300" y="80" text-anchor="middle" font-size="10" fill="#1e40af">a rented computer in Microsoft's building</text>
+    <!-- caddy -->
+    <rect x="195" y="100" width="90" height="120" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+    <text x="240" y="125" text-anchor="middle" font-size="26">🔒</text>
+    <text x="240" y="155" text-anchor="middle" font-size="12" font-weight="bold">Caddy</text>
+    <text x="240" y="172" text-anchor="middle" font-size="10">the doorman:</text>
+    <text x="240" y="186" text-anchor="middle" font-size="10">puts the lock</text>
+    <text x="240" y="200" text-anchor="middle" font-size="10">on the door (https)</text>
+    <path d="M287 160 L310 160" stroke="#475569" stroke-width="3" marker-end="url(#b)"/>
+    <!-- app -->
+    <rect x="315" y="100" width="95" height="120" rx="10" fill="#fff" stroke="#2563eb" stroke-width="2"/>
+    <text x="362" y="125" text-anchor="middle" font-size="26">🏪</text>
+    <text x="362" y="155" text-anchor="middle" font-size="12" font-weight="bold">Momo app</text>
+    <text x="362" y="172" text-anchor="middle" font-size="10">the shop: pages,</text>
+    <text x="362" y="186" text-anchor="middle" font-size="10">maths engine,</text>
+    <text x="362" y="200" text-anchor="middle" font-size="10">copilot</text>
+    <!-- arrows out -->
+    <path d="M412 130 L478 85" stroke="#475569" stroke-width="3" marker-end="url(#b)"/>
+    <path d="M412 195 L478 240" stroke="#475569" stroke-width="3" marker-end="url(#b)"/>
+    <!-- ollama -->
+    <rect x="485" y="30" width="145" height="105" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+    <text x="557" y="60" text-anchor="middle" font-size="26">🧠</text>
+    <text x="557" y="88" text-anchor="middle" font-size="12" font-weight="bold">Ollama Cloud</text>
+    <text x="557" y="104" text-anchor="middle" font-size="10">the borrowed brain</text>
+    <text x="557" y="118" text-anchor="middle" font-size="10">(the AI model)</text>
+    <!-- neon -->
+    <rect x="485" y="190" width="145" height="105" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+    <text x="557" y="220" text-anchor="middle" font-size="26">🗄️</text>
+    <text x="557" y="248" text-anchor="middle" font-size="12" font-weight="bold">Neon database</text>
+    <text x="557" y="264" text-anchor="middle" font-size="10">the filing cabinet</text>
+    <text x="557" y="278" text-anchor="middle" font-size="10">(clients, history)</text>
+  </svg>
+  <div class="cap">How the pieces fit together after this guide.</div>
+  </div>
+
+  <table>
+    <tr><th>Piece</th><th>Like a…</th><th>Where it lives</th><th>Cost</th></tr>
+    <tr><td><b>Momo app</b></td><td>The shop itself</td><td>A rented computer on Azure</td><td>Paid from your free $100 student credit (about $30 a month)</td></tr>
+    <tr><td><b>Caddy</b></td><td>A doorman who locks the door so nobody can peek (the 🔒 in the browser)</td><td>Same Azure computer</td><td>Free</td></tr>
+    <tr><td><b>AI model</b></td><td>A very clever brain the copilot asks for help</td><td>Ollama Cloud</td><td>Free (with daily/weekly limits)</td></tr>
+    <tr><td><b>Database</b></td><td>A filing cabinet for clients and their history</td><td>Neon (you already have this)</td><td>Free</td></tr>
+  </table>
+
+  <div class="box idea"><b class="t">Why not just rent a GPU computer?</b>
+  Free student plans don't give you a GPU (the special chip that runs AI models), and a GPU computer costs about $1 or more every hour, so $100 would be gone in a few days. So we keep the cheap parts on our own rented computer and <b>borrow</b> the AI brain from Ollama Cloud.</div>
+
+  <div class="box warn"><b class="t">Before you start: make sure the newest code is on GitHub</b>
+  The newest version of MOMO (Model for Optimized Money Output, with the client book and the copilot side panel) has to be pushed to the <code>Siti-digital/Model-for-Optimized-Money-Output</code> GitHub repository first, because the cloud computer downloads the code from there. Ask Claude: <i>"commit and push the latest changes to origin"</i>.</div>
+</div>
+
+<!-- ============ STEP 1 ============ -->
+<div class="page">
+  <h2>Step 1: Get Azure for Students <span class="who you">YOU</span> <span class="who time">10 min</span></h2>
+  <p><b>What is it?</b> Microsoft gives students <b>$100 of free "cloud money"</b> to spend on Azure for 12 months. You don't need a credit card. When the year is over you can renew it if you are still a student.</p>
+
+  <ol class="steps">
+    <li>Open <code>https://azure.microsoft.com/free/students</code> in your browser.</li>
+    <li>Click <b>Start free</b> (or <b>Activate now</b>).</li>
+    <li>Sign in with a Microsoft account. If you don't have one, click <b>Create one</b>. You can use any email for this.</li>
+    <li>When it asks for your <b>school email</b>, type your <b>college email address</b>. Microsoft sends a link to that email. Open your college inbox and click the link.</li>
+    <li>Fill in your name, country and phone number, and agree to the terms.</li>
+    <li>You land on the <b>Azure portal</b> (<code>https://portal.azure.com</code>). That's your control room. 🎉</li>
+  </ol>
+
+  <div class="fig">
+  <svg width="600" height="215" viewBox="0 0 600 215" xmlns="http://www.w3.org/2000/svg" font-family="Arial">
+    <rect x="1" y="1" width="598" height="213" rx="10" fill="#fff" stroke="#94a3b8" stroke-width="2"/>
+    <rect x="1" y="1" width="598" height="34" rx="10" fill="#0f62fe"/>
+    <rect x="1" y="20" width="598" height="15" fill="#0f62fe"/>
+    <text x="16" y="24" font-size="14" fill="#fff" font-weight="bold">Microsoft Azure</text>
+    <rect x="200" y="9" width="220" height="18" rx="4" fill="#fff" opacity=".9"/>
+    <text x="210" y="22" font-size="10" fill="#64748b">🔍 Search resources, services…</text>
+    <text x="20" y="62" font-size="13" font-weight="bold" fill="#1f2933">Azure services</text>
+    <g font-size="10" text-anchor="middle">
+      <rect x="20" y="75" width="90" height="70" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="3"/>
+      <text x="65" y="105" font-size="22">🖥️</text><text x="65" y="130">Virtual machines</text>
+      <rect x="125" y="75" width="90" height="70" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+      <text x="170" y="105" font-size="22">🎓</text><text x="170" y="130">Education</text>
+      <rect x="230" y="75" width="90" height="70" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+      <text x="275" y="105" font-size="22">💰</text><text x="275" y="130">Cost Management</text>
+      <rect x="335" y="75" width="90" height="70" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+      <text x="380" y="105" font-size="22">📦</text><text x="380" y="130">Resource groups</text>
+    </g>
+    <rect x="445" y="75" width="135" height="70" rx="8" fill="#ecfdf5" stroke="#10b981"/>
+    <text x="512" y="98" font-size="10" text-anchor="middle" fill="#065f46">Azure for Students</text>
+    <text x="512" y="120" font-size="18" text-anchor="middle" font-weight="bold" fill="#065f46">$100.00</text>
+    <text x="512" y="136" font-size="9" text-anchor="middle" fill="#065f46">credit remaining</text>
+    <text x="20" y="180" font-size="11" fill="#1e40af">👆 In Step 3 you will click "Virtual machines".</text>
+    <text x="20" y="198" font-size="11" fill="#065f46">You can check your money any time in the Education page (Azure Education Hub).</text>
+  </svg>
+  <div class="cap">A simplified drawing of the Azure portal. Your real screen will look a bit different, but the names are the same.</div>
+  </div>
+
+  <div class="box tip"><b class="t">Good to know</b>
+  On a student plan Azure <b>can't charge you real money</b>. When the $100 runs out, your computer simply switches off until you renew. So you can't get a surprise bill.</div>
+</div>
+
+<!-- ============ STEP 2 ============ -->
+<div class="page">
+  <h2>Step 2: Get an Ollama Cloud key <span class="who you">YOU</span> <span class="who time">5 min</span></h2>
+  <p><b>What is it?</b> The copilot in Momo needs an AI "brain" to think with. On the college computer that brain ran on the GPU. Now we will borrow one from <b>Ollama Cloud</b>. It's the same family of brain (qwen3-coder), just a bigger one running on Ollama's computers.</p>
+  <p>To borrow it, you need an <b>API key</b>. An API key is like a <b>library card</b>: it's a long secret code that tells Ollama "this request is from me, let it in."</p>
+
+  <ol class="steps">
+    <li>Open <code>https://ollama.com</code> and click <b>Sign in</b>, then <b>Sign up</b>. Use your email (no credit card needed).</li>
+    <li>Once signed in, click your profile picture → <b>Settings</b> → <b>Keys</b> (or go straight to <code>https://ollama.com/settings/keys</code>).</li>
+    <li>Click <b>Add API key</b>, give it a name like <code>momo-azure</code>, and click create.</li>
+    <li>Copy the key it shows you and save it somewhere safe, like a password manager or a private note. <b>You might only see it once.</b></li>
+  </ol>
+
+  <div class="fig">
+  <svg width="520" height="150" viewBox="0 0 520 150" xmlns="http://www.w3.org/2000/svg" font-family="Arial">
+    <rect x="20" y="15" width="300" height="120" rx="14" fill="#f5f3ff" stroke="#7c3aed" stroke-width="3"/>
+    <text x="45" y="50" font-size="16" font-weight="bold" fill="#5b21b6">🧠 Ollama Cloud</text>
+    <text x="45" y="72" font-size="11" fill="#5b21b6">API key: momo-azure</text>
+    <rect x="45" y="85" width="250" height="28" rx="6" fill="#fff" stroke="#c4b5fd"/>
+    <text x="55" y="104" font-size="13" font-family="monospace" fill="#334155">a1b2c3d4••••••••••••••••</text>
+    <text x="350" y="55" font-size="40">🎫</text>
+    <text x="345" y="90" font-size="12" fill="#475569">Like a library card.</text>
+    <text x="345" y="108" font-size="12" fill="#475569">Keep it secret!</text>
+  </svg>
+  <div class="cap">A drawing of what your key looks like (not a real key).</div>
+  </div>
+
+  <div class="box warn"><b class="t">🔐 Secret rule #1</b>
+  Never paste this key into a chat, an email, a screenshot, a GitHub file or a WhatsApp message. Anyone who has it can use your free AI allowance. If it ever leaks, go back to the Keys page, delete it, and make a new one.</div>
+
+  <div class="box idea"><b class="t">The free plan has limits</b>
+  Ollama Cloud's free plan lets you use the brain for a while, then makes you wait until your allowance refills (it resets every few hours and every week). That's plenty for demos and judges. If you ever need more, there's a paid plan.</div>
+</div>
+
+<!-- ============ STEP 3 ============ -->
+<div class="page">
+  <h2>Step 3: Rent a computer in the cloud <span class="who you">YOU</span> <span class="who time">15 min</span></h2>
+  <p><b>What is it?</b> A <b>VM</b> (Virtual Machine) is a computer that lives in Microsoft's building. You never touch it; you control it over the internet. It's like renting a locker: the locker is in a big building far away, but it's yours and you hold the key.</p>
+
+  <ol class="steps">
+    <li>In the Azure portal, click <b>Virtual machines</b> → <b>+ Create</b> → <b>Azure virtual machine</b>.</li>
+    <li>Fill in the <b>Basics</b> tab exactly like the table below.</li>
+    <li>Click <b>Review + create</b>, wait for the green "Validation passed", then click <b>Create</b>.</li>
+    <li>A box pops up: <b>Generate new key pair</b>. Click <b>Download private key and create resource</b>. A file called <code>momo-vm_key.pem</code> downloads. <b>This file is the key to your locker. Keep it safe and secret.</b></li>
+    <li>Wait 1 to 3 minutes until it says <b>"Your deployment is complete"</b>, then click <b>Go to resource</b>.</li>
+  </ol>
+
+  <table>
+    <tr><th style="width:34%">Box on the screen</th><th>What to choose</th></tr>
+    <tr><td>Subscription</td><td><b>Azure for Students</b></td></tr>
+    <tr><td>Resource group</td><td>Click <b>Create new</b> → type <code>momo</code> (it's a folder that holds everything)</td></tr>
+    <tr><td>Virtual machine name</td><td><code>momo-vm</code></td></tr>
+    <tr><td>Region</td><td>One close to you, e.g. <b>(Asia Pacific) Central India</b>. If it says the size is not available, try another region such as South India or East US.</td></tr>
+    <tr><td>Availability options</td><td>No infrastructure redundancy required</td></tr>
+    <tr><td>Security type</td><td>Standard</td></tr>
+    <tr><td>Image</td><td><b>Ubuntu Server 24.04 LTS – x64 Gen2</b></td></tr>
+    <tr><td>Size</td><td>Click <b>See all sizes</b> → choose <b>Standard_B2s</b> (2 vCPUs, 4 GiB memory). If it's greyed out, pick another one with <b>2 vCPUs and at least 4 GiB</b>, e.g. <b>B2as_v2</b> or <b>B2als_v2</b>.</td></tr>
+    <tr><td>Authentication type</td><td><b>SSH public key</b></td></tr>
+    <tr><td>Username</td><td><code>azureuser</code></td></tr>
+    <tr><td>SSH public key source</td><td>Generate new key pair</td></tr>
+    <tr><td>Key pair name</td><td><code>momo-vm_key</code></td></tr>
+    <tr><td>Public inbound ports</td><td>Allow selected ports</td></tr>
+    <tr><td>Select inbound ports</td><td>Tick <b>HTTP (80)</b>, <b>HTTPS (443)</b> and <b>SSH (22)</b></td></tr>
+    <tr><td>Disks tab → OS disk type</td><td><b>Standard SSD</b> (cheaper than Premium, fast enough)</td></tr>
+  </table>
+
+  <div class="box idea"><b class="t">Why 4 GB of memory?</b>
+  The free "B1s" size Azure advertises has only 1 GB. That's too small: Momo's maths engine tests over a thousand plans for each client and needs more room. B2s costs about $30 a month from your credit.</div>
+  <div class="box warn"><b class="t">Ports, explained</b>
+  Ports are like doors on your computer. <b>80</b> and <b>443</b> are the front doors for websites. <b>22</b> is the back door that only you use, with your <code>.pem</code> key, to control the computer.</div>
+</div>
+
+<!-- ============ STEP 4 ============ -->
+<div class="page">
+  <h2>Step 4: Give your computer a name <span class="who you">YOU</span> <span class="who time">3 min</span></h2>
+  <p>Your new computer has an <b>IP address</b>, which is a phone number made of numbers like <code>20.193.41.7</code>. People can't remember that, and the 🔒 lock (https) needs a real name. Azure will give you a free name.</p>
+
+  <ol class="steps">
+    <li>On your VM's <b>Overview</b> page, find <b>DNS name</b> on the right. It says <b>Not configured</b>. Click it.</li>
+    <li>In <b>DNS name label</b>, type a short unique name, for example <code>momo-advisor</code>.</li>
+    <li>Click <b>Save</b> at the top.</li>
+    <li>Your website's address is now something like:<br><code>momo-advisor.centralindia.cloudapp.azure.com</code><br>Write it down. We'll call it <b>YOUR-ADDRESS</b> from now on.</li>
+  </ol>
+  <p class="small">While you're on the IP address settings page, check that <b>Assignment</b> is <b>Static</b>, so the address never changes. It's static by default on new VMs.</p>
+
+  <div class="fig">
+  <svg width="600" height="170" viewBox="0 0 600 170" xmlns="http://www.w3.org/2000/svg" font-family="Arial">
+    <rect x="1" y="1" width="598" height="168" rx="10" fill="#fff" stroke="#94a3b8" stroke-width="2"/>
+    <text x="20" y="30" font-size="15" font-weight="bold">🖥️ momo-vm</text>
+    <text x="20" y="48" font-size="10" fill="#64748b">Virtual machine</text>
+    <g font-size="11">
+      <text x="20" y="80" fill="#64748b">Status</text><text x="160" y="80" fill="#16a34a" font-weight="bold">Running</text>
+      <text x="20" y="102" fill="#64748b">Size</text><text x="160" y="102">Standard B2s (2 vcpus, 4 GiB memory)</text>
+      <text x="20" y="124" fill="#64748b">Public IP address</text><text x="160" y="124" fill="#2563eb">20.193.41.7</text>
+      <text x="20" y="146" fill="#64748b">DNS name</text>
+      <rect x="155" y="132" width="110" height="20" rx="4" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+      <text x="162" y="146" fill="#2563eb">Not configured</text>
+      <text x="280" y="146" fill="#b45309">👈 click here</text>
+    </g>
+    <rect x="410" y="60" width="170" height="90" rx="8" fill="#f0fdf4" stroke="#22c55e"/>
+    <text x="495" y="85" text-anchor="middle" font-size="11" fill="#166534">After saving:</text>
+    <text x="495" y="108" text-anchor="middle" font-size="10" font-family="monospace" fill="#166534">momo-advisor.</text>
+    <text x="495" y="124" text-anchor="middle" font-size="10" font-family="monospace" fill="#166534">centralindia.</text>
+    <text x="495" y="140" text-anchor="middle" font-size="10" font-family="monospace" fill="#166534">cloudapp.azure.com</text>
+  </svg>
+  <div class="cap">A simplified drawing of the VM's Overview page.</div>
+  </div>
+
+  <h2 style="margin-top:22px">Step 5: Talk to your cloud computer <span class="who you">YOU</span> <span class="who time">5 min</span></h2>
+  <p>We talk to the cloud computer by typing commands in a <b>terminal</b>. It's like sending text messages to it. The tool for this is called <b>SSH</b> (Secure SHell).</p>
+  <ol class="steps">
+    <li>Open a terminal on your laptop: <b>Windows</b>: press Start, type <code>PowerShell</code>, open it. <b>Mac</b>: open the <b>Terminal</b> app. <b>Linux</b>: open Terminal.</li>
+    <li>Go to the folder where the <code>.pem</code> file downloaded (usually Downloads):
+<pre>cd Downloads</pre></li>
+    <li><b>Mac/Linux only</b>: lock the key file so only you can read it (SSH refuses to use it otherwise):
+<pre>chmod 600 momo-vm_key.pem</pre></li>
+    <li>Connect (replace YOUR-ADDRESS with your address from Step 4):
+<pre>ssh -i momo-vm_key.pem azureuser@YOUR-ADDRESS</pre></li>
+    <li>The first time, it asks <i>"Are you sure you want to continue connecting?"</i> Type <code>yes</code> and press Enter.</li>
+    <li>You'll see something like <code>azureuser@momo-vm:~$</code>. 🎉 You are now typing <b>on the cloud computer</b>. Every command from now on goes there.</li>
+  </ol>
+  <div class="box tip"><b class="t">Windows says "UNPROTECTED PRIVATE KEY FILE"?</b>
+  Move the <code>.pem</code> file into your user folder (<code>C:\Users\YourName\.ssh\</code>), right-click it → Properties → Security → Advanced → <b>Disable inheritance</b> → remove everyone except your own user. Then run the ssh command from that folder.</div>
+</div>
+
+<!-- ============ STEP 6 + 7 ============ -->
+<div class="page">
+  <h2>Step 6: Install Docker <span class="who you">YOU</span> <span class="who time">5 min</span></h2>
+  <p><b>What is Docker?</b> Momo needs lots of things installed: Python, Node, maths libraries and so on. Docker packs all of it into one <b>lunchbox</b> (called a <b>container</b>), so it runs the same everywhere. Momo already has a recipe for its lunchbox, a file called <code>Dockerfile</code>.</p>
+  <p>Copy these lines into the terminal one at a time and press Enter after each:</p>
+<pre><span class="c"># 1. Update the computer's list of programs</span>
+sudo apt-get update
+<span class="c"># 2. Install Docker (the official install script)</span>
+curl -fsSL https://get.docker.com | sudo sh
+<span class="c"># 3. Let your user run Docker without typing sudo every time</span>
+sudo usermod -aG docker azureuser
+<span class="c"># 4. Log out, so the change takes effect…</span>
+exit</pre>
+  <p>Now run the <code>ssh -i momo-vm_key.pem azureuser@YOUR-ADDRESS</code> command again to log back in, and test it:</p>
+<pre>docker run --rm hello-world</pre>
+  <p>If you see <b>"Hello from Docker!"</b>, it worked. ✅</p>
+
+  <h2 style="margin-top:20px">Step 7: Bring the Momo code over <span class="who you">YOU</span> <span class="who time">10 min</span></h2>
+  <p>The code lives on GitHub in a <b>private</b> repository, so the cloud computer needs permission to read it. We'll make a <b>deploy key</b>: a key that can <i>only read</i> this one repository. It's like giving a friend a key to just your front gate, not your whole house.</p>
+  <ol class="steps">
+    <li>On the cloud computer, make a key (press Enter at every question):
+<pre>ssh-keygen -t ed25519 -C "momo-vm" -f ~/.ssh/id_ed25519</pre></li>
+    <li>Show the <b>public</b> half of the key (it's safe to copy this half):
+<pre>cat ~/.ssh/id_ed25519.pub</pre>
+    Select the whole line that starts with <code>ssh-ed25519</code> and copy it.</li>
+    <li>In your browser, go to <code>https://github.com/Siti-digital/Model-for-Optimized-Money-Output</code> → <b>Settings</b> → <b>Deploy keys</b> → <b>Add deploy key</b>. Title: <code>azure-vm</code>. Paste the line into <b>Key</b>. <b>Leave "Allow write access" unticked.</b> Click <b>Add key</b>.</li>
+    <li>Back in the terminal, download the code:
+<pre>git clone git@github.com:Siti-digital/Model-for-Optimized-Money-Output.git
+cd Model-for-Optimized-Money-Output</pre>
+    If it asks <i>"Are you sure you want to continue connecting?"</i>, type <code>yes</code>.</li>
+  </ol>
+  <div class="box tip"><b class="t">Check</b> Type <code>ls</code>. You should see <code>Dockerfile</code>, <code>api</code>, <code>src</code>, <code>web</code> and others.</div>
+</div>
+
+<!-- ============ STEP 8 ============ -->
+<div class="page">
+  <h2>Step 8: Write the settings files <span class="who you">YOU</span> <span class="who time">15 min</span></h2>
+  <p>Now we write three small files inside the <code>momo</code> folder. We'll use a simple text editor called <b>nano</b>.</p>
+  <div class="box idea"><b class="t">How to use nano</b>
+  Type <code>nano filename</code> to open a file. Paste text with <b>right-click</b> (or Ctrl+Shift+V). To save: press <b>Ctrl+O</b>, then <b>Enter</b>. To leave: press <b>Ctrl+X</b>.</div>
+
+  <h3>8a. Find the exact name of the AI brain</h3>
+  <p>Ask Ollama Cloud which brains it has. Put your Ollama key in place of <code>YOUR-OLLAMA-KEY</code>:</p>
+<pre>curl -s https://ollama.com/api/tags -H "Authorization: Bearer YOUR-OLLAMA-KEY" | grep -o '"name":"qwen3-coder[^"]*"'</pre>
+  <p>You'll see one or more names like <code>"name":"qwen3-coder:480b"</code>. Use that exact name (without the quotes) in the next file. If nothing shows up, check the key was copied correctly.</p>
+  <p class="small">Tip: after this, clear your terminal's history so the key isn't saved there: <code>history -c</code></p>
+
+  <h3>8b. The secret settings file: <code>.env</code></h3>
+<pre>nano .env</pre>
+  <p>Paste this, then replace the CAPITAL words with your real values:</p>
+<pre>DATABASE_URL=PASTE-YOUR-NEON-DATABASE-URL-HERE
+OLLAMA_URL=https://ollama.com
+OLLAMA_API_KEY=YOUR-OLLAMA-KEY
+AGENT_MODEL=qwen3-coder:480b</pre>
+  <ul>
+    <li><b>DATABASE_URL</b>: your Neon database address. It is in the file <code>~/.config/momo/database.env</code> on the college computer, or on the Neon website (your project → <b>Connect</b> → copy the connection string). It starts with <code>postgresql://</code>.</li>
+    <li><b>AGENT_MODEL</b>: the exact name you found in 8a.</li>
+  </ul>
+  <p>Save and leave nano, then lock the file so only you can read it:</p>
+<pre>chmod 600 .env</pre>
+  <div class="box warn"><b class="t">🔐 Secret rule #2</b>
+  <code>.env</code> holds your database password and your AI key. It must <b>never</b> go to GitHub. Never run <code>git add .env</code>. Don't show this file on screen when presenting.</div>
+
+  <h3>8c. The "start everything" file: <code>docker-compose.yml</code></h3>
+<pre>nano docker-compose.yml</pre>
+  <p>Paste exactly this. The spaces at the start of the lines matter, so don't change them:</p>
+<pre>services:
+  app:
+    build: .
+    env_file: .env
+    restart: always
+  caddy:
+    image: caddy:2
+    restart: always
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile
+      - caddy_data:/data
+volumes:
+  caddy_data:</pre>
+  <p class="small">This says: "run two lunchboxes. One is <b>app</b> (Momo, built from the Dockerfile). The other is <b>caddy</b> (the doorman), which opens the front doors 80 and 443. If either crashes or the computer restarts, start it again."</p>
+</div>
+
+<!-- ============ STEP 8d + 9 ============ -->
+<div class="page">
+  <h3>8d. The doorman's instructions: <code>Caddyfile</code></h3>
+<pre>nano Caddyfile</pre>
+  <p>Paste this, replacing the first line with <b>YOUR-ADDRESS</b> from Step 4:</p>
+<pre>momo-advisor.centralindia.cloudapp.azure.com {
+    reverse_proxy app:10000
+}</pre>
+  <p class="small">This tells Caddy: "When someone visits this address, get a 🔒 lock certificate for it automatically, and pass visitors through to the Momo app, which listens on door 10000 inside."</p>
+
+  <h2 style="margin-top:18px">Step 9: Switch it on! <span class="who you">YOU</span> <span class="who time">10–15 min</span></h2>
+  <p>This builds Momo's lunchbox from the recipe and starts both lunchboxes. The first time takes a while (10 to 15 minutes), because it downloads and installs everything. Go get a snack. 🍪</p>
+<pre>docker compose up -d --build</pre>
+  <p>When it finishes, check that both are running:</p>
+<pre>docker compose ps</pre>
+  <p>You should see <b>app</b> and <b>caddy</b>, both with status <b>Up</b> or <b>running</b>.</p>
+
+  <div class="fig">
+  <svg width="600" height="120" viewBox="0 0 600 120" xmlns="http://www.w3.org/2000/svg" font-family="monospace">
+    <rect x="1" y="1" width="598" height="118" rx="8" fill="#0f172a"/>
+    <circle cx="18" cy="16" r="5" fill="#ef4444"/><circle cx="34" cy="16" r="5" fill="#f59e0b"/><circle cx="50" cy="16" r="5" fill="#22c55e"/>
+    <text x="16" y="44" font-size="12" fill="#94a3b8">azureuser@momo-vm:~/momo$ docker compose ps</text>
+    <text x="16" y="66" font-size="12" fill="#e2e8f0">NAME            SERVICE   STATUS          PORTS</text>
+    <text x="16" y="86" font-size="12" fill="#e2e8f0">momo-app-1      app       Up 2 minutes    10000/tcp</text>
+    <text x="16" y="106" font-size="12" fill="#e2e8f0">momo-caddy-1    caddy     Up 2 minutes    0.0.0.0:80-&gt;80, 0.0.0.0:443-&gt;443</text>
+  </svg>
+  <div class="cap">A drawing of what success looks like in the terminal.</div>
+  </div>
+
+  <div class="box tip"><b class="t">If the build stops with "Killed" or runs out of memory</b>
+  Give the computer some extra "pretend memory" (swap), then run the build again:
+<pre>sudo fallocate -l 4G /swapfile && sudo chmod 600 /swapfile
+sudo mkswap /swapfile && sudo swapon /swapfile
+echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab
+docker compose up -d --build</pre></div>
+
+  <p>To watch what Momo is doing (press <b>Ctrl+C</b> to stop watching; Momo keeps running):</p>
+<pre>docker compose logs -f app</pre>
+</div>
+
+<!-- ============ STEP 10 ============ -->
+<div class="page">
+  <h2>Step 10: Check that everything works <span class="who you">YOU</span> <span class="who time">15 min</span></h2>
+  <p>Open <code>https://YOUR-ADDRESS</code> in your browser. You should see Momo with a 🔒 lock next to the address. Now go through this checklist:</p>
+  <ul class="check">
+    <li>The <b>client book</b> opens and shows the clients you already have (that proves the Neon filing cabinet is connected).</li>
+    <li>Create a test client and run a <b>Quick analysis</b>. It should finish in a few minutes (that proves the maths engine works).</li>
+    <li>Open the <b>Copilot</b> (Ctrl+K) and ask: <i>"What is this client's chance that their money lasts?"</i> It should answer (that proves the Ollama Cloud brain is connected).</li>
+    <li>Ask the copilot for a what-if, e.g. <i>"Show me what happens if I replace 15% of this allocation with a lower-risk product."</i> It should save a scenario.</li>
+    <li>Ask the copilot to change something (e.g. retirement age). An <b>approval card</b> appears. Click <b>Approve</b> and check the profile changed.</li>
+    <li><b>Refresh</b> the page. Everything is still there.</li>
+    <li>Open <b>History</b>. You see the analysis, the scenario, the approved change and the conversation.</li>
+    <li>Open the site on your phone too. It works there as well.</li>
+  </ul>
+
+  <h3>If something goes wrong</h3>
+  <table>
+    <tr><th style="width:38%">What you see</th><th>What to try</th></tr>
+    <tr><td>The page doesn't load at all</td><td>Run <code>docker compose ps</code>; both must be "Up". In Azure, check the VM is <b>Running</b> and ports 80 and 443 are open (VM → <b>Networking</b>).</td></tr>
+    <tr><td>Browser says "Not secure" or a certificate error</td><td>Wait 2 minutes; Caddy gets the lock automatically. Check the <code>Caddyfile</code> address exactly matches YOUR-ADDRESS. Look at <code>docker compose logs caddy</code>.</td></tr>
+    <tr><td>Copilot says the model is not available</td><td>The <code>AGENT_MODEL</code> name in <code>.env</code> must exactly match a name from Step 8a. After editing <code>.env</code>, run <code>docker compose up -d</code>.</td></tr>
+    <tr><td>Copilot says it's out of allowance, or answers stop</td><td>The Ollama Cloud free limit is used up. Wait for it to reset (a few hours), or upgrade the Ollama plan.</td></tr>
+    <tr><td>Client book is empty or shows a database error</td><td>Check <code>DATABASE_URL</code> in <code>.env</code> (it must be the full Neon string). Look at <code>docker compose logs app</code>.</td></tr>
+    <tr><td>Analysis is very slow</td><td>The cloud computer has only 2 processors. Use <b>Quick</b> mode for demos, or temporarily resize the VM (VM → <b>Size</b>) to one with 4 vCPUs. That spends credit faster.</td></tr>
+  </table>
+  <div class="box idea"><b class="t">Stuck?</b> Copy the last 50 lines of <code>docker compose logs app</code> and show them to Claude. <b>First check that no secret keys or database passwords are in them.</b></div>
+</div>
+
+<!-- ============ LOOKING AFTER IT ============ -->
+<div class="page">
+  <h2>Looking after it</h2>
+
+  <h3>🔄 Updating Momo when the code changes</h3>
+  <p>When new code is pushed to GitHub, log in to the cloud computer and run:</p>
+<pre>cd ~/momo
+git pull
+docker compose up -d --build</pre>
+  <p>Your <code>.env</code>, <code>docker-compose.yml</code> and <code>Caddyfile</code> stay as they are, and the clients stay safe in Neon.</p>
+
+  <h3>💰 Saving your $100</h3>
+  <p>The computer costs money <b>every hour it is switched on</b>, about $1 a day for B2s. Here's how to make the credit last:</p>
+  <div class="fig">
+  <svg width="600" height="125" viewBox="0 0 600 125" xmlns="http://www.w3.org/2000/svg" font-family="Arial">
+    <rect x="10" y="10" width="280" height="105" rx="12" fill="#fef2f2" stroke="#ef4444" stroke-width="2"/>
+    <text x="150" y="38" text-anchor="middle" font-size="14" font-weight="bold" fill="#991b1b">Always on</text>
+    <text x="150" y="62" text-anchor="middle" font-size="12" fill="#991b1b">~$30 a month</text>
+    <text x="150" y="85" text-anchor="middle" font-size="12" fill="#991b1b">$100 lasts about 3 months</text>
+    <rect x="310" y="10" width="280" height="105" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+    <text x="450" y="38" text-anchor="middle" font-size="14" font-weight="bold" fill="#065f46">On only when needed</text>
+    <text x="450" y="62" text-anchor="middle" font-size="12" fill="#065f46">e.g. 8 hours a day: ~$10 a month</text>
+    <text x="450" y="85" text-anchor="middle" font-size="12" fill="#065f46">$100 lasts much longer</text>
+  </svg>
+  </div>
+  <ul>
+    <li><b>Stop</b> the VM when nobody needs the site: Azure portal → your VM → <b>Stop</b>. Make sure it says <b>Stopped (deallocated)</b>, not just "Stopped". The website is off while it's stopped.</li>
+    <li><b>Start</b> it again with the <b>Start</b> button. Momo comes back by itself after about a minute (that's what <code>restart: always</code> does). The address stays the same.</li>
+    <li>Optional: VM → <b>Auto-shutdown</b> can switch it off every night at a time you choose.</li>
+    <li>Check your remaining credit in the <b>Education</b> page of the Azure portal. Remember to leave it switched on during judging. 😉</li>
+  </ul>
+
+  <h3>🔐 The three secrets, and where they live</h3>
+  <table>
+    <tr><th>Secret</th><th>Where it is kept</th><th>Never…</th></tr>
+    <tr><td><code>momo-vm_key.pem</code> (locker key)</td><td>Your laptop only</td><td>…upload, email or share it</td></tr>
+    <tr><td>Ollama API key (library card)</td><td>Password manager + <code>.env</code> on the VM</td><td>…put it in GitHub, chats or screenshots</td></tr>
+    <tr><td>Neon <code>DATABASE_URL</code> (filing cabinet key)</td><td><code>.env</code> on the VM + college computer</td><td>…put it in GitHub, chats or screenshots</td></tr>
+  </table>
+
+  <h3>🧹 Once the new site works</h3>
+  <p>The old setup (the college GPU computer, the Cloudflare tunnel and the Render website) is no longer needed. Before turning it off, ask Claude to check that the new site has every client and run, and to update the links in the README and the artifacts to your new address.</p>
+
+  <div class="box tip" style="margin-top:14px"><b class="t">You did it! 🚀</b>
+  Momo now lives on the internet on its own, with a locked front door, a borrowed brain and a safe filing cabinet, and it doesn't need the college computer any more.</div>
+</div>
+
+</body>
+</html>

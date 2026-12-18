@@ -1,0 +1,1 @@
+{"case_id": "MC-003", "source_family": "MC", "completeness": "partial", "age": 63, "verdict": "no_plan_meets_target", "engine_equity": 0.6, "equity_range": [0.45, 0.6], "published_equity": 0.6, "gap": 0.0, "success": 0.032, "n_paths": 2000, "engine_commit": "1d36d11", "seconds": 37}

@@ -1,0 +1,327 @@
+{
+  "_note": "Annuities & insurance products. Retrieved 2026-11-30 from carrier prospectuses (Nationwide Defender S-1), carrier pages, and rate aggregators (My Annuity Store, SeniorSimple). Generic example inputs for quotes: age 65 male $100,000 (SPIA), age 60 $100,000 (DIA). Fees: expense_ratio is the total yearly charge, which the engine subtracts. FIA/RILA expected returns are derived estimates (see note in each assumptions block). Income annuity IRRs are estimates with assumed horizons, not mortality-table based. Products are not recommendations.",
+  "group": "Annuities & insurance",
+  "products": [
+    {
+      "category": "Annuities & insurance",
+      "asset_class": "bond",
+      "tax_class": "annuity",
+      "front_load": 0.0,
+      "single_commodity": false,
+      "id": "VAGLWB",
+      "name": "Variable annuity with lifetime withdrawal rider (60/40)",
+      "vehicle": "Variable annuity",
+      "representative_fund": "Jackson Perspective II variable annuity with LifeGuard Freedom Flex GLWB rider (Jackson National Life Insurance Co.)",
+      "expense_ratio": 0.031,
+      "exit_charge": 0.08,
+      "surrender_schedule": [
+        0.08,
+        0.08,
+        0.07,
+        0.06,
+        0.05,
+        0.04,
+        0.03,
+        0.02,
+        0.0
+      ],
+      "guarantee": {
+        "type": "GLWB",
+        "rider": "LifeGuard Freedom Flex",
+        "withdrawal_rate": 0.05,
+        "withdrawal_rate_age": 65,
+        "withdrawal_rate_note": "5.0% at 65 per the rider table on the review page; the same page's FAQ says 5.5-6.0% for ages 65-69, so verify against the rider contract",
+        "rollup": 0.07,
+        "rollup_type": "simple, during deferral",
+        "rider_fee": 0.0115,
+        "rider_fee_range": [
+          0.0085,
+          0.015
+        ]
+      },
+      "open_to_new_money": true,
+      "expense_breakdown": {
+        "mortality_expense": 0.011,
+        "admin": 0.0015,
+        "subaccounts_assumed": 0.007,
+        "rider_assumed": 0.0115
+      },
+      "source": "Fees, surrender schedule, rider and withdrawal table from third-party review https://seniorsimple.org/articles/jackson-national-perspective-ii-annuity-review-2026 (not the prospectus; page dates are internally inconsistent). M&E 1.10% and admin 0.15% as listed; subaccount cost 0.70% is the midpoint of the 0.55-0.85% average range listed; rider fee 1.15% is the midpoint of the 0.85-1.50% range listed (the actual fee depends on the contract version and the benefit base and is charged on the benefit base, not account value); total 3.10% is our sum. Prospectus to confirm: https://www.jackson.com/annuities/variable-annuities/perspective-ii-disclosure1.html (Oct 2024 prospectus, not read). Retrieved 2026-11-30",
+      "assumptions": {
+        "method": "jpm",
+        "blend": {
+          "us_large_cap": 0.6,
+          "us_aggregate": 0.4
+        },
+        "note": "Subaccounts assumed 60% U.S. large cap / 40% U.S. aggregate bonds (same blend as VA). Return is gross of the 3.10% total charges, which the engine subtracts."
+      },
+      "expected_return": 0.0765,
+      "volatility": 0.11477
+    },
+    {
+      "category": "Annuities & insurance",
+      "asset_class": "bond",
+      "tax_class": "annuity",
+      "front_load": 0.0,
+      "single_commodity": false,
+      "id": "VALOW",
+      "name": "Low-cost variable annuity, no surrender charge (60/40)",
+      "vehicle": "Variable annuity",
+      "representative_fund": "Fidelity Personal Retirement Annuity (FPRA) (issued by Fidelity Investments Life Insurance Co.)",
+      "expense_ratio": 0.0025,
+      "exit_charge": 0.0,
+      "surrender_schedule": [
+        0.0
+      ],
+      "open_to_new_money": true,
+      "source": "Annual annuity charge 0.25% (0.10% for $1 million or more), no surrender charges, $10,000 minimum: https://www.fidelity.com/annuities/FPRA-variable-annuity/overview (via search summary of Fidelity pages; page itself not fully read). expense_ratio of 0.25% is the annuity charge ONLY: underlying fund expenses are extra and were not sourced, so true cost is higher by the fund fee chosen (index funds are typically a few basis points). Industry average annual charge 1.02% (Morningstar, 12/31/24) per Fidelity. Retrieved 2026-11-30",
+      "assumptions": {
+        "method": "jpm",
+        "blend": {
+          "us_large_cap": 0.6,
+          "us_aggregate": 0.4
+        },
+        "note": "Underlying funds assumed 60/40 large-cap equity / aggregate bonds. No guarantees."
+      },
+      "expected_return": 0.0765,
+      "volatility": 0.11477
+    },
+    {
+      "category": "Annuities & insurance",
+      "asset_class": "bond",
+      "tax_class": "annuity",
+      "front_load": 0.0,
+      "single_commodity": false,
+      "id": "MYGA5",
+      "name": "5-year multi-year guaranteed annuity (MYGA)",
+      "vehicle": "Fixed annuity",
+      "representative_fund": "Aspida Synergy Choice 5 MYGA (Aspida Life Insurance Co., AM Best A-)",
+      "expense_ratio": 0.0,
+      "exit_charge": 0.09,
+      "surrender_schedule": [
+        0.09,
+        0.08,
+        0.07,
+        0.06,
+        0.05,
+        0.0
+      ],
+      "guarantee": {
+        "rate": 0.061,
+        "years": 5,
+        "compounding": "annual",
+        "premium_band": "$100,000 to $2,000,000",
+        "rate_5.85_band": "$25,000 to $99,999",
+        "mva": true,
+        "free_withdrawal": "none per aggregator page; full access for 30 days at term end"
+      },
+      "open_to_new_money": true,
+      "source": "Rate 6.10% compound annually, surrender 9/8/7/6/5%, MVA, rate updated 11/18/2026: https://myannuitystore.com/myga/synergy-choice-5/?amount=100000 (rate aggregator, not the carrier page; California schedule differs: 8.3/7.4/6.5/5.6/4.7%). A 7.15% (simple interest, California-only Knighthead) and 6.50% (American Gulf Anchor MYGA 5, B++) were also listed on https://myannuitystore.com/5-year-myga-rates/ but not used because of simple-interest basis or lower carrier rating. Retrieved 2026-11-30",
+      "assumptions": {
+        "method": "contractual",
+        "rate": 0.061,
+        "volatility": 0.0,
+        "correlation_proxy": "us_cash",
+        "note": "Guaranteed 6.10% compound for 5 years; volatility 0 if held to term. Early surrender subject to charge plus a market value adjustment (can be positive or negative); the rate is not locked until the application is received and funded. Carrier credit risk only."
+      },
+      "expected_return": 0.061,
+      "volatility": 0.0
+    },
+    {
+      "category": "Annuities & insurance",
+      "asset_class": "bond",
+      "tax_class": "annuity",
+      "front_load": 0.0,
+      "single_commodity": false,
+      "id": "FIA7",
+      "name": "Fixed indexed annuity, 7-year, S&P 500 annual point-to-point cap",
+      "vehicle": "Fixed indexed annuity",
+      "representative_fund": "North American NAC Guaranteed Allocation 7 (North American Company for Life and Health, AM Best A+)",
+      "expense_ratio": 0.0,
+      "exit_charge": 0.09,
+      "surrender_schedule": [
+        0.09,
+        0.08,
+        0.07,
+        0.06,
+        0.05,
+        0.04,
+        0.03,
+        0.0
+      ],
+      "guarantee": {
+        "cap": 0.12,
+        "participation": 1.0,
+        "floor": 0.0,
+        "index": "S&P 500",
+        "crediting": "1-year point-to-point",
+        "fixed_strategy_rate": 0.039,
+        "free_withdrawal": "10% per year; excess subject to MVA"
+      },
+      "open_to_new_money": true,
+      "source": "Cap 12.00% (reference cap, S&P 500 1-year point-to-point), 7-year surrender 9.00% in year 1 stepping to 3.00% in year 7, 10% free withdrawal, MVA on excess, 3.90% fixed strategy, snapshot 2026-11-30: https://myannuitystore.com/annuity-rates/fixed-index-annuity-rates/nac-guaranteed-allocation/ ; ranking table https://myannuitystore.com/annuity-rates/fixed-index-annuity-rates/ (rates through 2026-11-26). Aggregator pages, not the carrier contract; the year-by-year schedule 9,8,7,6,5,4,3 is assumed linear between the stated endpoints (a different NAC 7-year product states that schedule). J.P. Morgan inputs: data/cma.json. Retrieved 2026-11-30",
+      "assumptions": {
+        "method": "contractual",
+        "rate": 0.0646,
+        "volatility": 0.0543,
+        "correlation_proxy": "us_large_cap",
+        "note": "Credited-rate distribution derived from J.P. Morgan 2027 LTCMA U.S. large cap: index price return R ~ Normal(mean 7.75% = 8.95% arithmetic total return - 1.2% assumed dividend yield, sd 17.96%), computed by numerical integration. Credit = min(max(R, 0), 12% cap). Mean 6.46%, standard deviation 5.43%. Replaces an earlier estimate (0.06078, 0.05447) that used the compound return as the normal mean."
+      },
+      "expected_return": 0.0646,
+      "volatility": 0.0543
+    },
+    {
+      "category": "Annuities & insurance",
+      "asset_class": "bond",
+      "tax_class": "annuity",
+      "front_load": 0.0,
+      "single_commodity": false,
+      "id": "RILA10",
+      "name": "Registered index-linked annuity (RILA), 10% buffer, 1-year S&P 500",
+      "vehicle": "Variable annuity",
+      "representative_fund": "Nationwide Defender annuity (Nationwide Life Insurance Co.), 1-year S&P 500 strategy, 10% buffer",
+      "expense_ratio": 0.011,
+      "exit_charge": 0.08,
+      "surrender_schedule": [
+        0.08,
+        0.08,
+        0.07,
+        0.06,
+        0.05,
+        0.04,
+        0.0
+      ],
+      "guarantee": {
+        "cap": 0.18,
+        "participation": 1.0,
+        "buffer": 0.1,
+        "floor": -1.0,
+        "index": "S&P 500",
+        "term_years": 1,
+        "crediting": "1-year point-to-point with 10% buffer",
+        "note": "client bears losses beyond the 10% buffer"
+      },
+      "open_to_new_money": true,
+      "source": "CDSC schedule 8/8/7/6/5/4% then 0 after 6 years, MVA applies in the same period, product fee 1.10% on index strategies (contracts issued before June 1 2025; current fee not confirmed): Nationwide Defender S-1 prospectus https://www.sec.gov/Archives/edgar/data/205695/000119312524087178/d67041ds1.htm and https://defender.nationwide.com/about-defender . 18% cap with 10% buffer (12% with 20% buffer, California only per Nationwide) as of rate sheet effective 2026-10-01 is reported by a third party (https://hansgoldstein.com/annuity-reviews/nationwide-defender-rila/, via search summary; page returned 403), unconfirmed against Nationwide's rate sheet. Retrieved 2026-11-30",
+      "assumptions": {
+        "method": "contractual",
+        "rate": 0.0699,
+        "volatility": 0.1041,
+        "correlation_proxy": "us_large_cap",
+        "note": "Credited-rate distribution derived from J.P. Morgan 2027 LTCMA U.S. large cap: index price return R ~ Normal(mean 7.75% = 8.95% arithmetic total return - 1.2% assumed dividend yield, sd 17.96%), computed by numerical integration. Credit = min(R, 18% cap) above 0; 0 for R in [-10%, 0]; R + 10% below -10% (10% buffer). Mean 6.99%, standard deviation 10.41%. Replaces an earlier estimate (0.06189, 0.10677) that used the compound return as the normal mean."
+      },
+      "expected_return": 0.0699,
+      "volatility": 0.1041
+    },
+    {
+      "category": "Annuities & insurance",
+      "asset_class": "bond",
+      "tax_class": "annuity",
+      "front_load": 0.0,
+      "single_commodity": false,
+      "id": "SPIA",
+      "name": "Single premium immediate annuity (life only, age 65 male)",
+      "vehicle": "Income annuity",
+      "representative_fund": "Generic SPIA; best A- or better carrier quotes aggregated by My Annuity Store",
+      "expense_ratio": 0.0,
+      "exit_charge": 1.0,
+      "surrender_schedule": [
+        1.0
+      ],
+      "guarantee": {
+        "payout_rate": 0.08412,
+        "monthly_per_100000": 701,
+        "age": 65,
+        "sex": "male",
+        "option": "life only",
+        "joint_65_65_payout_rate": 0.07464,
+        "joint_monthly_per_100000": 622,
+        "quote_inputs": "generic: age 65, $100,000, no state specified"
+      },
+      "open_to_new_money": true,
+      "source": "Monthly income per $100,000 as of Oct 2026: man 65 $701 life only (8.41%/yr), woman 65 $672, joint 65/65 life with 100% survivor $622 (7.46%/yr): https://myannuitystore.com/annuity-rates/income-annuity-rates/ (aggregator; top quotes from A- or better carriers). Survey averages are lower (about $639/month, Hans Goldstein citing ImmediateAnnuities.com, Sept 2026, via search summary). Retrieved 2026-11-30",
+      "assumptions": {
+        "method": "contractual",
+        "rate": 0.0556,
+        "volatility": 0.0,
+        "correlation_proxy": "us_int_treasuries",
+        "note": "IRREVERSIBLE: once annuitized the contract cannot be surrendered, so exit_charge is 1.0 (cannot be sold). The 8.41% payout rate is NOT a return: it includes return of principal. rate 5.56% is our internal-rate-of-return ESTIMATE: pay $100,000, receive $8,412 per year (701 x 12) at year-end for 20 years (an ASSUMED horizon of about life expectancy for an insured 65-year-old man; no mortality table was used). A longer life earns more, an earlier death less. Volatility 0 apart from carrier credit risk; mortality risk is not modelled."
+      },
+      "expected_return": 0.0556,
+      "volatility": 0.0
+    },
+    {
+      "category": "Annuities & insurance",
+      "asset_class": "bond",
+      "tax_class": "annuity",
+      "front_load": 0.0,
+      "single_commodity": false,
+      "id": "DIA",
+      "name": "Deferred income annuity / QLAC (buy at 60, income from 75)",
+      "vehicle": "Income annuity",
+      "representative_fund": "Generic deferred income annuity (DIA); QLAC if bought with IRA money",
+      "expense_ratio": 0.0,
+      "exit_charge": 1.0,
+      "surrender_schedule": [
+        1.0
+      ],
+      "guarantee": {
+        "payout_rate": 0.2616,
+        "monthly_per_100000": 2180,
+        "purchase_age": 60,
+        "income_start_age": 75,
+        "option": "single life, non-qualified premium",
+        "sex": "not stated by source (the 60-year-old example for the 70 and 80 start ages is a woman)",
+        "qlac_premium_limit_2026": 210000,
+        "qlac_latest_start_age": 85,
+        "quote_inputs": "generic: age 60, $100,000"
+      },
+      "open_to_new_money": true,
+      "source": "About $2,180/month per $100,000 for purchase at 60 and income from 75 (26.2%/yr of premium once payments start), October 2026, A- or better carrier: https://myannuitystore.com/reference/deferred-income-annuities/ (aggregator; the source states sex only for other rows). QLAC 2026 premium limit $210,000, income must start by 85: IRS Notice 2025-67 as reported by https://q3adv.com/what-is-a-qlac/ and https://www.merceradvisors.com/faq/where-can-i-find-the-current-qlac-limit/ (secondary sources, IRS notice not read directly). Retrieved 2026-11-30",
+      "assumptions": {
+        "method": "contractual",
+        "rate": 0.0628,
+        "volatility": 0.0,
+        "correlation_proxy": "us_int_treasuries",
+        "note": "IRREVERSIBLE and illiquid: money is locked in until income starts, with no cash value in most contracts; exit_charge 1.0. rate 6.28% is our internal-rate-of-return ESTIMATE: pay $100,000 at 60, receive $26,160 per year at year-end for 15 years starting at year 16 (age 76), an ASSUMED horizon to about age 90 (no mortality table used). Dying early pays little or nothing unless a death benefit was purchased. Volatility 0 apart from carrier credit risk."
+      },
+      "expected_return": 0.0628,
+      "volatility": 0.0
+    },
+    {
+      "category": "Annuities & insurance",
+      "asset_class": "bond",
+      "tax_class": "annuity",
+      "front_load": 0.0,
+      "single_commodity": false,
+      "id": "VALEG",
+      "name": "Legacy variable annuity, year 4 of surrender schedule (60/40)",
+      "vehicle": "Variable annuity",
+      "representative_fund": "Generic legacy variable annuity (bought 3 years ago), no ticker",
+      "expense_ratio": 0.0215,
+      "exit_charge": 0.05,
+      "surrender_schedule": [
+        0.07,
+        0.07,
+        0.06,
+        0.05,
+        0.04,
+        0.03,
+        0.02,
+        0.0
+      ],
+      "open_to_new_money": false,
+      "source": "Generic illustrative contract, not a named product. Surrender schedule 7/7/6/5/4/3/2% (a typical 7-year schedule; the third-party range is 6-10 years starting around 7-10%, https://www.annuityexpertadvice.com/types-of-annuities/variable-annuity/); bought 3 years ago so the client is in contract year 4, current charge 5%. Fees are assumptions inside that page's ranges (M&E 0.5-1.5%, admin 0.10%+, subaccounts 0.5-2%): M&E 1.25% + admin 0.15% + subaccounts 0.75% = 2.15%. FINRA Rule 2330 / Section 1035 exchange test case: a 1035 exchange avoids tax but not the surrender charge. Retrieved 2026-11-30",
+      "assumptions": {
+        "method": "jpm",
+        "blend": {
+          "us_large_cap": 0.6,
+          "us_aggregate": 0.4
+        },
+        "note": "Subaccounts 60/40. Return is gross of the 2.15% charges. Hold or sell/exchange only."
+      },
+      "expected_return": 0.0765,
+      "volatility": 0.11477
+    }
+  ]
+}

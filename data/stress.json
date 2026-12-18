@@ -1,0 +1,44 @@
+{
+  "_note": "Historical stress scenario: the 2008-09 market path replayed in the first two years of retirement (the client's most vulnerable point: sequence-of-returns risk). Calendar-year total returns, nominal USD, by asset class. Products are mapped by asset_class; a balanced product uses 60% equity / 40% bond; a single commodity uses the single_commodity row.",
+  "verified": false,
+  "scenarios": [
+    {
+      "id": "gfc_2008",
+      "name": "2008-09 financial crisis at retirement",
+      "years": [
+        "2008",
+        "2009"
+      ],
+      "returns": {
+        "equity": [
+          -0.37,
+          0.265
+        ],
+        "bond": [
+          0.052,
+          0.059
+        ],
+        "gold": [
+          0.043,
+          0.25
+        ],
+        "commodity": [
+          -0.357,
+          0.189
+        ],
+        "single_commodity": [
+          -0.548,
+          0.141
+        ]
+      },
+      "sources": {
+        "equity": "S&P 500 total return: -37.00% (2008), +26.46% (2009); file values -37.0/+26.5 confirmed. Source: Tiemann Investment Advisors market reviews (citing S&P 500: 'lost -37.0%' for 2008, '+26.46% for the year' 2009) https://tiemanninvestmentadvisors.com/investment-viewpoint/market-reviews/market-reviews-2009/ and .../market-reviews-2008/; 2008 -37.00%/2009 26.46% also in UMD table https://blog.umd.edu/davidkass/2020/01/06/sp-500-total-return-up-in-80-of-past-78-years-1942-2019 (secondary; not checked against S&P DJI directly)",
+        "bond": "Barclays Capital (now Bloomberg) U.S. Aggregate Bond Index total return: +5.24% (2008), +5.93% (2009); file +5.2/+5.9 confirmed. Source: Tiemann Investment Advisors https://tiemanninvestmentadvisors.com/investment-viewpoint/market-reviews/market-reviews-2008/ ('+5.24% for all of 2008') and .../market-reviews-2009/ ('+5.93% for the year')",
+        "gold": "Gold LBMA/London PM fix year-end to year-end: 2007 833.75 -> 2008 869.75 = +4.32%; 2008 869.75 -> 2009 1087.50 = +25.03% (computed). 2008 year-end 869.75, '$36 higher than end-2007': World Gold Council https://sec.gov/Archives/edgar/data/1222333/000095012309001770/y01039fwp.htm. 2009 year-end 1087.50 is only partly verified: not stated in a fetched page, but implied by WGC's 2010 year-end 1,405.50 = +29.2% https://sec.gov/Archives/edgar/data/1222333/000095012311068211/y04914nfwp.htm (1405.50/1.292 = ~1087.8). File values +4.3/+25.0 consistent",
+        "commodity": "Bloomberg (DJ-UBS) Commodity Index total return 2008 (-35.7%) and 2009 (+18.9%): UNVERIFIED, left unchanged. No reachable primary or reputable secondary source gave calendar-year total return. Only partial hits: DJ-UBS excess-return index +19.45% YTD at Dec 2009 (https://mondovisione.com/media-and-resources/news/december-2009-monthly-preliminary-performance-report-dow-jonesubs-commodity-inde-2011124/), 12/31/2008 excess-return level 117.244; DJP ETN 2008 -37.42%, 2009 +20.09% (net of fees; Yahoo Finance, not index). Check Bloomberg/S&P DJI index data",
+        "single_commodity": "United States Oil Fund (USO) total return (annual rate of return): -54.75% (2008), +14.14% (2009). 2008 file value -54.8% confirmed; 2009 file value +18.7% WAS WRONG, corrected to +14.1% (NAV/unit 34.31 -> 39.16). Source: USO Form 10-K FY2009 https://www.sec.gov/Archives/edgar/data/0001327068/000114420410010774/v175337_10k.htm"
+      }
+    }
+  ],
+  "verified_note": "9 of 10 figures verified (gold 2009 year-end via implied cross-check); Bloomberg Commodity Index 2008/2009 total returns could not be verified, so verified flag left false."
+}

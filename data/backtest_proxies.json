@@ -1,0 +1,113 @@
+{
+ "_note": "Back-test history sources. A product's own monthly total-return history (Yahoo Finance adjusted close, saved in data/market/history/) is used wherever it exists. Before a product's inception, a documented proxy that tracks the same or the closest available exposure is spliced in; nothing is invented. Products without a ticker use a stated blend or their contractual rate. Every plan is then tested only over the common period that all its sleeves (after proxies) cover.",
+ "proxies": {
+  "IEFA": {
+   "proxy": "EFA",
+   "reason": "iShares MSCI EAFE ETF: same MSCI EAFE exposure, history from 2001 (IEFA from 2012)"
+  },
+  "IEMG": {
+   "proxy": "EEM",
+   "reason": "iShares MSCI Emerging Markets ETF: same MSCI EM exposure, history from 2003"
+  },
+  "VXUS": {
+   "proxy": "VEU",
+   "reason": "Vanguard FTSE All-World ex-US ETF: all-world ex-US equity, history from 2007"
+  },
+  "MCHI": {
+   "proxy": "FXI",
+   "reason": "iShares China Large-Cap ETF (FTSE China 50): China equity, large caps only; history from 2004"
+  },
+  "VMBS": {
+   "proxy": "MBB",
+   "reason": "iShares MBS ETF: same agency mortgage-backed exposure, history from 2007"
+  },
+  "SGOV": {
+   "proxy": "BIL",
+   "reason": "SPDR 1-3 Month T-Bill ETF: same T-bill exposure, history from 2007"
+  },
+  "SCHP": {
+   "proxy": "TIP",
+   "reason": "iShares TIPS Bond ETF: same TIPS exposure, history from 2003"
+  },
+  "USHY": {
+   "proxy": "HYG",
+   "reason": "iShares iBoxx High Yield ETF: US high yield, history from 2007"
+  },
+  "VLUE": {
+   "proxy": "IWD",
+   "reason": "iShares Russell 1000 Value ETF: US large-cap value (different index construction), history from 2000"
+  },
+  "IBIT": {
+   "proxy": "BTC-USD",
+   "reason": "Bitcoin spot price (USD): the trust holds spot bitcoin; spot history before the ETF's 2024 launch, before its fee"
+  },
+  "ETHA": {
+   "proxy": "ETH-USD",
+   "reason": "Ether spot price (USD): the trust holds spot ether; spot history before the ETF's 2024 launch, before its fee"
+  },
+  "BNDX": {
+   "proxy": "BWX",
+   "reason": "SPDR Bloomberg International Treasury Bond ETF (unhedged): international government bonds; currency-hedging differs"
+  },
+  "JPST": {
+   "proxy": "BIL",
+   "reason": "T-bills as the closest long-history stand-in for ultra-short bonds"
+  }
+ },
+ "no_ticker": {
+  "VA": {
+   "blend": {
+    "IVV": 0.6,
+    "AGG": 0.4
+   },
+   "reason": "Legacy variable annuity holding a 60/40 stock/bond sub-account mix; the contract's own 1.5% charges are applied separately as its expense ratio"
+  },
+  "VALEG": {
+   "blend": {
+    "IVV": 0.6,
+    "AGG": 0.4
+   },
+   "reason": "Generic legacy variable annuity, 60/40 sub-accounts"
+  },
+  "VAGLWB": {
+   "blend": {
+    "IVV": 0.6,
+    "AGG": 0.4
+   },
+   "reason": "Variable annuity sub-accounts, 60/40"
+  },
+  "VALOW": {
+   "blend": {
+    "IVV": 0.6,
+    "AGG": 0.4
+   },
+   "reason": "Low-cost variable annuity sub-accounts, 60/40"
+  },
+  "SVF": {
+   "proxy": "BIL",
+   "reason": "Stable value: T-bills as the closest liquid stand-in (stable value credits a smoothed rate)"
+  },
+  "SPF": {
+   "proxy": "IVV",
+   "reason": "The client's S&P 500 index mutual fund (reference persona 2.3): same index as IVV; its own 0.75% fee is applied as its expense ratio"
+  },
+  "ALT": {
+   "blend": {
+    "BTC-USD": 0.3333333333333333,
+    "AGG": 0.3333333333333333,
+    "GLD": 0.3333333333333333
+   },
+   "reason": "Reference persona 2.3's alternatives sleeve: equal thirds crypto / bonds / gold, as the persona describes it"
+  }
+ },
+ "contractual": {
+  "_note": "Products paid at a contractual rate (CDs, MYGAs, savings, T-bills held to maturity, income annuities) earn their stated rate each month (product's assumptions rate / expected_return).",
+  "vehicles": [
+   "Bank deposit",
+   "Savings bond",
+   "Fixed annuity",
+   "Income annuity",
+   "Fixed indexed annuity"
+  ]
+ }
+}

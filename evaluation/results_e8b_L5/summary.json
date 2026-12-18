@@ -1,0 +1,2140 @@
+{
+ "n_cases": 16,
+ "distinct_pis": 10,
+ "distinct_by_risk_level": {
+  "3": {
+   "cases": [
+    "A1",
+    "A4",
+    "B0",
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B11"
+   ],
+   "distinct_pis": 8
+  },
+  "1": {
+   "cases": [
+    "A2",
+    "B9"
+   ],
+   "distinct_pis": 2
+  },
+  "2": {
+   "cases": [
+    "A3"
+   ],
+   "distinct_pis": 1
+  },
+  "5": {
+   "cases": [
+    "B10"
+   ],
+   "distinct_pis": 1
+  }
+ },
+ "seed_stability": [
+  {
+   "case": "A1",
+   "seeds": [
+    7,
+    42,
+    1234
+   ],
+   "verdicts": {
+    "7": "no_plan_meets_target",
+    "42": "no_plan_meets_target",
+    "1234": "no_plan_meets_target"
+   },
+   "same_verdict": true,
+   "recommended": {
+    "7": "EQ 6 / DIV 10 / WORLD 16 / BD 20 / MBS 35 / MOM 5 / MVOL 9 \u00b7 SS@64/64, WD fill 12%",
+    "42": "EQ 21 / MID 6 / INTL 7 / EM 11 / WORLD 4 / LTT 3 / IGC 9 / MBS 25 / VAL 6 / MOM 4 / XLK 4 \u00b7 SS@64/64, WD fill 12%",
+    "1234": "EQ 6 / DIV 10 / WORLD 16 / BD 20 / MBS 35 / MOM 5 / MVOL 9 \u00b7 SS@64/64, WD fill 12%"
+   },
+   "max_pairwise_tvd": 0.6115231515293928,
+   "equity_range": [
+    0.45,
+    0.63
+   ],
+   "turnover": {
+    "7": 1.0,
+    "42": 1.0,
+    "1234": 1.0
+   }
+  },
+  {
+   "case": "A2",
+   "seeds": [
+    7,
+    42,
+    1234
+   ],
+   "verdicts": {
+    "7": "no_plan_meets_target",
+    "42": "no_plan_meets_target",
+    "1234": "no_plan_meets_target"
+   },
+   "same_verdict": true,
+   "recommended": {
+    "7": "EQ 8 / DIV 5 / INTL 3 / EM 5 / LTT 5 / BD 15 / IGC 10 / MBS 33 / CHN 4 / VAL 5 / MOM 4 / INTLBD 3 \u00b7 SS@64/64, WD fill 12%",
+    "42": "EQ 8 / DIV 5 / INTL 3 / EM 5 / LTT 5 / BD 15 / IGC 10 / MBS 33 / CHN 4 / VAL 5 / MOM 4 / INTLBD 3 \u00b7 SS@64/64, WD fill 12%",
+    "1234": "EQ 8 / DIV 5 / INTL 3 / EM 5 / LTT 5 / BD 15 / IGC 10 / MBS 33 / CHN 4 / VAL 5 / MOM 4 / INTLBD 3 \u00b7 SS@64/64, WD fill 12%"
+   },
+   "max_pairwise_tvd": 0.0,
+   "equity_range": [
+    0.34,
+    0.34
+   ],
+   "turnover": {
+    "7": 1.0,
+    "42": 1.0,
+    "1234": 1.0
+   }
+  },
+  {
+   "case": "B0",
+   "seeds": [
+    7,
+    42,
+    1234
+   ],
+   "verdicts": {
+    "7": "switch",
+    "42": "retain",
+    "1234": "switch"
+   },
+   "same_verdict": false,
+   "recommended": {
+    "7": "EQ 13 / MID 3 / DIV 5 / INTL 4 / EM 7 / WORLD 4 / LTT 5 / BD 9 / IGC 6 / MBS 31 / VAL 5 / MOM 4 / XUS 4 \u00b7 SS@70/62, pension J&S 50%, Roth\u219212%, WD Owl",
+    "42": "Current (CI)",
+    "1234": "EQ 13 / MID 3 / DIV 5 / INTL 4 / EM 7 / WORLD 4 / LTT 5 / BD 9 / IGC 6 / MBS 31 / VAL 5 / MOM 4 / XUS 4 \u00b7 SS@70/62, lump sum, Roth\u219212%, WD Owl"
+   },
+   "max_pairwise_tvd": 0.78,
+   "equity_range": [
+    0.49,
+    0.5571428571428572
+   ],
+   "turnover": {
+    "7": 0.78,
+    "42": 0.0,
+    "1234": 0.78
+   }
+  },
+  {
+   "case": "B1",
+   "seeds": [
+    7,
+    42,
+    1234
+   ],
+   "verdicts": {
+    "7": "switch",
+    "42": "switch",
+    "1234": "switch"
+   },
+   "same_verdict": true,
+   "recommended": {
+    "7": "EQ 8 / DIV 10 / WORLD 14 / BD 19 / MBS 35 / JPN 3 / MVOL 10 \u00b7 SS@70/62, pension J&S 50%, Roth\u219212%",
+    "42": "EQ 8 / DIV 10 / WORLD 14 / BD 19 / MBS 35 / JPN 3 / MVOL 10 \u00b7 SS@70/62, pension J&S 50%",
+    "1234": "CASH 3 / EQ 12 / DIV 7 / EM 4 / WORLD 6 / SHORT 8 / LTT 3 / BD 10 / MBS 27 / CHN 3 / MVOL 8 / XUS 5 / INTLBD 4 \u00b7 SS@70/62, pension J&S 50%, Roth\u219212%"
+   },
+   "max_pairwise_tvd": 0.33736288656247576,
+   "equity_range": [
+    0.45,
+    0.45788257208649896
+   ],
+   "turnover": {
+    "7": 1.0,
+    "42": 1.0,
+    "1234": 0.97
+   }
+  },
+  {
+   "case": "B10",
+   "seeds": [
+    7,
+    42,
+    1234
+   ],
+   "verdicts": {
+    "7": "switch",
+    "42": "retain",
+    "1234": "switch"
+   },
+   "same_verdict": false,
+   "recommended": {
+    "7": "EQ 27 / DIV 10 / EM 10 / WORLD 15 / MBS 25 / BTC 2 / JPN 5 / VAL 7 \u00b7 SS@70/62, pension J&S 50%, Roth\u219224%, WD Owl",
+    "42": "Current (CI)",
+    "1234": "EQ 27 / DIV 10 / EM 10 / WORLD 15 / MBS 25 / BTC 2 / JPN 5 / VAL 7 \u00b7 SS@70/62, lump sum, Roth\u219224%, WD Owl"
+   },
+   "max_pairwise_tvd": 0.7271614010677947,
+   "equity_range": [
+    0.6000000000000001,
+    0.7504577295635146
+   ],
+   "turnover": {
+    "7": 0.7271614010677947,
+    "42": 0.0,
+    "1234": 0.7271614010677947
+   }
+  },
+  {
+   "case": "B3",
+   "seeds": [
+    7,
+    42,
+    1234
+   ],
+   "verdicts": {
+    "7": "switch",
+    "42": "retain",
+    "1234": "switch"
+   },
+   "same_verdict": false,
+   "recommended": {
+    "7": "CASH 3 / EQ 12 / DIV 7 / EM 4 / WORLD 6 / SHORT 8 / LTT 3 / BD 10 / MBS 27 / CHN 3 / MVOL 8 / XUS 5 / INTLBD 4 \u00b7 SS@70/62, pension J&S 50%, Roth\u219212%",
+    "42": "Current (CI)",
+    "1234": "CASH 3 / EQ 12 / DIV 7 / EM 4 / WORLD 6 / SHORT 8 / LTT 3 / BD 10 / MBS 27 / CHN 3 / MVOL 8 / XUS 5 / INTLBD 4 \u00b7 SS@70/62, pension J&S 50%, Roth\u219212%"
+   },
+   "max_pairwise_tvd": 0.7,
+   "equity_range": [
+    0.45,
+    0.55
+   ],
+   "turnover": {
+    "7": 0.7,
+    "42": 0.0,
+    "1234": 0.7
+   }
+  },
+  {
+   "case": "B5",
+   "seeds": [
+    7,
+    42,
+    1234
+   ],
+   "verdicts": {
+    "7": "switch",
+    "42": "retain",
+    "1234": "switch"
+   },
+   "same_verdict": false,
+   "recommended": {
+    "7": "EQ 15 / SML 5 / DIV 6 / INTL 4 / EM 8 / WORLD 5 / LTT 4 / IGC 11 / MBS 32 / BTC 2 / MOM 4 / XUS 4 \u00b7 SS@70/62, pension J&S 50%, Roth\u219212%",
+    "42": "Current (CI)",
+    "1234": "EQ 15 / SML 5 / DIV 6 / INTL 4 / EM 8 / WORLD 5 / LTT 4 / IGC 11 / MBS 32 / BTC 2 / MOM 4 / XUS 4 \u00b7 SS@70/62, pension J&S 50%, Roth\u219212%"
+   },
+   "max_pairwise_tvd": 0.7,
+   "equity_range": [
+    0.53,
+    1.0
+   ],
+   "turnover": {
+    "7": 0.7,
+    "42": 0.0,
+    "1234": 0.7
+   }
+  },
+  {
+   "case": "B9",
+   "seeds": [
+    7,
+    42,
+    1234
+   ],
+   "verdicts": {
+    "7": "switch",
+    "42": "retain",
+    "1234": "switch"
+   },
+   "same_verdict": false,
+   "recommended": {
+    "7": "CASH 9 / EQ 4 / DIV 6 / BD 24 / MBS 33 / CMD 3 / BND 11 / JPN 3 / CHN 3 / INTLBD 6 \u00b7 SS@70/62, pension J&S 50%, Roth\u219212%",
+    "42": "Current (CI)",
+    "1234": "CASH 9 / EQ 4 / DIV 6 / BD 24 / MBS 33 / CMD 3 / BND 11 / JPN 3 / CHN 3 / INTLBD 6 \u00b7 SS@70/62, pension J&S 50%, Roth\u219212%"
+   },
+   "max_pairwise_tvd": 0.8480000000000001,
+   "equity_range": [
+    0.158,
+    0.6000000000000001
+   ],
+   "turnover": {
+    "7": 0.8480000000000001,
+    "42": 0.0,
+    "1234": 0.8480000000000001
+   }
+  }
+ ],
+ "baselines": {
+  "Equal weight, 8 core funds": {
+   "equity_share": 0.375,
+   "buckets": {
+    "Core bonds": 0.375,
+    "International equity": 0.25,
+    "US equity": 0.125,
+    "Cash": 0.125,
+    "Municipal bonds": 0.125
+   },
+   "n_funds": 8,
+   "effective_n": 8.0,
+   "largest_position": [
+    "EQ",
+    0.125
+   ],
+   "fund_fee": 0.000525,
+   "forecast": {
+    "expected_return": 0.060385,
+    "volatility": 0.07390635950629494
+   },
+   "history": {
+    "start": "2007-10",
+    "end": "2026-11",
+    "months": 230,
+    "annual_return": 0.042759754228204105,
+    "volatility": 0.0733138295779975,
+    "max_drawdown": -0.2338409113271901,
+    "worst_12m": -0.20634858944287127,
+    "return_per_vol": 0.5832426770547109
+   }
+  },
+  "60/40 (EQ/BND)": {
+   "equity_share": 0.6,
+   "buckets": {
+    "US equity": 0.6,
+    "Core bonds": 0.4
+   },
+   "n_funds": 2,
+   "effective_n": 1.923076923076923,
+   "largest_position": [
+    "EQ",
+    0.6
+   ],
+   "fund_fee": 0.0003,
+   "forecast": {
+    "expected_return": 0.067498,
+    "volatility": 0.10908993698049416
+   },
+   "history": {
+    "start": "2007-05",
+    "end": "2026-11",
+    "months": 235,
+    "annual_return": 0.07688097463515131,
+    "volatility": 0.09889574505692085,
+    "max_drawdown": -0.3218104360320533,
+    "worst_12m": -0.27408321572560257,
+    "return_per_vol": 0.7773941597881827
+   }
+  }
+ },
+ "before_plan": [
+  {
+   "case": "A1",
+   "equity_before": 0.63,
+   "equity_after": 0.63,
+   "vol_before": 0.1180370727438651,
+   "vol_after": 0.1180370727438651,
+   "turnover_before": 1.0,
+   "turnover_after": 1.0,
+   "hist_rpv_before": 0.7770920832615575,
+   "hist_rpv_after": 0.7844475517817777,
+   "hist_dd_before": -0.22261095118748175,
+   "hist_dd_after": -0.22219498932946802,
+   "verdict_before": "no_plan_meets_target",
+   "verdict_after": "no_plan_meets_target",
+   "z_before": 0.8333333333333335,
+   "z_after": 0.8333333333333335,
+   "weights_tvd": {
+    "mae": 0.0,
+    "rmse": 0.0,
+    "tvd": 0.0
+   }
+  },
+  {
+   "case": "A2",
+   "equity_before": 0.34,
+   "equity_after": 0.34,
+   "vol_before": 0.07698607516041138,
+   "vol_after": 0.07698607516041138,
+   "turnover_before": 1.0,
+   "turnover_after": 1.0,
+   "hist_rpv_before": 0.6789729903565163,
+   "hist_rpv_after": 0.6921052847879252,
+   "hist_dd_before": -0.1927351759807694,
+   "hist_dd_after": -0.19196016959347717,
+   "verdict_before": "no_plan_meets_target",
+   "verdict_after": "no_plan_meets_target",
+   "z_before": 0.21052631578947387,
+   "z_after": 0.21052631578947387,
+   "weights_tvd": {
+    "mae": 0.0,
+    "rmse": 0.0,
+    "tvd": 0.0
+   }
+  },
+  {
+   "case": "A3",
+   "equity_before": 0.48,
+   "equity_after": 0.48,
+   "vol_before": 0.09653288706775238,
+   "vol_after": 0.09653288706775238,
+   "turnover_before": 1.0,
+   "turnover_after": 1.0,
+   "hist_rpv_before": 0.7481612533696735,
+   "hist_rpv_after": 0.7566746781608401,
+   "hist_dd_before": -0.20299433257414223,
+   "hist_dd_after": -0.20258141834830323,
+   "verdict_before": "no_plan_meets_target",
+   "verdict_after": "no_plan_meets_target",
+   "z_before": 0.9473684210526315,
+   "z_after": 0.9473684210526315,
+   "weights_tvd": {
+    "mae": 0.0,
+    "rmse": 0.0,
+    "tvd": 0.0
+   }
+  },
+  {
+   "case": "A4",
+   "equity_before": 0.63,
+   "equity_after": 0.63,
+   "vol_before": 0.1180370727438651,
+   "vol_after": 0.1180370727438651,
+   "turnover_before": 1.0,
+   "turnover_after": 1.0,
+   "hist_rpv_before": 0.7770920832615575,
+   "hist_rpv_after": 0.7844475517817777,
+   "hist_dd_before": -0.22261095118748175,
+   "hist_dd_after": -0.22219498932946802,
+   "verdict_before": "no_plan_meets_target",
+   "verdict_after": "no_plan_meets_target",
+   "z_before": 0.95,
+   "z_after": 0.95,
+   "weights_tvd": {
+    "mae": 0.0,
+    "rmse": 0.0,
+    "tvd": 0.0
+   }
+  },
+  {
+   "case": "B0",
+   "equity_before": 0.63,
+   "equity_after": 0.5571428571428572,
+   "vol_before": 0.1180370727438651,
+   "vol_after": 0.10285165598928186,
+   "turnover_before": 0.79,
+   "turnover_after": 0.0,
+   "hist_rpv_before": 0.7770920832615575,
+   "hist_rpv_after": 0.8350065536325988,
+   "hist_dd_before": -0.22261095118748175,
+   "hist_dd_after": -0.303156843580203,
+   "verdict_before": "switch",
+   "verdict_after": "retain",
+   "z_before": null,
+   "z_after": null,
+   "weights_tvd": {
+    "mae": 0.12153846153846154,
+    "rmse": 0.15731958094735235,
+    "tvd": 0.79
+   }
+  },
+  {
+   "case": "B1",
+   "equity_before": 0.63,
+   "equity_after": 0.45788257208649896,
+   "vol_before": 0.1180370727438651,
+   "vol_after": 0.08522230250152273,
+   "turnover_before": 1.0,
+   "turnover_after": 1.0,
+   "hist_rpv_before": 0.7770920832615575,
+   "hist_rpv_after": 0.9443752292698877,
+   "hist_dd_before": -0.22261095118748175,
+   "hist_dd_after": -0.17284913627763887,
+   "verdict_before": "switch",
+   "verdict_after": "switch",
+   "z_before": null,
+   "z_after": null,
+   "weights_tvd": {
+    "mae": 0.08364838487494776,
+    "rmse": 0.09348453557948448,
+    "tvd": 0.6273628865621081
+   }
+  },
+  {
+   "case": "B2",
+   "equity_before": 0.63,
+   "equity_after": 0.45,
+   "vol_before": 0.1180370727438651,
+   "vol_after": 0.0797185329585806,
+   "turnover_before": 0.96,
+   "turnover_after": 1.0,
+   "hist_rpv_before": 0.7770920832615575,
+   "hist_rpv_after": 0.8916473957802792,
+   "hist_dd_before": -0.22261095118748175,
+   "hist_dd_after": -0.17349946888383705,
+   "verdict_before": "switch",
+   "verdict_after": "switch",
+   "z_before": null,
+   "z_after": null,
+   "weights_tvd": {
+    "mae": 0.05473684210526316,
+    "rmse": 0.06104355649430728,
+    "tvd": 0.52
+   }
+  },
+  {
+   "case": "B3",
+   "equity_before": 0.49,
+   "equity_after": 0.55,
+   "vol_before": 0.09512093019180443,
+   "vol_after": 0.10061219929824082,
+   "turnover_before": 0.6799999999999999,
+   "turnover_after": 0.0,
+   "hist_rpv_before": 0.7415252209164183,
+   "hist_rpv_after": 0.6478281160175795,
+   "hist_dd_before": -0.20248365403402302,
+   "hist_dd_after": -0.3194286558980225,
+   "verdict_before": "switch",
+   "verdict_after": "retain",
+   "z_before": null,
+   "z_after": null,
+   "weights_tvd": {
+    "mae": 0.09066666666666667,
+    "rmse": 0.12601587201618691,
+    "tvd": 0.68
+   }
+  },
+  {
+   "case": "B4",
+   "equity_before": 0.63,
+   "equity_after": 0.5571428571428572,
+   "vol_before": 0.1180370727438651,
+   "vol_after": 0.10285165598928186,
+   "turnover_before": 1.0408340855860843e-17,
+   "turnover_after": 0.0,
+   "hist_rpv_before": 0.7770920832615575,
+   "hist_rpv_after": 0.8350065536325988,
+   "hist_dd_before": -0.22261095118748175,
+   "hist_dd_after": -0.303156843580203,
+   "verdict_before": "switch",
+   "verdict_after": "retain",
+   "z_before": null,
+   "z_after": null,
+   "weights_tvd": {
+    "mae": 0.12153846153846154,
+    "rmse": 0.15731958094735235,
+    "tvd": 0.79
+   }
+  },
+  {
+   "case": "B5",
+   "equity_before": 0.53,
+   "equity_after": 1.0,
+   "vol_before": 0.10151035480071026,
+   "vol_after": 0.1802667959468513,
+   "turnover_before": 0.7,
+   "turnover_after": 0.0,
+   "hist_rpv_before": 0.8125887408716067,
+   "hist_rpv_after": 0.9743143086465405,
+   "hist_dd_before": -0.21552255271562748,
+   "hist_dd_after": -0.28714566505012984,
+   "verdict_before": "switch",
+   "verdict_after": "retain",
+   "z_before": null,
+   "z_after": null,
+   "weights_tvd": {
+    "mae": 0.11666666666666668,
+    "rmse": 0.15673757260678328,
+    "tvd": 0.7000000000000001
+   }
+  },
+  {
+   "case": "B6",
+   "equity_before": 0.63,
+   "equity_after": 0.45,
+   "vol_before": 0.1180370727438651,
+   "vol_after": 0.0797185329585806,
+   "turnover_before": 1.0,
+   "turnover_after": 0.97,
+   "hist_rpv_before": 0.7770920832615575,
+   "hist_rpv_after": 0.8916473957802792,
+   "hist_dd_before": -0.22261095118748175,
+   "hist_dd_after": -0.17349946888383705,
+   "verdict_before": "switch",
+   "verdict_after": "switch",
+   "z_before": null,
+   "z_after": null,
+   "weights_tvd": {
+    "mae": 0.05473684210526316,
+    "rmse": 0.06104355649430728,
+    "tvd": 0.52
+   }
+  },
+  {
+   "case": "B7",
+   "equity_before": 0.63,
+   "equity_after": 0.62,
+   "vol_before": 0.1180370727438651,
+   "vol_after": 0.11426486972207799,
+   "turnover_before": 0.79,
+   "turnover_after": 0.8,
+   "hist_rpv_before": 0.7770920832615575,
+   "hist_rpv_after": 0.7902454606154365,
+   "hist_dd_before": -0.22261095118748175,
+   "hist_dd_after": -0.2177767374130518,
+   "verdict_before": "no_plan_meets_target",
+   "verdict_after": "no_plan_meets_target",
+   "z_before": null,
+   "z_after": null,
+   "weights_tvd": {
+    "mae": 0.013846153846153845,
+    "rmse": 0.016641005886756877,
+    "tvd": 0.09
+   }
+  },
+  {
+   "case": "B8",
+   "equity_before": 0.63,
+   "equity_after": 0.6000000000000001,
+   "vol_before": 0.1180370727438651,
+   "vol_after": 0.10908993698049417,
+   "turnover_before": 0.79,
+   "turnover_after": 0.0,
+   "hist_rpv_before": 0.7770920832615575,
+   "hist_rpv_after": 0.7773941597881826,
+   "hist_dd_before": -0.22261095118748175,
+   "hist_dd_after": -0.3218104360320534,
+   "verdict_before": "switch",
+   "verdict_after": "retain",
+   "z_before": null,
+   "z_after": null,
+   "weights_tvd": {
+    "mae": 0.13166666666666668,
+    "rmse": 0.18542743414428553,
+    "tvd": 0.7900000000000001
+   }
+  },
+  {
+   "case": "B9",
+   "equity_before": 0.158,
+   "equity_after": 0.6000000000000001,
+   "vol_before": 0.051173160998872626,
+   "vol_after": 0.10908993698049417,
+   "turnover_before": 0.8480000000000001,
+   "turnover_after": 0.0,
+   "hist_rpv_before": 0.6445307961300487,
+   "hist_rpv_after": 0.7773941597881826,
+   "hist_dd_before": -0.13708069907347742,
+   "hist_dd_after": -0.3218104360320534,
+   "verdict_before": "switch",
+   "verdict_after": "retain",
+   "z_before": null,
+   "z_after": null,
+   "weights_tvd": {
+    "mae": 0.16960000000000003,
+    "rmse": 0.23951784902173787,
+    "tvd": 0.8480000000000001
+   }
+  },
+  {
+   "case": "B10",
+   "equity_before": 0.7504577295635146,
+   "equity_after": 0.6000000000000001,
+   "vol_before": 0.13061162115546468,
+   "vol_after": 0.10908993698049417,
+   "turnover_before": 0.7271614010677947,
+   "turnover_after": 0.0,
+   "hist_rpv_before": 0.8711082619125474,
+   "hist_rpv_after": 0.7773941597881826,
+   "hist_dd_before": -0.21951167551353123,
+   "hist_dd_after": -0.3218104360320534,
+   "verdict_before": "switch",
+   "verdict_after": "retain",
+   "z_before": null,
+   "z_after": null,
+   "weights_tvd": {
+    "mae": 0.16159142245950994,
+    "rmse": 0.20478861145015123,
+    "tvd": 0.7271614010677947
+   }
+  },
+  {
+   "case": "B11",
+   "equity_before": 0.5150573453596983,
+   "equity_after": 0.6000000000000001,
+   "vol_before": 0.09694609158749114,
+   "vol_after": 0.10908759049497796,
+   "turnover_before": 0.5909655927841811,
+   "turnover_after": 0.0,
+   "hist_rpv_before": 0.6371238923454445,
+   "hist_rpv_after": 0.7773941597881826,
+   "hist_dd_before": -0.30857676167053727,
+   "hist_dd_after": -0.3218104360320534,
+   "verdict_before": "switch",
+   "verdict_after": "retain",
+   "z_before": null,
+   "z_after": null,
+   "weights_tvd": {
+    "mae": 0.16884731222405175,
+    "rmse": 0.21251501318955904,
+    "tvd": 0.5909655927841811
+   }
+  }
+ ],
+ "cases": [
+  {
+   "case": "A1",
+   "description": "CRR baseline: 65-year-old couple, moderate risk, $350k",
+   "verdict": "no_plan_meets_target",
+   "crash": false,
+   "recommended": "EQ 21 / MID 6 / INTL 7 / EM 11 / WORLD 4 / LTT 3 / IGC 9 / MBS 25 / VAL 6 / MOM 4 / XLK 4 \u00b7 SS@64/64, WD fill 12%",
+   "risk_level": 3,
+   "equity_ci": 0.0,
+   "equity_pi": 0.63,
+   "turnover": 1.0,
+   "switching_cost": 140,
+   "switching_cost_pct": 0.0004,
+   "success_ci": 0.0,
+   "success_pi": 0.086,
+   "effn_ci": 1.0,
+   "effn_pi": 6.915629322268326,
+   "fee_ci": 0.0009,
+   "fee_pi": 0.0006929999999999999,
+   "vol_fc_ci": 0.005549999999999999,
+   "vol_fc_pi": 0.1180370727438651,
+   "ret_fc_ci": 0.03612,
+   "ret_fc_pi": 0.0767358,
+   "hist_window_pi": "2013-05..2026-11",
+   "hist_ret_pi": 0.07926887578112018,
+   "hist_vol_pi": 0.1010505745107758,
+   "hist_dd_pi": -0.22219498932946802,
+   "hist_rpv_pi": 0.7844475517817777,
+   "hist_ret_ci": 0.01451590566011185,
+   "hist_vol_ci": 0.005660769501359308,
+   "hist_dd_ci": -0.004206338827498768,
+   "hist_rpv_ci": 2.564299015641986,
+   "pi_breaks_limits": [],
+   "ci_breaks_limits": [
+    "equity_in_range"
+   ],
+   "pi_weights": {
+    "EQ": 0.21,
+    "MID": 0.06,
+    "INTL": 0.07,
+    "EM": 0.11,
+    "WORLD": 0.04,
+    "LTT": 0.03,
+    "IGC": 0.09,
+    "MBS": 0.25,
+    "VAL": 0.06,
+    "MOM": 0.04,
+    "XLK": 0.04
+   },
+   "reference": {
+    "source": "CRR advisor survey 2025 (400 advisors), Table 1",
+    "mean": 0.48,
+    "sd": 0.18,
+    "no_stocks_share": 0.01,
+    "morningstar": 0.48,
+    "engine_equity": 0.63,
+    "difference": 0.15000000000000002,
+    "z": 0.8333333333333335,
+    "advisor_percentile_normal": 0.7976716190363569,
+    "within_1sd": true,
+    "vs_morningstar": 0.15000000000000002,
+    "two_bucket_tvd": 0.15000000000000002
+   },
+   "llm": null,
+   "gain_split": {
+    "ce_today": 23793.734302031302,
+    "total_gain": 1980.8673150499599,
+    "from_retirement_choices": 7.155059266708122,
+    "from_investments": 1973.7122557832517,
+    "share_from_investments": 0.9963879159334165,
+    "keep_investments_feasible": false,
+    "keep_investments_why_not": "NO FEASIBLE PLAN - fallback ranking; success 0% < target 80%"
+   },
+   "owl_dropped": true,
+   "scope": "both",
+   "risk_fit_volatility": 0.10904294346423099,
+   "gain_range_across_forecasts": {
+    "min": 0.020418712185973575,
+    "median": 0.09540620233368668,
+    "max": 0.12674928651556883
+   },
+   "engine_history": {
+    "windows": [
+     {
+      "years": 1,
+      "n": 152,
+      "share_beating_current": 0.8026315789473685,
+      "median_rec": 0.09410957117106955,
+      "median_current": 0.008697598299583498,
+      "worst_drawdown_rec": -0.22466519361849857,
+      "worst_drawdown_current": -0.0033787792421183793
+     },
+     {
+      "years": 3,
+      "n": 128,
+      "share_beating_current": 0.9296875,
+      "median_rec": 0.0715543677092283,
+      "median_current": 0.010422387861923288,
+      "worst_drawdown_rec": -0.22560086273012958,
+      "worst_drawdown_current": -0.007713764288766023
+     },
+     {
+      "years": 5,
+      "n": 104,
+      "share_beating_current": 1.0,
+      "median_rec": 0.0716235446590715,
+      "median_current": 0.008110130204736277,
+      "worst_drawdown_rec": -0.22560086273012958,
+      "worst_drawdown_current": -0.00793033628396178
+     },
+     {
+      "years": 10,
+      "n": 44,
+      "share_beating_current": 1.0,
+      "median_rec": 0.06962839438678281,
+      "median_current": 0.01539849661177195,
+      "worst_drawdown_rec": -0.22560086273012947,
+      "worst_drawdown_current": -0.00793033628396178
+     }
+    ],
+    "sharpe": {
+     "sharpe_recommended": 0.8040186340966349,
+     "sharpe_current": 2.6446885102921307,
+     "difference": -1.8406698761954958,
+     "p_value": 0.008,
+     "significant_at_10pct": true,
+     "months": 163
+    }
+   }
+  },
+  {
+   "case": "A2",
+   "description": "CRR low risk tolerance (as profile level 1, conservative)",
+   "verdict": "no_plan_meets_target",
+   "crash": false,
+   "recommended": "EQ 8 / DIV 5 / INTL 3 / EM 5 / LTT 5 / BD 15 / IGC 10 / MBS 33 / CHN 4 / VAL 5 / MOM 4 / INTLBD 3 \u00b7 SS@64/64, WD fill 12%",
+   "risk_level": 1,
+   "equity_ci": 0.0,
+   "equity_pi": 0.34,
+   "turnover": 1.0,
+   "switching_cost": 140,
+   "switching_cost_pct": 0.0004,
+   "success_ci": 0.0,
+   "success_pi": 0.029,
+   "effn_ci": 1.0,
+   "effn_pi": 6.142506142506143,
+   "fee_ci": 0.0009,
+   "fee_pi": 0.000871,
+   "vol_fc_ci": 0.005549999999999999,
+   "vol_fc_pi": 0.07698607516041138,
+   "ret_fc_ci": 0.03612,
+   "ret_fc_pi": 0.06984800000000001,
+   "hist_window_pi": "2013-05..2026-11",
+   "hist_ret_pi": 0.04790624288384637,
+   "hist_vol_pi": 0.06921814344840005,
+   "hist_dd_pi": -0.19196016959347717,
+   "hist_rpv_pi": 0.6921052847879252,
+   "hist_ret_ci": 0.01451590566011185,
+   "hist_vol_ci": 0.005660769501359308,
+   "hist_dd_ci": -0.004206338827498768,
+   "hist_rpv_ci": 2.564299015641986,
+   "pi_breaks_limits": [],
+   "ci_breaks_limits": [
+    "equity_in_range"
+   ],
+   "pi_weights": {
+    "EQ": 0.08,
+    "DIV": 0.05,
+    "INTL": 0.03,
+    "EM": 0.05,
+    "LTT": 0.05,
+    "BD": 0.15,
+    "IGC": 0.1,
+    "MBS": 0.33,
+    "CHN": 0.04,
+    "VAL": 0.05,
+    "MOM": 0.04,
+    "INTLBD": 0.03
+   },
+   "reference": {
+    "source": "CRR advisor survey 2025 (400 advisors), Table 1",
+    "mean": 0.3,
+    "sd": 0.19,
+    "no_stocks_share": 0.08,
+    "morningstar": 0.32,
+    "engine_equity": 0.34,
+    "difference": 0.040000000000000036,
+    "z": 0.21052631578947387,
+    "advisor_percentile_normal": 0.5833715425847323,
+    "within_1sd": true,
+    "vs_morningstar": 0.020000000000000018,
+    "two_bucket_tvd": 0.040000000000000036
+   },
+   "llm": null,
+   "gain_split": {
+    "ce_today": 20335.824754453,
+    "total_gain": 483.3455168441142,
+    "from_retirement_choices": 2.533257832961681,
+    "from_investments": 480.8122590111525,
+    "share_from_investments": 0.9947589090108833,
+    "keep_investments_feasible": false,
+    "keep_investments_why_not": "NO FEASIBLE PLAN - fallback ranking; success 0% < target 80%"
+   },
+   "owl_dropped": true,
+   "scope": "both",
+   "risk_fit_volatility": 0.07698607516041138,
+   "gain_range_across_forecasts": {
+    "min": 0.011610056614118403,
+    "median": 0.0269130561993155,
+    "max": 0.03183656620785258
+   },
+   "engine_history": {
+    "windows": [
+     {
+      "years": 1,
+      "n": 67,
+      "share_beating_current": 0.6417910447761194,
+      "median_rec": 0.06528310692886485,
+      "median_current": 0.038123588124788776,
+      "worst_drawdown_rec": -0.19286554809933898,
+      "worst_drawdown_current": -0.001880685938460469
+     },
+     {
+      "years": 3,
+      "n": 43,
+      "share_beating_current": 0.4186046511627907,
+      "median_rec": 0.016284575072677887,
+      "median_current": 0.040229927306294044,
+      "worst_drawdown_rec": -0.19702854666168912,
+      "worst_drawdown_current": -0.002403080922329881
+     },
+     {
+      "years": 5,
+      "n": 19,
+      "share_beating_current": 0.3157894736842105,
+      "median_rec": 0.029191776167789563,
+      "median_current": 0.03156246333301982,
+      "worst_drawdown_rec": -0.19702854666168912,
+      "worst_drawdown_current": -0.002403080922329881
+     }
+    ],
+    "sharpe": {
+     "sharpe_recommended": 0.5263679739503235,
+     "sharpe_current": 4.405943146788865,
+     "difference": -3.8795751728385417,
+     "p_value": 0.0,
+     "significant_at_10pct": true,
+     "months": 78
+    }
+   }
+  },
+  {
+   "case": "A3",
+   "description": "CRR low risk tolerance (as profile level 2, moderately conservative)",
+   "verdict": "no_plan_meets_target",
+   "crash": false,
+   "recommended": "EQ 15 / MID 4 / DIV 4 / INTL 4 / EM 8 / WORLD 4 / LTT 4 / BD 5 / IGC 11 / MBS 32 / VAL 5 / MOM 4 \u00b7 SS@64/64, WD fill 12%",
+   "risk_level": 2,
+   "equity_ci": 0.0,
+   "equity_pi": 0.48,
+   "turnover": 1.0,
+   "switching_cost": 140,
+   "switching_cost_pct": 0.0004,
+   "success_ci": 0.0,
+   "success_pi": 0.071,
+   "effn_ci": 1.0,
+   "effn_pi": 6.329113924050633,
+   "fee_ci": 0.0009,
+   "fee_pi": 0.000673,
+   "vol_fc_ci": 0.005549999999999999,
+   "vol_fc_pi": 0.09653288706775238,
+   "ret_fc_ci": 0.03612,
+   "ret_fc_pi": 0.07333400000000001,
+   "hist_window_pi": "2013-05..2026-11",
+   "hist_ret_pi": 0.0632758803653013,
+   "hist_vol_pi": 0.08362362609926173,
+   "hist_dd_pi": -0.20258141834830323,
+   "hist_rpv_pi": 0.7566746781608401,
+   "hist_ret_ci": 0.01451590566011185,
+   "hist_vol_ci": 0.005660769501359308,
+   "hist_dd_ci": -0.004206338827498768,
+   "hist_rpv_ci": 2.564299015641986,
+   "pi_breaks_limits": [],
+   "ci_breaks_limits": [
+    "equity_in_range"
+   ],
+   "pi_weights": {
+    "EQ": 0.15,
+    "MID": 0.04,
+    "DIV": 0.04,
+    "INTL": 0.04,
+    "EM": 0.08,
+    "WORLD": 0.04,
+    "LTT": 0.04,
+    "BD": 0.05,
+    "IGC": 0.11,
+    "MBS": 0.32,
+    "VAL": 0.05,
+    "MOM": 0.04
+   },
+   "reference": {
+    "source": "CRR advisor survey 2025 (400 advisors), Table 1",
+    "mean": 0.3,
+    "sd": 0.19,
+    "no_stocks_share": 0.08,
+    "morningstar": 0.32,
+    "engine_equity": 0.48,
+    "difference": 0.18,
+    "z": 0.9473684210526315,
+    "advisor_percentile_normal": 0.8282744615827952,
+    "within_1sd": true,
+    "vs_morningstar": 0.15999999999999998,
+    "two_bucket_tvd": 0.18
+   },
+   "llm": null,
+   "gain_split": {
+    "ce_today": 21936.000478185135,
+    "total_gain": 1190.1347682207015,
+    "from_retirement_choices": 4.579319977794512,
+    "from_investments": 1185.555448242907,
+    "share_from_investments": 0.9961522677094454,
+    "keep_investments_feasible": false,
+    "keep_investments_why_not": "NO FEASIBLE PLAN - fallback ranking; success 0% < target 80%"
+   },
+   "owl_dropped": true,
+   "scope": "both",
+   "risk_fit_volatility": 0.09653288706775238,
+   "gain_range_across_forecasts": {
+    "min": 0.01968263222514066,
+    "median": 0.06167028555410303,
+    "max": 0.07746582563383897
+   },
+   "engine_history": {
+    "windows": [
+     {
+      "years": 1,
+      "n": 152,
+      "share_beating_current": 0.7960526315789473,
+      "median_rec": 0.07909367736419626,
+      "median_current": 0.008697598299583498,
+      "worst_drawdown_rec": -0.20486806438247096,
+      "worst_drawdown_current": -0.0033787792421183793
+     },
+     {
+      "years": 3,
+      "n": 128,
+      "share_beating_current": 0.8359375,
+      "median_rec": 0.05983984655703534,
+      "median_current": 0.010422387861923288,
+      "worst_drawdown_rec": -0.20565523143076136,
+      "worst_drawdown_current": -0.007713764288766023
+     },
+     {
+      "years": 5,
+      "n": 104,
+      "share_beating_current": 1.0,
+      "median_rec": 0.05420106816230397,
+      "median_current": 0.008110130204736277,
+      "worst_drawdown_rec": -0.20565523143076136,
+      "worst_drawdown_current": -0.00793033628396178
+     },
+     {
+      "years": 10,
+      "n": 44,
+      "share_beating_current": 1.0,
+      "median_rec": 0.05391851488211308,
+      "median_current": 0.01539849661177195,
+      "worst_drawdown_rec": -0.20565523143076114,
+      "worst_drawdown_current": -0.00793033628396178
+     }
+    ],
+    "sharpe": {
+     "sharpe_recommended": 0.770629647039487,
+     "sharpe_current": 2.6446885102921307,
+     "difference": -1.8740588632526438,
+     "p_value": 0.01,
+     "significant_at_10pct": true,
+     "months": 163
+    }
+   }
+  },
+  {
+   "case": "A4",
+   "description": "CRR with a $1,000/month pension, $275k",
+   "verdict": "no_plan_meets_target",
+   "crash": false,
+   "recommended": "EQ 21 / MID 6 / INTL 7 / EM 11 / WORLD 4 / LTT 3 / IGC 9 / MBS 25 / VAL 6 / MOM 4 / XLK 4 \u00b7 SS@64/64, pension J&S 50%, WD fill 12%",
+   "risk_level": 3,
+   "equity_ci": 0.0,
+   "equity_pi": 0.63,
+   "turnover": 1.0,
+   "switching_cost": 110,
+   "switching_cost_pct": 0.0004,
+   "success_ci": 0.0,
+   "success_pi": 0.111,
+   "effn_ci": 1.0,
+   "effn_pi": 6.915629322268326,
+   "fee_ci": 0.0009,
+   "fee_pi": 0.0006929999999999999,
+   "vol_fc_ci": 0.005549999999999999,
+   "vol_fc_pi": 0.1180370727438651,
+   "ret_fc_ci": 0.03612,
+   "ret_fc_pi": 0.0767358,
+   "hist_window_pi": "2013-05..2026-11",
+   "hist_ret_pi": 0.07926887578112018,
+   "hist_vol_pi": 0.1010505745107758,
+   "hist_dd_pi": -0.22219498932946802,
+   "hist_rpv_pi": 0.7844475517817777,
+   "hist_ret_ci": 0.01451590566011185,
+   "hist_vol_ci": 0.005660769501359308,
+   "hist_dd_ci": -0.004206338827498768,
+   "hist_rpv_ci": 2.564299015641986,
+   "pi_breaks_limits": [],
+   "ci_breaks_limits": [
+    "equity_in_range"
+   ],
+   "pi_weights": {
+    "EQ": 0.21,
+    "MID": 0.06,
+    "INTL": 0.07,
+    "EM": 0.11,
+    "WORLD": 0.04,
+    "LTT": 0.03,
+    "IGC": 0.09,
+    "MBS": 0.25,
+    "VAL": 0.06,
+    "MOM": 0.04,
+    "XLK": 0.04
+   },
+   "reference": {
+    "source": "CRR advisor survey 2025 (400 advisors), Table 1",
+    "mean": 0.44,
+    "sd": 0.2,
+    "no_stocks_share": 0.02,
+    "morningstar": null,
+    "engine_equity": 0.63,
+    "difference": 0.19,
+    "z": 0.95,
+    "advisor_percentile_normal": 0.8289438736915181,
+    "within_1sd": true,
+    "vs_morningstar": null,
+    "two_bucket_tvd": 0.19
+   },
+   "llm": null,
+   "gain_split": {
+    "ce_today": 29618.894774971996,
+    "total_gain": 2538.0444018005983,
+    "from_retirement_choices": 40.9273763247802,
+    "from_investments": 2497.117025475818,
+    "share_from_investments": 0.9838744443179385,
+    "keep_investments_feasible": false,
+    "keep_investments_why_not": "NO FEASIBLE PLAN - fallback ranking; success 0% < target 80%"
+   },
+   "owl_dropped": true,
+   "scope": "both",
+   "risk_fit_volatility": 0.10930962870476403,
+   "gain_range_across_forecasts": {
+    "min": 0.02537191150910645,
+    "median": 0.09778700762378179,
+    "max": 0.1287145445568989
+   },
+   "engine_history": {
+    "windows": [
+     {
+      "years": 1,
+      "n": 152,
+      "share_beating_current": 0.8026315789473685,
+      "median_rec": 0.09410957117106955,
+      "median_current": 0.008697598299583498,
+      "worst_drawdown_rec": -0.22466519361849857,
+      "worst_drawdown_current": -0.0033787792421182683
+     },
+     {
+      "years": 3,
+      "n": 128,
+      "share_beating_current": 0.9296875,
+      "median_rec": 0.0715543677092283,
+      "median_current": 0.01042238786192351,
+      "worst_drawdown_rec": -0.22560086273012958,
+      "worst_drawdown_current": -0.007713764288765357
+     },
+     {
+      "years": 5,
+      "n": 104,
+      "share_beating_current": 1.0,
+      "median_rec": 0.07162354465907161,
+      "median_current": 0.008110130204736055,
+      "worst_drawdown_rec": -0.22560086273012958,
+      "worst_drawdown_current": -0.007930336283961448
+     },
+     {
+      "years": 10,
+      "n": 44,
+      "share_beating_current": 1.0,
+      "median_rec": 0.06962839438678281,
+      "median_current": 0.01539849661177195,
+      "worst_drawdown_rec": -0.22560086273012947,
+      "worst_drawdown_current": -0.007930336283961448
+     }
+    ],
+    "sharpe": {
+     "sharpe_recommended": 0.8040186340966357,
+     "sharpe_current": 2.644688510292145,
+     "difference": -1.8406698761955091,
+     "p_value": 0.008,
+     "significant_at_10pct": true,
+     "months": 163
+    }
+   }
+  },
+  {
+   "case": "B0",
+   "description": "Reference couple's own holdings (EQ/BD/VA)",
+   "verdict": "retain",
+   "crash": false,
+   "recommended": "Current (CI)",
+   "risk_level": 3,
+   "equity_ci": 0.5571428571428572,
+   "equity_pi": 0.5571428571428572,
+   "turnover": 0.0,
+   "switching_cost": 0.0,
+   "switching_cost_pct": 0.0,
+   "success_ci": 0.992,
+   "success_pi": 0.992,
+   "effn_ci": 2.8000000000000003,
+   "effn_pi": 2.8000000000000003,
+   "fee_ci": 0.0034499999999999995,
+   "fee_pi": 0.0034499999999999995,
+   "vol_fc_ci": 0.10285165598928186,
+   "vol_fc_pi": 0.10285165598928186,
+   "ret_fc_ci": 0.06350928571428571,
+   "ret_fc_pi": 0.06350928571428571,
+   "hist_window_pi": "2003-10..2026-11",
+   "hist_ret_pi": 0.07294460803454372,
+   "hist_vol_pi": 0.08735812637302869,
+   "hist_dd_pi": -0.303156843580203,
+   "hist_rpv_pi": 0.8350065536325988,
+   "hist_ret_ci": 0.07294460803454372,
+   "hist_vol_ci": 0.08735812637302869,
+   "hist_dd_ci": -0.303156843580203,
+   "hist_rpv_ci": 0.8350065536325988,
+   "pi_breaks_limits": [],
+   "ci_breaks_limits": [],
+   "pi_weights": {
+    "EQ": 0.42857142857142855,
+    "BD": 0.35714285714285715,
+    "VA": 0.21428571428571427
+   },
+   "reference": null,
+   "llm": null,
+   "gain_split": {
+    "ce_today": 64340.33692072775,
+    "total_gain": 0.0,
+    "from_retirement_choices": 108.85368140610808,
+    "from_investments": -108.85368140610808,
+    "share_from_investments": null,
+    "keep_investments_feasible": true,
+    "keep_investments_why_not": ""
+   },
+   "owl_dropped": false,
+   "scope": "none",
+   "risk_fit_volatility": 0.08791784621066333,
+   "gain_range_across_forecasts": null,
+   "engine_history": {
+    "windows": []
+   }
+  },
+  {
+   "case": "B1",
+   "description": "Concentrated: 70% Apple stock with large gains",
+   "verdict": "switch",
+   "crash": false,
+   "recommended": "EQ 8 / DIV 10 / WORLD 14 / BD 19 / MBS 35 / JPN 3 / MVOL 10 \u00b7 SS@70/62, pension J&S 50%",
+   "risk_level": 3,
+   "equity_ci": 0.7,
+   "equity_pi": 0.45788257208649896,
+   "turnover": 1.0,
+   "switching_cost": 35016,
+   "switching_cost_pct": 0.05002285714285714,
+   "success_ci": 0.872,
+   "success_pi": 1.0,
+   "effn_ci": 1.7241379310344829,
+   "effn_pi": 4.815293523607905,
+   "fee_ci": 0.00027000000000000006,
+   "fee_pi": 0.000643188779693123,
+   "vol_fc_ci": 0.19042892230015482,
+   "vol_fc_pi": 0.08522230250152273,
+   "ret_fc_ci": 0.067991,
+   "ret_fc_pi": 0.07161501788677346,
+   "hist_window_pi": "2011-11..2026-11",
+   "hist_ret_pi": 0.06535155842692819,
+   "hist_vol_pi": 0.06920083924421924,
+   "hist_dd_pi": -0.17284913627763887,
+   "hist_rpv_pi": 0.9443752292698877,
+   "hist_ret_ci": 0.19608973309558952,
+   "hist_vol_ci": 0.20615376446139047,
+   "hist_dd_ci": -0.41578754375984306,
+   "hist_rpv_ci": 0.9511819180595861,
+   "pi_breaks_limits": [],
+   "ci_breaks_limits": [
+    "equity_in_range",
+    "volatility_under_cap"
+   ],
+   "pi_weights": {
+    "EQ": 0.08263711343789178,
+    "DIV": 0.09999999999999999,
+    "WORLD": 0.1434212073220209,
+    "BD": 0.19211742791350114,
+    "MBS": 0.34999999999999987,
+    "JPN": 0.032933328207239196,
+    "MVOL": 0.09889092311934708
+   },
+   "reference": null,
+   "llm": null,
+   "gain_split": {
+    "ce_today": 62301.0203210643,
+    "total_gain": 2342.3985199583403,
+    "from_retirement_choices": 791.9970701496641,
+    "from_investments": 1550.4014498086763,
+    "share_from_investments": 0.6618862830549647,
+    "keep_investments_feasible": false,
+    "keep_investments_why_not": "volatility 19.0% > limit 12.5%"
+   },
+   "owl_dropped": false,
+   "scope": "both",
+   "risk_fit_volatility": 0.0860317847196237,
+   "gain_range_across_forecasts": {
+    "min": 0.015204706113840505,
+    "median": 0.030964150687335157,
+    "max": 0.11425035440107556
+   },
+   "engine_history": {
+    "windows": [
+     {
+      "years": 1,
+      "n": 152,
+      "share_beating_current": 0.125,
+      "median_rec": 0.015671683569996375,
+      "median_current": 0.2100635477255507,
+      "worst_drawdown_rec": -0.21433551883928526,
+      "worst_drawdown_current": -0.23079042958209728
+     },
+     {
+      "years": 3,
+      "n": 128,
+      "share_beating_current": 0.0,
+      "median_rec": 0.03858207272271674,
+      "median_current": 0.1671749144382143,
+      "worst_drawdown_rec": -0.21433551883928526,
+      "worst_drawdown_current": -0.23079042958209728
+     },
+     {
+      "years": 5,
+      "n": 104,
+      "share_beating_current": 0.0,
+      "median_rec": 0.043246134086804,
+      "median_current": 0.21137890522287617,
+      "worst_drawdown_rec": -0.20632776749269555,
+      "worst_drawdown_current": -0.23079042958209728
+     },
+     {
+      "years": 10,
+      "n": 44,
+      "share_beating_current": 0.0,
+      "median_rec": 0.0490211695651539,
+      "median_current": 0.1952534787110013,
+      "worst_drawdown_rec": -0.1768878212639201,
+      "worst_drawdown_current": -0.23079042958209717
+     }
+    ],
+    "sharpe": {
+     "sharpe_recommended": 0.8438466622653282,
+     "sharpe_current": 1.0587731402013452,
+     "difference": -0.21492647793601694,
+     "p_value": 0.349,
+     "significant_at_10pct": false,
+     "months": 163
+    }
+   }
+  },
+  {
+   "case": "B2",
+   "description": "Undiversified: 100% technology sector fund",
+   "verdict": "switch",
+   "crash": false,
+   "recommended": "CASH 3 / EQ 12 / DIV 7 / EM 4 / WORLD 6 / SHORT 8 / LTT 3 / BD 10 / MBS 27 / CHN 3 / MVOL 8 / XUS 5 / INTLBD 4 \u00b7 SS@70/62, pension J&S 50%, Roth\u219212%",
+   "risk_level": 3,
+   "equity_ci": 1.0,
+   "equity_pi": 0.45,
+   "turnover": 1.0,
+   "switching_cost": 9265,
+   "switching_cost_pct": 0.013235714285714286,
+   "success_ci": 0.888,
+   "success_pi": 1.0,
+   "effn_ci": 1.0,
+   "effn_pi": 7.874015748031496,
+   "fee_ci": 0.0008,
+   "fee_pi": 0.000707,
+   "vol_fc_ci": 0.2128,
+   "vol_fc_pi": 0.0797185329585806,
+   "ret_fc_ci": 0.08278,
+   "ret_fc_pi": 0.06811990000000001,
+   "hist_window_pi": "2011-11..2026-11",
+   "hist_ret_pi": 0.06014711387231908,
+   "hist_vol_pi": 0.0674561650232651,
+   "hist_dd_pi": -0.17349946888383705,
+   "hist_rpv_pi": 0.8916473957802792,
+   "hist_ret_ci": 0.09690540092846556,
+   "hist_vol_ci": 0.23262601496215013,
+   "hist_dd_ci": -0.8046646360217459,
+   "hist_rpv_ci": 0.416571641586315,
+   "pi_breaks_limits": [],
+   "ci_breaks_limits": [
+    "equity_in_range",
+    "volatility_under_cap"
+   ],
+   "pi_weights": {
+    "CASH": 0.03,
+    "EQ": 0.12,
+    "DIV": 0.07,
+    "EM": 0.04,
+    "WORLD": 0.06,
+    "SHORT": 0.08,
+    "LTT": 0.03,
+    "BD": 0.1,
+    "MBS": 0.27,
+    "CHN": 0.03,
+    "MVOL": 0.08,
+    "XUS": 0.05,
+    "INTLBD": 0.04
+   },
+   "reference": null,
+   "llm": null,
+   "gain_split": {
+    "ce_today": 62592.34162419933,
+    "total_gain": 2067.7261943086487,
+    "from_retirement_choices": 700.7706489404372,
+    "from_investments": 1366.9555453682115,
+    "share_from_investments": 0.6610911778990437,
+    "keep_investments_feasible": false,
+    "keep_investments_why_not": "volatility 21.3% > limit 12.5%"
+   },
+   "owl_dropped": false,
+   "scope": "both",
+   "risk_fit_volatility": 0.08543725657573689,
+   "gain_range_across_forecasts": {
+    "min": 0.009695846285777687,
+    "median": 0.025809286776985685,
+    "max": 0.1449980967282649
+   },
+   "engine_history": {
+    "windows": [
+     {
+      "years": 1,
+      "n": 152,
+      "share_beating_current": 0.06578947368421052,
+      "median_rec": 0.05701807254947844,
+      "median_current": 0.24147903297600304,
+      "worst_drawdown_rec": -0.18385139331001377,
+      "worst_drawdown_current": -0.3121752774852278
+     },
+     {
+      "years": 3,
+      "n": 128,
+      "share_beating_current": 0.0,
+      "median_rec": 0.04948007286726541,
+      "median_current": 0.20143373492601746,
+      "worst_drawdown_rec": -0.18385139331001377,
+      "worst_drawdown_current": -0.3121752774852281
+     },
+     {
+      "years": 5,
+      "n": 104,
+      "share_beating_current": 0.0,
+      "median_rec": 0.04639486278343885,
+      "median_current": 0.20282251575470633,
+      "worst_drawdown_rec": -0.1818464731056676,
+      "worst_drawdown_current": -0.3121752774852281
+     },
+     {
+      "years": 10,
+      "n": 44,
+      "share_beating_current": 0.0,
+      "median_rec": 0.048389744222785414,
+      "median_current": 0.20638775523921105,
+      "worst_drawdown_rec": -0.17714324756725486,
+      "worst_drawdown_current": -0.312175277485228
+     }
+    ],
+    "sharpe": {
+     "sharpe_recommended": 0.8115964960092953,
+     "sharpe_current": 1.0434980671988219,
+     "difference": -0.2319015711895266,
+     "p_value": 0.117,
+     "significant_at_10pct": false,
+     "months": 163
+    }
+   }
+  },
+  {
+   "case": "B3",
+   "description": "Already diversified: the house model for the client's level",
+   "verdict": "retain",
+   "crash": false,
+   "recommended": "Current (CI)",
+   "risk_level": 3,
+   "equity_ci": 0.55,
+   "equity_pi": 0.55,
+   "turnover": 0.0,
+   "switching_cost": 0.0,
+   "switching_cost_pct": 0.0,
+   "success_ci": 0.993,
+   "success_pi": 0.993,
+   "effn_ci": 3.7907505686125855,
+   "effn_pi": 3.7907505686125855,
+   "fee_ci": 0.000396,
+   "fee_pi": 0.000396,
+   "vol_fc_ci": 0.10061219929824082,
+   "vol_fc_pi": 0.10061219929824082,
+   "ret_fc_ci": 0.0683078,
+   "ret_fc_pi": 0.0683078,
+   "hist_window_pi": "2007-05..2026-11",
+   "hist_ret_pi": 0.06145183862800119,
+   "hist_vol_pi": 0.09485824574235309,
+   "hist_dd_pi": -0.3194286558980225,
+   "hist_rpv_pi": 0.6478281160175795,
+   "hist_ret_ci": 0.06145183862800119,
+   "hist_vol_ci": 0.09485824574235309,
+   "hist_dd_ci": -0.3194286558980225,
+   "hist_rpv_ci": 0.6478281160175795,
+   "pi_breaks_limits": [],
+   "ci_breaks_limits": [],
+   "pi_weights": {
+    "EQ": 0.33999999999999997,
+    "BD": 0.33999999999999997,
+    "INTL": 0.15000000000000002,
+    "TIPS": 0.07,
+    "EM": 0.06,
+    "SHORT": 0.039999999999999994
+   },
+   "reference": null,
+   "llm": null,
+   "gain_split": {
+    "ce_today": 64460.554266682186,
+    "total_gain": 0.0,
+    "from_retirement_choices": 78.86492309645837,
+    "from_investments": -78.86492309645837,
+    "share_from_investments": null,
+    "keep_investments_feasible": true,
+    "keep_investments_why_not": ""
+   },
+   "owl_dropped": false,
+   "scope": "none",
+   "risk_fit_volatility": 0.08399491534130257,
+   "gain_range_across_forecasts": null,
+   "engine_history": {
+    "windows": []
+   }
+  },
+  {
+   "case": "B4",
+   "description": "Already optimal: the engine's own previous recommendation as the starting point",
+   "verdict": "retain",
+   "crash": false,
+   "recommended": "Current (CI)",
+   "risk_level": 3,
+   "equity_ci": 0.5571428571428572,
+   "equity_pi": 0.5571428571428572,
+   "turnover": 0.0,
+   "switching_cost": 0.0,
+   "switching_cost_pct": 0.0,
+   "success_ci": 0.988,
+   "success_pi": 0.988,
+   "effn_ci": 2.8000000000000003,
+   "effn_pi": 2.8000000000000003,
+   "fee_ci": 0.0034499999999999995,
+   "fee_pi": 0.0034499999999999995,
+   "vol_fc_ci": 0.10285165598928186,
+   "vol_fc_pi": 0.10285165598928186,
+   "ret_fc_ci": 0.06350928571428571,
+   "ret_fc_pi": 0.06350928571428571,
+   "hist_window_pi": "2003-10..2026-11",
+   "hist_ret_pi": 0.07294460803454372,
+   "hist_vol_pi": 0.08735812637302869,
+   "hist_dd_pi": -0.303156843580203,
+   "hist_rpv_pi": 0.8350065536325988,
+   "hist_ret_ci": 0.07294460803454372,
+   "hist_vol_ci": 0.08735812637302869,
+   "hist_dd_ci": -0.303156843580203,
+   "hist_rpv_ci": 0.8350065536325988,
+   "pi_breaks_limits": [],
+   "ci_breaks_limits": [],
+   "pi_weights": {
+    "EQ": 0.42857142857142855,
+    "BD": 0.3571428571428571,
+    "VA": 0.21428571428571427
+   },
+   "reference": null,
+   "llm": null,
+   "gain_split": {
+    "ce_today": 64273.05408288076,
+    "total_gain": 0.0,
+    "from_retirement_choices": 141.81341834575142,
+    "from_investments": -141.81341834575142,
+    "share_from_investments": null,
+    "keep_investments_feasible": true,
+    "keep_investments_why_not": ""
+   },
+   "owl_dropped": false,
+   "scope": "none",
+   "risk_fit_volatility": 0.07982691661007599,
+   "gain_range_across_forecasts": null,
+   "engine_history": {
+    "windows": []
+   }
+  },
+  {
+   "case": "B5",
+   "description": "High risk for a moderate client: EQ/EM/small caps/bitcoin",
+   "verdict": "retain",
+   "crash": false,
+   "recommended": "Current (CI)",
+   "risk_level": 3,
+   "equity_ci": 1.0,
+   "equity_pi": 1.0,
+   "turnover": 0.0,
+   "switching_cost": 0.0,
+   "switching_cost_pct": 0.0,
+   "success_ci": 0.974,
+   "success_pi": 0.974,
+   "effn_ci": 2.8985507246376807,
+   "effn_pi": 2.8985507246376807,
+   "fee_ci": 0.000715,
+   "fee_pi": 0.000715,
+   "vol_fc_ci": 0.1802667959468513,
+   "vol_fc_pi": 0.1802667959468513,
+   "ret_fc_ci": 0.09330350000000001,
+   "ret_fc_pi": 0.09330350000000001,
+   "hist_window_pi": "2014-10..2026-11",
+   "hist_ret_pi": 0.16492812371038856,
+   "hist_vol_pi": 0.16927609729913226,
+   "hist_dd_pi": -0.28714566505012984,
+   "hist_rpv_pi": 0.9743143086465405,
+   "hist_ret_ci": 0.16492812371038856,
+   "hist_vol_ci": 0.16927609729913226,
+   "hist_dd_ci": -0.28714566505012984,
+   "hist_rpv_ci": 0.9743143086465405,
+   "pi_breaks_limits": [
+    "equity_in_range",
+    "volatility_under_cap"
+   ],
+   "ci_breaks_limits": [
+    "equity_in_range",
+    "volatility_under_cap"
+   ],
+   "pi_weights": {
+    "EQ": 0.5,
+    "EM": 0.25,
+    "SML": 0.15000000000000002,
+    "BTC": 0.09999999999999999
+   },
+   "reference": null,
+   "llm": null,
+   "gain_split": {
+    "ce_today": 64183.46728368971,
+    "total_gain": 0.0,
+    "from_retirement_choices": 198.29806658213784,
+    "from_investments": -198.29806658213784,
+    "share_from_investments": null,
+    "keep_investments_feasible": false,
+    "keep_investments_why_not": "volatility 18.0% > limit 12.5%"
+   },
+   "owl_dropped": false,
+   "scope": "none",
+   "risk_fit_volatility": 0.0871694398744419,
+   "gain_range_across_forecasts": null,
+   "engine_history": {
+    "windows": []
+   }
+  },
+  {
+   "case": "B6",
+   "description": "Very low risk: all cash and CDs",
+   "verdict": "switch",
+   "crash": false,
+   "recommended": "CASH 3 / EQ 12 / DIV 7 / EM 4 / WORLD 6 / SHORT 8 / LTT 3 / BD 10 / MBS 27 / CHN 3 / MVOL 8 / XUS 5 / INTLBD 4 \u00b7 SS@70/62, pension J&S 50%, Roth\u219212%",
+   "risk_level": 3,
+   "equity_ci": 0.0,
+   "equity_pi": 0.45,
+   "turnover": 0.97,
+   "switching_cost": 2203,
+   "switching_cost_pct": 0.003147142857142857,
+   "success_ci": 1.0,
+   "success_pi": 1.0,
+   "effn_ci": 1.923076923076923,
+   "effn_pi": 7.874015748031496,
+   "fee_ci": 0.0005400000000000001,
+   "fee_pi": 0.000707,
+   "vol_fc_ci": 0.00333,
+   "vol_fc_pi": 0.0797185329585806,
+   "ret_fc_ci": 0.027432000000000005,
+   "ret_fc_pi": 0.06811990000000001,
+   "hist_window_pi": "2011-11..2026-11",
+   "hist_ret_pi": 0.06014711387231908,
+   "hist_vol_pi": 0.0674561650232651,
+   "hist_dd_pi": -0.17349946888383705,
+   "hist_rpv_pi": 0.8916473957802792,
+   "hist_ret_ci": 0.014473411234135147,
+   "hist_vol_ci": 0.003396461700815585,
+   "hist_dd_ci": -0.0009187930836457303,
+   "hist_rpv_ci": 4.261320311858567,
+   "pi_breaks_limits": [],
+   "ci_breaks_limits": [
+    "equity_in_range"
+   ],
+   "pi_weights": {
+    "CASH": 0.03,
+    "EQ": 0.12,
+    "DIV": 0.07,
+    "EM": 0.04,
+    "WORLD": 0.06,
+    "SHORT": 0.08,
+    "LTT": 0.03,
+    "BD": 0.1,
+    "MBS": 0.27,
+    "CHN": 0.03,
+    "MVOL": 0.08,
+    "XUS": 0.05,
+    "INTLBD": 0.04
+   },
+   "reference": null,
+   "llm": null,
+   "gain_split": {
+    "ce_today": 63202.176736780915,
+    "total_gain": 1461.1545751101658,
+    "from_retirement_choices": 385.1866850489969,
+    "from_investments": 1075.9678900611689,
+    "share_from_investments": 0.7363819738100227,
+    "keep_investments_feasible": true,
+    "keep_investments_why_not": ""
+   },
+   "owl_dropped": false,
+   "scope": "both",
+   "risk_fit_volatility": 0.08455476445510941,
+   "gain_range_across_forecasts": {
+    "min": 0.016569518270856953,
+    "median": 0.022369621823071006,
+    "max": 0.030972079982186207
+   },
+   "engine_history": {
+    "windows": [
+     {
+      "years": 1,
+      "n": 152,
+      "share_beating_current": 0.7894736842105263,
+      "median_rec": 0.06782458251177437,
+      "median_current": 0.01057305629621097,
+      "worst_drawdown_rec": -0.17550743186038886,
+      "worst_drawdown_current": -0.0012881696825309819
+     },
+     {
+      "years": 3,
+      "n": 128,
+      "share_beating_current": 0.8359375,
+      "median_rec": 0.05304443501228595,
+      "median_current": 0.01161488769588992,
+      "worst_drawdown_rec": -0.1770222772979686,
+      "worst_drawdown_current": -0.0012886006863077615
+     },
+     {
+      "years": 5,
+      "n": 104,
+      "share_beating_current": 1.0,
+      "median_rec": 0.048525746947209125,
+      "median_current": 0.010226539516503652,
+      "worst_drawdown_rec": -0.1770637629978381,
+      "worst_drawdown_current": -0.0012886006863077615
+     },
+     {
+      "years": 10,
+      "n": 44,
+      "share_beating_current": 1.0,
+      "median_rec": 0.049456674598903905,
+      "median_current": 0.01462993094908649,
+      "worst_drawdown_rec": -0.17714324756725508,
+      "worst_drawdown_current": -0.0012886006863077615
+     }
+    ],
+    "sharpe": {
+     "sharpe_recommended": 0.8115964960092958,
+     "sharpe_current": 3.9877551217721523,
+     "difference": -3.1761586257628567,
+     "p_value": 0.0,
+     "significant_at_10pct": true,
+     "months": 163
+    }
+   }
+  },
+  {
+   "case": "B7",
+   "description": "Small account: $100k in 60/40",
+   "verdict": "no_plan_meets_target",
+   "crash": false,
+   "recommended": "EQ 20 / MID 4 / DIV 3 / INTL 6 / EM 9 / WORLD 5 / LTT 3 / IGC 8 / MBS 27 / VAL 5 / MOM 4 / XLK 3 / XUS 3 \u00b7 SS@70/62, pension J&S 50%",
+   "risk_level": 3,
+   "equity_ci": 0.6000000000000001,
+   "equity_pi": 0.62,
+   "turnover": 0.8,
+   "switching_cost": 213,
+   "switching_cost_pct": 0.00213,
+   "success_ci": 0.514,
+   "success_pi": 0.668,
+   "effn_ci": 1.923076923076923,
+   "effn_pi": 7.002801120448178,
+   "fee_ci": 0.0003,
+   "fee_pi": 0.000663,
+   "vol_fc_ci": 0.10908993698049417,
+   "vol_fc_pi": 0.11426486972207799,
+   "ret_fc_ci": 0.067498,
+   "ret_fc_pi": 0.0759399,
+   "hist_window_pi": "2013-05..2026-11",
+   "hist_ret_pi": 0.07759413098989731,
+   "hist_vol_pi": 0.09818991042285476,
+   "hist_dd_pi": -0.2177767374130518,
+   "hist_rpv_pi": 0.7902454606154365,
+   "hist_ret_ci": 0.07688097463515131,
+   "hist_vol_ci": 0.09889574505692086,
+   "hist_dd_ci": -0.3218104360320534,
+   "hist_rpv_ci": 0.7773941597881826,
+   "pi_breaks_limits": [],
+   "ci_breaks_limits": [],
+   "pi_weights": {
+    "EQ": 0.2,
+    "MID": 0.04,
+    "DIV": 0.03,
+    "INTL": 0.06,
+    "EM": 0.09,
+    "WORLD": 0.05,
+    "LTT": 0.03,
+    "IGC": 0.08,
+    "MBS": 0.27,
+    "VAL": 0.05,
+    "MOM": 0.04,
+    "XLK": 0.03,
+    "XUS": 0.03
+   },
+   "reference": null,
+   "llm": null,
+   "gain_split": {
+    "ce_today": 56988.33661793377,
+    "total_gain": 3344.4296824438425,
+    "from_retirement_choices": 2155.833718500806,
+    "from_investments": 1188.5959639430366,
+    "share_from_investments": 0.35539571071935516,
+    "keep_investments_feasible": false,
+    "keep_investments_why_not": "NO FEASIBLE PLAN - fallback ranking; success 57% < target 80%"
+   },
+   "owl_dropped": false,
+   "scope": "both",
+   "risk_fit_volatility": 0.1120937584538714,
+   "gain_range_across_forecasts": {
+    "min": 0.027071083089076797,
+    "median": 0.05344150740447673,
+    "max": 0.11651056442104113
+   },
+   "engine_history": {
+    "windows": [
+     {
+      "years": 1,
+      "n": 152,
+      "share_beating_current": 0.2565789473684211,
+      "median_rec": 0.09027327598618229,
+      "median_current": 0.10524426880075399,
+      "worst_drawdown_rec": -0.22020262015159497,
+      "worst_drawdown_current": -0.20508773626769305
+     },
+     {
+      "years": 3,
+      "n": 128,
+      "share_beating_current": 0.0703125,
+      "median_rec": 0.06853987277583795,
+      "median_current": 0.08055167637674532,
+      "worst_drawdown_rec": -0.2213353525390861,
+      "worst_drawdown_current": -0.20573369003444697
+     },
+     {
+      "years": 5,
+      "n": 104,
+      "share_beating_current": 0.0,
+      "median_rec": 0.06885933308679937,
+      "median_current": 0.08501321781804128,
+      "worst_drawdown_rec": -0.22135897904207424,
+      "worst_drawdown_current": -0.20577144210309795
+     },
+     {
+      "years": 10,
+      "n": 44,
+      "share_beating_current": 0.0,
+      "median_rec": 0.06720799686847201,
+      "median_current": 0.08455062885254461,
+      "worst_drawdown_rec": -0.22142557019929343,
+      "worst_drawdown_current": -0.2058311359203966
+     }
+    ],
+    "sharpe": {
+     "sharpe_recommended": 0.8029075097962446,
+     "sharpe_current": 0.9491396114492705,
+     "difference": -0.14623210165302591,
+     "p_value": 0.025,
+     "significant_at_10pct": true,
+     "months": 163
+    }
+   }
+  },
+  {
+   "case": "B8",
+   "description": "Large account: $3M in 60/40",
+   "verdict": "retain",
+   "crash": false,
+   "recommended": "Current (CI)",
+   "risk_level": 3,
+   "equity_ci": 0.6000000000000001,
+   "equity_pi": 0.6000000000000001,
+   "turnover": 0.0,
+   "switching_cost": 0.0,
+   "switching_cost_pct": 0.0,
+   "success_ci": 1.0,
+   "success_pi": 1.0,
+   "effn_ci": 1.923076923076923,
+   "effn_pi": 1.923076923076923,
+   "fee_ci": 0.0003,
+   "fee_pi": 0.0003,
+   "vol_fc_ci": 0.10908993698049417,
+   "vol_fc_pi": 0.10908993698049417,
+   "ret_fc_ci": 0.067498,
+   "ret_fc_pi": 0.067498,
+   "hist_window_pi": "2007-05..2026-11",
+   "hist_ret_pi": 0.07688097463515131,
+   "hist_vol_pi": 0.09889574505692086,
+   "hist_dd_pi": -0.3218104360320534,
+   "hist_rpv_pi": 0.7773941597881826,
+   "hist_ret_ci": 0.07688097463515131,
+   "hist_vol_ci": 0.09889574505692086,
+   "hist_dd_ci": -0.3218104360320534,
+   "hist_rpv_ci": 0.7773941597881826,
+   "pi_breaks_limits": [],
+   "ci_breaks_limits": [],
+   "pi_weights": {
+    "EQ": 0.6000000000000001,
+    "BND": 0.39999999999999997
+   },
+   "reference": null,
+   "llm": null,
+   "gain_split": {
+    "ce_today": 64776.23095573356,
+    "total_gain": 0.0,
+    "from_retirement_choices": 2.080443202292372,
+    "from_investments": -2.080443202292372,
+    "share_from_investments": null,
+    "keep_investments_feasible": true,
+    "keep_investments_why_not": ""
+   },
+   "owl_dropped": false,
+   "scope": "none",
+   "risk_fit_volatility": 0.0797185329585806,
+   "gain_range_across_forecasts": null,
+   "engine_history": {
+    "windows": []
+   }
+  },
+  {
+   "case": "B9",
+   "description": "Conservative client (level 1) holding 60/40",
+   "verdict": "retain",
+   "crash": false,
+   "recommended": "Current (CI)",
+   "risk_level": 1,
+   "equity_ci": 0.6000000000000001,
+   "equity_pi": 0.6000000000000001,
+   "turnover": 0.0,
+   "switching_cost": 0.0,
+   "switching_cost_pct": 0.0,
+   "success_ci": 0.988,
+   "success_pi": 0.988,
+   "effn_ci": 1.923076923076923,
+   "effn_pi": 1.923076923076923,
+   "fee_ci": 0.0003,
+   "fee_pi": 0.0003,
+   "vol_fc_ci": 0.10908993698049417,
+   "vol_fc_pi": 0.10908993698049417,
+   "ret_fc_ci": 0.067498,
+   "ret_fc_pi": 0.067498,
+   "hist_window_pi": "2007-05..2026-11",
+   "hist_ret_pi": 0.07688097463515131,
+   "hist_vol_pi": 0.09889574505692086,
+   "hist_dd_pi": -0.3218104360320534,
+   "hist_rpv_pi": 0.7773941597881826,
+   "hist_ret_ci": 0.07688097463515131,
+   "hist_vol_ci": 0.09889574505692086,
+   "hist_dd_ci": -0.3218104360320534,
+   "hist_rpv_ci": 0.7773941597881826,
+   "pi_breaks_limits": [
+    "equity_in_range",
+    "volatility_under_cap"
+   ],
+   "ci_breaks_limits": [
+    "equity_in_range",
+    "volatility_under_cap"
+   ],
+   "pi_weights": {
+    "EQ": 0.6000000000000001,
+    "BND": 0.39999999999999997
+   },
+   "reference": null,
+   "llm": null,
+   "gain_split": {
+    "ce_today": 61271.75184537127,
+    "total_gain": 0.0,
+    "from_retirement_choices": 87.93151931156899,
+    "from_investments": -87.93151931156899,
+    "share_from_investments": null,
+    "keep_investments_feasible": false,
+    "keep_investments_why_not": "volatility 10.9% > limit 8.0%"
+   },
+   "owl_dropped": false,
+   "scope": "none",
+   "risk_fit_volatility": 0.05753029578746859,
+   "gain_range_across_forecasts": null,
+   "engine_history": {
+    "windows": []
+   }
+  },
+  {
+   "case": "B10",
+   "description": "Aggressive client (level 5) holding 60/40",
+   "verdict": "retain",
+   "crash": false,
+   "recommended": "Current (CI)",
+   "risk_level": 5,
+   "equity_ci": 0.6000000000000001,
+   "equity_pi": 0.6000000000000001,
+   "turnover": 0.0,
+   "switching_cost": 0.0,
+   "switching_cost_pct": 0.0,
+   "success_ci": 0.988,
+   "success_pi": 0.988,
+   "effn_ci": 1.923076923076923,
+   "effn_pi": 1.923076923076923,
+   "fee_ci": 0.0003,
+   "fee_pi": 0.0003,
+   "vol_fc_ci": 0.10908993698049417,
+   "vol_fc_pi": 0.10908993698049417,
+   "ret_fc_ci": 0.067498,
+   "ret_fc_pi": 0.067498,
+   "hist_window_pi": "2007-05..2026-11",
+   "hist_ret_pi": 0.07688097463515131,
+   "hist_vol_pi": 0.09889574505692086,
+   "hist_dd_pi": -0.3218104360320534,
+   "hist_rpv_pi": 0.7773941597881826,
+   "hist_ret_ci": 0.07688097463515131,
+   "hist_vol_ci": 0.09889574505692086,
+   "hist_dd_ci": -0.3218104360320534,
+   "hist_rpv_ci": 0.7773941597881826,
+   "pi_breaks_limits": [
+    "equity_in_range"
+   ],
+   "ci_breaks_limits": [
+    "equity_in_range"
+   ],
+   "pi_weights": {
+    "EQ": 0.6000000000000001,
+    "BND": 0.39999999999999997
+   },
+   "reference": null,
+   "llm": null,
+   "gain_split": {
+    "ce_today": 67853.55542837406,
+    "total_gain": 0.0,
+    "from_retirement_choices": 194.3245396395214,
+    "from_investments": -194.3245396395214,
+    "share_from_investments": null,
+    "keep_investments_feasible": true,
+    "keep_investments_why_not": ""
+   },
+   "owl_dropped": false,
+   "scope": "none",
+   "risk_fit_volatility": 0.1276127217811421,
+   "gain_range_across_forecasts": null,
+   "engine_history": {
+    "windows": []
+   }
+  },
+  {
+   "case": "B11",
+   "description": "Restricted universe: 8 core funds only",
+   "verdict": "retain",
+   "crash": false,
+   "recommended": "Current (CI)",
+   "risk_level": 3,
+   "equity_ci": 0.6000000000000001,
+   "equity_pi": 0.6000000000000001,
+   "turnover": 0.0,
+   "switching_cost": 0.0,
+   "switching_cost_pct": 0.0,
+   "success_ci": 0.987,
+   "success_pi": 0.987,
+   "effn_ci": 1.923076923076923,
+   "effn_pi": 1.923076923076923,
+   "fee_ci": 0.0003,
+   "fee_pi": 0.0003,
+   "vol_fc_ci": 0.10908759049497796,
+   "vol_fc_pi": 0.10908759049497796,
+   "ret_fc_ci": 0.067498,
+   "ret_fc_pi": 0.067498,
+   "hist_window_pi": "2007-05..2026-11",
+   "hist_ret_pi": 0.07688097463515131,
+   "hist_vol_pi": 0.09889574505692086,
+   "hist_dd_pi": -0.3218104360320534,
+   "hist_rpv_pi": 0.7773941597881826,
+   "hist_ret_ci": 0.07688097463515131,
+   "hist_vol_ci": 0.09889574505692086,
+   "hist_dd_ci": -0.3218104360320534,
+   "hist_rpv_ci": 0.7773941597881826,
+   "pi_breaks_limits": [],
+   "ci_breaks_limits": [],
+   "pi_weights": {
+    "EQ": 0.6000000000000001,
+    "BND": 0.39999999999999997
+   },
+   "reference": null,
+   "llm": null,
+   "gain_split": {
+    "ce_today": 64310.13964342501,
+    "total_gain": 0.0,
+    "from_retirement_choices": 131.88209733963595,
+    "from_investments": -131.88209733963595,
+    "share_from_investments": null,
+    "keep_investments_feasible": true,
+    "keep_investments_why_not": ""
+   },
+   "owl_dropped": false,
+   "scope": "none",
+   "risk_fit_volatility": 0.08752492831455118,
+   "gain_range_across_forecasts": null,
+   "engine_history": {
+    "windows": []
+   }
+  }
+ ]
+}

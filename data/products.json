@@ -1,0 +1,903 @@
+{
+  "_note": "Nov 2026. Product universe of 27 products organised by category (Cash, US equity, International equity, Real estate, Core bonds, Credit, Municipal bonds, Balanced, Gold & commodities, Annuities), one representative fund each (large liquid ETFs, plus two legacy mutual funds, ACTV and TDF, and a legacy annuity, VA, for test cases). Expected return, volatility and correlation of every product except OIL come from the J.P. Morgan 2027 LTCMA (data/cma.json, applied by src/cma.py, overwriting those fields at load; the values in this file are the CMA numbers for self-consistency). Fund fees and yields come from the issuers' pages (EQ, BD, GLD, ACTV) or from the data aggregator stockanalysis.com for the others (see each source, retrieved 2026-11-30); items that could not be sourced are marked in the product's source text. OIL is not in the LTCMA: its volatility and return are model assumptions labelled in its source. VA fees and surrender charge, all tax classes, and equity correlation of OIL come from the finance team's playbooks. front_load is a purchase charge (fraction of the amount invested) on load mutual funds.",
+  "products": [
+    {
+      "id": "CASH",
+      "name": "Cash / T-bill ETF",
+      "category": "Cash",
+      "vehicle": "ETF",
+      "representative_fund": "SGOV - iShares 0-3 Month Treasury Bond ETF",
+      "asset_class": "bond",
+      "tax_class": "bond",
+      "expected_return": 0.032,
+      "volatility": 0.0068,
+      "expense_ratio": 0.0009,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund SGOV (iShares 0-3 Month Treasury Bond ETF). Stockanalysis shows trailing yield 3.62% (not used by the engine for bond funds). Expense ratio 0.09% per https://stockanalysis.com/etf/sgov/ (aggregator, not issuer page). No surrender charge or load; commission assumed ~0. Return/volatility/correlation from data/cma.json (J.P. Morgan 2027 LTCMA, pages 68-69). Updated 2026-12-01: expense_ratio = 0.0009 (median of 3 sources: https://finance.yahoo.com/quote/SGOV/, https://www.blackrock.com/us/individual/products/314116/ishares-0-3-month-treasury-bond-etf, https://stockanalysis.com/etf/sgov/). Updated 2026-12-01: dividend_yield = 0.0378 (median of 2 sources: https://finance.yahoo.com/quote/SGOV/, https://dividendhistory.org/payout/SGOV/).",
+      "corr_equity": 0.02,
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0009,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/SGOV/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0009,
+            "source": "BlackRock",
+            "url": "https://www.blackrock.com/us/individual/products/314116/ishares-0-3-month-treasury-bond-etf",
+            "host": "blackrock.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0009,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/sgov/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ],
+        "dividend_yield": [
+          {
+            "value": 0.0364,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/SGOV/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0392,
+            "source": "dividendhistory.org",
+            "url": "https://dividendhistory.org/payout/SGOV/",
+            "host": "dividendhistory.org",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 3 sources",
+        "dividend_yield": "median of 2 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": false,
+          "spread": 0.0
+        },
+        "dividend_yield": {
+          "disagreement": false,
+          "low_confidence": true,
+          "spread": 0.0741
+        }
+      },
+      "dividend_yield": 0.0378
+    },
+    {
+      "id": "EQ",
+      "name": "US large-cap equity index fund",
+      "category": "US equity",
+      "vehicle": "ETF",
+      "representative_fund": "IVV - iShares Core S&P 500 ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.0895,
+      "volatility": 0.1796,
+      "corr_equity": 1.0,
+      "expense_ratio": 0.0003,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0111,
+      "open_to_new_money": true,
+      "source": "Retrieved 2026-11-30. Representative fund IVV (iShares Core S&P 500 ETF). Expense ratio 0.03% (prospectus fee as shown by issuer, single figure, not split gross/net) and 12-month trailing yield 1.11% as of 2026-10-31 (30-day SEC yield 0.96%): https://www.ishares.com/us/products/239726/ishares-core-sp-500-etf. Exit charge 0: an ETF has no surrender charge; brokerage commission assumed ~0. Return/volatility/correlation come from the J.P. Morgan 2027 LTCMA via data/cma.json."
+    },
+    {
+      "id": "MID",
+      "name": "US mid-cap equity index fund",
+      "category": "US equity",
+      "vehicle": "ETF",
+      "representative_fund": "IJH - iShares Core S&P Mid-Cap ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.0934,
+      "volatility": 0.1916,
+      "expense_ratio": 0.0005,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0124,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund IJH (iShares Core S&P Mid-Cap ETF). Expense ratio 0.05% and trailing-12-month yield 1.24% per https://stockanalysis.com/etf/ijh/ (data aggregator stockanalysis.com, not the issuer's own page; single figure, gross/net not split). No surrender charge or load; commission assumed ~0. Return/volatility/correlation from data/cma.json (J.P. Morgan 2027 LTCMA, pages 68-69).",
+      "corr_equity": 0.95
+    },
+    {
+      "id": "SML",
+      "name": "US small-cap equity index fund",
+      "category": "US equity",
+      "vehicle": "ETF",
+      "representative_fund": "IJR - iShares Core S&P Small-Cap ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.0966,
+      "volatility": 0.2103,
+      "expense_ratio": 0.0006,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0123,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund IJR (iShares Core S&P Small-Cap ETF). Name on aggregator: iShares Core S&P Small Cap ETF. Expense ratio 0.06% and trailing-12-month yield 1.23% per https://stockanalysis.com/etf/ijr/ (data aggregator stockanalysis.com, not the issuer's own page; single figure, gross/net not split). No surrender charge or load; commission assumed ~0. Return/volatility/correlation from data/cma.json (J.P. Morgan 2027 LTCMA, pages 68-69).",
+      "corr_equity": 0.9
+    },
+    {
+      "id": "DIV",
+      "name": "US dividend equity fund",
+      "category": "US equity",
+      "vehicle": "ETF",
+      "representative_fund": "SCHD - Schwab US Dividend Equity ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.0968,
+      "volatility": 0.1757,
+      "expense_ratio": 0.0006,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0296,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund SCHD (Schwab US Dividend Equity ETF). Mapped to the J.P. Morgan U.S. Equity Dividend Yield Factor row (a proxy: SCHD tracks the Dow Jones U.S. Dividend 100 Index, not J.P. Morgan's factor). Expense ratio 0.06% and trailing-12-month yield 2.96% per https://stockanalysis.com/etf/schd/ (data aggregator stockanalysis.com, not the issuer's own page; single figure, gross/net not split). No surrender charge or load; commission assumed ~0. Return/volatility/correlation from data/cma.json (J.P. Morgan 2027 LTCMA, pages 68-69).",
+      "corr_equity": 0.91
+    },
+    {
+      "id": "ACTV",
+      "name": "Legacy actively managed large-cap fund (Class A, front load)",
+      "category": "US equity",
+      "vehicle": "Mutual fund",
+      "representative_fund": "MFEGX - MFS Growth Fund, Class A",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.0895,
+      "volatility": 0.1796,
+      "expense_ratio": 0.0086,
+      "front_load": 0.0575,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative legacy fund MFEGX (MFS Growth Fund Class A). Net expense ratio 0.86% (gross 0.87%, contractual waiver to at least 2027-03-31), maximum front-end sales charge 5.75%, NAV $162.19 as of 2026-11-27: https://www.mfs.com/en-us/individual-investor/product-strategies/mutual-funds/MFEGX-growth-fund.html (also Morningstar https://www.morningstar.com/funds/xnas/mfegx/quote). The expense ratio is a little below the 0.9-1.1% typical range, and includes a 0.25% 12b-1 fee (Dividend.com). Dividend yield NOT SOURCED (MFS page shows none): 0.0 assumed for a growth fund. Front load applies on purchase, no CDSC. Mapped to U.S. large cap in data/cma.json (passive benchmark: J.P. Morgan LTCMA assumes no active alpha; the fee drag is what separates it from EQ). Morningstar also notes a projected capital-gain distribution above 30% of NAV for 2026 (tax drag not modelled).",
+      "corr_equity": 1.0
+    },
+    {
+      "id": "INTL",
+      "name": "Developed international equity",
+      "category": "International equity",
+      "vehicle": "ETF",
+      "representative_fund": "IEFA - iShares Core MSCI EAFE ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.0921,
+      "volatility": 0.1834,
+      "expense_ratio": 0.0007,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0351,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund IEFA (iShares Core MSCI EAFE ETF). Expense ratio 0.07% and trailing-12-month yield 3.51% per https://stockanalysis.com/etf/iefa/ (data aggregator stockanalysis.com, not the issuer's own page; single figure, gross/net not split). No surrender charge or load; commission assumed ~0. Return/volatility/correlation from data/cma.json (J.P. Morgan 2027 LTCMA, pages 68-69).",
+      "corr_equity": 0.87
+    },
+    {
+      "id": "EM",
+      "name": "Emerging markets equity",
+      "category": "International equity",
+      "vehicle": "ETF",
+      "representative_fund": "IEMG - iShares Core MSCI Emerging Markets ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.0913,
+      "volatility": 0.2136,
+      "expense_ratio": 0.0009,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0254,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund IEMG (iShares Core MSCI Emerging Markets ETF). Expense ratio 0.09% and trailing-12-month yield 2.54% per https://stockanalysis.com/etf/iemg/ (data aggregator stockanalysis.com, not the issuer's own page; single figure, gross/net not split). No surrender charge or load; commission assumed ~0. Return/volatility/correlation from data/cma.json (J.P. Morgan 2027 LTCMA, pages 68-69).",
+      "corr_equity": 0.74
+    },
+    {
+      "id": "WORLD",
+      "name": "All-world equity",
+      "category": "International equity",
+      "vehicle": "ETF",
+      "representative_fund": "VT - Vanguard Total World Stock ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.0894,
+      "volatility": 0.1788,
+      "expense_ratio": 0.0006,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0161,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund VT (Vanguard Total World Stock ETF). Vanguard's own page was not read. Expense ratio 0.06% and trailing-12-month yield 1.61% per https://stockanalysis.com/etf/vt/ (data aggregator stockanalysis.com, not the issuer's own page; single figure, gross/net not split). No surrender charge or load; commission assumed ~0. Return/volatility/correlation from data/cma.json (J.P. Morgan 2027 LTCMA, pages 68-69).",
+      "corr_equity": 0.97
+    },
+    {
+      "id": "REIT",
+      "name": "US REITs",
+      "category": "Real estate",
+      "vehicle": "ETF",
+      "representative_fund": "VNQ - Vanguard Real Estate ETF",
+      "asset_class": "equity",
+      "tax_class": "reit",
+      "expected_return": 0.0955,
+      "volatility": 0.1733,
+      "expense_ratio": 0.0013,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0354,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund VNQ (Vanguard Real Estate ETF). Expense ratio 0.13% and trailing-12-month yield 3.54% per https://stockanalysis.com/etf/vnq/ (data aggregator stockanalysis.com, not the issuer's own page; single figure, gross/net not split). No surrender charge or load; commission assumed ~0. Return/volatility/correlation from data/cma.json (J.P. Morgan 2027 LTCMA, pages 68-69).",
+      "corr_equity": 0.76
+    },
+    {
+      "id": "SHORT",
+      "name": "Short-term gov/credit bond fund",
+      "category": "Core bonds",
+      "vehicle": "ETF",
+      "representative_fund": "BSV - Vanguard Short-Term Bond ETF",
+      "asset_class": "bond",
+      "tax_class": "bond",
+      "expected_return": 0.0441,
+      "volatility": 0.016,
+      "expense_ratio": 0.0003,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund BSV (Vanguard Short-Term Bond ETF). Trailing yield 4.10% per aggregator. Expense ratio 0.03% per https://stockanalysis.com/etf/bsv/ (aggregator, not issuer page). No surrender charge or load; commission assumed ~0. Return/volatility/correlation from data/cma.json (J.P. Morgan 2027 LTCMA, pages 68-69).",
+      "corr_equity": 0.17
+    },
+    {
+      "id": "ITT",
+      "name": "Intermediate Treasury fund",
+      "category": "Core bonds",
+      "vehicle": "ETF",
+      "representative_fund": "IEF - iShares 7-10 Year Treasury Bond ETF",
+      "asset_class": "bond",
+      "tax_class": "bond",
+      "expected_return": 0.0466,
+      "volatility": 0.0344,
+      "expense_ratio": 0.0015,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund IEF (iShares 7-10 Year Treasury Bond ETF). Expense ratio 0.15% per https://stockanalysis.com/etf/ief/ (aggregator, not issuer page). No surrender charge or load; commission assumed ~0. Return/volatility/correlation from data/cma.json (J.P. Morgan 2027 LTCMA, pages 68-69).",
+      "corr_equity": 0.0
+    },
+    {
+      "id": "LTT",
+      "name": "Long Treasury fund",
+      "category": "Core bonds",
+      "vehicle": "ETF",
+      "representative_fund": "TLT - iShares 20+ Year Treasury Bond ETF",
+      "asset_class": "bond",
+      "tax_class": "bond",
+      "expected_return": 0.0657,
+      "volatility": 0.1287,
+      "expense_ratio": 0.0015,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund TLT (iShares 20+ Year Treasury Bond ETF). Expense ratio 0.15% per https://stockanalysis.com/etf/tlt/ (aggregator, not issuer page). No surrender charge or load; commission assumed ~0. Return/volatility/correlation from data/cma.json (J.P. Morgan 2027 LTCMA, pages 68-69).",
+      "corr_equity": 0.03
+    },
+    {
+      "id": "TIPS",
+      "name": "TIPS fund",
+      "category": "Core bonds",
+      "vehicle": "ETF",
+      "representative_fund": "SCHP - Schwab US TIPS ETF",
+      "asset_class": "bond",
+      "tax_class": "bond",
+      "expected_return": 0.0526,
+      "volatility": 0.058,
+      "expense_ratio": 0.0003,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund SCHP (Schwab US TIPS ETF). Expense ratio 0.03% per https://stockanalysis.com/etf/schp/ (aggregator, not issuer page). No surrender charge or load; commission assumed ~0. Return/volatility/correlation from data/cma.json (J.P. Morgan 2027 LTCMA, pages 68-69). Updated 2026-12-01: expense_ratio = 0.0003 (median of 3 sources: https://businessquant.com/etf/schp/, https://tipsyield.com/schwab-tips-etf, https://stockanalysis.com/etf/schp/).",
+      "corr_equity": 0.35,
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0003,
+            "source": "Schwab Asset Management product page",
+            "url": "https://businessquant.com/etf/schp/",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0003,
+            "source": "TipsYield.com",
+            "url": "https://tipsyield.com/schwab-tips-etf",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0003,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/schp/",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 3 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": false,
+          "spread": 0.0
+        }
+      }
+    },
+    {
+      "id": "BD",
+      "name": "Core US aggregate bond fund",
+      "category": "Core bonds",
+      "vehicle": "ETF",
+      "representative_fund": "AGG - iShares Core U.S. Aggregate Bond ETF",
+      "asset_class": "bond",
+      "tax_class": "bond",
+      "expected_return": 0.057,
+      "volatility": 0.0468,
+      "corr_equity": 0.3,
+      "expense_ratio": 0.0003,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "source": "Retrieved 2026-11-30. Representative fund AGG (iShares Core U.S. Aggregate Bond ETF). Expense ratio 0.03% (as stated in prospectus; issuer page shows one figure, no gross/net split), 30-day SEC yield 4.96% as of 2026-11-25, effective duration 5.68 years as of 2026-11-27: https://www.ishares.com/us/products/239458/ishares-core-total-us-bond-market-etf. No surrender charge; commission ~0. Return/volatility/correlation from data/cma.json (J.P. Morgan 2027 LTCMA). Interest taxed yearly as ordinary income in a taxable account (tax_class unchanged). Updated 2026-11-30: expense_ratio = 0.0003 (median of 3 sources: https://stockanalysis.com/etf/agg/, https://finance.yahoo.com/quote/AGG/, https://www.blackrock.com/us/individual/literature/summary-prospectus/sumpro-usaggbond-inv-us.pdf).",
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0003,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/agg/",
+            "retrieved": "2026-11-30",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0003,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/AGG/",
+            "retrieved": "2026-11-30",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0035,
+            "source": "BlackRock Summary Prospectus",
+            "url": "https://www.blackrock.com/us/individual/literature/summary-prospectus/sumpro-usaggbond-inv-us.pdf",
+            "retrieved": "2026-11-30",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 3 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": true,
+          "low_confidence": false,
+          "spread": 10.6667
+        }
+      }
+    },
+    {
+      "id": "IGC",
+      "name": "Investment-grade corporate bond fund",
+      "category": "Core bonds",
+      "vehicle": "ETF",
+      "representative_fund": "LQD - iShares iBoxx $ Investment Grade Corporate Bond ETF",
+      "asset_class": "bond",
+      "tax_class": "bond",
+      "expected_return": 0.0634,
+      "volatility": 0.0716,
+      "expense_ratio": 0.0014,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund LQD (iShares iBoxx $ Investment Grade Corporate Bond ETF). Expense ratio 0.14% per https://stockanalysis.com/etf/lqd/ (aggregator, not issuer page). No surrender charge or load; commission assumed ~0. Return/volatility/correlation from data/cma.json (J.P. Morgan 2027 LTCMA, pages 68-69).",
+      "corr_equity": 0.51
+    },
+    {
+      "id": "MBS",
+      "name": "Mortgage-backed (securitized) bond fund",
+      "category": "Core bonds",
+      "vehicle": "ETF",
+      "representative_fund": "VMBS - Vanguard Mortgage-Backed Securities ETF",
+      "asset_class": "bond",
+      "tax_class": "bond",
+      "expected_return": 0.0608,
+      "volatility": 0.0416,
+      "expense_ratio": 0.0003,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund VMBS (Vanguard Mortgage-Backed Securities ETF). Expense ratio 0.03% per https://stockanalysis.com/etf/vmbs/ (aggregator, not issuer page). No surrender charge or load; commission assumed ~0. Return/volatility/correlation from data/cma.json (J.P. Morgan 2027 LTCMA, pages 68-69).",
+      "corr_equity": 0.3
+    },
+    {
+      "id": "HY",
+      "name": "High-yield bond fund",
+      "category": "Credit",
+      "vehicle": "ETF",
+      "representative_fund": "USHY - iShares Broad USD High Yield Corporate Bond ETF",
+      "asset_class": "bond",
+      "tax_class": "bond",
+      "expected_return": 0.0694,
+      "volatility": 0.0854,
+      "expense_ratio": 0.0008,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund USHY (iShares Broad USD High Yield Corporate Bond ETF). Expense ratio 0.08% per https://stockanalysis.com/etf/ushy/ (aggregator, not issuer page). No surrender charge or load; commission assumed ~0. Return/volatility/correlation from data/cma.json (J.P. Morgan 2027 LTCMA, pages 68-69).",
+      "corr_equity": 0.74
+    },
+    {
+      "id": "LOAN",
+      "name": "Senior (leveraged) loan fund",
+      "category": "Credit",
+      "vehicle": "ETF",
+      "representative_fund": "BKLN - Invesco Senior Loan ETF",
+      "asset_class": "bond",
+      "tax_class": "bond",
+      "expected_return": 0.0693,
+      "volatility": 0.0846,
+      "expense_ratio": 0.0065,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund BKLN (Invesco Senior Loan ETF). Expense ratio 0.65% per https://stockanalysis.com/etf/bkln/ (aggregator, not issuer page). No surrender charge or load; commission assumed ~0. Return/volatility/correlation from data/cma.json (J.P. Morgan 2027 LTCMA, pages 68-69).",
+      "corr_equity": 0.57
+    },
+    {
+      "id": "EMB",
+      "name": "EM sovereign debt (USD)",
+      "category": "Credit",
+      "vehicle": "ETF",
+      "representative_fund": "EMB - iShares J.P. Morgan USD Emerging Markets Bond ETF",
+      "asset_class": "bond",
+      "tax_class": "bond",
+      "expected_return": 0.0686,
+      "volatility": 0.0877,
+      "expense_ratio": 0.0039,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund EMB (iShares J.P. Morgan USD Emerging Markets Bond ETF). Expense ratio 0.39% per https://stockanalysis.com/etf/emb/ (aggregator, not issuer page). No surrender charge or load; commission assumed ~0. Return/volatility/correlation from data/cma.json (J.P. Morgan 2027 LTCMA, pages 68-69). Updated 2026-12-01: expense_ratio = 0.0039 (median of 3 sources: https://stockanalysis.com/etf/emb/, https://finance.yahoo.com/quote/EMB/, https://www.ishares.com/us/products/239572/ishares-jp-morgan-usd-emerging-markets-bond-etf).",
+      "corr_equity": 0.63,
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0039,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/emb/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0039,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/EMB/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0039,
+            "source": "iShares official site",
+            "url": "https://www.ishares.com/us/products/239572/ishares-jp-morgan-usd-emerging-markets-bond-etf",
+            "host": "ishares.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 3 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": false,
+          "spread": 0.0
+        }
+      }
+    },
+    {
+      "id": "MUNI",
+      "name": "National municipal bond fund",
+      "category": "Municipal bonds",
+      "vehicle": "ETF",
+      "representative_fund": "MUB - iShares National Muni Bond ETF",
+      "asset_class": "bond",
+      "tax_class": "muni",
+      "expected_return": 0.0448,
+      "volatility": 0.0417,
+      "expense_ratio": 0.0005,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund MUB (iShares National Muni Bond ETF). Mapped to U.S. Muni 1-15 Yr Blend (tax-exempt interest federally). Trailing yield 3.29%. Expense ratio 0.05% per https://stockanalysis.com/etf/mub/ (aggregator, not issuer page). No surrender charge or load; commission assumed ~0. Return/volatility/correlation from data/cma.json (J.P. Morgan 2027 LTCMA, pages 68-69). Updated 2026-12-01: expense_ratio = 0.0005 (median of 4 sources: https://stockanalysis.com/etf/mub/, https://finance.yahoo.com/quote/MUB/, https://www.ishares.com/us/products/239766/ishares-national-amt-free-muni-bond-etf, https://www.blackrock.com/us/financial-professionals/products/239766/ishares-national-amtfree-muni-bond-etf).",
+      "corr_equity": 0.29,
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0005,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/mub/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0005,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/MUB/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0005,
+            "source": "iShares website",
+            "url": "https://www.ishares.com/us/products/239766/ishares-national-amt-free-muni-bond-etf",
+            "host": "ishares.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0005,
+            "source": "BlackRock website",
+            "url": "https://www.blackrock.com/us/financial-professionals/products/239766/ishares-national-amtfree-muni-bond-etf",
+            "host": "blackrock.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 4 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": false,
+          "spread": 0.0
+        }
+      }
+    },
+    {
+      "id": "BAL",
+      "name": "60/40 allocation fund",
+      "category": "Balanced",
+      "vehicle": "ETF",
+      "representative_fund": "AOR - iShares Core Growth Allocation ETF",
+      "asset_class": "balanced",
+      "tax_class": "equity",
+      "expected_return": 0.07644,
+      "volatility": 0.115,
+      "expense_ratio": 0.0015,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0272,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Representative fund AOR (iShares Core Growth Allocation ETF). Aggregator title: iShares Core 60/40 Balanced Allocation ETF. Blend 60% AC World equity / 40% U.S. Aggregate is an approximation of the fund's look-through, not a J.P. Morgan figure. tax_class equity applies the whole trailing yield as qualified dividends (approximation: part is bond interest). Expense ratio 0.15% and trailing-12-month yield 2.72% per https://stockanalysis.com/etf/aor/ (data aggregator stockanalysis.com, not the issuer's own page; single figure, gross/net not split). No surrender charge or load; commission assumed ~0. Return/volatility/correlation from data/cma.json (J.P. Morgan 2027 LTCMA, pages 68-69). Updated 2026-12-01: expense_ratio = 0.0015 (median of 4 sources: https://stockanalysis.com/etf/aor/, https://finance.yahoo.com/quote/AOR/, https://www.ishares.com/us/products/239756/ishares-growth-allocation-etf, https://www.blackrock.com/us/individual/products/239756/ishares-growth-allocation-etf).",
+      "corr_equity": 0.954,
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0015,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/aor/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0015,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/AOR/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0015,
+            "source": "iShares US Product Page",
+            "url": "https://www.ishares.com/us/products/239756/ishares-growth-allocation-etf",
+            "host": "ishares.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0015,
+            "source": "BlackRock Product Page",
+            "url": "https://www.blackrock.com/us/individual/products/239756/ishares-growth-allocation-etf",
+            "host": "blackrock.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 4 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": false,
+          "spread": 0.0
+        }
+      }
+    },
+    {
+      "id": "TDF",
+      "name": "Legacy target-date 2035 fund",
+      "category": "Balanced",
+      "vehicle": "Mutual fund",
+      "representative_fund": "VTTHX - Vanguard Target Retirement 2035 Fund",
+      "asset_class": "balanced",
+      "tax_class": "equity",
+      "expected_return": 0.07806,
+      "volatility": 0.12276,
+      "expense_ratio": 0.0008,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0228,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. Expense ratio 0.08% (gross and net equal) and trailing-12-month distribution yield 2.28% (30-day SEC yield 2.43%) per Schwab fund research, page dated 2026-11-03, found via search: https://www.schwab.wallst.com/Prospect/Research/mutualfunds/fees.asp?symbol=vtthx and https://stockanalysis.com/quote/mutf/VTTHX/ (Vanguard's own page was not read). Blend 65% AC World equity / 35% U.S. Aggregate is OUR APPROXIMATION of a 2035 glide-path, NOT sourced to Vanguard or J.P. Morgan. No load. tax_class equity applies the whole yield as qualified dividends (approximation). Updated 2026-12-01: expense_ratio = 0.0008 (median of 3 sources: https://finance.yahoo.com/quote/VTTHX/, https://www.morningstar.com/funds/XNAS/VTTHX/quote, https://www.aaii.com/fund/ticker/VTTHX).",
+      "corr_equity": 0.958,
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0008,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/VTTHX/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0008,
+            "source": "Morningstar",
+            "url": "https://www.morningstar.com/funds/XNAS/VTTHX/quote",
+            "host": "morningstar.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0008,
+            "source": "AAII",
+            "url": "https://www.aaii.com/fund/ticker/VTTHX",
+            "host": "aaii.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 3 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": false,
+          "spread": 0.0
+        }
+      }
+    },
+    {
+      "id": "GLD",
+      "name": "Physical gold ETF",
+      "category": "Gold & commodities",
+      "vehicle": "ETF",
+      "representative_fund": "IAU - iShares Gold Trust",
+      "asset_class": "gold",
+      "tax_class": "collectible",
+      "expected_return": 0.0686,
+      "volatility": 0.1724,
+      "corr_equity": 0.04,
+      "expense_ratio": 0.0025,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "source": "Retrieved 2026-11-30. Representative fund IAU (iShares Gold Trust). Sponsor fee 0.25% as of 2026-11-27: https://www.ishares.com/us/products/239561/ishares-gold-trust-fund (a 0.25% fee also matches the playbook's 0.10-0.50% range; SPDR Gold Shares GLD is similar but was not checked). Physical gold trust taxed as a collectible, up to 28% (tax_class unchanged, playbook). No exit charge; commission ~0. Return/volatility/correlation from data/cma.json. Updated 2026-12-01: expense_ratio = 0.0025 (median of 3 sources: https://stockanalysis.com/etf/iau/, https://finance.yahoo.com/quote/IAU/, https://companiesmarketcap.com/ishares-gold-trust/expense-ratio/).",
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0025,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/iau/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0025,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/IAU/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0025,
+            "source": "companiesmarketcap.com",
+            "url": "https://companiesmarketcap.com/ishares-gold-trust/expense-ratio/",
+            "host": "companiesmarketcap.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 3 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": false,
+          "spread": 0.0
+        }
+      }
+    },
+    {
+      "id": "CMD",
+      "name": "Broad commodity fund (1940-Act, no K-1)",
+      "category": "Gold & commodities",
+      "vehicle": "ETF",
+      "representative_fund": "PDBC - Invesco Optimum Yield Diversified Commodity Strategy No K-1 ETF",
+      "asset_class": "commodity",
+      "tax_class": "ordinary_fund",
+      "expected_return": 0.0629,
+      "volatility": 0.1797,
+      "corr_equity": 0.4,
+      "expense_ratio": 0.0059,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "source": "Retrieved 2026-11-30. Representative fund PDBC (Invesco Optimum Yield Diversified Commodity Strategy No K-1 ETF). Expense ratio 0.59% (net figure quoted by https://stockanalysis.com/stocks/PDBC/ on 2026-11-30; aggregators list gross 0.67% on sofi.com, not confirmed on Invesco's own page, which could not be read by the fetch tool). 1940-Act fund, no K-1; ordinary_fund tax_class kept (playbook; the 1099 treatment was not confirmed from an issuer document). No exit charge; commission ~0. Return/volatility/correlation from data/cma.json (broad commodities). Updated 2026-12-01: expense_ratio = 0.0059 (median of 3 sources: https://stockanalysis.com/etf/pdbc/, https://finance.yahoo.com/quote/PDBC/, https://regulated-documents.saytechnologies.com/prospectuses/a4581825-93a5-4d07-a6c7-8e77edc533e7-46090F100.pdf).",
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0059,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/pdbc/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0059,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/PDBC/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0059,
+            "source": "SayTechnologies Prospectus",
+            "url": "https://regulated-documents.saytechnologies.com/prospectuses/a4581825-93a5-4d07-a6c7-8e77edc533e7-46090F100.pdf",
+            "host": "regulated-documents.saytechnologies.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 3 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": false,
+          "spread": 0.0
+        }
+      }
+    },
+    {
+      "id": "OIL",
+      "name": "WTI crude oil fund (K-1 pool)",
+      "category": "Gold & commodities",
+      "vehicle": "Commodity pool",
+      "representative_fund": "USO - United States Oil Fund, LP",
+      "asset_class": "commodity",
+      "tax_class": "sec1256",
+      "expected_return": 0.03,
+      "volatility": 0.35,
+      "corr_equity": 0.3,
+      "expense_ratio": 0.0086,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": true,
+      "source": "Retrieved 2026-11-30. Representative fund USO (United States Oil Fund, LP), a Delaware limited partnership commodity pool issuing K-1s (structure per its SEC 10-K, https://www.sec.gov/Archives/edgar/data/1327068/000141057825000228/0001410578-25-000228-index.html); sec1256 tax_class kept. Expense ratio 0.86% per https://stockanalysis.com/etf/uso/ on 2026-11-30 (aggregator; USCF's own page leaves the field blank; Seeking Alpha showed 0.83% on 2026-03-13). Not covered by the J.P. Morgan LTCMA, so MODEL ASSUMPTIONS: volatility 35% (commodities playbook), cross-checked against realised volatility of monthly WTI spot prices 1986-2026 = 33.7% annualised (2000-2026: 35.5%), computed from U.S. EIA data https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rwtc&f=m retrieved 2026-11-30. Expected return 3.0% = cash collateral 3.2% (J.P. Morgan 2027 LTCMA, via data/cma.json) + spot drift 2.4% (long-run inflation, J.P. Morgan 2027 LTCMA; real oil price assumed flat) - 2.6% roll/contango drag (model assumption, not a published figure). Equity correlation 0.3 and CMD-OIL 0.8 from the commodities playbook. No exit charge; commission ~0. Updated 2026-12-01: expense_ratio = 0.0086 (median of 3 sources: https://stockanalysis.com/etf/uso/, https://finance.yahoo.com/quote/USO/, https://companiesmarketcap.com/united-states-oil-fund-lp/expense-ratio/).",
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0086,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/uso/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0086,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/USO/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0086,
+            "source": "companiesmarketcap.com",
+            "url": "https://companiesmarketcap.com/united-states-oil-fund-lp/expense-ratio/",
+            "host": "companiesmarketcap.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 3 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": false,
+          "spread": 0.0
+        }
+      }
+    },
+    {
+      "id": "VA",
+      "name": "Legacy variable annuity (60/40)",
+      "category": "Annuities & insurance",
+      "vehicle": "Variable annuity",
+      "representative_fund": "None (generic legacy variable annuity, no ticker)",
+      "asset_class": "balanced",
+      "tax_class": "annuity",
+      "expected_return": 0.0765,
+      "volatility": 0.11477,
+      "corr_equity": 0.988,
+      "expense_ratio": 0.015,
+      "exit_charge": 0.06,
+      "open_to_new_money": false,
+      "source": "Pension playbook: annuity surrender charge often 5-8% in year 1, so 6% used. Return/volatility = 60/40 mix of EQ and BD; 1.5% insurance + fund fee assumed. Hold or sell only. Not anchored to a traded fund: fees and surrender charge are playbook figures, left unchanged. Return/volatility are the 60/40 blend from data/cma.json."
+    }
+  ],
+  "correlation_overrides": [
+    [
+      "CMD",
+      "OIL",
+      0.8
+    ],
+    [
+      "GLD",
+      "CMD",
+      0.3
+    ],
+    [
+      "VA",
+      "BD",
+      0.35
+    ]
+  ]
+}

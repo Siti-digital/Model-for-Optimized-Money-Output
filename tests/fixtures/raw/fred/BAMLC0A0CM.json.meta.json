@@ -1,0 +1,5 @@
+{
+ "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=BAMLC0A0CM&file_type=json",
+ "retrieved_at": "2026-11-26T14:20:35+00:00",
+ "sha256": "5b9a672538c9887d7930559bf149f5ce8b550f2779ba132e61b51ba3f9ad3fae"
+}

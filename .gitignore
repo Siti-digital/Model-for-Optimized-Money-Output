@@ -1,0 +1,64 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+web/dist/
+results/*
+!results/results.csv
+!results/results.json
+!results/sources.csv
+!results/validation.json
+.DS_Store
+
+# Reference documents kept local only
+*.pdf
+ChatGPT-*.md
+
+# Secrets
+.env
+.env.*
+!.env.example
+.claude/
+
+# Catalogue agent runtime state (run logs, chat sessions, long-term memory); the approval log stays tracked
+data/universe/_agent_runs/
+data/universe/_agent_sessions/
+data/universe/_agent_memory.json
+web/tsconfig.tsbuildinfo
+
+# Raw downloaded datasets (large; regenerate with scripts/download_data.py)
+data/raw/
+# Pinned official downloads (re-fetch with scripts/fetch_official.py; hashes in data/official/sources.json)
+data/official/raw/
+!docs/*.pdf
+
+# Independent evaluation: local-only files (third-party papers, raw archives, evaluation-only packages, logs)
+evaluation/.deps/
+evaluation/logs/
+evaluation/__pycache__/
+evaluation/data/crr/
+evaluation/data/orlib/POdataset.rar
+evaluation/data/orlib/podata.htm
+
+# firm database (local SQLite fallback)
+data/firm/
+
+# benchmark: third-party source downloads and full engine traces (large); scripts and results stay in git
+data/benchmark/**/_work/dl/
+data/benchmark/**/_work/pcv/
+data/benchmark/**/traces/*.json.gz
+data/benchmark/**/traces/*.log
+data/benchmark/**/__pycache__/
+data/benchmark/**/_work/runs*/*.json.gz
+data/benchmark/**/_work/*_texts.json
+data/benchmark/**/_work/*unused*.json
+data/benchmark/**/_work/*.log
+
+# LaTeX build files
+deliverables/latex/*.aux
+deliverables/latex/*.log
+deliverables/latex/*.out
+deliverables/latex/*.nav
+deliverables/latex/*.snm
+deliverables/latex/*.toc

@@ -1,0 +1,83 @@
+{
+  "provider": "GMO",
+  "document": "7-Year Asset Class Real Return Forecasts, as of October 31, 2026",
+  "url": "https://www.gmo.com/globalassets/articles/gmo-7-year-asset-class-forecast/2026/gmo-7-year-asset-class-forecastoct26.pdf",
+  "as_of": "2026-10-31",
+  "published": "2026-11 (monthly chart)",
+  "horizon": "7 years",
+  "currency": "USD",
+  "retrieved": "2026-11-30",
+  "return_type": "compound",
+  "real_or_nominal": "real",
+  "inflation_assumption": null,
+  "asset_classes": {
+    "us_large_cap": {
+      "provider_label": "U.S. Large",
+      "compound": -0.068,
+      "note": "'Normal' rate environment (1.3% equilibrium real cash rate); 'Low' rate environment (0.0%): -0.038"
+    },
+    "us_small_cap": {
+      "provider_label": "U.S. Small",
+      "compound": -0.051,
+      "note": "Normal; Low: -0.022"
+    },
+    "eafe": {
+      "provider_label": "Intl Large",
+      "compound": -0.012,
+      "note": "PROXY: international (developed ex-U.S.) large; Normal; Low: 0.012"
+    },
+    "em_equity": {
+      "provider_label": "Emerging",
+      "compound": 0.019,
+      "note": "Normal; Low: 0.035"
+    },
+    "us_aggregate": {
+      "provider_label": "U.S. Bonds",
+      "compound": 0.03,
+      "note": "Normal; Low: 0.042"
+    },
+    "tips": {
+      "provider_label": "U.S. Inflation Linked Bonds",
+      "compound": 0.029,
+      "note": "Normal; Low: 0.042"
+    },
+    "us_cash": {
+      "provider_label": "U.S. Cash",
+      "compound": 0.017,
+      "note": "Normal; Low: 0.012"
+    }
+  },
+  "unmapped": [
+    {
+      "provider_label": "U.S. Deep Value",
+      "compound": -0.011,
+      "note": "Low: 0.009"
+    },
+    {
+      "provider_label": "Intl Small",
+      "compound": 0.01,
+      "note": "Low: 0.034"
+    },
+    {
+      "provider_label": "Intl Deep Value",
+      "compound": 0.034,
+      "note": "Low: 0.048"
+    },
+    {
+      "provider_label": "Japan Small Value",
+      "compound": 0.054,
+      "note": "Low: 0.070"
+    },
+    {
+      "provider_label": "Emerging Value",
+      "compound": 0.048,
+      "note": "Low: 0.059"
+    },
+    {
+      "provider_label": "Emerging Debt",
+      "compound": 0.032,
+      "note": "Low: 0.040; local vs hard currency not stated so not mapped to em_sovereign"
+    }
+  ],
+  "notes": "REAL returns, read from the bar-chart labels in GMO's one-page PDF (values printed on the chart). GMO publishes two scenarios; the 'Normal' interest-rate scenario is stored as the headline, 'Low' in notes. Chart is not labelled as geometric/arithmetic (GMO's are annualised). No volatility, commodities or gold. Note: US large cap is negative in real terms."
+}

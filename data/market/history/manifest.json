@@ -1,0 +1,765 @@
+{
+ "AAPL": {
+  "first": "1990-01",
+  "last": "2026-11",
+  "months": 443,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "AAXJ": {
+  "first": "2008-08",
+  "last": "2026-11",
+  "months": 220,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/AAXJ (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "ABNDX": {
+  "first": "1990-01",
+  "last": "2026-11",
+  "months": 443,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/ABNDX (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "AGG": {
+  "first": "2003-09",
+  "last": "2026-11",
+  "months": 279,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/AGG (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "AGTHX": {
+  "first": "1990-01",
+  "last": "2026-11",
+  "months": 443,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/AGTHX (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "AMLP": {
+  "first": "2010-08",
+  "last": "2026-11",
+  "months": 196,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/AMLP (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "AOR": {
+  "first": "2008-11",
+  "last": "2026-11",
+  "months": 217,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/AOR (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "BFACX": {
+  "first": "2001-03",
+  "last": "2026-11",
+  "months": 309,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/BFACX (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "BIL": {
+  "first": "2007-05",
+  "last": "2026-11",
+  "months": 235,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/BIL (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "BIZD": {
+  "first": "2013-02",
+  "last": "2026-11",
+  "months": 166,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/BIZD (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "BKLN": {
+  "first": "2011-03",
+  "last": "2026-11",
+  "months": 189,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/BKLN (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "BLV": {
+  "first": "2007-04",
+  "last": "2026-11",
+  "months": 236,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/BLV (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "BND": {
+  "first": "2007-04",
+  "last": "2026-11",
+  "months": 236,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/BND (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "BNDX": {
+  "first": "2013-06",
+  "last": "2026-11",
+  "months": 162,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/BNDX (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "BSV": {
+  "first": "2007-04",
+  "last": "2026-11",
+  "months": 236,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/BSV (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "BTC-USD": {
+  "first": "2014-09",
+  "last": "2026-11",
+  "months": 147,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "BWX": {
+  "first": "2007-10",
+  "last": "2026-11",
+  "months": 230,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/BWX (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "CEMB": {
+  "first": "2012-04",
+  "last": "2026-11",
+  "months": 176,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/CEMB (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "CHTRX": {
+  "first": "1990-01",
+  "last": "2026-11",
+  "months": 443,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/CHTRX (monthly, adjusted close)",
+  "retrieved": "2026-12-04"
+ },
+ "CPER": {
+  "first": "2011-11",
+  "last": "2026-11",
+  "months": 181,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/CPER (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "CWB": {
+  "first": "2009-04",
+  "last": "2026-11",
+  "months": 212,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/CWB (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "DBA": {
+  "first": "2007-01",
+  "last": "2026-11",
+  "months": 239,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/DBA (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "DBC": {
+  "first": "2006-02",
+  "last": "2026-11",
+  "months": 250,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/DBC (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "DBMF": {
+  "first": "2019-05",
+  "last": "2026-11",
+  "months": 91,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/DBMF (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "EEM": {
+  "first": "2003-04",
+  "last": "2026-11",
+  "months": 284,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/EEM (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "EFA": {
+  "first": "2001-08",
+  "last": "2026-11",
+  "months": 304,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/EFA (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "EMB": {
+  "first": "2007-12",
+  "last": "2026-11",
+  "months": 228,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/EMB (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "EMLC": {
+  "first": "2010-07",
+  "last": "2026-11",
+  "months": 197,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/EMLC (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "ESGU": {
+  "first": "2016-12",
+  "last": "2026-11",
+  "months": 120,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/ESGU (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "ETH-USD": {
+  "first": "2017-11",
+  "last": "2026-11",
+  "months": 109,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/ETH-USD (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "ETHA": {
+  "first": "2024-07",
+  "last": "2026-11",
+  "months": 29,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/ETHA (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "EWH": {
+  "first": "1996-03",
+  "last": "2026-11",
+  "months": 369,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/EWH (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "EWJ": {
+  "first": "1996-03",
+  "last": "2026-11",
+  "months": 369,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/EWJ (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "EWU": {
+  "first": "1996-03",
+  "last": "2026-11",
+  "months": 369,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/EWU (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "EZU": {
+  "first": "2000-07",
+  "last": "2026-11",
+  "months": 317,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/EZU (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "FFFAX": {
+  "first": "1996-10",
+  "last": "2026-11",
+  "months": 362,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/FFFAX (monthly, adjusted close)",
+  "retrieved": "2026-12-04"
+ },
+ "FXI": {
+  "first": "2004-10",
+  "last": "2026-11",
+  "months": 266,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/FXI (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "GFACX": {
+  "first": "2001-03",
+  "last": "2026-11",
+  "months": 309,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/GFACX (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "GLD": {
+  "first": "2004-11",
+  "last": "2026-11",
+  "months": 265,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/GLD (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "HYD": {
+  "first": "2009-02",
+  "last": "2026-11",
+  "months": 214,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/HYD (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "HYG": {
+  "first": "2007-04",
+  "last": "2026-11",
+  "months": 236,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/HYG (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "IAU": {
+  "first": "2005-01",
+  "last": "2026-11",
+  "months": 263,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/IAU (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "IBIT": {
+  "first": "2024-01",
+  "last": "2026-11",
+  "months": 35,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/IBIT (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "IDV": {
+  "first": "2007-06",
+  "last": "2026-11",
+  "months": 234,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/IDV (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "IEF": {
+  "first": "2002-07",
+  "last": "2026-11",
+  "months": 293,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/IEF (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "IEFA": {
+  "first": "2012-10",
+  "last": "2026-11",
+  "months": 170,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/IEFA (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "IEMG": {
+  "first": "2012-10",
+  "last": "2026-11",
+  "months": 170,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/IEMG (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "IGF": {
+  "first": "2007-12",
+  "last": "2026-11",
+  "months": 228,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/IGF (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "IJH": {
+  "first": "2000-05",
+  "last": "2026-11",
+  "months": 319,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/IJH (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "IJR": {
+  "first": "2000-05",
+  "last": "2026-11",
+  "months": 319,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/IJR (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "IVV": {
+  "first": "2000-05",
+  "last": "2026-11",
+  "months": 319,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/IVV (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "IWD": {
+  "first": "2000-05",
+  "last": "2026-11",
+  "months": 319,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/IWD (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "JEPI": {
+  "first": "2020-05",
+  "last": "2026-11",
+  "months": 79,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/JEPI (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "JNJ": {
+  "first": "1990-01",
+  "last": "2026-11",
+  "months": 443,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/JNJ (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "JPM": {
+  "first": "1990-01",
+  "last": "2026-11",
+  "months": 443,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/JPM (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "JPST": {
+  "first": "2017-05",
+  "last": "2026-11",
+  "months": 115,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/JPST (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "LQD": {
+  "first": "2002-07",
+  "last": "2026-11",
+  "months": 293,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/LQD (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "MBB": {
+  "first": "2007-03",
+  "last": "2026-11",
+  "months": 237,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/MBB (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "MCHI": {
+  "first": "2011-03",
+  "last": "2026-11",
+  "months": 189,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/MCHI (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "MDIDX": {
+  "first": "2004-09",
+  "last": "2026-11",
+  "months": 267,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/MDIDX (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "MEDAX": {
+  "first": "1998-03",
+  "last": "2026-11",
+  "months": 345,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/MEDAX (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "MFEGX": {
+  "first": "1993-09",
+  "last": "2026-11",
+  "months": 399,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/MFEGX (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "MNA": {
+  "first": "2009-11",
+  "last": "2026-11",
+  "months": 205,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/MNA (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "MSFT": {
+  "first": "1990-01",
+  "last": "2026-11",
+  "months": 443,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "MTUM": {
+  "first": "2013-04",
+  "last": "2026-11",
+  "months": 164,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/MTUM (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "MUB": {
+  "first": "2007-09",
+  "last": "2026-11",
+  "months": 231,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/MUB (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "PDBC": {
+  "first": "2014-11",
+  "last": "2026-11",
+  "months": 145,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/PDBC (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "PFF": {
+  "first": "2007-03",
+  "last": "2026-11",
+  "months": 237,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/PFF (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "PRPIX": {
+  "first": "1995-10",
+  "last": "2026-11",
+  "months": 374,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/PRPIX (monthly, adjusted close)",
+  "retrieved": "2026-12-04"
+ },
+ "PSP": {
+  "first": "2006-10",
+  "last": "2026-11",
+  "months": 242,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/PSP (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "PTTRX": {
+  "first": "1990-01",
+  "last": "2026-11",
+  "months": 443,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/PTTRX (monthly, adjusted close)",
+  "retrieved": "2026-12-04"
+ },
+ "QQQ": {
+  "first": "1999-03",
+  "last": "2026-11",
+  "months": 333,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "QUAL": {
+  "first": "2013-07",
+  "last": "2026-11",
+  "months": 161,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/QUAL (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "RSP": {
+  "first": "2003-05",
+  "last": "2026-11",
+  "months": 283,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/RSP (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "SCHB": {
+  "first": "2009-11",
+  "last": "2026-11",
+  "months": 205,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/SCHB (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "SCHD": {
+  "first": "2011-10",
+  "last": "2026-11",
+  "months": 182,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/SCHD (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "SCHP": {
+  "first": "2010-08",
+  "last": "2026-11",
+  "months": 196,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/SCHP (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "SCZ": {
+  "first": "2007-12",
+  "last": "2026-11",
+  "months": 228,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/SCZ (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "SGOV": {
+  "first": "2020-06",
+  "last": "2026-11",
+  "months": 78,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/SGOV (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "SLV": {
+  "first": "2006-04",
+  "last": "2026-11",
+  "months": 248,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/SLV (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "SUB": {
+  "first": "2008-11",
+  "last": "2026-11",
+  "months": 217,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/SUB (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "TIP": {
+  "first": "2003-12",
+  "last": "2026-11",
+  "months": 276,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/TIP (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "TLT": {
+  "first": "2002-07",
+  "last": "2026-11",
+  "months": 293,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/TLT (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "USHY": {
+  "first": "2017-10",
+  "last": "2026-11",
+  "months": 110,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/USHY (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "USMV": {
+  "first": "2011-10",
+  "last": "2026-11",
+  "months": 182,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/USMV (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "USO": {
+  "first": "2006-04",
+  "last": "2026-11",
+  "months": 248,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/USO (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "VCLT": {
+  "first": "2009-11",
+  "last": "2026-11",
+  "months": 205,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/VCLT (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "VEU": {
+  "first": "2007-03",
+  "last": "2026-11",
+  "months": 237,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/VEU (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "VLUE": {
+  "first": "2013-04",
+  "last": "2026-11",
+  "months": 164,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/VLUE (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "VMBS": {
+  "first": "2009-11",
+  "last": "2026-11",
+  "months": 205,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/VMBS (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "VNQ": {
+  "first": "2004-09",
+  "last": "2026-11",
+  "months": 267,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/VNQ (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "VNQI": {
+  "first": "2010-11",
+  "last": "2026-11",
+  "months": 193,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/VNQI (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "VT": {
+  "first": "2008-06",
+  "last": "2026-11",
+  "months": 222,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/VT (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "VTIP": {
+  "first": "2012-10",
+  "last": "2026-11",
+  "months": 170,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/VTIP (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "VTTHX": {
+  "first": "2003-10",
+  "last": "2026-11",
+  "months": 278,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/VTTHX (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "VUG": {
+  "first": "2004-01",
+  "last": "2026-11",
+  "months": 275,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/VUG (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "VXUS": {
+  "first": "2011-01",
+  "last": "2026-11",
+  "months": 191,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/VXUS (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "XLB": {
+  "first": "1998-12",
+  "last": "2026-11",
+  "months": 336,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/XLB (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "XLC": {
+  "first": "2018-06",
+  "last": "2026-11",
+  "months": 102,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/XLC (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "XLE": {
+  "first": "1998-12",
+  "last": "2026-11",
+  "months": 336,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/XLE (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "XLF": {
+  "first": "1998-12",
+  "last": "2026-11",
+  "months": 336,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/XLF (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "XLI": {
+  "first": "1998-12",
+  "last": "2026-11",
+  "months": 336,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/XLI (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "XLK": {
+  "first": "1998-12",
+  "last": "2026-11",
+  "months": 336,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/XLK (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "XLP": {
+  "first": "1998-12",
+  "last": "2026-11",
+  "months": 336,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/XLP (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "XLRE": {
+  "first": "2015-10",
+  "last": "2026-11",
+  "months": 134,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/XLRE (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "XLU": {
+  "first": "1998-12",
+  "last": "2026-11",
+  "months": 336,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/XLU (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "XLV": {
+  "first": "1998-12",
+  "last": "2026-11",
+  "months": 336,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/XLV (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "XLY": {
+  "first": "1998-12",
+  "last": "2026-11",
+  "months": 336,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/XLY (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ },
+ "XOM": {
+  "first": "1990-01",
+  "last": "2026-11",
+  "months": 443,
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/XOM (monthly, adjusted close)",
+  "retrieved": "2026-12-02"
+ }
+}

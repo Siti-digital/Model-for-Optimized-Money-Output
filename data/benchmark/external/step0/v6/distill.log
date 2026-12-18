@@ -1,0 +1,36 @@
+AAII-01 no_plan_meets_target ['Claim Social Security at 69']
+AAII-02 switch ['Claim Social Security at 62', 'Roth conversions to top of 12% bracket']
+KIT-01 switch ['Claim Social Security at 62; spouse claims at 70', 'Pension as a joint-and-50% survivor annuity', 'Roth conversions to top of 12% bracket']
+KIT-02 switch ['Claim Social Security at 69', 'Roth conversions to top of 12% bracket']
+LPL-01 no_plan_meets_target ['Claim Social Security at 70; spouse claims at 62', 'Roth conversions to top of 12% bracket']
+PCV-01 no_plan_meets_target ['Claim Social Security at 70; spouse claims at 62', 'Roth conversions to top of 12% bracket']
+RC-01 no_plan_meets_target ['Claim Social Security at 70; spouse claims at 62', 'Roth conversions to top of 24% bracket']
+RM-01 no_plan_meets_target ['Claim Social Security at 70; spouse claims at 66', 'Roth conversions to top of 12% bracket']
+RM-02 no_plan_meets_target ['Claim Social Security at 69', 'Roth conversions to top of 12% bracket']
+TRP-01 switch ['Claim Social Security at 70; spouse claims at 62', 'Roth conversions to top of 24% bracket']
+TRP-02 switch ['Claim Social Security at 70; spouse claims at 62', 'Roth conversions to top of 12% bracket']
+/Users/jils/momo-server/src/cma.py:183: RuntimeWarning: divide by zero encountered in matmul
+  vol = float(e @ cov @ e) ** 0.5
+/Users/jils/momo-server/src/cma.py:183: RuntimeWarning: overflow encountered in matmul
+  vol = float(e @ cov @ e) ** 0.5
+/Users/jils/momo-server/src/cma.py:183: RuntimeWarning: invalid value encountered in matmul
+  vol = float(e @ cov @ e) ** 0.5
+/Users/jils/momo-server/src/cma.py:218: RuntimeWarning: divide by zero encountered in matmul
+  vi, vj = float(i["e"] @ cov @ i["e"]), float(j["e"] @ cov @ j["e"])
+/Users/jils/momo-server/src/cma.py:218: RuntimeWarning: overflow encountered in matmul
+  vi, vj = float(i["e"] @ cov @ i["e"]), float(j["e"] @ cov @ j["e"])
+/Users/jils/momo-server/src/cma.py:218: RuntimeWarning: invalid value encountered in matmul
+  vi, vj = float(i["e"] @ cov @ i["e"]), float(j["e"] @ cov @ j["e"])
+/Users/jils/momo-server/src/cma.py:221: RuntimeWarning: divide by zero encountered in matmul
+  return i["link"] * j["link"] * float(i["e"] @ cov @ j["e"]) / (vi * vj) ** 0.5
+/Users/jils/momo-server/src/cma.py:221: RuntimeWarning: overflow encountered in matmul
+  return i["link"] * j["link"] * float(i["e"] @ cov @ j["e"]) / (vi * vj) ** 0.5
+/Users/jils/momo-server/src/cma.py:221: RuntimeWarning: invalid value encountered in matmul
+  return i["link"] * j["link"] * float(i["e"] @ cov @ j["e"]) / (vi * vj) ** 0.5
+/Users/jils/momo-server/src/cma.py:233: RuntimeWarning: divide by zero encountered in matmul
+  v = float(e @ cov @ e)
+/Users/jils/momo-server/src/cma.py:233: RuntimeWarning: overflow encountered in matmul
+  v = float(e @ cov @ e)
+/Users/jils/momo-server/src/cma.py:233: RuntimeWarning: invalid value encountered in matmul
+  v = float(e @ cov @ e)
+rows 74 cases 30 results [('AAII-01', 'base'), ('AAII-02', 'base'), ('KIT-01', 'base'), ('KIT-02', 'base'), ('LPL-01', 'base'), ('PCV-01', 'base'), ('RC-01', 'base'), ('RM-01', 'base'), ('RM-02', 'base'), ('TRP-01', 'base'), ('TRP-02', 'base')]

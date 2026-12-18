@@ -1,0 +1,1745 @@
+{
+  "_note": "Pending proposals from the AI assistant. Not loaded as universe data.",
+  "proposals": [
+    {
+      "id": "P7664d35a",
+      "created": "2026-12-01T08:40:05+00:00",
+      "status": "pending",
+      "kind": "update",
+      "product_id": "EQ",
+      "product_name": "US large-cap equity index fund",
+      "representative_fund": "IVV - iShares Core S&P 500 ETF",
+      "field": "expense_ratio",
+      "old_value": 0.0003,
+      "new": {
+        "field": "expense_ratio",
+        "entries": [
+          {
+            "value": 0.0003,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/ivv/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0003,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/IVV/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0003,
+            "source": "iShares prospectus",
+            "url": "https://www.ishares.com/us/products/239726/ishares-core-s-p-500-etf-ivv",
+            "host": "ishares.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0003,
+            "source": "BlackRock",
+            "url": "https://www.blackrock.com/us/individual/products/239726/ishares-core-sp-500-etf",
+            "host": "blackrock.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ],
+        "value_used": 0.0003,
+        "value_rule": "median of 4 sources",
+        "n_sources": 4,
+        "spread": 0.0,
+        "disagreement": false,
+        "low_confidence": false
+      },
+      "relative_change": 0.0,
+      "large_change": false,
+      "summary": "",
+      "conversation": "f6995acecd"
+    },
+    {
+      "id": "Pa73b7e20",
+      "created": "2026-12-01T08:40:53+00:00",
+      "status": "pending",
+      "kind": "update",
+      "product_id": "MID",
+      "product_name": "US mid-cap equity index fund",
+      "representative_fund": "IJH - iShares Core S&P Mid-Cap ETF",
+      "field": "expense_ratio",
+      "old_value": 0.0005,
+      "new": {
+        "field": "expense_ratio",
+        "entries": [
+          {
+            "value": 0.0005,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/ijh/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0005,
+            "source": "iShares prospectus",
+            "url": "https://www.ishares.com/us/products/239763/ishares-core-sp-midcap-etf",
+            "host": "ishares.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0005,
+            "source": "BlackRock prospectus",
+            "url": "https://www.blackrock.com/us/individual/products/239763/ishares-core-sp-midcap-etf",
+            "host": "blackrock.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ],
+        "value_used": 0.0005,
+        "value_rule": "median of 3 sources",
+        "n_sources": 3,
+        "spread": 0.0,
+        "disagreement": false,
+        "low_confidence": false
+      },
+      "relative_change": 0.0,
+      "large_change": false,
+      "summary": "",
+      "conversation": "f6995acecd"
+    },
+    {
+      "id": "P6b4fc221",
+      "created": "2026-12-01T08:41:38+00:00",
+      "status": "pending",
+      "kind": "update",
+      "product_id": "SML",
+      "product_name": "US small-cap equity index fund",
+      "representative_fund": "IJR - iShares Core S&P Small-Cap ETF",
+      "field": "expense_ratio",
+      "old_value": 0.0006,
+      "new": {
+        "field": "expense_ratio",
+        "entries": [
+          {
+            "value": 0.0006,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/ijr/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0006,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/IJR/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0006,
+            "source": "iShares prospectus",
+            "url": "https://www.ishares.com/us/products/239774/ishares-core-s-p-small-cap-etf-ijr",
+            "host": "ishares.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0006,
+            "source": "BlackRock financial professionals page",
+            "url": "https://www.blackrock.com/us/financial-professionals/products/239774/ishares-core-sp-smallcap-etf",
+            "host": "blackrock.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ],
+        "value_used": 0.0006,
+        "value_rule": "median of 4 sources",
+        "n_sources": 4,
+        "spread": 0.0,
+        "disagreement": false,
+        "low_confidence": false
+      },
+      "relative_change": 0.0,
+      "large_change": false,
+      "summary": "",
+      "conversation": "f6995acecd"
+    },
+    {
+      "id": "Pe005b104",
+      "created": "2026-12-01T08:42:21+00:00",
+      "status": "pending",
+      "kind": "update",
+      "product_id": "DIV",
+      "product_name": "US dividend equity fund",
+      "representative_fund": "SCHD - Schwab US Dividend Equity ETF",
+      "field": "expense_ratio",
+      "old_value": 0.0006,
+      "new": {
+        "field": "expense_ratio",
+        "entries": [
+          {
+            "value": 0.0006,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/schd/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0006,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/SCHD/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0006,
+            "source": "companiesmarketcap.com",
+            "url": "https://companiesmarketcap.com/schwab-us-dividend-equity-etf/expense-ratio/",
+            "host": "companiesmarketcap.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ],
+        "value_used": 0.0006,
+        "value_rule": "median of 3 sources",
+        "n_sources": 3,
+        "spread": 0.0,
+        "disagreement": false,
+        "low_confidence": false
+      },
+      "relative_change": 0.0,
+      "large_change": false,
+      "summary": "",
+      "conversation": "f6995acecd"
+    },
+    {
+      "id": "Pcf46befc",
+      "created": "2026-12-01T08:44:29+00:00",
+      "status": "pending",
+      "kind": "update",
+      "product_id": "ACTV",
+      "product_name": "Legacy actively managed large-cap fund (Class A, front load)",
+      "representative_fund": "MFEGX - MFS Growth Fund, Class A",
+      "field": "expense_ratio",
+      "old_value": 0.0086,
+      "new": {
+        "field": "expense_ratio",
+        "entries": [
+          {
+            "value": 0.0086,
+            "source": "MFS official site",
+            "url": "https://www.mfs.com/en-us/individual-investor/product-strategies/mutual-funds/MFEGX-mfs-growth-fund.html",
+            "host": "mfs.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0086,
+            "source": "Morningstar",
+            "url": "https://www.morningstar.com/funds/XNAS/MFEGX/quote",
+            "host": "morningstar.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0086,
+            "source": "SmarterDividends",
+            "url": "https://smarterdividends.com/stocks/MFEGX",
+            "host": "smarterdividends.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ],
+        "value_used": 0.0086,
+        "value_rule": "median of 3 sources",
+        "n_sources": 3,
+        "spread": 0.0,
+        "disagreement": false,
+        "low_confidence": false
+      },
+      "relative_change": 0.0,
+      "large_change": false,
+      "summary": "",
+      "conversation": "f6995acecd"
+    },
+    {
+      "id": "Pf104dffa",
+      "created": "2026-12-01T08:45:06+00:00",
+      "status": "pending",
+      "kind": "update",
+      "product_id": "INTL",
+      "product_name": "Developed international equity",
+      "representative_fund": "IEFA - iShares Core MSCI EAFE ETF",
+      "field": "expense_ratio",
+      "old_value": 0.0007,
+      "new": {
+        "field": "expense_ratio",
+        "entries": [
+          {
+            "value": 0.0007,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/iefa/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0007,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/IEFA/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0008,
+            "source": "iShares website",
+            "url": "https://www.ishares.com/us/products/244049/ishares-core-msci-eafe-etf",
+            "host": "ishares.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0007,
+            "source": "CompaniesMarketCap",
+            "url": "https://companiesmarketcap.com/ishares-core-msci-eafe-etf/expense-ratio/",
+            "host": "companiesmarketcap.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ],
+        "value_used": 0.0007,
+        "value_rule": "median of 4 sources",
+        "n_sources": 4,
+        "spread": 0.1429,
+        "disagreement": true,
+        "low_confidence": false
+      },
+      "relative_change": 0.0,
+      "large_change": false,
+      "summary": "",
+      "conversation": "f6995acecd"
+    },
+    {
+      "id": "Pbca109e2",
+      "created": "2026-12-01T08:46:16+00:00",
+      "status": "pending",
+      "kind": "update",
+      "product_id": "EM",
+      "product_name": "Emerging markets equity",
+      "representative_fund": "IEMG - iShares Core MSCI Emerging Markets ETF",
+      "field": "expense_ratio",
+      "old_value": 0.0009,
+      "new": {
+        "field": "expense_ratio",
+        "entries": [
+          {
+            "value": 0.0009,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/iemg/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0009,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/IEMG/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0009,
+            "source": "iShares prospectus",
+            "url": "https://www.ishares.com/us/products/244050/ishares-core-msci-emerging-markets-etf",
+            "host": "ishares.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0009,
+            "source": "BlackRock prospectus",
+            "url": "https://www.blackrock.com/ae/intermediaries/products/244050/ishares-core-msci-emerging-markets-etf",
+            "host": "blackrock.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ],
+        "value_used": 0.0009,
+        "value_rule": "median of 4 sources",
+        "n_sources": 4,
+        "spread": 0.0,
+        "disagreement": false,
+        "low_confidence": false
+      },
+      "relative_change": 0.0,
+      "large_change": false,
+      "summary": "",
+      "conversation": "f6995acecd"
+    },
+    {
+      "id": "Pcd39014b",
+      "created": "2026-12-01T08:46:56+00:00",
+      "status": "pending",
+      "kind": "update",
+      "product_id": "WORLD",
+      "product_name": "All-world equity",
+      "representative_fund": "VT - Vanguard Total World Stock ETF",
+      "field": "expense_ratio",
+      "old_value": 0.0006,
+      "new": {
+        "field": "expense_ratio",
+        "entries": [
+          {
+            "value": 0.0006,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/vt/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0006,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/VT/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0006,
+            "source": "fourpercentrule.com",
+            "url": "https://www.fourpercentrule.com/etfs/vt",
+            "host": "fourpercentrule.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ],
+        "value_used": 0.0006,
+        "value_rule": "median of 3 sources",
+        "n_sources": 3,
+        "spread": 0.0,
+        "disagreement": false,
+        "low_confidence": false
+      },
+      "relative_change": 0.0,
+      "large_change": false,
+      "summary": "",
+      "conversation": "f6995acecd"
+    },
+    {
+      "id": "Pa2e2f478",
+      "created": "2026-12-01T08:47:40+00:00",
+      "status": "pending",
+      "kind": "update",
+      "product_id": "REIT",
+      "product_name": "US REITs",
+      "representative_fund": "VNQ - Vanguard Real Estate ETF",
+      "field": "expense_ratio",
+      "old_value": 0.0013,
+      "new": {
+        "field": "expense_ratio",
+        "entries": [
+          {
+            "value": 0.0013,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/vnq/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0013,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/VNQ/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0012,
+            "source": "WealthTrails",
+            "url": "https://wealthtrails.net/tools/etf/VNQ",
+            "host": "wealthtrails.net",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ],
+        "value_used": 0.0013,
+        "value_rule": "median of 3 sources",
+        "n_sources": 3,
+        "spread": 0.0769,
+        "disagreement": false,
+        "low_confidence": false
+      },
+      "relative_change": 0.0,
+      "large_change": false,
+      "summary": "",
+      "conversation": "f6995acecd"
+    },
+    {
+      "id": "P9e6aedca",
+      "created": "2026-12-01T08:48:46+00:00",
+      "status": "pending",
+      "kind": "update",
+      "product_id": "SHORT",
+      "product_name": "Short-term gov/credit bond fund",
+      "representative_fund": "BSV - Vanguard Short-Term Bond ETF",
+      "field": "expense_ratio",
+      "old_value": 0.0003,
+      "new": {
+        "field": "expense_ratio",
+        "entries": [
+          {
+            "value": 0.0003,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/bsv/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0003,
+            "source": "StockWorthy",
+            "url": "https://stockworthy.co/etfs/BSV",
+            "host": "stockworthy.co",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ],
+        "value_used": 0.0003,
+        "value_rule": "median of 2 sources",
+        "n_sources": 2,
+        "spread": 0.0,
+        "disagreement": false,
+        "low_confidence": true
+      },
+      "relative_change": 0.0,
+      "large_change": false,
+      "summary": "",
+      "conversation": "f6995acecd"
+    },
+    {
+      "id": "Pe8728b45",
+      "created": "2026-12-01T08:49:33+00:00",
+      "status": "pending",
+      "kind": "update",
+      "product_id": "ITT",
+      "product_name": "Intermediate Treasury fund",
+      "representative_fund": "IEF - iShares 7-10 Year Treasury Bond ETF",
+      "field": "expense_ratio",
+      "old_value": 0.0015,
+      "new": {
+        "field": "expense_ratio",
+        "entries": [
+          {
+            "value": 0.0015,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/ief/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0015,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/IEF/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0015,
+            "source": "FI Handbook",
+            "url": "https://fihandbook.com/etfs/ief/",
+            "host": "fihandbook.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ],
+        "value_used": 0.0015,
+        "value_rule": "median of 3 sources",
+        "n_sources": 3,
+        "spread": 0.0,
+        "disagreement": false,
+        "low_confidence": false
+      },
+      "relative_change": 0.0,
+      "large_change": false,
+      "summary": "",
+      "conversation": "f6995acecd"
+    },
+    {
+      "id": "Pdecd00f8",
+      "created": "2026-12-01T08:50:17+00:00",
+      "status": "pending",
+      "kind": "update",
+      "product_id": "LTT",
+      "product_name": "Long Treasury fund",
+      "representative_fund": "TLT - iShares 20+ Year Treasury Bond ETF",
+      "field": "expense_ratio",
+      "old_value": 0.0015,
+      "new": {
+        "field": "expense_ratio",
+        "entries": [
+          {
+            "value": 0.0015,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/tlt/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0015,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/TLT/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0015,
+            "source": "iShares website",
+            "url": "https://www.ishares.com/us/products/239454/ishares-20-year-treasury-bond-etf",
+            "host": "ishares.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0015,
+            "source": "BlackRock website",
+            "url": "https://www.blackrock.com/ae/intermediaries/products/239454/ishares-20-year-treasury-bond-etf",
+            "host": "blackrock.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ],
+        "value_used": 0.0015,
+        "value_rule": "median of 4 sources",
+        "n_sources": 4,
+        "spread": 0.0,
+        "disagreement": false,
+        "low_confidence": false
+      },
+      "relative_change": 0.0,
+      "large_change": false,
+      "summary": "",
+      "conversation": "f6995acecd"
+    },
+    {
+      "id": "Pe67940d4",
+      "created": "2026-12-01T08:50:56+00:00",
+      "status": "pending",
+      "kind": "update",
+      "product_id": "IGC",
+      "product_name": "Investment-grade corporate bond fund",
+      "representative_fund": "LQD - iShares iBoxx $ Investment Grade Corporate Bond ETF",
+      "field": "expense_ratio",
+      "old_value": 0.0014,
+      "new": {
+        "field": "expense_ratio",
+        "entries": [
+          {
+            "value": 0.0014,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/lqd/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0014,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/LQD/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0014,
+            "source": "iShares ETF page",
+            "url": "https://www.ishares.com/us/products/239566/ishares-iboxx-investment-grade-corporate-bond-etf-lqd",
+            "host": "ishares.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0014,
+            "source": "BlackRock ETF page",
+            "url": "https://www.blackrock.com/il/intermediaries/en/products/239566/ishares-iboxx-investment-grade-corporate-bond-etf",
+            "host": "blackrock.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ],
+        "value_used": 0.0014,
+        "value_rule": "median of 4 sources",
+        "n_sources": 4,
+        "spread": 0.0,
+        "disagreement": false,
+        "low_confidence": false
+      },
+      "relative_change": 0.0,
+      "large_change": false,
+      "summary": "",
+      "conversation": "f6995acecd"
+    },
+    {
+      "id": "P5b175dc3",
+      "created": "2026-12-01T08:51:35+00:00",
+      "status": "pending",
+      "kind": "update",
+      "product_id": "MBS",
+      "product_name": "Mortgage-backed (securitized) bond fund",
+      "representative_fund": "VMBS - Vanguard Mortgage-Backed Securities ETF",
+      "field": "expense_ratio",
+      "old_value": 0.0003,
+      "new": {
+        "field": "expense_ratio",
+        "entries": [
+          {
+            "value": 0.0003,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/vmbs/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0003,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/VMBS/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0003,
+            "source": "Vanguard product details",
+            "url": "https://workplace.vanguard.com/investments/product-details/fund/3148",
+            "host": "workplace.vanguard.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ],
+        "value_used": 0.0003,
+        "value_rule": "median of 3 sources",
+        "n_sources": 3,
+        "spread": 0.0,
+        "disagreement": false,
+        "low_confidence": false
+      },
+      "relative_change": 0.0,
+      "large_change": false,
+      "summary": "",
+      "conversation": "f6995acecd"
+    },
+    {
+      "id": "P572e5f67",
+      "created": "2026-12-01T08:52:06+00:00",
+      "status": "pending",
+      "kind": "update",
+      "product_id": "HY",
+      "product_name": "High-yield bond fund",
+      "representative_fund": "USHY - iShares Broad USD High Yield Corporate Bond ETF",
+      "field": "expense_ratio",
+      "old_value": 0.0008,
+      "new": {
+        "field": "expense_ratio",
+        "entries": [
+          {
+            "value": 0.0008,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/ushy/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0008,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/USHY/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0008,
+            "source": "Four Percent Rule",
+            "url": "https://www.fourpercentrule.com/etfs/ushy",
+            "host": "fourpercentrule.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ],
+        "value_used": 0.0008,
+        "value_rule": "median of 3 sources",
+        "n_sources": 3,
+        "spread": 0.0,
+        "disagreement": false,
+        "low_confidence": false
+      },
+      "relative_change": 0.0,
+      "large_change": false,
+      "summary": "",
+      "conversation": "f6995acecd"
+    },
+    {
+      "id": "P1320b4e5",
+      "created": "2026-12-01T08:52:38+00:00",
+      "status": "pending",
+      "kind": "update",
+      "product_id": "LOAN",
+      "product_name": "Senior (leveraged) loan fund",
+      "representative_fund": "BKLN - Invesco Senior Loan ETF",
+      "field": "expense_ratio",
+      "old_value": 0.0065,
+      "new": {
+        "field": "expense_ratio",
+        "entries": [
+          {
+            "value": 0.0065,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/bkln/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0065,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/BKLN/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0065,
+            "source": "BusinessQuant",
+            "url": "https://businessquant.com/etf/bkln/",
+            "host": "businessquant.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ],
+        "value_used": 0.0065,
+        "value_rule": "median of 3 sources",
+        "n_sources": 3,
+        "spread": 0.0,
+        "disagreement": false,
+        "low_confidence": false
+      },
+      "relative_change": 0.0,
+      "large_change": false,
+      "summary": "",
+      "conversation": "f6995acecd"
+    },
+    {
+      "id": "P0ba6e69d",
+      "created": "2026-12-01T09:16:06+00:00",
+      "status": "pending",
+      "kind": "update",
+      "product_id": "XLB",
+      "product_name": "Materials sector",
+      "representative_fund": "XLB - State Street Materials Select Sector SPDR ETF",
+      "field": "expense_ratio",
+      "old_value": 0.0008,
+      "new": {
+        "field": "expense_ratio",
+        "entries": [
+          {
+            "value": 0.0008,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/xlb/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0008,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/XLB/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0008,
+            "source": "Finspry.com",
+            "url": "https://finspry.com/etf/xlb",
+            "host": "finspry.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ],
+        "value_used": 0.0008,
+        "value_rule": "median of 3 sources",
+        "n_sources": 3,
+        "spread": 0.0,
+        "disagreement": false,
+        "low_confidence": false
+      },
+      "relative_change": 0.0,
+      "large_change": false,
+      "summary": "",
+      "conversation": "f6995acecd"
+    },
+    {
+      "id": "Pd3cb231e",
+      "created": "2026-12-01T09:16:42+00:00",
+      "status": "pending",
+      "kind": "update",
+      "product_id": "XLRE",
+      "product_name": "Real estate sector (S&P 500)",
+      "representative_fund": "XLRE - State Street Real Estate Select Sector SPDR ETF",
+      "field": "expense_ratio",
+      "old_value": 0.0008,
+      "new": {
+        "field": "expense_ratio",
+        "entries": [
+          {
+            "value": 0.0008,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/xlre/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0008,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/XLRE/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0008,
+            "source": "BusinessQuant",
+            "url": "https://businessquant.com/etf/xlre/",
+            "host": "businessquant.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ],
+        "value_used": 0.0008,
+        "value_rule": "median of 3 sources",
+        "n_sources": 3,
+        "spread": 0.0,
+        "disagreement": false,
+        "low_confidence": false
+      },
+      "relative_change": 0.0,
+      "large_change": false,
+      "summary": "",
+      "conversation": "f6995acecd"
+    },
+    {
+      "id": "P2559ea36",
+      "created": "2026-12-01T09:17:00+00:00",
+      "status": "pending",
+      "kind": "update",
+      "product_id": "XLC",
+      "product_name": "Communication services sector",
+      "representative_fund": "XLC - State Street Communication Services Select Sector SPDR ETF",
+      "field": "expense_ratio",
+      "old_value": 0.0008,
+      "new": {
+        "field": "expense_ratio",
+        "entries": [
+          {
+            "value": 0.0008,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/xlc/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0008,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/XLC/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0008,
+            "source": "MarketGenius",
+            "url": "https://marketgenius.app/etfs/xlc",
+            "host": "marketgenius.app",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ],
+        "value_used": 0.0008,
+        "value_rule": "median of 3 sources",
+        "n_sources": 3,
+        "spread": 0.0,
+        "disagreement": false,
+        "low_confidence": false
+      },
+      "relative_change": 0.0,
+      "large_change": false,
+      "summary": "",
+      "conversation": "f6995acecd"
+    },
+    {
+      "id": "P310b651e",
+      "created": "2026-12-01T09:17:15+00:00",
+      "status": "pending",
+      "kind": "update",
+      "product_id": "GROW",
+      "product_name": "U.S. growth equity",
+      "representative_fund": "VUG - Vanguard Morningstar Growth ETF",
+      "field": "expense_ratio",
+      "old_value": 0.0003,
+      "new": {
+        "field": "expense_ratio",
+        "entries": [
+          {
+            "value": 0.0003,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/vug/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0003,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/VUG/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0003,
+            "source": "InvestSnips",
+            "url": "https://investsnips.com/vug-expense-ratio/",
+            "host": "investsnips.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ],
+        "value_used": 0.0003,
+        "value_rule": "median of 3 sources",
+        "n_sources": 3,
+        "spread": 0.0,
+        "disagreement": false,
+        "low_confidence": false
+      },
+      "relative_change": 0.0,
+      "large_change": false,
+      "summary": "",
+      "conversation": "f6995acecd"
+    },
+    {
+      "id": "P4207eb16",
+      "created": "2026-12-01T09:17:33+00:00",
+      "status": "pending",
+      "kind": "update",
+      "product_id": "EQWT",
+      "product_name": "U.S. equal-weight S&P 500",
+      "representative_fund": "RSP - Invesco S&P 500 Equal Weight ETF",
+      "field": "expense_ratio",
+      "old_value": 0.002,
+      "new": {
+        "field": "expense_ratio",
+        "entries": [
+          {
+            "value": 0.002,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/rsp/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.002,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/RSP/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.002,
+            "source": "companiesmarketcap.com",
+            "url": "https://companiesmarketcap.com/invesco-sp-500-equal-weight-etf/expense-ratio/",
+            "host": "companiesmarketcap.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ],
+        "value_used": 0.002,
+        "value_rule": "median of 3 sources",
+        "n_sources": 3,
+        "spread": 0.0,
+        "disagreement": false,
+        "low_confidence": false
+      },
+      "relative_change": 0.0,
+      "large_change": false,
+      "summary": "",
+      "conversation": "f6995acecd"
+    },
+    {
+      "id": "Pb630fdbd",
+      "created": "2026-12-01T09:19:04+00:00",
+      "status": "pending",
+      "kind": "update",
+      "product_id": "ESG",
+      "product_name": "U.S. ESG equity",
+      "representative_fund": "ESGU - iShares ESG Aware MSCI USA ETF",
+      "field": "expense_ratio",
+      "old_value": 0.0015,
+      "new": {
+        "field": "expense_ratio",
+        "entries": [
+          {
+            "value": 0.0015,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/esgu/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0015,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/ESGU/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0015,
+            "source": "BlackRock prospectus",
+            "url": "https://www.blackrock.com/us/individual/products/286007/ishares-esg-msci-usa-etf",
+            "host": "blackrock.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ],
+        "value_used": 0.0015,
+        "value_rule": "median of 3 sources",
+        "n_sources": 3,
+        "spread": 0.0,
+        "disagreement": false,
+        "low_confidence": false
+      },
+      "relative_change": 0.0,
+      "large_change": false,
+      "summary": "",
+      "conversation": "f6995acecd"
+    },
+    {
+      "id": "Pe51cd5ea",
+      "created": "2026-12-01T09:19:22+00:00",
+      "status": "pending",
+      "kind": "update",
+      "product_id": "ISC",
+      "product_name": "International developed small-cap equity",
+      "representative_fund": "SCZ - iShares MSCI EAFE Small-Cap ETF",
+      "field": "expense_ratio",
+      "old_value": 0.004,
+      "new": {
+        "field": "expense_ratio",
+        "entries": [
+          {
+            "value": 0.004,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/scz/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.004,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/SCZ/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.004,
+            "source": "BlackRock",
+            "url": "https://www.blackrock.com/us/individual/products/239627/ishares-msci-eafe-smallcap-etf",
+            "host": "blackrock.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ],
+        "value_used": 0.004,
+        "value_rule": "median of 3 sources",
+        "n_sources": 3,
+        "spread": 0.0,
+        "disagreement": false,
+        "low_confidence": false
+      },
+      "relative_change": 0.0,
+      "large_change": false,
+      "summary": "",
+      "conversation": "f6995acecd"
+    },
+    {
+      "id": "P925866af",
+      "created": "2026-12-01T09:20:21+00:00",
+      "status": "pending",
+      "kind": "update",
+      "product_id": "XUS",
+      "product_name": "Global ex-U.S. equity",
+      "representative_fund": "VXUS - Vanguard Total International Stock ETF",
+      "field": "expense_ratio",
+      "old_value": 0.0005,
+      "new": {
+        "field": "expense_ratio",
+        "entries": [
+          {
+            "value": 0.0005,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/vxus/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0005,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/VXUS/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0005,
+            "source": "Vanguard fact sheet",
+            "url": "https://workplace.vanguard.com/assets/corp/fund_communications/pdf_publish/us-products/fact-sheet/F3369.pdf",
+            "host": "workplace.vanguard.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ],
+        "value_used": 0.0005,
+        "value_rule": "median of 3 sources",
+        "n_sources": 3,
+        "spread": 0.0,
+        "disagreement": false,
+        "low_confidence": false
+      },
+      "relative_change": 0.0,
+      "large_change": false,
+      "summary": "",
+      "conversation": "f6995acecd"
+    },
+    {
+      "id": "P0bdf3fbb",
+      "created": "2026-12-01T09:20:49+00:00",
+      "status": "pending",
+      "kind": "update",
+      "product_id": "IDIV",
+      "product_name": "International dividend equity",
+      "representative_fund": "IDV - iShares International Select Dividend ETF",
+      "field": "expense_ratio",
+      "old_value": 0.005,
+      "new": {
+        "field": "expense_ratio",
+        "entries": [
+          {
+            "value": 0.005,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/idv/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.005,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/IDV/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.005,
+            "source": "iShares official page",
+            "url": "https://www.ishares.com/us/products/239499/ishares-international-select-dividend-etf-idv",
+            "host": "ishares.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.005,
+            "source": "companiesmarketcap.com",
+            "url": "https://companiesmarketcap.com/ishares-international-select-dividend-etf/expense-ratio/",
+            "host": "companiesmarketcap.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ],
+        "value_used": 0.005,
+        "value_rule": "median of 4 sources",
+        "n_sources": 4,
+        "spread": 0.0,
+        "disagreement": false,
+        "low_confidence": false
+      },
+      "relative_change": 0.0,
+      "large_change": false,
+      "summary": "",
+      "conversation": "f6995acecd"
+    },
+    {
+      "id": "P0e8c09d8",
+      "created": "2026-12-01T09:21:06+00:00",
+      "status": "pending",
+      "kind": "update",
+      "product_id": "INTLBD",
+      "product_name": "International bond fund (USD-hedged)",
+      "representative_fund": "BNDX - Vanguard Total International Bond ETF",
+      "field": "expense_ratio",
+      "old_value": 0.0007,
+      "new": {
+        "field": "expense_ratio",
+        "entries": [
+          {
+            "value": 0.0007,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/bndx/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0007,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/BNDX/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0007,
+            "source": "ETFIQ",
+            "url": "https://etfiq.com/funds/bndx",
+            "host": "etfiq.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ],
+        "value_used": 0.0007,
+        "value_rule": "median of 3 sources",
+        "n_sources": 3,
+        "spread": 0.0,
+        "disagreement": false,
+        "low_confidence": false
+      },
+      "relative_change": 0.0,
+      "large_change": false,
+      "summary": "",
+      "conversation": "f6995acecd"
+    },
+    {
+      "id": "P3490dacf",
+      "created": "2026-12-01T09:22:31+00:00",
+      "status": "pending",
+      "kind": "update",
+      "product_id": "WGOV",
+      "product_name": "World government bond fund (unhedged)",
+      "representative_fund": "BWX - SPDR Bloomberg International Treasury Bond ETF",
+      "field": "expense_ratio",
+      "old_value": 0.0035,
+      "new": {
+        "field": "expense_ratio",
+        "entries": [
+          {
+            "value": 0.0035,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/bwx/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0035,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/BWX/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ],
+        "value_used": 0.0035,
+        "value_rule": "median of 2 sources",
+        "n_sources": 2,
+        "spread": 0.0,
+        "disagreement": false,
+        "low_confidence": true
+      },
+      "relative_change": 0.0,
+      "large_change": false,
+      "summary": "",
+      "conversation": "f6995acecd"
+    },
+    {
+      "id": "Pbede4d9f",
+      "created": "2026-12-01T09:23:01+00:00",
+      "status": "pending",
+      "kind": "update",
+      "product_id": "LCORP",
+      "product_name": "Long-term corporate bond fund",
+      "representative_fund": "VCLT - Vanguard Long-Term Corporate Bond ETF",
+      "field": "expense_ratio",
+      "old_value": 0.0003,
+      "new": {
+        "field": "expense_ratio",
+        "entries": [
+          {
+            "value": 0.0003,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/vclt/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0003,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/VCLT/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0003,
+            "source": "AlgovestIQ",
+            "url": "https://www.algovestiq.com/etf/vclt/fundamentals",
+            "host": "algovestiq.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ],
+        "value_used": 0.0003,
+        "value_rule": "median of 3 sources",
+        "n_sources": 3,
+        "spread": 0.0,
+        "disagreement": false,
+        "low_confidence": false
+      },
+      "relative_change": 0.0,
+      "large_change": false,
+      "summary": "",
+      "conversation": "f6995acecd"
+    },
+    {
+      "id": "P0ce69cc1",
+      "created": "2026-12-01T09:24:21+00:00",
+      "status": "pending",
+      "kind": "update",
+      "product_id": "LGOVCR",
+      "product_name": "Long-term government/credit bond fund",
+      "representative_fund": "BLV - Vanguard Long-Term Bond ETF",
+      "field": "expense_ratio",
+      "old_value": 0.0003,
+      "new": {
+        "field": "expense_ratio",
+        "entries": [
+          {
+            "value": 0.0003,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/blv/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0003,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/BLV/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0003,
+            "source": "Vanguard product details",
+            "url": "https://workplace.vanguard.com/investments/product-details/fund/0927",
+            "host": "workplace.vanguard.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ],
+        "value_used": 0.0003,
+        "value_rule": "median of 3 sources",
+        "n_sources": 3,
+        "spread": 0.0,
+        "disagreement": false,
+        "low_confidence": false
+      },
+      "relative_change": 0.0,
+      "large_change": false,
+      "summary": "",
+      "conversation": "f6995acecd"
+    },
+    {
+      "id": "P4b187396",
+      "created": "2026-12-01T09:25:31+00:00",
+      "status": "pending",
+      "kind": "update",
+      "product_id": "EMLOC",
+      "product_name": "Emerging-market local-currency bond fund",
+      "representative_fund": "EMLC - VanEck J.P. Morgan EM Local Currency Bond ETF",
+      "field": "expense_ratio",
+      "old_value": 0.003,
+      "new": {
+        "field": "expense_ratio",
+        "entries": [
+          {
+            "value": 0.003,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/emlc/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.003,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/EMLC/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.003,
+            "source": "VanEck fact sheet",
+            "url": "https://www.vaneck.com/us/en/investments/jp-morgan-em-local-currency-bond-etf-emlc-fact-sheet.pdf",
+            "host": "vaneck.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ],
+        "value_used": 0.003,
+        "value_rule": "median of 3 sources",
+        "n_sources": 3,
+        "spread": 0.0,
+        "disagreement": false,
+        "low_confidence": false
+      },
+      "relative_change": 0.0,
+      "large_change": false,
+      "summary": "",
+      "conversation": "f6995acecd"
+    },
+    {
+      "id": "Pd3109624",
+      "created": "2026-12-01T09:26:27+00:00",
+      "status": "pending",
+      "kind": "update",
+      "product_id": "EMCORP",
+      "product_name": "Emerging-market corporate bond fund",
+      "representative_fund": "CEMB - iShares J.P. Morgan EM Corporate Bond ETF",
+      "field": "expense_ratio",
+      "old_value": 0.005,
+      "new": {
+        "field": "expense_ratio",
+        "entries": [
+          {
+            "value": 0.005,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/cemb/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.005,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/CEMB/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.005,
+            "source": "iShares by BlackRock",
+            "url": "https://www.ishares.com/us/products/239525/ishares-j-p-morgan-em-corporate-bond-etf-cemb",
+            "host": "ishares.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ],
+        "value_used": 0.005,
+        "value_rule": "median of 3 sources",
+        "n_sources": 3,
+        "spread": 0.0,
+        "disagreement": false,
+        "low_confidence": false
+      },
+      "relative_change": 0.0,
+      "large_change": false,
+      "summary": "",
+      "conversation": "f6995acecd"
+    },
+    {
+      "id": "P1dea6735",
+      "created": "2026-12-01T09:26:42+00:00",
+      "status": "pending",
+      "kind": "update",
+      "product_id": "HYMUNI",
+      "product_name": "High-yield municipal bond fund",
+      "representative_fund": "HYD - VanEck High Yield Muni ETF",
+      "field": "expense_ratio",
+      "old_value": 0.0032,
+      "new": {
+        "field": "expense_ratio",
+        "entries": [
+          {
+            "value": 0.0032,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/hyd/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0032,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/HYD/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0032,
+            "source": "companiesmarketcap.com",
+            "url": "https://companiesmarketcap.com/vaneck-high-yield-muni-etf/expense-ratio/",
+            "host": "companiesmarketcap.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ],
+        "value_used": 0.0032,
+        "value_rule": "median of 3 sources",
+        "n_sources": 3,
+        "spread": 0.0,
+        "disagreement": false,
+        "low_confidence": false
+      },
+      "relative_change": 0.0,
+      "large_change": false,
+      "summary": "",
+      "conversation": "f6995acecd"
+    },
+    {
+      "id": "Pcee3c897",
+      "created": "2026-12-01T09:26:59+00:00",
+      "status": "pending",
+      "kind": "update",
+      "product_id": "ULTRA",
+      "product_name": "Ultra-short / enhanced cash bond fund",
+      "representative_fund": "JPST - JPMorgan Ultra-Short Income ETF",
+      "field": "expense_ratio",
+      "old_value": 0.0018,
+      "new": {
+        "field": "expense_ratio",
+        "entries": [
+          {
+            "value": 0.0018,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/jpst/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0018,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/JPST/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0018,
+            "source": "Morningstar",
+            "url": "https://www.morningstar.com/etfs/arcx/jpst/quote",
+            "host": "morningstar.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ],
+        "value_used": 0.0018,
+        "value_rule": "median of 3 sources",
+        "n_sources": 3,
+        "spread": 0.0,
+        "disagreement": false,
+        "low_confidence": false
+      },
+      "relative_change": 0.0,
+      "large_change": false,
+      "summary": "",
+      "conversation": "f6995acecd"
+    },
+    {
+      "id": "P988f5f2b",
+      "created": "2026-12-01T09:27:12+00:00",
+      "status": "pending",
+      "kind": "update",
+      "product_id": "PREF",
+      "product_name": "Preferred stock fund",
+      "representative_fund": "PFF - iShares Preferred and Income Securities ETF",
+      "field": "expense_ratio",
+      "old_value": 0.0045,
+      "new": {
+        "field": "expense_ratio",
+        "entries": [
+          {
+            "value": 0.0045,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/pff/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0045,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/PFF/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0045,
+            "source": "iShares summary prospectus",
+            "url": "https://www.ishares.com/us/products/239826/ishares-us-preferred-stock-etf",
+            "host": "ishares.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ],
+        "value_used": 0.0045,
+        "value_rule": "median of 3 sources",
+        "n_sources": 3,
+        "spread": 0.0,
+        "disagreement": false,
+        "low_confidence": false
+      },
+      "relative_change": 0.0,
+      "large_change": false,
+      "summary": "",
+      "conversation": "f6995acecd"
+    }
+  ]
+}

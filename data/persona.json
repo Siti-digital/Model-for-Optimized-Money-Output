@@ -1,0 +1,83 @@
+{
+  "_note": "ILLUSTRATIVE persona. Tax rules come from the finance team's playbooks; the risk answers set the limits (src/risk.py); the client's own numbers are made up. The spouse (age 48, $18,000 Social Security at 67) is illustrative too; sex is left 'unisex' (life-table average) because it was not given.",
+  "name": "Married couple, 50, California",
+  "age": 50,
+  "retirement_age": 60,
+  "horizon_age": 95,
+  "annual_spending_real": 64000,
+  "inflation": 0.024,
+  "filing_status": "married_joint",
+  "state": "CA",
+  "state_tax_rate": 0.06,
+  "annual_income": 150000,
+  "annual_401k_contribution": 32500,
+  "employer_match": 6000,
+  "social_security_fra_benefit": 36000,
+  "ss_claim_age": 67,
+  "db_pension": {
+    "annual_benefit": 18000,
+    "start_age": 65,
+    "lump_sum": 210000,
+    "cola": false
+  },
+  "heir_tax_rate": 0.22,
+  "max_volatility": 0.12,
+  "min_success_probability": 0.8,
+  "risk_answers": [
+    4,
+    3,
+    3,
+    3,
+    3
+  ],
+  "max_commodity_weight": 0.08,
+  "max_gold_weight": 0.05,
+  "max_single_commodity_weight": 0.02,
+  "current_portfolio": [
+    {
+      "product_id": "EQ",
+      "value": 120000,
+      "cost_basis": 70000,
+      "account": "taxable"
+    },
+    {
+      "product_id": "BD",
+      "value": 250000,
+      "cost_basis": 250000,
+      "account": "trad_401k"
+    },
+    {
+      "product_id": "EQ",
+      "value": 100000,
+      "cost_basis": 100000,
+      "account": "trad_401k"
+    },
+    {
+      "product_id": "VA",
+      "value": 150000,
+      "cost_basis": 150000,
+      "account": "trad_ira"
+    },
+    {
+      "product_id": "EQ",
+      "value": 80000,
+      "cost_basis": 80000,
+      "account": "roth"
+    }
+  ],
+  "spouse": {
+    "age": 48,
+    "social_security_fra_benefit": 18000,
+    "ss_claim_age": 67,
+    "sex": "unisex"
+  },
+  "survivor_spending_share": 0.71,
+  "_step6_note": "Market model (step 6). advisory_fee is 0 until the firm gives its rate. healthcare_share 0.122: BLS, consumers 65 and older spent 12.2% of their budget on health care (TED, 2013 data; 13.4% in a secondary analysis of 2023 data). healthcare_excess_inflation 0.015: CMS projects national health spending +5.8%/yr vs nominal GDP +4.3%/yr for 2024-33 (NHE projections, June 2025). ltc is off until the team gives a cost and probability.",
+  "advisory_fee": 0.0,
+  "inflation_model": "stochastic",
+  "return_distribution": "normal",
+  "antithetic": true,
+  "healthcare_share": 0.122,
+  "healthcare_excess_inflation": 0.015,
+  "ltc": null
+}

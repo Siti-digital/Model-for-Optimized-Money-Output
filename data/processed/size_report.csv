@@ -1,0 +1,12 @@
+dataset,processed_file,raw_mb,processed_mb,rows,columns
+Yahoo Finance daily prices (56 tickers),prices_daily.csv,48.65,14.5,415816,6
+(derived from prices_daily),prices_monthly.csv,0.0,1.23,19760,9
+SEC DERA prospectus risk/return summary (5 releases),fund_fees.csv,1360.36,7.07,26381,39
+(FRED daily subset),rates_daily.csv,0.0,1.33,23705,19
+FRED (38 series) + BLS CPI + BEA NIPA,macro_monthly.csv,7.36,0.17,1367,38
+(BEA T10101 line 1),gdp_quarterly.csv,0.0,0.0,318,2
+Shiller ie_data.xls,shiller_monthly.csv,1.63,0.14,1833,10
+Damodaran histretSP.xls,damodaran_annual.csv,0.53,0.01,98,8
+Ken French data library (3 + 5 factor),ff_factors_monthly.csv,0.03,0.06,1203,7
+Damodaran histimpl.xls,damodaran_implied_erp.csv,0.11,0.01,66,17
+"data/manual_fees.csv (hand-entered, verified rows only)",fund_fees_manual.csv,0.0,0.0,0,16

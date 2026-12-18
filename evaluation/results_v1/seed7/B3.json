@@ -1,0 +1,143 @@
+{
+ "case": "B3",
+ "group": "stress",
+ "description": "Already diversified: the house model for the client's level",
+ "seconds": 168,
+ "engine_crash": null,
+ "seed": 7,
+ "owl_dropped": null,
+ "gain_split": {
+  "ce_recommended": 148755.12421968853,
+  "ce_today": 120183.52851060726,
+  "ce_today_investments_new_choices": null,
+  "total_gain": 28571.595709081274,
+  "from_retirement_choices": null,
+  "from_investments": null,
+  "share_from_investments": null,
+  "keep_investments_feasible": null,
+  "keep_investments_why_not": null
+ },
+ "client": {
+  "age": 50,
+  "retirement_age": 60,
+  "spending": 64000,
+  "total": 700000.0,
+  "risk_level": 3,
+  "equity_range": [
+   0.45,
+   0.65
+  ],
+  "volatility_cap": 0.125
+ },
+ "engine": {
+  "verdict": "switch",
+  "recommended": "EQ 13 / MID 3 / DIV 5 / INTL 4 / EM 7 / WORLD 4 / LTT 5 / BD 9 / IGC 6 / MBS 31 / VAL 5 / MOM 4 / XUS 4 \u00b7 SS@70/62, pension J&S 50%, Roth\u219212%",
+  "retirement_choices": [
+   "Claim Social Security at 70; spouse claims at 62",
+   "Pension as a joint-and-50% survivor annuity",
+   "Roth conversions to top of 12% bracket"
+  ],
+  "ce_gain_vs_current": 0.23773304098456036,
+  "switching_cost": 305,
+  "success": 0.995,
+  "success_current": 0.993,
+  "n_tied": 8,
+  "reason": "It has the best risk-adjusted (certainty-equivalent) spending (8 plans are statistically tied with it after the noise check; it has the lowest switching cost of those), and raises certainty-equivalent spending by $28,572/yr (23.8%) over the current portfolio.",
+  "glide": false
+ },
+ "ci": {
+  "weights": {
+   "EQ": 0.33999999999999997,
+   "BD": 0.33999999999999997,
+   "INTL": 0.15000000000000002,
+   "TIPS": 0.07,
+   "EM": 0.06,
+   "SHORT": 0.039999999999999994
+  },
+  "equity_share": 0.55,
+  "buckets": {
+   "Core bonds": 0.45,
+   "US equity": 0.34,
+   "International equity": 0.21
+  },
+  "n_funds": 6,
+  "effective_n": 3.7907505686125855,
+  "largest_position": [
+   "EQ",
+   0.33999999999999997
+  ],
+  "fund_fee": 0.000396,
+  "forecast": {
+   "expected_return": 0.0683078,
+   "volatility": 0.10061219929824082
+  },
+  "history": {
+   "start": "2007-05",
+   "end": "2026-11",
+   "months": 235,
+   "annual_return": 0.061033504327268506,
+   "volatility": 0.09485824574235309,
+   "max_drawdown": -0.3197969584364855,
+   "worst_12m": -0.27841904163893616,
+   "return_per_vol": 0.6434180165321965
+  }
+ },
+ "pi": {
+  "weights": {
+   "EQ": 0.13,
+   "MID": 0.03,
+   "DIV": 0.05,
+   "INTL": 0.04,
+   "EM": 0.07,
+   "WORLD": 0.04,
+   "LTT": 0.05,
+   "BD": 0.09,
+   "IGC": 0.06,
+   "MBS": 0.31,
+   "VAL": 0.05,
+   "MOM": 0.04,
+   "XUS": 0.04
+  },
+  "equity_share": 0.49,
+  "buckets": {
+   "Core bonds": 0.51,
+   "US equity": 0.21,
+   "International equity": 0.19,
+   "Sector & factor equity": 0.09
+  },
+  "n_funds": 13,
+  "effective_n": 6.925207756232687,
+  "largest_position": [
+   "MBS",
+   0.31
+  ],
+  "fund_fee": 0.000633,
+  "forecast": {
+   "expected_return": 0.0730047,
+   "volatility": 0.09512093019180443
+  },
+  "history": {
+   "start": "2013-05",
+   "end": "2026-11",
+   "months": 163,
+   "annual_return": 0.06159807704214604,
+   "volatility": 0.08306942947405038,
+   "max_drawdown": -0.20248365403402302,
+   "worst_12m": -0.17722201467820708,
+   "return_per_vol": 0.7415252209164183
+  }
+ },
+ "turnover": 0.6799999999999999,
+ "pi_compliance": {
+  "equity_in_range": true,
+  "volatility_under_cap": true,
+  "commodities_under_cap": true,
+  "gold_under_cap": true
+ },
+ "ci_compliance": {
+  "equity_in_range": true,
+  "volatility_under_cap": true,
+  "commodities_under_cap": true,
+  "gold_under_cap": true
+ }
+}

@@ -1,0 +1,166 @@
+{
+  "_note": "The firm's five house model portfolios, one per risk level. Rule-based (scripts/build_house_models.py): equity share = the midpoint of the level's equity range; equity split by approximate global market weight (US 62%, developed ex-US 28%, emerging 10%); bonds in broad index funds with TIPS and a short-term sleeve. No return forecast is used, so the models are an independent benchmark. The volatility and expected return shown use the current market assumptions for reference only.",
+  "built": "2026-12-01",
+  "method": "rule-based target-risk models",
+  "reference_assumptions": "Consensus of 11 firms' capital market assumptions (median; correlations J.P. Morgan 2027 LTCMA)",
+  "models": [
+    {
+      "level": 1,
+      "name": "Conservative",
+      "method": "rule-based (no forecasts)",
+      "equity_share": 0.25,
+      "weights": {
+        "BD": 0.35,
+        "EQ": 0.16,
+        "SHORT": 0.15,
+        "TIPS": 0.11,
+        "INTL": 0.07,
+        "ITT": 0.06,
+        "MBS": 0.04,
+        "IGC": 0.04,
+        "EM": 0.02
+      },
+      "volatility": 0.05897,
+      "expected_return_after_fees": 0.05903,
+      "inside_volatility_band": true,
+      "limits": {
+        "volatility_band": [
+          0.04,
+          0.08
+        ],
+        "equity_range": [
+          0.15,
+          0.35
+        ],
+        "commodity": 0.05,
+        "gold": 0.05,
+        "single_commodity": 0.01
+      }
+    },
+    {
+      "level": 2,
+      "name": "Moderately conservative",
+      "method": "rule-based (no forecasts)",
+      "equity_share": 0.4,
+      "weights": {
+        "BD": 0.35,
+        "EQ": 0.25,
+        "INTL": 0.11,
+        "TIPS": 0.09,
+        "SHORT": 0.09,
+        "EM": 0.04,
+        "ITT": 0.03,
+        "MBS": 0.02,
+        "IGC": 0.02
+      },
+      "volatility": 0.07905,
+      "expected_return_after_fees": 0.06373,
+      "inside_volatility_band": true,
+      "limits": {
+        "volatility_band": [
+          0.06,
+          0.1
+        ],
+        "equity_range": [
+          0.3,
+          0.5
+        ],
+        "commodity": 0.05,
+        "gold": 0.05,
+        "single_commodity": 0.01
+      }
+    },
+    {
+      "level": 3,
+      "name": "Moderate",
+      "method": "rule-based (no forecasts)",
+      "equity_share": 0.55,
+      "weights": {
+        "EQ": 0.34,
+        "BD": 0.34,
+        "INTL": 0.15,
+        "TIPS": 0.07,
+        "EM": 0.06,
+        "SHORT": 0.04
+      },
+      "volatility": 0.10061,
+      "expected_return_after_fees": 0.06831,
+      "inside_volatility_band": true,
+      "limits": {
+        "volatility_band": [
+          0.08,
+          0.125
+        ],
+        "equity_range": [
+          0.45,
+          0.65
+        ],
+        "commodity": 0.08,
+        "gold": 0.05,
+        "single_commodity": 0.02
+      }
+    },
+    {
+      "level": 4,
+      "name": "Moderately aggressive",
+      "method": "rule-based (no forecasts)",
+      "equity_share": 0.7,
+      "weights": {
+        "EQ": 0.35,
+        "BD": 0.25,
+        "INTL": 0.2,
+        "EM": 0.07,
+        "MID": 0.05,
+        "TIPS": 0.05,
+        "SML": 0.03
+      },
+      "volatility": 0.1239,
+      "expected_return_after_fees": 0.07388,
+      "inside_volatility_band": true,
+      "limits": {
+        "volatility_band": [
+          0.11,
+          0.15
+        ],
+        "equity_range": [
+          0.6,
+          0.8
+        ],
+        "commodity": 0.1,
+        "gold": 0.07,
+        "single_commodity": 0.03
+      }
+    },
+    {
+      "level": 5,
+      "name": "Aggressive",
+      "method": "rule-based (no forecasts)",
+      "equity_share": 0.85,
+      "weights": {
+        "EQ": 0.35,
+        "INTL": 0.24,
+        "BD": 0.13,
+        "MID": 0.1,
+        "SML": 0.08,
+        "EM": 0.08,
+        "TIPS": 0.02
+      },
+      "volatility": 0.14764,
+      "expected_return_after_fees": 0.07905,
+      "inside_volatility_band": true,
+      "limits": {
+        "volatility_band": [
+          0.13,
+          0.18
+        ],
+        "equity_range": [
+          0.75,
+          0.95
+        ],
+        "commodity": 0.1,
+        "gold": 0.07,
+        "single_commodity": 0.03
+      }
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+ "irc_417e_segment_rates": {
+  "value": {
+   "month": "September 2026",
+   "rates": [
+    0.0506,
+    0.0599,
+    0.0672
+   ]
+  },
+  "source_id": "irs_notice_2026_65",
+  "verified": true,
+  "method": "regex on notice text"
+ },
+ "retirement_limits_2026": {
+  "value": {
+   "deferral_limit": 24500.0,
+   "total_dc_limit": 72000.0,
+   "catchup_50": 8000.0,
+   "catchup_60_63": 11250.0,
+   "roth_catchup_wage_threshold": 150000.0,
+   "ira_catchup": 1100.0
+  },
+  "source_id": "irs_notice_2025_67",
+  "verified": true,
+  "method": "regex on notice text"
+ },
+ "rev_proc_2025_32_presence": {
+  "value": {
+   "married_joint_brackets": true,
+   "single_brackets": true,
+   "standard_deduction": true,
+   "ltcg_thresholds_mfj": true
+  },
+  "source_id": "irs_rev_proc_2025_32",
+  "verified": true,
+  "method": "each src/tax.py figure found in the Rev. Proc. text"
+ },
+ "cms_irmaa_part_b_2026": {
+  "value": {
+   "standard_premium": 202.9,
+   "single_thresholds": [
+    109000.0,
+    137000.0,
+    171000.0,
+    205000.0,
+    500000.0
+   ],
+   "joint_thresholds": [
+    218000.0,
+    274000.0,
+    342000.0,
+    410000.0,
+    750000.0
+   ],
+   "total_monthly_premium_by_tier": [
+    202.9,
+    284.1,
+    405.8,
+    527.5,
+    649.2,
+    689.9
+   ],
+   "irmaa_by_tier": [
+    0.0,
+    81.2,
+    202.9,
+    324.6,
+    446.3,
+    487.0
+   ]
+  },
+  "source_id": "cms_2026_part_b",
+  "verified": true,
+  "method": "row-by-row regex on the CMS fact sheet table (6 tiers)"
+ },
+ "irs_uniform_lifetime_table": {
+  "value": {
+   "ages_parsed": 48,
+   "first": 72,
+   "last": 119,
+   "mismatches_vs_src": {
+    "90": [
+     12.1,
+     12.2
+    ],
+    "91": [
+     11.4,
+     11.5
+    ]
+   },
+   "table": {
+    "72": 27.4,
+    "97": 7.8,
+    "73": 26.5,
+    "98": 7.3,
+    "74": 25.5,
+    "99": 6.8,
+    "75": 24.6,
+    "100": 6.4,
+    "76": 23.7,
+    "101": 6.0,
+    "77": 22.9,
+    "102": 5.6,
+    "78": 22.0,
+    "103": 5.2,
+    "79": 21.1,
+    "104": 4.9,
+    "80": 20.2,
+    "105": 4.6,
+    "81": 19.4,
+    "106": 4.3,
+    "82": 18.5,
+    "107": 4.1,
+    "83": 17.7,
+    "108": 3.9,
+    "84": 16.8,
+    "109": 3.7,
+    "85": 16.0,
+    "110": 3.5,
+    "86": 15.2,
+    "111": 3.4,
+    "87": 14.4,
+    "112": 3.3,
+    "88": 13.7,
+    "113": 3.1,
+    "89": 12.9,
+    "114": 3.0,
+    "90": 12.2,
+    "115": 2.9,
+    "91": 11.5,
+    "116": 2.8,
+    "92": 10.8,
+    "117": 2.7,
+    "93": 10.1,
+    "118": 2.5,
+    "94": 9.5,
+    "119": 2.3,
+    "95": 8.9,
+    "96": 8.4
+   }
+  },
+  "source_id": "irs_pub_590b",
+  "verified": false,
+  "method": "parsed Pub 590-B Table III and compared with src/tax.py"
+ },
+ "irs_segment_rates_page_has_sept_2026": {
+  "value": true,
+  "source_id": "irs_segment_rates_page",
+  "verified": true,
+  "method": "presence check"
+ },
+ "ssa_bend_points_2026": {
+  "value": {
+   "first": 1286,
+   "second": 7749
+  },
+  "source_id": "ssa_pia_formula",
+  "verified": false,
+  "method": "SSA blocks automated access (HTTP 403); taken from docs/Valuation and Risk Mathematics for the LPL Engine.md section 4.6 (cites SSA; checked 25 Nov 2026)"
+ },
+ "ssa_taxable_max_2026": {
+  "value": 184500,
+  "source_id": "ssa_auto_adjust",
+  "verified": false,
+  "method": "taken from docs/Valuation and Risk Mathematics for the LPL Engine.md section 4.6 (cites SSA; checked 25 Nov 2026)"
+ },
+ "ssa_cola_2026": {
+  "value": 0.028,
+  "source_id": "ssa_auto_adjust",
+  "verified": false,
+  "method": "taken from docs/Valuation and Risk Mathematics for the LPL Engine.md section 4.6 (cites SSA; checked 25 Nov 2026)"
+ },
+ "irs_mortality_2026_rows": {
+  "value": 121,
+  "source_id": "irs_notice_2025_40",
+  "verified": true,
+  "method": "parsed appendix rows (age, male, female, unisex q_x)"
+ },
+ "src_tax_py_crosscheck": {
+  "value": [
+   {
+    "name": "deferral_limit",
+    "src": 24500,
+    "official": 24500.0,
+    "match": true
+   },
+   {
+    "name": "total_dc_limit",
+    "src": 72000,
+    "official": 72000.0,
+    "match": true
+   },
+   {
+    "name": "catchup_50",
+    "src": 8000,
+    "official": 8000.0,
+    "match": true
+   },
+   {
+    "name": "catchup_60_63",
+    "src": 11250,
+    "official": 11250.0,
+    "match": true
+   },
+   {
+    "name": "roth_catchup_wage_threshold",
+    "src": 150000,
+    "official": 150000.0,
+    "match": true
+   },
+   {
+    "name": "ira_catchup_50",
+    "src": 1100,
+    "official": 1100.0,
+    "match": true
+   }
+  ],
+  "source_id": "irs_notice_2025_67",
+  "verified": true,
+  "method": "equality"
+ }
+}

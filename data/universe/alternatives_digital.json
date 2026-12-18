@@ -1,0 +1,922 @@
+{
+  "_note": "Digital assets, silver/copper/agriculture/broad-futures, listed alternatives (infrastructure, MLPs, listed PE, BDCs, managed futures, merger arbitrage, covered calls) and international REITs. Bitcoin uses the J.P. Morgan 2027 LTCMA bitcoin row; everything else uses CAPM from monthly Yahoo Finance adjusted closes vs IVV (data/market/etf/), expected return = J.P. Morgan cash + beta x (large cap - cash). Fees: issuer documents (SEC filings) where readable, else stockanalysis.com, retrieved 2026-11-30.",
+  "group": "Alternatives & digital assets",
+  "products": [
+    {
+      "id": "BTC",
+      "name": "Spot bitcoin ETF",
+      "category": "Digital assets",
+      "vehicle": "ETF",
+      "representative_fund": "IBIT - iShares Bitcoin Trust ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expense_ratio": 0.0025,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. IBIT sponsor fee 0.25% per https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf and the trust's 10-K (https://www.sec.gov/Archives/edgar/data/1980994/000143774926006058/bit20251231_10k.htm). Tax: the 10-K says the trust should be a grantor trust; shareholders are treated as owning bitcoin directly; bitcoin is 'property' that 'could be held as a capital asset'. The word 'collectible' does not appear in the 10-K, so gains are treated as capital gains (not the 28% collectible rate): tax_class equity, dividend_yield 0 (pays no distributions). Caveat: sponsor-fee bitcoin sales are small taxable events, and the IRS has not ruled on every point. Assumptions: J.P. Morgan 2027 LTCMA bitcoin row (compound 10.0%, arithmetic 20.9%, volatility 55.0%, correlation with U.S. large cap 0.33), because the ETF holds spot bitcoin. J.P. Morgan says it does not include bitcoin in its covariance matrices and calls it speculative. CAPM cross-check from BTC-USD monthly history 2016-11 to 2026-10 (beta 1.62, volatility 74.5%, corr 0.335, return 12.5%) is not used: 10-year history is dominated by the 2017-2021 boom and gives a higher vol. Updated 2026-12-01: expense_ratio = 0.0025 (median of 2 sources: https://stockanalysis.com/etf/ibit/, https://finance.yahoo.com/quote/IBIT/).",
+      "assumptions": {
+        "method": "provider",
+        "provider": "J.P. Morgan 2027 LTCMA",
+        "document": "2027 Long-Term Capital Market Assumptions, Bitcoin row, USD assumptions matrix (report p.69; box 'How to think about bitcoin's long-term outlook')",
+        "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/portfolio-insights/ltcma/noindex/ltcma-2027-report.pdf",
+        "as_of": "2026-09-30",
+        "horizon": "10-15 years",
+        "compound": 0.1,
+        "arithmetic": 0.209,
+        "volatility": 0.55,
+        "correlation_proxy": "us_large_cap",
+        "correlation_with_proxy": 0.33,
+        "correlation_note": "J.P. Morgan 2027 LTCMA summary matrix: bitcoin vs U.S. large cap 0.33 (historic, equal-weighted lookback). Other correlations run through U.S. large cap (single-index)."
+      },
+      "expected_return": 0.209,
+      "volatility": 0.55,
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0025,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/ibit/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0025,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/IBIT/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 2 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": true,
+          "spread": 0.0
+        }
+      }
+    },
+    {
+      "id": "ETH",
+      "name": "Spot ether ETF",
+      "category": "Digital assets",
+      "vehicle": "ETF",
+      "representative_fund": "ETHA - iShares Ethereum Trust ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expense_ratio": 0.0025,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. ETHA sponsor fee 0.25% per the trust's 10-K (https://www.sec.gov/Archives/edgar/data/2000638/ ; accessed via data.sec.gov submissions). Tax: grantor trust, same structure as IBIT; the word 'collectible' does not appear in the 10-K; treated as capital gains: tax_class equity, dividend_yield 0 (no distributions; staking not offered). No J.P. Morgan ether row exists, so CAPM using ETH-USD spot monthly history (2017-11 to 2026-10, 107 returns) as the stand-in for the young ETF (ETHA listed 2024-07). Price history: Yahoo Finance chart API monthly adjusted closes (https://query1.finance.yahoo.com/v8/finance/chart/ETH-USD), saved to data/market/etf/ETH-USD.csv; same window as IVV via scripts/capm_estimate.py.  Updated 2026-12-01: expense_ratio = 0.0025 (median of 3 sources: https://stockanalysis.com/etf/etha/, https://finance.yahoo.com/quote/ETHA/, https://www.namainsights.com/etf/ETHA).",
+      "assumptions": {
+        "method": "capm",
+        "proxy_ticker": "ETH-USD",
+        "history_file": "data/market/etf/ETH-USD.csv",
+        "window": "2017-11 to 2026-10, monthly (107 returns), Yahoo Finance adjusted close",
+        "beta": 2.324,
+        "volatility": 0.9418,
+        "corr_us_large_cap": 0.399
+      },
+      "expected_return": 0.1656,
+      "volatility": 0.9418,
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0025,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/etha/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0025,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/ETHA/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0025,
+            "source": "Nama Insights",
+            "url": "https://www.namainsights.com/etf/ETHA",
+            "host": "namainsights.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 3 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": false,
+          "spread": 0.0
+        }
+      }
+    },
+    {
+      "id": "SILVER",
+      "name": "Physical silver ETF",
+      "category": "Gold & commodities",
+      "vehicle": "ETF",
+      "representative_fund": "SLV - iShares Silver Trust",
+      "asset_class": "commodity",
+      "tax_class": "collectible",
+      "expense_ratio": 0.005,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": true,
+      "source": "Retrieved 2026-11-30. SLV sponsor fee 0.50% and tax text from the trust's 10-K (https://www.sec.gov/Archives/edgar/data/1330568/): gains on silver held over one year taxed at a maximum 28% (collectible). No distributions. Price history: Yahoo Finance chart API monthly adjusted closes (https://query1.finance.yahoo.com/v8/finance/chart/SLV), saved to data/market/etf/SLV.csv; same window as IVV via scripts/capm_estimate.py. J.P. Morgan has no silver row, so CAPM. Updated 2026-12-01: expense_ratio = 0.005 (median of 3 sources: https://stockanalysis.com/etf/slv/, https://finance.yahoo.com/quote/SLV/, https://www.blackrock.com/ae/intermediaries/products/239855/ishares-silver-trust-fund).",
+      "assumptions": {
+        "method": "capm",
+        "proxy_ticker": "SLV",
+        "history_file": "data/market/etf/SLV.csv",
+        "window": "2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close",
+        "beta": 0.604,
+        "volatility": 0.3074,
+        "corr_us_large_cap": 0.302
+      },
+      "expected_return": 0.0667,
+      "volatility": 0.3074,
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.005,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/slv/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.005,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/SLV/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.005,
+            "source": "BlackRock",
+            "url": "https://www.blackrock.com/ae/intermediaries/products/239855/ishares-silver-trust-fund",
+            "host": "blackrock.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 3 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": false,
+          "spread": 0.0
+        }
+      }
+    },
+    {
+      "id": "COPPER",
+      "name": "Copper futures fund (K-1 pool)",
+      "category": "Gold & commodities",
+      "vehicle": "Commodity pool",
+      "representative_fund": "CPER - United States Copper Index Fund (USCF)",
+      "asset_class": "commodity",
+      "tax_class": "sec1256",
+      "expense_ratio": 0.0088,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": true,
+      "source": "Retrieved 2026-11-30. CPER expense ratio 0.88% per https://stockanalysis.com/etf/cper/ (aggregator); USCF management fee 0.65% per the trust's 10-K (https://www.sec.gov/Archives/edgar/data/1479247/000110465926021525/usci-20251231x10k.htm). The 10-K confirms each series is taxed as a partnership and issues K-1s; it holds COMEX copper futures, which are Section 1256 contracts under the general rule (60/40, marked to market) - the 1256 wording itself was not found in the 10-K text, so treat sec1256 as the standard rule rather than a document quote. Price history: Yahoo Finance chart API monthly adjusted closes (https://query1.finance.yahoo.com/v8/finance/chart/CPER), saved to data/market/etf/CPER.csv; same window as IVV via scripts/capm_estimate.py. CAPM. Updated 2026-12-01: expense_ratio = 0.0088 (median of 3 sources: https://stockanalysis.com/etf/cper/, https://finance.yahoo.com/quote/CPER/, https://www.openbookanalytics.com/etf/US/CPER).",
+      "assumptions": {
+        "method": "capm",
+        "proxy_ticker": "CPER",
+        "history_file": "data/market/etf/CPER.csv",
+        "window": "2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close",
+        "beta": 0.592,
+        "volatility": 0.1987,
+        "corr_us_large_cap": 0.458
+      },
+      "expected_return": 0.066,
+      "volatility": 0.1987,
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0088,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/cper/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0088,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/CPER/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0097,
+            "source": "Openbookanalytics.com",
+            "url": "https://www.openbookanalytics.com/etf/US/CPER",
+            "host": "openbookanalytics.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 3 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": true,
+          "low_confidence": false,
+          "spread": 0.1023
+        }
+      }
+    },
+    {
+      "id": "AGRI",
+      "name": "Agriculture futures fund (K-1 pool)",
+      "category": "Gold & commodities",
+      "vehicle": "Commodity pool",
+      "representative_fund": "DBA - Invesco DB Agriculture Fund",
+      "asset_class": "commodity",
+      "tax_class": "sec1256",
+      "expense_ratio": 0.0085,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. DBA expense ratio 0.93% per https://stockanalysis.com/etf/dba/ (aggregator). Invesco DB funds are K-1 commodity pools holding futures (Section 1256 treatment by the general rule; not verified from an Invesco document). Multi-commodity basket so single_commodity false. Price history: Yahoo Finance chart API monthly adjusted closes (https://query1.finance.yahoo.com/v8/finance/chart/DBA), saved to data/market/etf/DBA.csv; same window as IVV via scripts/capm_estimate.py. CAPM. Updated 2026-12-01: expense_ratio = 0.0085 (median of 3 sources: https://stockanalysis.com/etf/dba/, https://finance.yahoo.com/quote/DBA/, https://www.namainsights.com/etf/DBA).",
+      "assumptions": {
+        "method": "capm",
+        "proxy_ticker": "DBA",
+        "history_file": "data/market/etf/DBA.csv",
+        "window": "2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close",
+        "beta": 0.172,
+        "volatility": 0.1141,
+        "corr_us_large_cap": 0.231
+      },
+      "expected_return": 0.0419,
+      "volatility": 0.1141,
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0093,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/dba/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0085,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/DBA/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0085,
+            "source": "Nama Insights",
+            "url": "https://www.namainsights.com/etf/DBA",
+            "host": "namainsights.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 3 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": false,
+          "spread": 0.0941
+        }
+      }
+    },
+    {
+      "id": "BCOM",
+      "name": "Broad commodity futures fund (K-1 pool)",
+      "category": "Gold & commodities",
+      "vehicle": "Commodity pool",
+      "representative_fund": "DBC - Invesco DB Commodity Index Tracking Fund",
+      "asset_class": "commodity",
+      "tax_class": "sec1256",
+      "expense_ratio": 0.0084,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. DBC expense ratio 0.84% per https://stockanalysis.com/etf/dbc/ (aggregator). K-1 commodity pool holding futures (Section 1256, general rule; not verified from an Invesco document). Contrast with CMD (PDBC, no K-1). J.P. Morgan has a Commodities row (4.8%/6.29%/17.97%) that is already used by CMD; DBC is a different (energy-heavy, non-optimised) index, so CAPM here. Price history: Yahoo Finance chart API monthly adjusted closes (https://query1.finance.yahoo.com/v8/finance/chart/DBC), saved to data/market/etf/DBC.csv; same window as IVV via scripts/capm_estimate.py.  Updated 2026-12-01: expense_ratio = 0.0084 (median of 3 sources: https://stockanalysis.com/etf/dbc/, https://finance.yahoo.com/quote/DBC/, https://etfiq.com/funds/dbc).",
+      "assumptions": {
+        "method": "capm",
+        "proxy_ticker": "DBC",
+        "history_file": "data/market/etf/DBC.csv",
+        "window": "2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close",
+        "beta": 0.389,
+        "volatility": 0.171,
+        "corr_us_large_cap": 0.35
+      },
+      "expected_return": 0.0544,
+      "volatility": 0.171,
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0084,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/dbc/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0085,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/DBC/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0081,
+            "source": "ETFIQ",
+            "url": "https://etfiq.com/funds/dbc",
+            "host": "etfiq.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 3 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": false,
+          "spread": 0.0476
+        }
+      }
+    },
+    {
+      "id": "INFRA",
+      "name": "Listed global infrastructure",
+      "category": "Alternatives",
+      "vehicle": "ETF",
+      "representative_fund": "IGF - iShares Global Infrastructure ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expense_ratio": 0.0037,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0293,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. IGF expense ratio 0.37% per https://stockanalysis.com/etf/igf/ (aggregator). Dividend yield 2.93% = trailing-12-month distributions $1.93 / price $65.80 from Yahoo chart dividend events; the qualified share is not published in the sources used (assumed qualified; flagged). 1099 fund. J.P. Morgan 'Global Core Infrastructure' (7.1%/10.29% vol) is private, leveraged core assets and does not describe listed utilities/pipelines, so CAPM. Price history: Yahoo Finance chart API monthly adjusted closes (https://query1.finance.yahoo.com/v8/finance/chart/IGF), saved to data/market/etf/IGF.csv; same window as IVV via scripts/capm_estimate.py.  Updated 2026-12-01: expense_ratio = 0.0037 (median of 4 sources: https://stockanalysis.com/etf/igf/, https://finance.yahoo.com/quote/IGF/, https://www.ishares.com/us/products/239746/ishares-global-infrastructure-etf, https://www.blackrock.com/us/individual/products/239746/ishares-global-infrastructure-etf).",
+      "assumptions": {
+        "method": "capm",
+        "proxy_ticker": "IGF",
+        "history_file": "data/market/etf/IGF.csv",
+        "window": "2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close",
+        "beta": 0.716,
+        "volatility": 0.1539,
+        "corr_us_large_cap": 0.715
+      },
+      "expected_return": 0.0731,
+      "volatility": 0.1539,
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0037,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/igf/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0037,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/IGF/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0037,
+            "source": "iShares prospectus",
+            "url": "https://www.ishares.com/us/products/239746/ishares-global-infrastructure-etf",
+            "host": "ishares.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0037,
+            "source": "BlackRock",
+            "url": "https://www.blackrock.com/us/individual/products/239746/ishares-global-infrastructure-etf",
+            "host": "blackrock.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 4 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": false,
+          "spread": 0.0
+        }
+      }
+    },
+    {
+      "id": "MLP",
+      "name": "Midstream MLP fund (C-corp, 1099)",
+      "category": "Alternatives",
+      "vehicle": "ETF",
+      "representative_fund": "AMLP - Alerian MLP ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expense_ratio": 0.0101,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. AMLP expense ratio 1.01% (includes the deferred income tax accrual per aggregator) per https://stockanalysis.com/etf/amlp/ (aggregator). Structure: taxed as a regular corporation (deferred tax liability reduces NAV), receives the MLPs' K-1s itself and issues one Form 1099 (Alerian MLP ETF Tax Update, https://www.businesswire.com/news/home/20260528503443/en/ and https://markets.financialcontent.com/concordmonitor/article/bizwire-2026-5-29-alerian-mlp-etf-tax-update). Distributions (trailing $4.11, about 7.6%) are largely return of capital, which lowers basis and defers tax, but the current return-of-capital percentage was NOT found; tax_class equity with dividend_yield 0 (all distributions treated as deferred; gain taxed on sale) is an unsourced modelling choice. Price history: Yahoo Finance chart API monthly adjusted closes (https://query1.finance.yahoo.com/v8/finance/chart/AMLP), saved to data/market/etf/AMLP.csv; same window as IVV via scripts/capm_estimate.py.  Updated 2026-12-01: expense_ratio = 0.0101 (median of 3 sources: https://stockanalysis.com/etf/amlp/, https://finance.yahoo.com/quote/AMLP/, https://businessquant.com/etf/amlp/).",
+      "assumptions": {
+        "method": "capm",
+        "proxy_ticker": "AMLP",
+        "history_file": "data/market/etf/AMLP.csv",
+        "window": "2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close",
+        "beta": 1.164,
+        "volatility": 0.301,
+        "corr_us_large_cap": 0.595
+      },
+      "expected_return": 0.099,
+      "volatility": 0.301,
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0101,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/amlp/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0101,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/AMLP/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0101,
+            "source": "BusinessQuant",
+            "url": "https://businessquant.com/etf/amlp/",
+            "host": "businessquant.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 3 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": false,
+          "spread": 0.0
+        }
+      }
+    },
+    {
+      "id": "INTLREIT",
+      "name": "International real estate (ex-U.S. REITs)",
+      "category": "Real estate",
+      "vehicle": "ETF",
+      "representative_fund": "VNQI - Vanguard Global ex-U.S. Real Estate ETF",
+      "asset_class": "equity",
+      "tax_class": "reit",
+      "expense_ratio": 0.0012,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0505,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. VNQI expense ratio 0.12% per https://stockanalysis.com/etf/vnqi/ (aggregator). Dividend yield 5.05% = trailing-12-month $2.156 / $42.70 from Yahoo dividend events; foreign REIT dividends are mostly non-qualified ordinary income, so tax_class reit (199A deduction does not strictly apply to foreign REITs - small overstatement of the benefit). Price history: Yahoo Finance chart API monthly adjusted closes (https://query1.finance.yahoo.com/v8/finance/chart/VNQI), saved to data/market/etf/VNQI.csv; same window as IVV via scripts/capm_estimate.py.  Updated 2026-12-01: expense_ratio = 0.0012 (median of 3 sources: https://stockanalysis.com/etf/vnqi/, https://finance.yahoo.com/quote/VNQI/, https://workplace.vanguard.com/investments/product-details/fund/3358).",
+      "assumptions": {
+        "method": "capm",
+        "proxy_ticker": "VNQI",
+        "history_file": "data/market/etf/VNQI.csv",
+        "window": "2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close",
+        "beta": 0.747,
+        "volatility": 0.1645,
+        "corr_us_large_cap": 0.698
+      },
+      "expected_return": 0.0749,
+      "volatility": 0.1645,
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0012,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/vnqi/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0012,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/VNQI/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0012,
+            "source": "Vanguard Workplace",
+            "url": "https://workplace.vanguard.com/investments/product-details/fund/3358",
+            "host": "workplace.vanguard.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 3 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": false,
+          "spread": 0.0
+        }
+      }
+    },
+    {
+      "id": "LPE",
+      "name": "Listed private equity",
+      "category": "Alternatives",
+      "vehicle": "ETF",
+      "representative_fund": "PSP - Invesco Global Listed Private Equity ETF",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expense_ratio": 0.0175,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.0534,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. PSP net expense ratio 1.75% (annual-report figure per https://finance.yahoo.com/quote/PSP/profile/ and https://stockanalysis.com/etf/psp/ (aggregator)); this includes acquired-fund fees of the listed PE companies, so it overstates the fee the fund itself charges (the split was not found; the adviser fee is believed to be about 0.5% but is unsourced). Dividend yield 5.34% = trailing $3.141 / $58.83 (Yahoo events); distributions mix dividends, capital gains and income, qualified share unknown (flagged). J.P. Morgan Private Equity row (9.8%/11.6%/20.31%) describes unlisted buyout funds, not listed PE shares, so CAPM. Price history: Yahoo Finance chart API monthly adjusted closes (https://query1.finance.yahoo.com/v8/finance/chart/PSP), saved to data/market/etf/PSP.csv; same window as IVV via scripts/capm_estimate.py.  Updated 2026-12-01: expense_ratio = 0.0175 (median of 3 sources: https://stockanalysis.com/etf/psp/, https://finance.yahoo.com/quote/PSP/, https://www.sumgrowth.com/etf-profile/invest-in-PSP-etf.html).",
+      "assumptions": {
+        "method": "capm",
+        "proxy_ticker": "PSP",
+        "history_file": "data/market/etf/PSP.csv",
+        "window": "2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close",
+        "beta": 1.285,
+        "volatility": 0.2306,
+        "corr_us_large_cap": 0.857
+      },
+      "expected_return": 0.1059,
+      "volatility": 0.2306,
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0175,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/psp/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0175,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/PSP/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0179,
+            "source": "SumGrowth.com",
+            "url": "https://www.sumgrowth.com/etf-profile/invest-in-PSP-etf.html",
+            "host": "sumgrowth.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 3 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": false,
+          "spread": 0.0229
+        }
+      }
+    },
+    {
+      "id": "BDC",
+      "name": "Business development companies (private credit)",
+      "category": "Alternatives",
+      "vehicle": "ETF",
+      "representative_fund": "BIZD - VanEck BDC Income ETF",
+      "asset_class": "equity",
+      "tax_class": "ordinary_fund",
+      "expense_ratio": 0.0969,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. BIZD direct expenses 0.42% (management fee 0.40% + other 0.02%); published gross ratio is 9.69% only because acquired fund fees of the underlying BDCs (9.27%) are included, and these are already inside BDC prices so they are not charged again (VanEck July 2026 fact sheet via https://www.vaneck.com/us/en/bizd-acquired-fund-fees-expenses.pdf; aggregator https://stockanalysis.com/etf/bizd/ shows 9.69%). Tax: BDC distributions (trailing $1.56, yield 12.6%) are mostly ordinary income (interest), so tax_class ordinary_fund (return taxed as ordinary yearly) - slight overstatement because some BDC dividends are qualified or ROC. Fund is a RIC issuing 1099. J.P. Morgan Direct Lending row (7.8%) is private loans; BDC shares trade like equity (corr 0.71), so CAPM. Price history: Yahoo Finance chart API monthly adjusted closes (https://query1.finance.yahoo.com/v8/finance/chart/BIZD), saved to data/market/etf/BIZD.csv; same window as IVV via scripts/capm_estimate.py.  Updated 2026-12-01: expense_ratio = 0.0969 (median of 4 sources: https://stockanalysis.com/etf/bizd/, https://finance.yahoo.com/quote/BIZD/, https://www.vaneck.com/us/en/investments/bdc-income-etf-bizd/overview/, https://companiesmarketcap.com/vaneck-bdc-income-etf/expense-ratio/).",
+      "assumptions": {
+        "method": "capm",
+        "proxy_ticker": "BIZD",
+        "history_file": "data/market/etf/BIZD.csv",
+        "window": "2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close",
+        "beta": 1.011,
+        "volatility": 0.2177,
+        "corr_us_large_cap": 0.714
+      },
+      "expected_return": 0.0901,
+      "volatility": 0.2177,
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0969,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/bizd/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0969,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/BIZD/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0969,
+            "source": "VanEck Overview",
+            "url": "https://www.vaneck.com/us/en/investments/bdc-income-etf-bizd/overview/",
+            "host": "vaneck.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0969,
+            "source": "companiesmarketcap.com",
+            "url": "https://companiesmarketcap.com/vaneck-bdc-income-etf/expense-ratio/",
+            "host": "companiesmarketcap.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 4 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": false,
+          "spread": 0.0
+        }
+      }
+    },
+    {
+      "id": "MFUT",
+      "name": "Managed futures (trend following replica)",
+      "category": "Alternatives",
+      "vehicle": "ETF",
+      "representative_fund": "DBMF - iMGP DBi Managed Futures Strategy ETF",
+      "asset_class": "balanced",
+      "tax_class": "ordinary_fund",
+      "expense_ratio": 0.0085,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. DBMF expense ratio 0.85% per https://stockanalysis.com/etf/dbmf/ (aggregator). 1940-Act ETF with a Cayman subsidiary: issues a 1099 (no K-1; stated from structure, not checked in the prospectus) and income/gains pass through largely as ordinary dividends (trailing yield about 4.9%): tax_class ordinary_fund. J.P. Morgan Macro Hedge Funds row is discretionary macro, not trend following, so not used; CAPM over 2019-05 to 2026-10 (fund launched 2019-05): beta is slightly negative, so the CAPM return is 2.6% (below cash 3.2%): this is the mechanical output, trend following's ex-ante return is arguably cash plus a premium. Price history: Yahoo Finance chart API monthly adjusted closes (https://query1.finance.yahoo.com/v8/finance/chart/DBMF), saved to data/market/etf/DBMF.csv; same window as IVV via scripts/capm_estimate.py.  Updated 2026-12-01: expense_ratio = 0.0085 (median of 3 sources: https://stockanalysis.com/etf/dbmf/, https://finance.yahoo.com/quote/DBMF/, https://abc-invest.com/fund/DBMF).",
+      "assumptions": {
+        "method": "capm",
+        "proxy_ticker": "DBMF",
+        "history_file": "data/market/etf/DBMF.csv",
+        "window": "2019-05 to 2026-10, monthly (89 returns), Yahoo Finance adjusted close",
+        "beta": -0.102,
+        "volatility": 0.1112,
+        "corr_us_large_cap": -0.149
+      },
+      "expected_return": 0.0261,
+      "volatility": 0.1112,
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0085,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/dbmf/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0085,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/DBMF/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0085,
+            "source": "ABC INVEST [page is on abc-invest.com]",
+            "url": "https://abc-invest.com/fund/DBMF",
+            "host": "abc-invest.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 3 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": false,
+          "spread": 0.0
+        }
+      }
+    },
+    {
+      "id": "MARB",
+      "name": "Merger arbitrage",
+      "category": "Alternatives",
+      "vehicle": "ETF",
+      "representative_fund": "MNA - NYLI Merger Arbitrage ETF (IQ Merger Arbitrage)",
+      "asset_class": "balanced",
+      "tax_class": "ordinary_fund",
+      "expense_ratio": 0.0078,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. MNA expense ratio 0.78% per https://stockanalysis.com/etf/mna/ (aggregator) (net 0.77% elsewhere). 1940-Act ETF issuing 1099; returns are short-term gains and interest, so ordinary_fund (not checked in a prospectus). J.P. Morgan Event Driven row (7.1%/8.56% vol) is a broader hedge-fund strategy (includes distressed and activism); not used, CAPM instead. Price history: Yahoo Finance chart API monthly adjusted closes (https://query1.finance.yahoo.com/v8/finance/chart/MNA), saved to data/market/etf/MNA.csv; same window as IVV via scripts/capm_estimate.py.  Updated 2026-12-01: expense_ratio = 0.0078 (median of 4 sources: https://stockanalysis.com/etf/mna/, https://finance.yahoo.com/quote/MNA/, https://www.researchfrc.com/etf/MNA/nyli-merger-arbitrage-etf, https://www.namainsights.com/etf/MNA).",
+      "assumptions": {
+        "method": "capm",
+        "proxy_ticker": "MNA",
+        "history_file": "data/market/etf/MNA.csv",
+        "window": "2016-11 to 2026-10, monthly (119 returns), Yahoo Finance adjusted close",
+        "beta": 0.112,
+        "volatility": 0.0466,
+        "corr_us_large_cap": 0.37
+      },
+      "expected_return": 0.0384,
+      "volatility": 0.0466,
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0078,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/mna/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0078,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/MNA/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0075,
+            "source": "FRC ETF Analysis [page is on researchfrc.com]",
+            "url": "https://www.researchfrc.com/etf/MNA/nyli-merger-arbitrage-etf",
+            "host": "researchfrc.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0078,
+            "source": "Nama Insights",
+            "url": "https://www.namainsights.com/etf/MNA",
+            "host": "namainsights.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 4 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": false,
+          "spread": 0.0385
+        }
+      }
+    },
+    {
+      "id": "COVCALL",
+      "name": "Covered-call equity income",
+      "category": "Alternatives",
+      "vehicle": "ETF",
+      "representative_fund": "JEPI - JPMorgan Equity Premium Income ETF",
+      "asset_class": "equity",
+      "tax_class": "ordinary_fund",
+      "expense_ratio": 0.0035,
+      "exit_charge": 0.0,
+      "open_to_new_money": true,
+      "single_commodity": false,
+      "source": "Retrieved 2026-11-30. JEPI expense ratio 0.35% per https://stockanalysis.com/etf/jepi/ (aggregator). Distributions (trailing $4.564 / $57.56 = 7.9%) come mostly from equity-linked-note premium, taxed as ordinary income; a minority are qualified dividends (percentage not sourced): tax_class ordinary_fund. 1099 RIC. CAPM over 2020-05 to 2026-10 (fund launched 2020-05). Price history: Yahoo Finance chart API monthly adjusted closes (https://query1.finance.yahoo.com/v8/finance/chart/JEPI), saved to data/market/etf/JEPI.csv; same window as IVV via scripts/capm_estimate.py.  Updated 2026-12-01: expense_ratio = 0.0035 (median of 4 sources: https://stockanalysis.com/etf/jepi/, https://finance.yahoo.com/quote/JEPI/, https://www.morningstar.com/etfs/arcx/jepi/quote, https://companiesmarketcap.com/jpmorgan-equity-premium-income-etf/expense-ratio/).",
+      "assumptions": {
+        "method": "capm",
+        "proxy_ticker": "JEPI",
+        "history_file": "data/market/etf/JEPI.csv",
+        "window": "2020-05 to 2026-10, monthly (77 returns), Yahoo Finance adjusted close",
+        "beta": 0.548,
+        "volatility": 0.1006,
+        "corr_us_large_cap": 0.833
+      },
+      "expected_return": 0.0635,
+      "volatility": 0.1006,
+      "sources": {
+        "expense_ratio": [
+          {
+            "value": 0.0035,
+            "source": "stockanalysis.com",
+            "url": "https://stockanalysis.com/etf/jepi/",
+            "host": "stockanalysis.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0035,
+            "source": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/JEPI/",
+            "host": "finance.yahoo.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0035,
+            "source": "Morningstar",
+            "url": "https://www.morningstar.com/etfs/arcx/jepi/quote",
+            "host": "morningstar.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          },
+          {
+            "value": 0.0035,
+            "source": "companiesmarketcap.com",
+            "url": "https://companiesmarketcap.com/jpmorgan-equity-premium-income-etf/expense-ratio/",
+            "host": "companiesmarketcap.com",
+            "retrieved": "2026-12-01",
+            "verified_in_text": true
+          }
+        ]
+      },
+      "value_rule": {
+        "expense_ratio": "median of 4 sources"
+      },
+      "source_flags": {
+        "expense_ratio": {
+          "disagreement": false,
+          "low_confidence": false,
+          "spread": 0.0
+        }
+      }
+    }
+  ]
+}

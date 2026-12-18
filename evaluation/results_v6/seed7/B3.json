@@ -1,0 +1,234 @@
+{
+ "case": "B3",
+ "group": "stress",
+ "description": "Already diversified: the house model for the client's level",
+ "seconds": 72,
+ "engine_crash": null,
+ "seed": 7,
+ "owl_dropped": null,
+ "gain_split": {
+  "ce_today": 121065.13252235675,
+  "total_gain": 30546.308325909136,
+  "from_retirement_choices": 2419.3572021461005,
+  "from_investments": 28126.951123763036,
+  "share_from_investments": 0.9207970673138914,
+  "keep_investments_feasible": true,
+  "keep_investments_why_not": ""
+ },
+ "client": {
+  "age": 50,
+  "retirement_age": 60,
+  "spending": 64000,
+  "total": 700000.0,
+  "risk_level": 3,
+  "equity_range": [
+   0.45,
+   0.65
+  ],
+  "volatility_cap": 0.125
+ },
+ "engine": {
+  "verdict": "switch",
+  "recommended": "CASH 3 / EQ 12 / DIV 7 / EM 4 / WORLD 6 / SHORT 8 / LTT 3 / BD 10 / MBS 27 / CHN 3 / MVOL 8 / XUS 5 / INTLBD 4 \u00b7 SS@70/62, pension J&S 50%, Roth\u219212%",
+  "retirement_choices": [
+   "Claim Social Security at 70; spouse claims at 62",
+   "Pension as a joint-and-50% survivor annuity",
+   "Roth conversions to top of 12% bracket"
+  ],
+  "ce_gain_vs_current": 0.25231301275177836,
+  "switching_cost": 345,
+  "success": 1.0,
+  "success_current": 0.993,
+  "n_tied": 11,
+  "reason": "It has the best risk-adjusted (certainty-equivalent) spending (11 plans are statistically tied with it after the noise check; it is the one closest to the risk level at which this client's risk-adjusted spending peaks, volatility 8.0%), and raises certainty-equivalent spending by $30,546/yr (25.2%) over the current portfolio.",
+  "scope": "both",
+  "risk_fit_volatility": 0.0797185329585806,
+  "tie_break": "risk_fit",
+  "gain_range_across_forecasts": {
+   "min": 0.034503861056408125,
+   "median": 0.24945462553909548,
+   "max": 0.5042703800020969
+  },
+  "history": {
+   "windows": [
+    {
+     "years": 1,
+     "n": 152,
+     "share_beating_current": 0.3223684210526316,
+     "median_rec": 0.06985028780590963,
+     "median_current": 0.08377224352439339,
+     "worst_drawdown_rec": -0.17589055037056556,
+     "worst_drawdown_current": -0.20397916078357403
+    },
+    {
+     "years": 3,
+     "n": 128,
+     "share_beating_current": 0.109375,
+     "median_rec": 0.05320598928406728,
+     "median_current": 0.06054823466733428,
+     "worst_drawdown_rec": -0.17745214215582583,
+     "worst_drawdown_current": -0.20520125118923072
+    },
+    {
+     "years": 5,
+     "n": 104,
+     "share_beating_current": 0.028846153846153848,
+     "median_rec": 0.04832692539915229,
+     "median_current": 0.0638915198516602,
+     "worst_drawdown_rec": -0.1774909305399014,
+     "worst_drawdown_current": -0.20523235121194017
+    },
+    {
+     "years": 10,
+     "n": 44,
+     "share_beating_current": 0.0,
+     "median_rec": 0.04897667259588123,
+     "median_current": 0.06171977123779038,
+     "worst_drawdown_rec": -0.17756443906378672,
+     "worst_drawdown_current": -0.20530051413246608
+    }
+   ],
+   "sharpe": {
+    "sharpe_recommended": 0.8013610911990632,
+    "sharpe_current": 0.8095857256772857,
+    "difference": -0.008224634478222526,
+    "p_value": 0.883,
+    "significant_at_10pct": false,
+    "months": 163
+   }
+  },
+  "glide": false
+ },
+ "ci": {
+  "weights": {
+   "EQ": 0.33999999999999997,
+   "BD": 0.33999999999999997,
+   "INTL": 0.15000000000000002,
+   "TIPS": 0.07,
+   "EM": 0.06,
+   "SHORT": 0.039999999999999994
+  },
+  "equity_share": 0.55,
+  "buckets": {
+   "Core bonds": 0.45,
+   "US equity": 0.34,
+   "International equity": 0.21
+  },
+  "n_funds": 6,
+  "effective_n": 3.7907505686125855,
+  "largest_position": [
+   "EQ",
+   0.33999999999999997
+  ],
+  "fund_fee": 0.000396,
+  "forecast": {
+   "expected_return": 0.0683078,
+   "volatility": 0.10061219929824082
+  },
+  "history": {
+   "start": "2007-05",
+   "end": "2026-11",
+   "months": 235,
+   "annual_return": 0.061033504327268506,
+   "volatility": 0.09485824574235309,
+   "max_drawdown": -0.3197969584364855,
+   "worst_12m": -0.27841904163893616,
+   "return_per_vol": 0.6434180165321965
+  }
+ },
+ "pi": {
+  "weights": {
+   "CASH": 0.03,
+   "EQ": 0.12,
+   "DIV": 0.07,
+   "EM": 0.04,
+   "WORLD": 0.06,
+   "SHORT": 0.08,
+   "LTT": 0.03,
+   "BD": 0.1,
+   "MBS": 0.27,
+   "CHN": 0.03,
+   "MVOL": 0.08,
+   "XUS": 0.05,
+   "INTLBD": 0.04
+  },
+  "equity_share": 0.45,
+  "buckets": {
+   "Core bonds": 0.48,
+   "US equity": 0.19,
+   "International equity": 0.18,
+   "Sector & factor equity": 0.08,
+   "International bonds": 0.04,
+   "Cash": 0.03
+  },
+  "n_funds": 13,
+  "effective_n": 7.874015748031496,
+  "largest_position": [
+   "MBS",
+   0.27
+  ],
+  "fund_fee": 0.000707,
+  "forecast": {
+   "expected_return": 0.0681199,
+   "volatility": 0.0797185329585806
+  },
+  "history": {
+   "start": "2011-11",
+   "end": "2026-11",
+   "months": 181,
+   "annual_return": 0.05940132882628868,
+   "volatility": 0.0674561650232651,
+   "max_drawdown": -0.17394717128351544,
+   "worst_12m": -0.15299079082511635,
+   "return_per_vol": 0.8805915486864934
+  }
+ },
+ "turnover": 0.7,
+ "pi_compliance": {
+  "equity_in_range": true,
+  "volatility_under_cap": true,
+  "commodities_under_cap": true,
+  "gold_under_cap": true
+ },
+ "ci_compliance": {
+  "equity_in_range": true,
+  "volatility_under_cap": true,
+  "commodities_under_cap": true,
+  "gold_under_cap": true
+ },
+ "llm_review": {
+  "scores": {
+   "suitability": {
+    "score": 4,
+    "reason": "The proposed portfolio (PI) has an equity share of 45%, which is at the lower end of the client's specified range [0.45, 0.65], and volatility of 7.97% is below the cap of 12.5%. However, given the client\u2019s age (50) and retirement horizon (60), a more conservative equity allocation may be warranted to preserve capital as retirement approaches."
+   },
+   "diversification": {
+    "score": 4,
+    "reason": "The PI shows good diversification across asset classes including US equities, international equity, bonds, emerging markets, and factor-based strategies. However, the inclusion of multiple equity-style funds (EQ, DIV, MVOL, WORLD) may lead to overlap in exposure and reduce true diversification benefits."
+   },
+   "concentration_risk": {
+    "score": 5,
+    "reason": "No single holding or sector dominates the portfolio; the largest allocation is MBS at 27%, but this is spread across a diversified set of underlying assets, indicating low concentration risk."
+   },
+   "transition": {
+    "score": 3,
+    "reason": "The engine recommends switching with a gain of $30,546/year (25.2%), which is significant. However, the switching cost ($345) is relatively small compared to the gain, but the historical performance shows that the recommended portfolio underperforms the current one in 1- and 3-year windows, suggesting a questionable transition."
+   },
+   "risk_return": {
+    "score": 4,
+    "reason": "The PI has a slightly lower expected return (6.81%) than CI (6.83%), but also significantly lower volatility (7.97% vs. 10.06%). The Sharpe ratio is marginally worse for the PI (-0.0082), indicating less efficient risk-adjusted returns compared to the current portfolio."
+   },
+   "overall": {
+    "score": 4,
+    "reason": "The portfolio aligns with the client\u2019s risk tolerance and equity range, but the transition lacks strong evidence of outperformance over time, especially in shorter horizons. The gains are attractive, but not robust enough to justify a change without further validation."
+   }
+  },
+  "weaknesses": [
+   "Overweighting in MBS (27%) may increase interest rate sensitivity and reduce liquidity.",
+   "High allocation to factor-based equity strategies (MVOL, DIV) could introduce unintended style drift or overexposure to certain market segments.",
+   "The inclusion of both EQ and WORLD funds may create redundant exposure to developed equity markets.",
+   "Short-term performance of the recommended portfolio underperforms the current one in 1- and 3-year windows."
+  ],
+  "verdict": "approve_with_changes"
+ }
+}

@@ -1,0 +1,1 @@
+{"case_id": "SA-022", "source_family": "SA", "completeness": "partial", "age": 68, "verdict": "switch", "engine_equity": 0.39999999999999986, "equity_range": [0.4, 0.55], "published_equity": 0.5, "gap": 0.10000000000000014, "success": 0.918, "n_paths": 2000, "engine_commit": "1d36d11", "seconds": 175}

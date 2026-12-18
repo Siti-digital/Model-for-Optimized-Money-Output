@@ -1,0 +1,5 @@
+{
+ "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=NASDAQCOM&file_type=json",
+ "retrieved_at": "2026-11-26T14:20:46+00:00",
+ "sha256": "8a0ccde04bc53c016b4dead44b954029661fdb20429866057e262f4fd05df47f"
+}

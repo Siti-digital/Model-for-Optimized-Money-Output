@@ -1,0 +1,5 @@
+{
+ "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=SP500&file_type=json",
+ "retrieved_at": "2026-11-26T14:20:48+00:00",
+ "sha256": "144e80311c2f6c1ad77f188e3544b418afc900e0a42d82aa0ddb80873be8231a"
+}

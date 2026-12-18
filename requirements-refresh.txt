@@ -1,0 +1,10 @@
+# Only for the offline data refresh (scripts/refresh_data.py, fetch_official.py, build_official.py)
+# and the tests. NOT installed in the runtime image: the server never calls an external API.
+-r requirements.txt
+requests==2.32.3
+python-dotenv==1.0.1
+yfinance==1.8.0
+pypdf==7.1.0
+openpyxl==3.1.5
+pytest==8.3.2
+httpx==0.28.1

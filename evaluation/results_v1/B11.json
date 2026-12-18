@@ -1,0 +1,166 @@
+{
+ "case": "B11",
+ "group": "stress",
+ "description": "Restricted universe: 8 core funds only",
+ "seconds": 26,
+ "engine_crash": null,
+ "seed": 42,
+ "owl_dropped": null,
+ "gain_split": {
+  "ce_recommended": 125977.59845365633,
+  "ce_today": 115606.29044856894,
+  "ce_today_investments_new_choices": 117574.36683424015,
+  "total_gain": 10371.308005087398,
+  "from_retirement_choices": 1968.0763856712147,
+  "from_investments": 8403.231619416183,
+  "share_from_investments": 0.8102383629233822,
+  "keep_investments_feasible": true,
+  "keep_investments_why_not": ""
+ },
+ "client": {
+  "age": 50,
+  "retirement_age": 60,
+  "spending": 64000,
+  "total": 700000.0,
+  "risk_level": 3,
+  "equity_range": [
+   0.45,
+   0.65
+  ],
+  "volatility_cap": 0.125
+ },
+ "engine": {
+  "verdict": "switch",
+  "recommended": "CASH 3 / EQ 31 / INTL 18 / EM 3 / SHORT 3 / TIPS 33 / BND 10 \u00b7 SS@70/62, pension J&S 50%, Roth\u219212%",
+  "retirement_choices": [
+   "Claim Social Security at 70; spouse claims at 62",
+   "Pension as a joint-and-50% survivor annuity",
+   "Roth conversions to top of 12% bracket"
+  ],
+  "ce_gain_vs_current": 0.08971231552232357,
+  "switching_cost": 381,
+  "success": 0.991,
+  "success_current": 0.987,
+  "n_tied": 1,
+  "reason": "It has the best risk-adjusted (certainty-equivalent) spending, and raises certainty-equivalent spending by $10,371/yr (9.0%) over the current portfolio.",
+  "glide": false
+ },
+ "ci": {
+  "weights": {
+   "EQ": 0.6000000000000001,
+   "BND": 0.39999999999999997
+  },
+  "equity_share": 0.6000000000000001,
+  "buckets": {
+   "US equity": 0.6,
+   "Core bonds": 0.4
+  },
+  "n_funds": 2,
+  "effective_n": 1.923076923076923,
+  "largest_position": [
+   "EQ",
+   0.6000000000000001
+  ],
+  "fund_fee": 0.0003,
+  "forecast": {
+   "expected_return": 0.067498,
+   "volatility": 0.10908759049497799
+  },
+  "history": {
+   "start": "2007-05",
+   "end": "2026-11",
+   "months": 235,
+   "annual_return": 0.07655981020381408,
+   "volatility": 0.09889574505692088,
+   "max_drawdown": -0.3220885217859173,
+   "worst_12m": -0.2743070561436831,
+   "return_per_vol": 0.7741466547397866
+  }
+ },
+ "pi": {
+  "weights": {
+   "CASH": 0.027996856765508744,
+   "EQ": 0.30903440721581893,
+   "INTL": 0.17539814104132978,
+   "EM": 0.030624797102549516,
+   "SHORT": 0.02799685723117024,
+   "TIPS": 0.3289489406436229,
+   "BND": 0.09999999999999998
+  },
+  "equity_share": 0.5150573453596983,
+  "buckets": {
+   "Core bonds": 0.4569,
+   "US equity": 0.309,
+   "International equity": 0.206,
+   "Cash": 0.028
+  },
+  "n_funds": 7,
+  "effective_n": 4.048915687719684,
+  "largest_position": [
+   "TIPS",
+   0.3289489406436229
+  ],
+  "fund_fee": 0.00040533224873736686,
+  "forecast": {
+   "expected_return": 0.06616251991756973,
+   "volatility": 0.09694609158749114
+  },
+  "history": {
+   "start": "2007-06",
+   "end": "2026-11",
+   "months": 234,
+   "annual_return": 0.058798146696430686,
+   "volatility": 0.09228683369568365,
+   "max_drawdown": -0.30857676167053727,
+   "worst_12m": -0.28070936354942755,
+   "return_per_vol": 0.6371238923454445
+  }
+ },
+ "turnover": 0.5909655927841811,
+ "pi_compliance": {
+  "equity_in_range": true,
+  "volatility_under_cap": true,
+  "commodities_under_cap": true,
+  "gold_under_cap": true
+ },
+ "ci_compliance": {
+  "equity_in_range": true,
+  "volatility_under_cap": true,
+  "commodities_under_cap": true,
+  "gold_under_cap": true
+ },
+ "llm_review": {
+  "scores": {
+   "suitability": {
+    "score": 4,
+    "reason": "The equity share of 51.5% is within the client's range of 45-65%, and the volatility of 9.69% is under the cap of 12.5%. However, the risk level of 3 might be slightly higher than the client's risk tolerance given the historical volatility and drawdowns."
+   },
+   "diversification": {
+    "score": 4,
+    "reason": "The portfolio is well-diversified with a mix of TIPS, equities, international, and bonds, but the concentration in TIPS at 32.9% is notable."
+   },
+   "concentration_risk": {
+    "score": 3,
+    "reason": "The concentration in TIPS (32.9%) and the relatively low allocation to cash (2.8%) could pose concentration risk."
+   },
+   "transition": {
+    "score": 4,
+    "reason": "The transition is justified by the increase in certainty-equivalent spending and the improvement in risk-adjusted spending, but the switching cost of $381 should be considered."
+   },
+   "risk_return": {
+    "score": 3,
+    "reason": "The expected return of 6.62% is slightly lower than the current portfolio's 6.75%, and the historical return of 5.88% is also lower than the current portfolio's 7.66%. However, the volatility and drawdowns are slightly improved."
+   },
+   "overall": {
+    "score": 3,
+    "reason": "The portfolio shows a good balance between risk and return, but the concentration in TIPS and the lower expected return are concerns."
+   }
+  },
+  "weaknesses": [
+   "High concentration in TIPS (32.9%)",
+   "Lower expected return compared to the current portfolio",
+   "Slightly higher fund fee (0.04%) compared to the current portfolio (0.03%)"
+  ],
+  "verdict": "approve_with_changes"
+ }
+}

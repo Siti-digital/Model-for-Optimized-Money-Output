@@ -1,0 +1,1 @@
+{"case_id": "MM-026", "source_family": "MM", "completeness": "complete", "age": 67, "verdict": "switch", "engine_equity": 0.4, "equity_range": [0.4, 0.55], "published_equity": 0.45, "gap": 0.04999999999999999, "success": 1.0, "n_paths": 2000, "engine_commit": "1d36d11", "seconds": 45}

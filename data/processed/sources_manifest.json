@@ -1,0 +1,896 @@
+{
+  "bea/nipa_T10101_Q.csv": {
+    "bytes": 851986,
+    "downloaded_utc": "2026-11-25T22:16:47+00:00",
+    "rows": 7950,
+    "source": "BEA NIPA",
+    "title": "Real GDP percent change",
+    "url": "https://apps.bea.gov/api/data?UserID=<redacted>&method=GetData&datasetname=NIPA&TableName=T10101&Frequency=Q&Year=ALL&ResultFormat=JSON"
+  },
+  "bea/nipa_T20804_M.csv": {
+    "bytes": 2470156,
+    "downloaded_utc": "2026-11-25T22:16:44+00:00",
+    "rows": 24562,
+    "source": "BEA NIPA",
+    "title": "PCE price indexes",
+    "url": "https://apps.bea.gov/api/data?UserID=<redacted>&method=GetData&datasetname=NIPA&TableName=T20804&Frequency=M&Year=ALL&ResultFormat=JSON"
+  },
+  "bls/bls_cpi.csv": {
+    "bytes": 339362,
+    "downloaded_utc": "2026-11-25T22:16:40+00:00",
+    "rows": 5534,
+    "series": [
+      "CUUR0000SA0",
+      "CUSR0000SA0",
+      "CUUR0000SA0L1E",
+      "CWUR0000SA0",
+      "CUUR0000SAM"
+    ],
+    "source": "BLS",
+    "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/"
+  },
+  "fred/AAA.csv": {
+    "bytes": 21973,
+    "downloaded_utc": "2026-11-25T22:15:56+00:00",
+    "rows": 1294,
+    "source": "FRED",
+    "title": "Moody's Seasoned Aaa Corporate Bond Yield",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=AAA&api_key=<redacted>&file_type=json"
+  },
+  "fred/BAA.csv": {
+    "bytes": 22040,
+    "downloaded_utc": "2026-11-25T22:15:58+00:00",
+    "rows": 1294,
+    "source": "FRED",
+    "title": "Moody's Seasoned Baa Corporate Bond Yield",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=BAA&api_key=<redacted>&file_type=json"
+  },
+  "fred/BAMLC0A0CM.csv": {
+    "bytes": 13368,
+    "downloaded_utc": "2026-11-25T22:15:48+00:00",
+    "rows": 793,
+    "source": "FRED",
+    "title": "ICE BofA US Corporate Index Option-Adjusted Spread",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=BAMLC0A0CM&api_key=<redacted>&file_type=json"
+  },
+  "fred/BAMLC0A0CMEY.csv": {
+    "bytes": 13398,
+    "downloaded_utc": "2026-11-25T22:15:50+00:00",
+    "rows": 793,
+    "source": "FRED",
+    "title": "ICE BofA US Corporate Index Effective Yield",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=BAMLC0A0CMEY&api_key=<redacted>&file_type=json"
+  },
+  "fred/BAMLH0A0HYM2.csv": {
+    "bytes": 13380,
+    "downloaded_utc": "2026-11-25T22:15:52+00:00",
+    "rows": 793,
+    "source": "FRED",
+    "title": "ICE BofA US High Yield Index Option-Adjusted Spread",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=BAMLH0A0HYM2&api_key=<redacted>&file_type=json"
+  },
+  "fred/BAMLH0A0HYM2EY.csv": {
+    "bytes": 13378,
+    "downloaded_utc": "2026-11-25T22:15:54+00:00",
+    "rows": 793,
+    "source": "FRED",
+    "title": "ICE BofA US High Yield Index Effective Yield",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=BAMLH0A0HYM2EY&api_key=<redacted>&file_type=json"
+  },
+  "fred/CPIAUCSL.csv": {
+    "bytes": 17485,
+    "downloaded_utc": "2026-11-25T22:16:11+00:00",
+    "rows": 958,
+    "source": "FRED",
+    "title": "Consumer Price Index for All Urban Consumers: All Items in U.S. City Average",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=CPIAUCSL&api_key=<redacted>&file_type=json"
+  },
+  "fred/CPILFESL.csv": {
+    "bytes": 15211,
+    "downloaded_utc": "2026-11-25T22:16:13+00:00",
+    "rows": 838,
+    "source": "FRED",
+    "title": "Consumer Price Index for All Urban Consumers: All Items Less Food and Energy in U.S. City Average",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=CPILFESL&api_key=<redacted>&file_type=json"
+  },
+  "fred/CSUSHPINSA.csv": {
+    "bytes": 11218,
+    "downloaded_utc": "2026-11-25T22:16:26+00:00",
+    "rows": 621,
+    "source": "FRED",
+    "title": "S&P Cotality Case-Shiller U.S. National Home Price Index",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=CSUSHPINSA&api_key=<redacted>&file_type=json"
+  },
+  "fred/DFF.csv": {
+    "bytes": 445784,
+    "downloaded_utc": "2026-11-25T22:15:31+00:00",
+    "rows": 26445,
+    "source": "FRED",
+    "title": "Federal Funds Effective Rate",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DFF&api_key=<redacted>&file_type=json"
+  },
+  "fred/DFII10.csv": {
+    "bytes": 105328,
+    "downloaded_utc": "2026-11-25T22:15:37+00:00",
+    "rows": 6234,
+    "source": "FRED",
+    "title": "Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DFII10&api_key=<redacted>&file_type=json"
+  },
+  "fred/DFII30.csv": {
+    "bytes": 73630,
+    "downloaded_utc": "2026-11-25T22:15:39+00:00",
+    "rows": 4372,
+    "source": "FRED",
+    "title": "Market Yield on U.S. Treasury Securities at 30-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DFII30&api_key=<redacted>&file_type=json"
+  },
+  "fred/DFII5.csv": {
+    "bytes": 106184,
+    "downloaded_utc": "2026-11-25T22:15:35+00:00",
+    "rows": 6234,
+    "source": "FRED",
+    "title": "Market Yield on U.S. Treasury Securities at 5-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DFII5&api_key=<redacted>&file_type=json"
+  },
+  "fred/DGS1.csv": {
+    "bytes": 284323,
+    "downloaded_utc": "2026-11-25T22:15:11+00:00",
+    "rows": 16931,
+    "source": "FRED",
+    "title": "Market Yield on U.S. Treasury Securities at 1-Year Constant Maturity, Quoted on an Investment Basis",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS1&api_key=<redacted>&file_type=json"
+  },
+  "fred/DGS10.csv": {
+    "bytes": 284738,
+    "downloaded_utc": "2026-11-25T22:15:19+00:00",
+    "rows": 16931,
+    "source": "FRED",
+    "title": "Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS10&api_key=<redacted>&file_type=json"
+  },
+  "fred/DGS2.csv": {
+    "bytes": 221601,
+    "downloaded_utc": "2026-11-25T22:15:14+00:00",
+    "rows": 13171,
+    "source": "FRED",
+    "title": "Market Yield on U.S. Treasury Securities at 2-Year Constant Maturity, Quoted on an Investment Basis",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS2&api_key=<redacted>&file_type=json"
+  },
+  "fred/DGS30.csv": {
+    "bytes": 218826,
+    "downloaded_utc": "2026-11-25T22:15:22+00:00",
+    "rows": 12986,
+    "source": "FRED",
+    "title": "Market Yield on U.S. Treasury Securities at 30-Year Constant Maturity, Quoted on an Investment Basis",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS30&api_key=<redacted>&file_type=json"
+  },
+  "fred/DGS3MO.csv": {
+    "bytes": 198058,
+    "downloaded_utc": "2026-11-25T22:15:07+00:00",
+    "rows": 11801,
+    "source": "FRED",
+    "title": "Market Yield on U.S. Treasury Securities at 3-Month Constant Maturity, Quoted on an Investment Basis",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS3MO&api_key=<redacted>&file_type=json"
+  },
+  "fred/DGS5.csv": {
+    "bytes": 284598,
+    "downloaded_utc": "2026-11-25T22:17:00+00:00",
+    "rows": 16931,
+    "source": "FRED",
+    "title": "Market Yield on U.S. Treasury Securities at 5-Year Constant Maturity, Quoted on an Investment Basis",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS5&api_key=<redacted>&file_type=json"
+  },
+  "fred/DTB3.csv": {
+    "bytes": 318838,
+    "downloaded_utc": "2026-11-25T22:15:24+00:00",
+    "rows": 19017,
+    "source": "FRED",
+    "title": "3-Month Treasury Bill Secondary Market Rate, Discount Basis",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DTB3&api_key=<redacted>&file_type=json"
+  },
+  "fred/FEDFUNDS.csv": {
+    "bytes": 14718,
+    "downloaded_utc": "2026-11-25T22:15:33+00:00",
+    "rows": 868,
+    "source": "FRED",
+    "title": "Federal Funds Effective Rate",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=FEDFUNDS&api_key=<redacted>&file_type=json"
+  },
+  "fred/GS10.csv": {
+    "bytes": 14991,
+    "downloaded_utc": "2026-11-25T22:15:28+00:00",
+    "rows": 883,
+    "source": "FRED",
+    "title": "Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=GS10&api_key=<redacted>&file_type=json"
+  },
+  "fred/HQMCB10YR.csv": {
+    "bytes": 8738,
+    "downloaded_utc": "2026-11-25T22:16:05+00:00",
+    "rows": 514,
+    "source": "FRED",
+    "title": "10-Year High Quality Market (HQM) Corporate Bond Spot Rate",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=HQMCB10YR&api_key=<redacted>&file_type=json"
+  },
+  "fred/HQMCB20YR.csv": {
+    "bytes": 8738,
+    "downloaded_utc": "2026-11-25T22:16:07+00:00",
+    "rows": 514,
+    "source": "FRED",
+    "title": "20-Year High Quality Market (HQM) Corporate Bond Spot Rate",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=HQMCB20YR&api_key=<redacted>&file_type=json"
+  },
+  "fred/HQMCB2YR.csv": {
+    "bytes": 8709,
+    "downloaded_utc": "2026-11-25T22:16:01+00:00",
+    "rows": 514,
+    "source": "FRED",
+    "title": "2-Year High Quality Market (HQM) Corporate Bond Spot Rate",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=HQMCB2YR&api_key=<redacted>&file_type=json"
+  },
+  "fred/HQMCB30YR.csv": {
+    "bytes": 8742,
+    "downloaded_utc": "2026-11-25T22:16:09+00:00",
+    "rows": 514,
+    "source": "FRED",
+    "title": "30-Year High Quality Market (HQM) Corporate Bond Spot Rate",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=HQMCB30YR&api_key=<redacted>&file_type=json"
+  },
+  "fred/HQMCB5YR.csv": {
+    "bytes": 8723,
+    "downloaded_utc": "2026-11-25T22:16:03+00:00",
+    "rows": 514,
+    "source": "FRED",
+    "title": "5-Year High Quality Market (HQM) Corporate Bond Spot Rate",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=HQMCB5YR&api_key=<redacted>&file_type=json"
+  },
+  "fred/MORTGAGE30US.csv": {
+    "bytes": 49631,
+    "downloaded_utc": "2026-11-25T22:16:24+00:00",
+    "rows": 2905,
+    "source": "FRED",
+    "title": "30-Year Fixed Rate Mortgage Average in the United States",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=MORTGAGE30US&api_key=<redacted>&file_type=json"
+  },
+  "fred/NASDAQCOM.csv": {
+    "bytes": 280814,
+    "downloaded_utc": "2026-11-25T22:16:20+00:00",
+    "rows": 14557,
+    "source": "FRED",
+    "title": "NASDAQ Composite",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=NASDAQCOM&api_key=<redacted>&file_type=json"
+  },
+  "fred/PCEPI.csv": {
+    "bytes": 15519,
+    "downloaded_utc": "2026-11-25T22:16:15+00:00",
+    "rows": 814,
+    "source": "FRED",
+    "title": "Personal Consumption Expenditures: Chain-type Price Index",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=PCEPI&api_key=<redacted>&file_type=json"
+  },
+  "fred/SP500.csv": {
+    "bytes": 51252,
+    "downloaded_utc": "2026-11-25T22:16:22+00:00",
+    "rows": 2607,
+    "source": "FRED",
+    "title": "S&P 500",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=SP500&api_key=<redacted>&file_type=json"
+  },
+  "fred/T10YIE.csv": {
+    "bytes": 104425,
+    "downloaded_utc": "2026-11-25T22:15:44+00:00",
+    "rows": 6235,
+    "source": "FRED",
+    "title": "10-Year Breakeven Inflation Rate",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=T10YIE&api_key=<redacted>&file_type=json"
+  },
+  "fred/T5YIE.csv": {
+    "bytes": 104465,
+    "downloaded_utc": "2026-11-25T22:15:42+00:00",
+    "rows": 6235,
+    "source": "FRED",
+    "title": "5-Year Breakeven Inflation Rate",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=T5YIE&api_key=<redacted>&file_type=json"
+  },
+  "fred/T5YIFR.csv": {
+    "bytes": 104387,
+    "downloaded_utc": "2026-11-25T22:15:46+00:00",
+    "rows": 6235,
+    "source": "FRED",
+    "title": "5-Year, 5-Year Forward Inflation Expectation Rate",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=T5YIFR&api_key=<redacted>&file_type=json"
+  },
+  "fred/TB3MS.csv": {
+    "bytes": 18867,
+    "downloaded_utc": "2026-11-25T22:15:26+00:00",
+    "rows": 1114,
+    "source": "FRED",
+    "title": "3-Month Treasury Bill Secondary Market Rate, Discount Basis",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=TB3MS&api_key=<redacted>&file_type=json"
+  },
+  "fred/UNRATE.csv": {
+    "bytes": 15160,
+    "downloaded_utc": "2026-11-25T22:16:30+00:00",
+    "rows": 946,
+    "source": "FRED",
+    "title": "Unemployment Rate",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=UNRATE&api_key=<redacted>&file_type=json"
+  },
+  "fred/USREC.csv": {
+    "bytes": 28894,
+    "downloaded_utc": "2026-11-25T22:16:28+00:00",
+    "rows": 2063,
+    "source": "FRED",
+    "title": "NBER based Recession Indicators for the United States from the Period following the Peak through the Trough",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=USREC&api_key=<redacted>&file_type=json"
+  },
+  "fred/VIXCLS.csv": {
+    "bytes": 170789,
+    "downloaded_utc": "2026-11-25T22:16:17+00:00",
+    "rows": 9626,
+    "source": "FRED",
+    "title": "CBOE Volatility Index: VIX",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=VIXCLS&api_key=<redacted>&file_type=json"
+  },
+  "prices/AGG.csv": {
+    "bytes": 707483,
+    "downloaded_utc": "2026-11-25T22:18:17+00:00",
+    "first": "2003-09-29",
+    "group": "bonds",
+    "last": "2026-11-25",
+    "rows": 5828,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/AGG"
+  },
+  "prices/AGTHX.csv": {
+    "bytes": 1368749,
+    "downloaded_utc": "2026-11-25T22:17:56+00:00",
+    "first": "1980-01-02",
+    "group": "active_mf",
+    "last": "2026-11-24",
+    "rows": 11821,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/AGTHX"
+  },
+  "prices/AIVSX.csv": {
+    "bytes": 1199423,
+    "downloaded_utc": "2026-11-25T22:18:00+00:00",
+    "first": "1986-01-02",
+    "group": "active_mf",
+    "last": "2026-11-24",
+    "rows": 10304,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/AIVSX"
+  },
+  "prices/BIL.csv": {
+    "bytes": 582348,
+    "downloaded_utc": "2026-11-25T22:18:39+00:00",
+    "first": "2007-05-30",
+    "group": "cash",
+    "last": "2026-11-25",
+    "rows": 4906,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/BIL"
+  },
+  "prices/BND.csv": {
+    "bytes": 586617,
+    "downloaded_utc": "2026-11-25T22:18:19+00:00",
+    "first": "2007-04-10",
+    "group": "bonds",
+    "last": "2026-11-25",
+    "rows": 4941,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/BND"
+  },
+  "prices/BTC-USD.csv": {
+    "bytes": 482016,
+    "downloaded_utc": "2026-11-25T22:18:55+00:00",
+    "first": "2014-09-17",
+    "group": "crypto",
+    "last": "2026-11-25",
+    "rows": 4453,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/BTC-USD"
+  },
+  "prices/DBC.csv": {
+    "bytes": 640781,
+    "downloaded_utc": "2026-11-25T22:18:49+00:00",
+    "first": "2006-02-06",
+    "group": "commodities",
+    "last": "2026-11-25",
+    "rows": 5235,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/DBC"
+  },
+  "prices/EFA.csv": {
+    "bytes": 769255,
+    "downloaded_utc": "2026-11-25T22:17:47+00:00",
+    "first": "2001-08-27",
+    "group": "equity_intl",
+    "last": "2026-11-25",
+    "rows": 6350,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/EFA"
+  },
+  "prices/ETH-USD.csv": {
+    "bytes": 395441,
+    "downloaded_utc": "2026-11-25T22:18:56+00:00",
+    "first": "2017-11-09",
+    "group": "crypto",
+    "last": "2026-11-25",
+    "rows": 3304,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/ETH-USD"
+  },
+  "prices/FCNTX.csv": {
+    "bytes": 1393541,
+    "downloaded_utc": "2026-11-25T22:18:04+00:00",
+    "first": "1980-01-02",
+    "group": "active_mf",
+    "last": "2026-11-24",
+    "rows": 11821,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/FCNTX"
+  },
+  "prices/FMAGX.csv": {
+    "bytes": 1384145,
+    "downloaded_utc": "2026-11-25T22:18:07+00:00",
+    "first": "1980-01-02",
+    "group": "active_mf",
+    "last": "2026-11-24",
+    "rows": 11821,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/FMAGX"
+  },
+  "prices/FNCMX.csv": {
+    "bytes": 698679,
+    "downloaded_utc": "2026-11-25T22:17:45+00:00",
+    "first": "2003-01-08",
+    "group": "equity_us",
+    "last": "2026-11-24",
+    "rows": 6009,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/FNCMX"
+  },
+  "prices/GLD.csv": {
+    "bytes": 676212,
+    "downloaded_utc": "2026-11-25T22:18:46+00:00",
+    "first": "2004-11-18",
+    "group": "commodities",
+    "last": "2026-11-25",
+    "rows": 5540,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/GLD"
+  },
+  "prices/GSG.csv": {
+    "bytes": 616621,
+    "downloaded_utc": "2026-11-25T22:18:50+00:00",
+    "first": "2006-07-21",
+    "group": "commodities",
+    "last": "2026-11-25",
+    "rows": 5120,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/GSG"
+  },
+  "prices/HYG.csv": {
+    "bytes": 586729,
+    "downloaded_utc": "2026-11-25T22:18:33+00:00",
+    "first": "2007-04-11",
+    "group": "bonds",
+    "last": "2026-11-25",
+    "rows": 4940,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/HYG"
+  },
+  "prices/IAU.csv": {
+    "bytes": 670750,
+    "downloaded_utc": "2026-11-25T22:18:48+00:00",
+    "first": "2005-01-28",
+    "group": "commodities",
+    "last": "2026-11-25",
+    "rows": 5492,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/IAU"
+  },
+  "prices/IBIT.csv": {
+    "bytes": 88191,
+    "downloaded_utc": "2026-11-25T22:18:53+00:00",
+    "first": "2024-01-11",
+    "group": "crypto",
+    "last": "2026-11-25",
+    "rows": 722,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/IBIT"
+  },
+  "prices/IDX_DJI.csv": {
+    "bytes": 933481,
+    "downloaded_utc": "2026-11-25T22:19:03+00:00",
+    "first": "1992-01-02",
+    "group": "indices",
+    "last": "2026-11-25",
+    "rows": 8788,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/^DJI"
+  },
+  "prices/IDX_GSPC.csv": {
+    "bytes": 2886808,
+    "downloaded_utc": "2026-11-25T22:18:59+00:00",
+    "first": "1927-12-30",
+    "group": "indices",
+    "last": "2026-11-25",
+    "rows": 24844,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/^GSPC"
+  },
+  "prices/IDX_IRX.csv": {
+    "bytes": 1872613,
+    "downloaded_utc": "2026-11-25T22:19:12+00:00",
+    "first": "1960-01-04",
+    "group": "indices",
+    "last": "2026-11-25",
+    "rows": 16711,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/^IRX"
+  },
+  "prices/IDX_IXIC.csv": {
+    "bytes": 1589195,
+    "downloaded_utc": "2026-11-25T22:19:02+00:00",
+    "first": "1971-02-05",
+    "group": "indices",
+    "last": "2026-11-25",
+    "rows": 14070,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/^IXIC"
+  },
+  "prices/IDX_RUT.csv": {
+    "bytes": 1171462,
+    "downloaded_utc": "2026-11-25T22:19:05+00:00",
+    "first": "1987-09-10",
+    "group": "indices",
+    "last": "2026-11-25",
+    "rows": 9878,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/^RUT"
+  },
+  "prices/IDX_TNX.csv": {
+    "bytes": 1806567,
+    "downloaded_utc": "2026-11-25T22:19:10+00:00",
+    "first": "1962-01-02",
+    "group": "indices",
+    "last": "2026-11-25",
+    "rows": 16214,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/^TNX"
+  },
+  "prices/IDX_VIX.csv": {
+    "bytes": 1047018,
+    "downloaded_utc": "2026-11-25T22:19:07+00:00",
+    "first": "1990-01-02",
+    "group": "indices",
+    "last": "2026-11-25",
+    "rows": 9296,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/^VIX"
+  },
+  "prices/IEF.csv": {
+    "bytes": 736948,
+    "downloaded_utc": "2026-11-25T22:18:26+00:00",
+    "first": "2002-07-30",
+    "group": "bonds",
+    "last": "2026-11-25",
+    "rows": 6122,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/IEF"
+  },
+  "prices/IWM.csv": {
+    "bytes": 804287,
+    "downloaded_utc": "2026-11-25T22:17:31+00:00",
+    "first": "2000-05-26",
+    "group": "equity_us",
+    "last": "2026-11-25",
+    "rows": 6665,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/IWM"
+  },
+  "prices/IYR.csv": {
+    "bytes": 787433,
+    "downloaded_utc": "2026-11-25T22:18:45+00:00",
+    "first": "2000-06-19",
+    "group": "real_estate",
+    "last": "2026-11-25",
+    "rows": 6650,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/IYR"
+  },
+  "prices/LQD.csv": {
+    "bytes": 746289,
+    "downloaded_utc": "2026-11-25T22:18:31+00:00",
+    "first": "2002-07-30",
+    "group": "bonds",
+    "last": "2026-11-25",
+    "rows": 6122,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/LQD"
+  },
+  "prices/MUB.csv": {
+    "bytes": 587081,
+    "downloaded_utc": "2026-11-25T22:18:34+00:00",
+    "first": "2007-09-10",
+    "group": "bonds",
+    "last": "2026-11-25",
+    "rows": 4835,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/MUB"
+  },
+  "prices/ONEQ.csv": {
+    "bytes": 704331,
+    "downloaded_utc": "2026-11-25T22:17:36+00:00",
+    "first": "2003-10-01",
+    "group": "equity_us",
+    "last": "2026-11-25",
+    "rows": 5826,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/ONEQ"
+  },
+  "prices/PDBC.csv": {
+    "bytes": 371291,
+    "downloaded_utc": "2026-11-25T22:18:53+00:00",
+    "first": "2014-11-07",
+    "group": "commodities",
+    "last": "2026-11-25",
+    "rows": 3030,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/PDBC"
+  },
+  "prices/PRGFX.csv": {
+    "bytes": 1376820,
+    "downloaded_utc": "2026-11-25T22:18:10+00:00",
+    "first": "1980-01-02",
+    "group": "active_mf",
+    "last": "2026-11-24",
+    "rows": 11821,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/PRGFX"
+  },
+  "prices/QQQ.csv": {
+    "bytes": 833550,
+    "downloaded_utc": "2026-11-25T22:17:33+00:00",
+    "first": "1999-03-10",
+    "group": "equity_us",
+    "last": "2026-11-25",
+    "rows": 6973,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/QQQ"
+  },
+  "prices/SGOV.csv": {
+    "bytes": 201700,
+    "downloaded_utc": "2026-11-25T22:18:40+00:00",
+    "first": "2020-06-01",
+    "group": "cash",
+    "last": "2026-11-25",
+    "rows": 1632,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/SGOV"
+  },
+  "prices/SHY.csv": {
+    "bytes": 726002,
+    "downloaded_utc": "2026-11-25T22:18:25+00:00",
+    "first": "2002-07-30",
+    "group": "bonds",
+    "last": "2026-11-25",
+    "rows": 6122,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/SHY"
+  },
+  "prices/SPY.csv": {
+    "bytes": 966905,
+    "downloaded_utc": "2026-11-25T22:17:25+00:00",
+    "first": "1993-01-29",
+    "group": "equity_us",
+    "last": "2026-11-25",
+    "rows": 8515,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/SPY"
+  },
+  "prices/TIP.csv": {
+    "bytes": 704380,
+    "downloaded_utc": "2026-11-25T22:18:30+00:00",
+    "first": "2003-12-05",
+    "group": "bonds",
+    "last": "2026-11-25",
+    "rows": 5780,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/TIP"
+  },
+  "prices/TLT.csv": {
+    "bytes": 742365,
+    "downloaded_utc": "2026-11-25T22:18:28+00:00",
+    "first": "2002-07-30",
+    "group": "bonds",
+    "last": "2026-11-25",
+    "rows": 6122,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/TLT"
+  },
+  "prices/USO.csv": {
+    "bytes": 621015,
+    "downloaded_utc": "2026-11-25T22:18:52+00:00",
+    "first": "2006-04-10",
+    "group": "commodities",
+    "last": "2026-11-25",
+    "rows": 5191,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/USO"
+  },
+  "prices/VBIAX.csv": {
+    "bytes": 764152,
+    "downloaded_utc": "2026-11-25T22:18:14+00:00",
+    "first": "2000-11-13",
+    "group": "balanced",
+    "last": "2026-11-24",
+    "rows": 6546,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/VBIAX"
+  },
+  "prices/VBMFX.csv": {
+    "bytes": 1160140,
+    "downloaded_utc": "2026-11-25T22:18:21+00:00",
+    "first": "1986-12-11",
+    "group": "bonds",
+    "last": "2026-11-24",
+    "rows": 10065,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/VBMFX"
+  },
+  "prices/VBTLX.csv": {
+    "bytes": 728793,
+    "downloaded_utc": "2026-11-25T22:18:23+00:00",
+    "first": "2001-11-12",
+    "group": "bonds",
+    "last": "2026-11-24",
+    "rows": 6299,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/VBTLX"
+  },
+  "prices/VEA.csv": {
+    "bytes": 592799,
+    "downloaded_utc": "2026-11-25T22:17:49+00:00",
+    "first": "2007-07-26",
+    "group": "equity_intl",
+    "last": "2026-11-25",
+    "rows": 4866,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/VEA"
+  },
+  "prices/VFIAX.csv": {
+    "bytes": 757989,
+    "downloaded_utc": "2026-11-25T22:17:38+00:00",
+    "first": "2000-11-13",
+    "group": "equity_us",
+    "last": "2026-11-24",
+    "rows": 6546,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/VFIAX"
+  },
+  "prices/VFINX.csv": {
+    "bytes": 1372635,
+    "downloaded_utc": "2026-11-25T22:17:41+00:00",
+    "first": "1980-01-02",
+    "group": "equity_us",
+    "last": "2026-11-24",
+    "rows": 11821,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/VFINX"
+  },
+  "prices/VGSIX.csv": {
+    "bytes": 900385,
+    "downloaded_utc": "2026-11-25T22:18:43+00:00",
+    "first": "1996-05-13",
+    "group": "real_estate",
+    "last": "2026-11-24",
+    "rows": 7684,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/VGSIX"
+  },
+  "prices/VMFXX.csv": {
+    "bytes": 28626,
+    "downloaded_utc": "2026-11-25T22:18:40+00:00",
+    "first": "2023-04-17",
+    "group": "cash",
+    "last": "2026-11-24",
+    "rows": 680,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/VMFXX"
+  },
+  "prices/VNQ.csv": {
+    "bytes": 665192,
+    "downloaded_utc": "2026-11-25T22:18:42+00:00",
+    "first": "2004-09-29",
+    "group": "real_estate",
+    "last": "2026-11-25",
+    "rows": 5576,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/VNQ"
+  },
+  "prices/VOO.csv": {
+    "bytes": 494193,
+    "downloaded_utc": "2026-11-25T22:17:27+00:00",
+    "first": "2010-09-09",
+    "group": "equity_us",
+    "last": "2026-11-25",
+    "rows": 4079,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/VOO"
+  },
+  "prices/VTI.csv": {
+    "bytes": 767841,
+    "downloaded_utc": "2026-11-25T22:17:29+00:00",
+    "first": "2001-06-15",
+    "group": "equity_us",
+    "last": "2026-11-25",
+    "rows": 6400,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/VTI"
+  },
+  "prices/VTINX.csv": {
+    "bytes": 679189,
+    "downloaded_utc": "2026-11-25T22:18:16+00:00",
+    "first": "2003-10-27",
+    "group": "balanced",
+    "last": "2026-11-24",
+    "rows": 5807,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/VTINX"
+  },
+  "prices/VTSAX.csv": {
+    "bytes": 759965,
+    "downloaded_utc": "2026-11-25T22:17:43+00:00",
+    "first": "2000-11-13",
+    "group": "equity_us",
+    "last": "2026-11-24",
+    "rows": 6546,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/VTSAX"
+  },
+  "prices/VWELX.csv": {
+    "bytes": 1376096,
+    "downloaded_utc": "2026-11-25T22:18:12+00:00",
+    "first": "1980-01-02",
+    "group": "active_mf",
+    "last": "2026-11-24",
+    "rows": 11821,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/VWELX"
+  },
+  "prices/VWITX.csv": {
+    "bytes": 1390542,
+    "downloaded_utc": "2026-11-25T22:18:37+00:00",
+    "first": "1980-01-02",
+    "group": "bonds",
+    "last": "2026-11-24",
+    "rows": 11821,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/VWITX"
+  },
+  "prices/VWO.csv": {
+    "bytes": 663837,
+    "downloaded_utc": "2026-11-25T22:17:51+00:00",
+    "first": "2005-03-10",
+    "group": "equity_intl",
+    "last": "2026-11-25",
+    "rows": 5464,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/VWO"
+  },
+  "prices/VXUS.csv": {
+    "bytes": 478616,
+    "downloaded_utc": "2026-11-25T22:17:53+00:00",
+    "first": "2011-01-28",
+    "group": "equity_intl",
+    "last": "2026-11-25",
+    "rows": 3981,
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://finance.yahoo.com/quote/VXUS"
+  }
+}

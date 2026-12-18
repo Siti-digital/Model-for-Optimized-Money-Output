@@ -1,0 +1,12 @@
+[Unit]
+Description=Momo: authenticated gateway in front of the local Ollama (127.0.0.1:11500)
+After=network-online.target
+
+[Service]
+EnvironmentFile=%h/.config/momo/ollama_gateway.env
+ExecStart=%h/.local/share/momo-gateway/venv/bin/python %h/momo/scripts/ollama_gateway.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target

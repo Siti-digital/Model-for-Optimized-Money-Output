@@ -1,0 +1,5 @@
+case_id,source_family,completeness,age,verdict,engine_equity,equity_range,published_equity,gap,success,n_paths,engine_commit,seconds,error
+MM-013,MM,partial,38,no_plan_meets_target,0.523,"[0.523, 0.673]",0.7,0.17699999999999994,0.2645,2000,1d36d11,69,
+MM-018,MM,complete,49,no_plan_meets_target,0.5229999999999999,"[0.523, 0.673]",0.6,0.07700000000000007,0.185,2000,1d36d11,59,
+SA-014,SA,complete,43,switch,0.523608250010493,"[0.523, 0.673]",,,0.9995,2000,1d36d11,74,
+SA-018,SA,partial,43,no_plan_meets_target,0.523246992212886,"[0.523, 0.673]",,,0.202,2000,1d36d11,48,

@@ -1,0 +1,82 @@
+{
+  "_note": "ILLUSTRATIVE persona: aggressive 40-year-old in New York, proposed move of the taxable brokerage account into a 1% advisory program with a higher-equity model.",
+  "id": "professional_40_ny_advisory",
+  "products_file": "products.json",
+  "name": "Married, 40, New York, aggressive, advisory-program proposal",
+  "age": 40,
+  "retirement_age": 62,
+  "horizon_age": 92,
+  "annual_spending_real": 110000,
+  "inflation": 0.025,
+  "filing_status": "married_joint",
+  "state": "NY",
+  "state_tax_rate": 0.0685,
+  "annual_income": 260000,
+  "annual_401k_contribution": 24500,
+  "employer_match": 10000,
+  "social_security_fra_benefit": 52000,
+  "ss_claim_age": 67,
+  "db_pension": null,
+  "heir_tax_rate": 0.32,
+  "max_volatility": 0.16,
+  "min_success_probability": 0.8,
+  "max_commodity_weight": 0.1,
+  "max_gold_weight": 0.07,
+  "max_single_commodity_weight": 0.03,
+  "current_portfolio": [
+    {
+      "product_id": "EQ",
+      "value": 180000,
+      "cost_basis": 110000,
+      "account": "taxable"
+    },
+    {
+      "product_id": "BD",
+      "value": 60000,
+      "cost_basis": 60000,
+      "account": "taxable"
+    },
+    {
+      "product_id": "EQ",
+      "value": 320000,
+      "cost_basis": 320000,
+      "account": "trad_401k"
+    },
+    {
+      "product_id": "BD",
+      "value": 80000,
+      "cost_basis": 80000,
+      "account": "trad_401k"
+    },
+    {
+      "product_id": "EQ",
+      "value": 60000,
+      "cost_basis": 60000,
+      "account": "roth"
+    }
+  ],
+  "options": {
+    "risk_tolerance": "aggressive",
+    "liquidity_need_months": 6,
+    "withdrawal_rule": "variable_percentage",
+    "advisory_fee_ci": 0.0,
+    "advisory_fee_pi": 0.01,
+    "proposed_pi": {
+      "label": "Proposed: taxable account into 1% advisory model (EQ 85 / GLD 5 / CMD 5 / BD 5)",
+      "account_weights": {
+        "taxable": {
+          "EQ": 0.85,
+          "GLD": 0.05,
+          "CMD": 0.05,
+          "BD": 0.05
+        }
+      },
+      "policy": {}
+    },
+    "assumptions": [
+      "Married, 40, New York (6.85% effective state rate), $260k wages, maxing the 401(k).",
+      "Proposal moves only the taxable account into an advisory program charging 1% a year (options.advisory_fee_pi)."
+    ],
+    "model_irmaa": true
+  }
+}

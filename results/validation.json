@@ -1,0 +1,3039 @@
+{
+ "reference_couple": {
+  "verdict": "switch",
+  "recommended": "EQ 13 / MID 3 / DIV 5 / INTL 4 / EM 7 / WORLD 4 / LTT 5 / BD 9 / IGC 6 / MBS 31 / VAL 5 / MOM 4 / XUS 4 \u00b7 SS@70/62, lump sum, Roth\u219212%, WD Owl",
+  "model_vote": {
+   "rows": [
+    {
+     "model": "normal",
+     "gain": 0.31688226307996814,
+     "ce_rec": 144470.2355997344,
+     "ce_ci": 109706.26581441124,
+     "success_rec": 0.998,
+     "success_ci": 0.993,
+     "p10_rec": 1097832.3600485236,
+     "p10_ci": 600011.372280456,
+     "clears_hurdle": true
+    },
+    {
+     "model": "student_t",
+     "gain": 0.31834156629279753,
+     "ce_rec": 144761.48512826944,
+     "ce_ci": 109805.75051983046,
+     "success_rec": 0.997,
+     "success_ci": 0.992,
+     "p10_rec": 1077346.2775258229,
+     "p10_ci": 581625.2642738976,
+     "clears_hurdle": true
+    },
+    {
+     "model": "bootstrap",
+     "gain": 0.3675459219702426,
+     "ce_rec": 155844.71175310374,
+     "ce_ci": 113959.39927821662,
+     "success_rec": 1.0,
+     "success_ci": 1.0,
+     "p10_rec": 1497924.5066467237,
+     "p10_ci": 779277.9347447936,
+     "clears_hurdle": true
+    },
+    {
+     "model": "garch",
+     "gain": 0.3265291950927347,
+     "ce_rec": 147201.4754350373,
+     "ce_ci": 110967.38464527106,
+     "success_rec": 0.998,
+     "success_ci": 0.995,
+     "p10_rec": 1247240.2857252904,
+     "p10_ci": 648372.9730107583,
+     "clears_hurdle": true
+    },
+    {
+     "model": "heston",
+     "gain": 0.3659360477337932,
+     "ce_rec": 153439.18968163955,
+     "ce_ci": 112332.63075252206,
+     "success_rec": 0.999,
+     "success_ci": 0.996,
+     "p10_rec": 1315083.9181958777,
+     "p10_ci": 663423.3411380352,
+     "clears_hurdle": true
+    },
+    {
+     "model": "regime",
+     "gain": 0.29298450890724137,
+     "ce_rec": 138927.70906501487,
+     "ce_ci": 107447.31132349672,
+     "success_rec": 0.994,
+     "success_ci": 0.988,
+     "p10_rec": 975085.826777836,
+     "p10_ci": 505110.44987530867,
+     "clears_hurdle": true
+    },
+    {
+     "model": "merton",
+     "gain": 0.31329383392999555,
+     "ce_rec": 143758.56929334308,
+     "ce_ci": 109464.13177251395,
+     "success_rec": 0.998,
+     "success_ci": 0.987,
+     "p10_rec": 1095229.7004965,
+     "p10_ci": 567784.3435529234,
+     "clears_hurdle": true
+    },
+    {
+     "model": "t_copula",
+     "gain": 0.3336361765106062,
+     "ce_rec": 146814.37888346615,
+     "ce_ci": 110085.78011703222,
+     "success_rec": 0.998,
+     "success_ci": 0.997,
+     "p10_rec": 1122093.7174498504,
+     "p10_ci": 563307.2117686045,
+     "clears_hurdle": true
+    }
+   ],
+   "share_clearing_hurdle": 1.0,
+   "required_share": 0.8,
+   "hurdle": 0.02,
+   "robust": true,
+   "n_paths": 1000
+  },
+  "sensitivity": {
+   "base_gain": 0.31688226307996814,
+   "rows": [
+    {
+     "input": "Expected returns",
+     "step": "\u00b11% a year on every fund",
+     "low": 0.2822800566497683,
+     "high": 0.3456065472279126
+    },
+    {
+     "input": "Spending",
+     "step": "\u00b110%",
+     "low": 0.33303230047380694,
+     "high": 0.34965384825448553
+    },
+    {
+     "input": "Inflation",
+     "step": "\u00b11% a year",
+     "low": 0.3397993990522865,
+     "high": 0.2885975527714557
+    },
+    {
+     "input": "State tax",
+     "step": "\u00b12%",
+     "low": 0.3347036126542682,
+     "high": 0.340883229528981
+    },
+    {
+     "input": "Advisory fee",
+     "step": "\u00b10.25% a year",
+     "low": 0.31688226307996814,
+     "high": 0.3088839277077282
+    },
+    {
+     "input": "Planning horizon",
+     "step": "\u00b15 years",
+     "low": 0.30948314995199167,
+     "high": 0.3180708476143974
+    }
+   ],
+   "flips_verdict": [],
+   "n_paths": 1000
+  },
+  "convergence": {
+   "rows": [
+    {
+     "n_paths": 500,
+     "success": 0.998,
+     "success_se": 0.001997998998998749,
+     "median_wealth": 3487181.2502455954,
+     "p10_wealth": 1045539.6857771856,
+     "mean_wealth_se": 259831.28091769028
+    },
+    {
+     "n_paths": 1000,
+     "success": 0.998,
+     "success_se": 0.0014127986409959495,
+     "median_wealth": 3646525.417315268,
+     "p10_wealth": 1097832.3600485236,
+     "mean_wealth_se": 172741.81503079043,
+     "median_change_vs_previous": 0.04569426010146449,
+     "p10_change_vs_previous": 0.050015006587212474
+    },
+    {
+     "n_paths": 2000,
+     "success": 0.997,
+     "success_se": 0.0012229063741758816,
+     "median_wealth": 3597593.249887738,
+     "p10_wealth": 1145311.9320739033,
+     "mean_wealth_se": 114830.15924833574,
+     "median_change_vs_previous": -0.013418847211424612,
+     "p10_change_vs_previous": 0.04324847194637349
+    },
+    {
+     "n_paths": 4000,
+     "success": 0.997,
+     "success_se": 0.0008647253899360193,
+     "median_wealth": 3602307.7325715516,
+     "p10_wealth": 1117290.1246442269,
+     "mean_wealth_se": 82004.07054204363,
+     "median_change_vs_previous": 0.0013104546168360987,
+     "p10_change_vs_previous": -0.024466528851170843
+    }
+   ],
+   "converged_within_0_5pct": true
+  },
+  "stress_replays": [
+   {
+    "window": "2000-02 dot-com crash",
+    "start_age": 60,
+    "years": 3,
+    "no_history": [
+     "CASH",
+     "EQ",
+     "MID",
+     "SML",
+     "DIV",
+     "INTL",
+     "EM",
+     "WORLD",
+     "REIT",
+     "SHORT",
+     "ITT",
+     "LTT",
+     "TIPS",
+     "BD",
+     "IGC",
+     "MBS",
+     "HY",
+     "LOAN",
+     "EMB",
+     "MUNI",
+     "BAL",
+     "TDF",
+     "GLD",
+     "CMD",
+     "OIL",
+     "VA",
+     "BND",
+     "SCHB",
+     "BTC",
+     "ETH",
+     "SILVER",
+     "COPPER",
+     "AGRI",
+     "BCOM",
+     "INFRA",
+     "MLP",
+     "INTLREIT",
+     "LPE",
+     "BDC",
+     "MFUT",
+     "MARB",
+     "COVCALL",
+     "VAGLWB",
+     "VALOW",
+     "FIA7",
+     "RILA10",
+     "VALEG",
+     "EUR",
+     "CHN",
+     "ASXJ",
+     "VAL",
+     "MOM",
+     "QLT",
+     "MVOL",
+     "XLRE",
+     "XLC",
+     "GROW",
+     "EQWT",
+     "ESG",
+     "ISC",
+     "XUS",
+     "IDIV",
+     "INTLBD",
+     "WGOV",
+     "LCORP",
+     "LGOVCR",
+     "EMLOC",
+     "EMCORP",
+     "HYMUNI",
+     "ULTRA",
+     "PREF",
+     "CONV",
+     "STTIPS",
+     "STMUNI",
+     "GFACX",
+     "BFACX",
+     "MDIDX"
+    ],
+    "recommended": {
+     "success": 0.988,
+     "median_wealth_eval": 2519720.966629236,
+     "median_drawdown": -0.2874020702677455
+    },
+    "current": {
+     "success": 0.973,
+     "median_wealth_eval": 1251209.1825336963,
+     "median_drawdown": -0.33256793948149016
+    },
+    "within_target": true
+   },
+   {
+    "window": "2000-02 dot-com crash",
+    "start_age": 70,
+    "years": 3,
+    "no_history": [
+     "CASH",
+     "EQ",
+     "MID",
+     "SML",
+     "DIV",
+     "INTL",
+     "EM",
+     "WORLD",
+     "REIT",
+     "SHORT",
+     "ITT",
+     "LTT",
+     "TIPS",
+     "BD",
+     "IGC",
+     "MBS",
+     "HY",
+     "LOAN",
+     "EMB",
+     "MUNI",
+     "BAL",
+     "TDF",
+     "GLD",
+     "CMD",
+     "OIL",
+     "VA",
+     "BND",
+     "SCHB",
+     "BTC",
+     "ETH",
+     "SILVER",
+     "COPPER",
+     "AGRI",
+     "BCOM",
+     "INFRA",
+     "MLP",
+     "INTLREIT",
+     "LPE",
+     "BDC",
+     "MFUT",
+     "MARB",
+     "COVCALL",
+     "VAGLWB",
+     "VALOW",
+     "FIA7",
+     "RILA10",
+     "VALEG",
+     "EUR",
+     "CHN",
+     "ASXJ",
+     "VAL",
+     "MOM",
+     "QLT",
+     "MVOL",
+     "XLRE",
+     "XLC",
+     "GROW",
+     "EQWT",
+     "ESG",
+     "ISC",
+     "XUS",
+     "IDIV",
+     "INTLBD",
+     "WGOV",
+     "LCORP",
+     "LGOVCR",
+     "EMLOC",
+     "EMCORP",
+     "HYMUNI",
+     "ULTRA",
+     "PREF",
+     "CONV",
+     "STTIPS",
+     "STMUNI",
+     "GFACX",
+     "BFACX",
+     "MDIDX"
+    ],
+    "recommended": {
+     "success": 0.986,
+     "median_wealth_eval": 2246799.9700220134,
+     "median_drawdown": -0.2947268712495846
+    },
+    "current": {
+     "success": 0.982,
+     "median_wealth_eval": 1422467.2492421316,
+     "median_drawdown": -0.2150213568032452
+    },
+    "within_target": true
+   },
+   {
+    "window": "2008-09 financial crisis",
+    "start_age": 60,
+    "years": 2,
+    "no_history": [
+     "DIV",
+     "WORLD",
+     "LOAN",
+     "BAL",
+     "CMD",
+     "SCHB",
+     "BTC",
+     "ETH",
+     "COPPER",
+     "MLP",
+     "INTLREIT",
+     "BDC",
+     "MFUT",
+     "MARB",
+     "COVCALL",
+     "FIA7",
+     "RILA10",
+     "ASXJ",
+     "MOM",
+     "QLT",
+     "MVOL",
+     "XLRE",
+     "XLC",
+     "ESG",
+     "LCORP",
+     "EMLOC",
+     "EMCORP",
+     "HYMUNI",
+     "CONV",
+     "STTIPS",
+     "STMUNI"
+    ],
+    "recommended": {
+     "success": 0.995,
+     "median_wealth_eval": 3010667.065549326,
+     "median_drawdown": -0.14855815340264167
+    },
+    "current": {
+     "success": 0.987,
+     "median_wealth_eval": 1591880.0421080084,
+     "median_drawdown": -0.18663615539861633
+    },
+    "within_target": true
+   },
+   {
+    "window": "2008-09 financial crisis",
+    "start_age": 70,
+    "years": 2,
+    "no_history": [
+     "DIV",
+     "WORLD",
+     "LOAN",
+     "BAL",
+     "CMD",
+     "SCHB",
+     "BTC",
+     "ETH",
+     "COPPER",
+     "MLP",
+     "INTLREIT",
+     "BDC",
+     "MFUT",
+     "MARB",
+     "COVCALL",
+     "FIA7",
+     "RILA10",
+     "ASXJ",
+     "MOM",
+     "QLT",
+     "MVOL",
+     "XLRE",
+     "XLC",
+     "ESG",
+     "LCORP",
+     "EMLOC",
+     "EMCORP",
+     "HYMUNI",
+     "CONV",
+     "STTIPS",
+     "STMUNI"
+    ],
+    "recommended": {
+     "success": 0.987,
+     "median_wealth_eval": 2700690.072605941,
+     "median_drawdown": -0.18744339250206798
+    },
+    "current": {
+     "success": 0.985,
+     "median_wealth_eval": 1745804.0667382735,
+     "median_drawdown": -0.07632118074681554
+    },
+    "within_target": true
+   },
+   {
+    "window": "2020 pandemic",
+    "start_age": 60,
+    "years": 1,
+    "no_history": [
+     "COVCALL",
+     "FIA7",
+     "RILA10"
+    ],
+    "recommended": {
+     "success": 0.998,
+     "median_wealth_eval": 3794789.6981700137,
+     "median_drawdown": 0.022755808489848928
+    },
+    "current": {
+     "success": 0.995,
+     "median_wealth_eval": 2194840.75133688,
+     "median_drawdown": 0.037288958424358754
+    },
+    "within_target": true
+   },
+   {
+    "window": "2020 pandemic",
+    "start_age": 70,
+    "years": 1,
+    "no_history": [
+     "COVCALL",
+     "FIA7",
+     "RILA10"
+    ],
+    "recommended": {
+     "success": 0.997,
+     "median_wealth_eval": 3867112.5581940105,
+     "median_drawdown": 0.07787125474356238
+    },
+    "current": {
+     "success": 0.992,
+     "median_wealth_eval": 2138093.1628504796,
+     "median_drawdown": 0.09361805867241024
+    },
+    "within_target": true
+   },
+   {
+    "window": "2022 rates and inflation",
+    "start_age": 60,
+    "years": 1,
+    "no_history": [
+     "FIA7",
+     "RILA10"
+    ],
+    "recommended": {
+     "success": 0.985,
+     "median_wealth_eval": 2745010.2241895464,
+     "median_drawdown": -0.2130536443980114
+    },
+    "current": {
+     "success": 0.971,
+     "median_wealth_eval": 1393775.5137577485,
+     "median_drawdown": -0.22189905595136794
+    },
+    "within_target": true
+   },
+   {
+    "window": "2022 rates and inflation",
+    "start_age": 70,
+    "years": 1,
+    "no_history": [
+     "FIA7",
+     "RILA10"
+    ],
+    "recommended": {
+     "success": 0.993,
+     "median_wealth_eval": 2955425.1777904155,
+     "median_drawdown": -0.17431012247141725
+    },
+    "current": {
+     "success": 0.984,
+     "median_wealth_eval": 1572626.2914650696,
+     "median_drawdown": -0.178365591030559
+    },
+    "within_target": true
+   }
+  ],
+  "reconcile_year1": {
+   "hand": {
+    "deferral_total": 38500,
+    "roth_catch_up": 0.0,
+    "employer_match": 6000,
+    "rmd": 0.0,
+    "fund_fees_year1": 2415.0
+   },
+   "engine": {
+    "deferral_total": 38500.0,
+    "rmd": 0.0
+   },
+   "match": {
+    "deferral_total": true,
+    "rmd": true
+   },
+   "tolerance_usd": 1.0,
+   "all_match": true
+  },
+  "confirmation": {
+   "seed": 7961,
+   "n_paths": 2000,
+   "plans": 7,
+   "winner": "EQ 13 / MID 3 / DIV 5 / INTL 4 / EM 7 / WORLD 4 / LTT 5 / BD 9 / IGC 6 / MBS 31 / VAL 5 / MOM 4 / XUS 4 \u00b7 SS@70/62, lump sum, Roth\u219212%, WD Owl",
+   "winner_p10_in_sample": 1145312.0,
+   "winner_p10": 1119339.6125,
+   "ci_p10": 591340.0750000001,
+   "winner_ce": 143660.71929529193,
+   "ci_ce": 109490.32587743182,
+   "winner_rank_among_tied": 1,
+   "n_tied": 6,
+   "n_tied_total": 6,
+   "confirmed": true,
+   "ce_gain": 34170.393417860105,
+   "text": "On 2,000 independent futures the winner keeps its lead over the current portfolio (bad-case wealth $1,119,340 vs $591,340; risk-adjusted spending +$34,170/yr). Re-scored with 5 of the 5 plans statistically tied with it, it ranks 1 of 6 on risk-adjusted spending: tied plans are interchangeable. Its bad-case wealth moved from $1,145,312 to $1,119,340 (-2%): part of a plan's lead on the futures it was picked on is luck.",
+   "winner_id": "c216"
+  },
+  "sharpe_difference": {
+   "sharpe_recommended": 0.7610541660061597,
+   "sharpe_current": 0.91599389266129,
+   "difference": -0.15493972665513034,
+   "ci90": [
+    -0.2735031857601174,
+    -0.03319973841368533
+   ],
+   "p_value": 0.028,
+   "significant_at_10pct": true,
+   "months": 163
+  },
+  "backtest_error": null
+ },
+ "preretiree_55_fl_annuity": {
+  "verdict": "switch",
+  "recommended": "EQ 18 / MID 3 / DIV 4 / INTL 5 / EM 8 / WORLD 4 / LTT 4 / BD 4 / IGC 9 / MBS 28 / VAL 5 / MOM 4 / XUS 4 \u00b7 SS@67, lump sum, Roth\u219212%",
+  "model_vote": {
+   "rows": [
+    {
+     "model": "normal",
+     "gain": 0.16690114957483604,
+     "ce_rec": 90258.47173813694,
+     "ce_ci": 77348.85835961589,
+     "success_rec": 1.0,
+     "success_ci": 1.0,
+     "p10_rec": 201050.4066473423,
+     "p10_ci": 80729.82760470561,
+     "clears_hurdle": true
+    },
+    {
+     "model": "student_t",
+     "gain": 0.1668693925496756,
+     "ce_rec": 90301.65198099655,
+     "ce_ci": 77387.96866004201,
+     "success_rec": 1.0,
+     "success_ci": 1.0,
+     "p10_rec": 198466.172557096,
+     "p10_ci": 79343.21967916118,
+     "clears_hurdle": true
+    },
+    {
+     "model": "bootstrap",
+     "gain": 0.1759972197971087,
+     "ce_rec": 91707.99377665562,
+     "ce_ci": 77983.17226674884,
+     "success_rec": 1.0,
+     "success_ci": 1.0,
+     "p10_rec": 241903.79812399612,
+     "p10_ci": 104700.5198093335,
+     "clears_hurdle": true
+    },
+    {
+     "model": "garch",
+     "gain": 0.16821041356149902,
+     "ce_rec": 90613.35324946191,
+     "ce_ci": 77565.95232977837,
+     "success_rec": 1.0,
+     "success_ci": 1.0,
+     "p10_rec": 207908.1981033656,
+     "p10_ci": 81958.81853722828,
+     "clears_hurdle": true
+    },
+    {
+     "model": "heston",
+     "gain": 0.17931685107130924,
+     "ce_rec": 92475.62388490075,
+     "ce_ci": 78414.57009699683,
+     "success_rec": 1.0,
+     "success_ci": 1.0,
+     "p10_rec": 218626.8406404722,
+     "p10_ci": 85506.97328540846,
+     "clears_hurdle": true
+    },
+    {
+     "model": "regime",
+     "gain": 0.16115921759071128,
+     "ce_rec": 89377.283293169,
+     "ce_ci": 76972.46160489334,
+     "success_rec": 1.0,
+     "success_ci": 1.0,
+     "p10_rec": 188118.79892624836,
+     "p10_ci": 73766.04184832606,
+     "clears_hurdle": true
+    },
+    {
+     "model": "merton",
+     "gain": 0.1617443980131017,
+     "ce_rec": 89400.09664248022,
+     "ce_ci": 76953.32707898454,
+     "success_rec": 1.0,
+     "success_ci": 1.0,
+     "p10_rec": 194302.10855757954,
+     "p10_ci": 76603.7197892632,
+     "clears_hurdle": true
+    },
+    {
+     "model": "t_copula",
+     "gain": 0.16692432327244155,
+     "ce_rec": 90001.68901920234,
+     "ce_ci": 77127.27142991402,
+     "success_rec": 1.0,
+     "success_ci": 1.0,
+     "p10_rec": 201757.0980476377,
+     "p10_ci": 78446.52159929543,
+     "clears_hurdle": true
+    }
+   ],
+   "share_clearing_hurdle": 1.0,
+   "required_share": 0.8,
+   "hurdle": 0.02,
+   "robust": true,
+   "n_paths": 1000
+  },
+  "sensitivity": {
+   "base_gain": 0.16690114957483604,
+   "rows": [
+    {
+     "input": "Expected returns",
+     "step": "\u00b11% a year on every fund",
+     "low": 0.13803164782139365,
+     "high": 0.19557282704468526
+    },
+    {
+     "input": "Inflation",
+     "step": "\u00b11% a year",
+     "low": 0.19012041713226302,
+     "high": 0.14561917236869304
+    },
+    {
+     "input": "Advisory fee",
+     "step": "\u00b10.25% a year",
+     "low": 0.16690114957483604,
+     "high": 0.15972269487912216
+    },
+    {
+     "input": "Planning horizon",
+     "step": "\u00b15 years",
+     "low": 0.1630216921899985,
+     "high": 0.16731093197794777
+    },
+    {
+     "input": "Spending",
+     "step": "\u00b110%",
+     "low": 0.16690114957483604,
+     "high": 0.16690114957483604
+    },
+    {
+     "input": "State tax",
+     "step": "\u00b12%",
+     "low": 0.16690114957483604,
+     "high": 0.16690114957483604
+    }
+   ],
+   "flips_verdict": [],
+   "n_paths": 1000
+  },
+  "convergence": {
+   "rows": [
+    {
+     "n_paths": 500,
+     "success": 1.0,
+     "success_se": 0.0,
+     "median_wealth": 405174.9791849011,
+     "p10_wealth": 196855.54393909493,
+     "mean_wealth_se": 11560.391447063334
+    },
+    {
+     "n_paths": 1000,
+     "success": 1.0,
+     "success_se": 0.0,
+     "median_wealth": 405174.9791849011,
+     "p10_wealth": 201050.4066473423,
+     "mean_wealth_se": 7927.99119754365,
+     "median_change_vs_previous": 0.0,
+     "p10_change_vs_previous": 0.021309345037014538
+    },
+    {
+     "n_paths": 2000,
+     "success": 1.0,
+     "success_se": 0.0,
+     "median_wealth": 404640.7580224221,
+     "p10_wealth": 205949.51991383499,
+     "mean_wealth_se": 5425.593841986703,
+     "median_change_vs_previous": -0.0013184949464395412,
+     "p10_change_vs_previous": 0.024367586955872822
+    },
+    {
+     "n_paths": 4000,
+     "success": 1.0,
+     "success_se": 0.0,
+     "median_wealth": 404790.8977258995,
+     "p10_wealth": 201132.86494361275,
+     "mean_wealth_se": 4011.840269644868,
+     "median_change_vs_previous": 0.0003710444400391033,
+     "p10_change_vs_previous": -0.023387551338975854
+    }
+   ],
+   "converged_within_0_5pct": true
+  },
+  "stress_replays": [
+   {
+    "window": "2000-02 dot-com crash",
+    "start_age": 63,
+    "years": 3,
+    "no_history": [
+     "CASH",
+     "EQ",
+     "MID",
+     "SML",
+     "DIV",
+     "INTL",
+     "EM",
+     "WORLD",
+     "REIT",
+     "SHORT",
+     "ITT",
+     "LTT",
+     "TIPS",
+     "BD",
+     "IGC",
+     "MBS",
+     "HY",
+     "LOAN",
+     "EMB",
+     "MUNI",
+     "BAL",
+     "TDF",
+     "GLD",
+     "CMD",
+     "OIL",
+     "VA",
+     "BND",
+     "SCHB",
+     "BTC",
+     "ETH",
+     "SILVER",
+     "COPPER",
+     "AGRI",
+     "BCOM",
+     "INFRA",
+     "MLP",
+     "INTLREIT",
+     "LPE",
+     "BDC",
+     "MFUT",
+     "MARB",
+     "COVCALL",
+     "VAGLWB",
+     "VALOW",
+     "FIA7",
+     "RILA10",
+     "VALEG",
+     "EUR",
+     "CHN",
+     "ASXJ",
+     "VAL",
+     "MOM",
+     "QLT",
+     "MVOL",
+     "XLRE",
+     "XLC",
+     "GROW",
+     "EQWT",
+     "ESG",
+     "ISC",
+     "XUS",
+     "IDIV",
+     "INTLBD",
+     "WGOV",
+     "LCORP",
+     "LGOVCR",
+     "EMLOC",
+     "EMCORP",
+     "HYMUNI",
+     "ULTRA",
+     "PREF",
+     "CONV",
+     "STTIPS",
+     "STMUNI",
+     "GFACX",
+     "BFACX",
+     "MDIDX"
+    ],
+    "recommended": {
+     "success": 1.0,
+     "median_wealth_eval": 309281.26027731906,
+     "median_drawdown": -0.2456691792399625
+    },
+    "current": {
+     "success": 0.999,
+     "median_wealth_eval": 127415.43339282752,
+     "median_drawdown": -0.3777987647959995
+    },
+    "within_target": true
+   },
+   {
+    "window": "2000-02 dot-com crash",
+    "start_age": 70,
+    "years": 3,
+    "no_history": [
+     "CASH",
+     "EQ",
+     "MID",
+     "SML",
+     "DIV",
+     "INTL",
+     "EM",
+     "WORLD",
+     "REIT",
+     "SHORT",
+     "ITT",
+     "LTT",
+     "TIPS",
+     "BD",
+     "IGC",
+     "MBS",
+     "HY",
+     "LOAN",
+     "EMB",
+     "MUNI",
+     "BAL",
+     "TDF",
+     "GLD",
+     "CMD",
+     "OIL",
+     "VA",
+     "BND",
+     "SCHB",
+     "BTC",
+     "ETH",
+     "SILVER",
+     "COPPER",
+     "AGRI",
+     "BCOM",
+     "INFRA",
+     "MLP",
+     "INTLREIT",
+     "LPE",
+     "BDC",
+     "MFUT",
+     "MARB",
+     "COVCALL",
+     "VAGLWB",
+     "VALOW",
+     "FIA7",
+     "RILA10",
+     "VALEG",
+     "EUR",
+     "CHN",
+     "ASXJ",
+     "VAL",
+     "MOM",
+     "QLT",
+     "MVOL",
+     "XLRE",
+     "XLC",
+     "GROW",
+     "EQWT",
+     "ESG",
+     "ISC",
+     "XUS",
+     "IDIV",
+     "INTLBD",
+     "WGOV",
+     "LCORP",
+     "LGOVCR",
+     "EMLOC",
+     "EMCORP",
+     "HYMUNI",
+     "ULTRA",
+     "PREF",
+     "CONV",
+     "STTIPS",
+     "STMUNI",
+     "GFACX",
+     "BFACX",
+     "MDIDX"
+    ],
+    "recommended": {
+     "success": 1.0,
+     "median_wealth_eval": 296190.97976518644,
+     "median_drawdown": -0.3738237364445909
+    },
+    "current": {
+     "success": 0.999,
+     "median_wealth_eval": 122896.95157098395,
+     "median_drawdown": -0.4438863623844358
+    },
+    "within_target": true
+   },
+   {
+    "window": "2008-09 financial crisis",
+    "start_age": 63,
+    "years": 2,
+    "no_history": [
+     "DIV",
+     "WORLD",
+     "LOAN",
+     "BAL",
+     "CMD",
+     "SCHB",
+     "BTC",
+     "ETH",
+     "COPPER",
+     "MLP",
+     "INTLREIT",
+     "BDC",
+     "MFUT",
+     "MARB",
+     "COVCALL",
+     "FIA7",
+     "RILA10",
+     "ASXJ",
+     "MOM",
+     "QLT",
+     "MVOL",
+     "XLRE",
+     "XLC",
+     "ESG",
+     "LCORP",
+     "EMLOC",
+     "EMCORP",
+     "HYMUNI",
+     "CONV",
+     "STTIPS",
+     "STMUNI"
+    ],
+    "recommended": {
+     "success": 1.0,
+     "median_wealth_eval": 376130.9285585659,
+     "median_drawdown": -0.16466193910154836
+    },
+    "current": {
+     "success": 0.999,
+     "median_wealth_eval": 162611.3902175089,
+     "median_drawdown": -0.20908187176888554
+    },
+    "within_target": true
+   },
+   {
+    "window": "2008-09 financial crisis",
+    "start_age": 70,
+    "years": 2,
+    "no_history": [
+     "DIV",
+     "WORLD",
+     "LOAN",
+     "BAL",
+     "CMD",
+     "SCHB",
+     "BTC",
+     "ETH",
+     "COPPER",
+     "MLP",
+     "INTLREIT",
+     "BDC",
+     "MFUT",
+     "MARB",
+     "COVCALL",
+     "FIA7",
+     "RILA10",
+     "ASXJ",
+     "MOM",
+     "QLT",
+     "MVOL",
+     "XLRE",
+     "XLC",
+     "ESG",
+     "LCORP",
+     "EMLOC",
+     "EMCORP",
+     "HYMUNI",
+     "CONV",
+     "STTIPS",
+     "STMUNI"
+    ],
+    "recommended": {
+     "success": 1.0,
+     "median_wealth_eval": 373306.65358963306,
+     "median_drawdown": -0.1857155647246071
+    },
+    "current": {
+     "success": 0.999,
+     "median_wealth_eval": 161713.89904465654,
+     "median_drawdown": -0.24357311702249573
+    },
+    "within_target": true
+   },
+   {
+    "window": "2020 pandemic",
+    "start_age": 63,
+    "years": 1,
+    "no_history": [
+     "COVCALL",
+     "FIA7",
+     "RILA10"
+    ],
+    "recommended": {
+     "success": 1.0,
+     "median_wealth_eval": 421092.47538211104,
+     "median_drawdown": 0.011180148736900097
+    },
+    "current": {
+     "success": 1.0,
+     "median_wealth_eval": 205350.73858644217,
+     "median_drawdown": 0.029276521779940223
+    },
+    "within_target": true
+   },
+   {
+    "window": "2020 pandemic",
+    "start_age": 70,
+    "years": 1,
+    "no_history": [
+     "COVCALL",
+     "FIA7",
+     "RILA10"
+    ],
+    "recommended": {
+     "success": 1.0,
+     "median_wealth_eval": 426389.3316748311,
+     "median_drawdown": -0.012891964544438028
+    },
+    "current": {
+     "success": 0.999,
+     "median_wealth_eval": 204645.52483564022,
+     "median_drawdown": 0.002128766942300575
+    },
+    "within_target": true
+   },
+   {
+    "window": "2022 rates and inflation",
+    "start_age": 63,
+    "years": 1,
+    "no_history": [
+     "FIA7",
+     "RILA10"
+    ],
+    "recommended": {
+     "success": 1.0,
+     "median_wealth_eval": 354569.0057202971,
+     "median_drawdown": -0.2286255987059278
+    },
+    "current": {
+     "success": 0.999,
+     "median_wealth_eval": 149616.88959173666,
+     "median_drawdown": -0.23400044607237608
+    },
+    "within_target": true
+   },
+   {
+    "window": "2022 rates and inflation",
+    "start_age": 70,
+    "years": 1,
+    "no_history": [
+     "FIA7",
+     "RILA10"
+    ],
+    "recommended": {
+     "success": 1.0,
+     "median_wealth_eval": 329477.6190763059,
+     "median_drawdown": -0.2423068945455727
+    },
+    "current": {
+     "success": 0.999,
+     "median_wealth_eval": 146063.1158268403,
+     "median_drawdown": -0.25281459191332617
+    },
+    "within_target": true
+   }
+  ],
+  "reconcile_year1": {
+   "hand": {
+    "deferral_total": 35000,
+    "roth_catch_up": 0.0,
+    "employer_match": 4000,
+    "rmd": 0.0,
+    "fund_fees_year1": 3405.0
+   },
+   "engine": {
+    "deferral_total": 35000.0,
+    "rmd": 0.0
+   },
+   "match": {
+    "deferral_total": true,
+    "rmd": true
+   },
+   "tolerance_usd": 1.0,
+   "all_match": true
+  },
+  "confirmation": {
+   "seed": 7961,
+   "n_paths": 2000,
+   "plans": 2,
+   "winner": "EQ 18 / MID 3 / DIV 4 / INTL 5 / EM 8 / WORLD 4 / LTT 4 / BD 4 / IGC 9 / MBS 28 / VAL 5 / MOM 4 / XUS 4 \u00b7 SS@67, lump sum, Roth\u219212%",
+   "winner_p10_in_sample": 205949.515625,
+   "winner_p10": 193960.9890625,
+   "ci_p10": 77248.4015625,
+   "winner_ce": 90218.49257615035,
+   "ci_ce": 77461.44579738713,
+   "winner_rank_among_tied": 1,
+   "n_tied": 1,
+   "n_tied_total": 1,
+   "confirmed": true,
+   "ce_gain": 12757.046778763222,
+   "text": "On 2,000 independent futures the winner keeps its lead over the current portfolio (bad-case wealth $193,961 vs $77,248; risk-adjusted spending +$12,757/yr). Its bad-case wealth moved from $205,950 to $193,961 (-6%): part of a plan's lead on the futures it was picked on is luck.",
+   "winner_id": "c564"
+  },
+  "sharpe_difference": {
+   "sharpe_recommended": 0.7059619581309485,
+   "sharpe_current": 0.8166285741097629,
+   "difference": -0.11066661597881433,
+   "ci90": [
+    -0.21778799488525596,
+    0.009264632874141449
+   ],
+   "p_value": 0.09,
+   "significant_at_10pct": true,
+   "months": 144
+  },
+  "backtest_error": null
+ },
+ "professional_40_ny_advisory": {
+  "verdict": "switch",
+  "recommended": "EQ 27 / MID 5 / DIV 3 / INTL 10 / EM 14 / WORLD 4 / IGC 6 / MBS 11 / VAL 5 / MOM 5 / XLK 4 / XUS 5 \u00b7 SS@67, Roth\u219224%",
+  "model_vote": {
+   "rows": [
+    {
+     "model": "normal",
+     "gain": 0.06905254137260797,
+     "ce_rec": 165803.5518383654,
+     "ce_ci": 155093.92234873906,
+     "success_rec": 0.9,
+     "success_ci": 0.813,
+     "p10_rec": 39899.40084724326,
+     "p10_ci": 22847.343820249927,
+     "clears_hurdle": true
+    },
+    {
+     "model": "student_t",
+     "gain": 0.07196227501205121,
+     "ce_rec": 166439.68158910066,
+     "ce_ci": 155266.361017443,
+     "success_rec": 0.881,
+     "success_ci": 0.8009999999999999,
+     "p10_rec": 31086.953243994023,
+     "p10_ci": 19236.978064842016,
+     "clears_hurdle": true
+    },
+    {
+     "model": "bootstrap",
+     "gain": 0.07105721109504648,
+     "ce_rec": 164717.70005559424,
+     "ce_ci": 153789.82406288758,
+     "success_rec": 0.964,
+     "success_ci": 0.874,
+     "p10_rec": 71105.57856542064,
+     "p10_ci": 35765.5497964291,
+     "clears_hurdle": true
+    },
+    {
+     "model": "garch",
+     "gain": 0.07725387159115549,
+     "ce_rec": 166522.36487293104,
+     "ce_ci": 154580.4283134945,
+     "success_rec": 0.914,
+     "success_ci": 0.832,
+     "p10_rec": 47315.00222570199,
+     "p10_ci": 24533.3910741867,
+     "clears_hurdle": true
+    },
+    {
+     "model": "heston",
+     "gain": 0.11369605903551516,
+     "ce_rec": 172243.55336509363,
+     "ce_ci": 154659.39020585228,
+     "success_rec": 0.898,
+     "success_ci": 0.798,
+     "p10_rec": 40753.179957684515,
+     "p10_ci": 17433.025375188434,
+     "clears_hurdle": true
+    },
+    {
+     "model": "regime",
+     "gain": 0.06408309010081736,
+     "ce_rec": 161716.124935914,
+     "ce_ci": 151976.97100946514,
+     "success_rec": 0.869,
+     "success_ci": 0.8,
+     "p10_rec": 30627.886340952096,
+     "p10_ci": 17513.052431911154,
+     "clears_hurdle": true
+    },
+    {
+     "model": "merton",
+     "gain": 0.06744754243199935,
+     "ce_rec": 164192.6629781814,
+     "ce_ci": 153818.01582876485,
+     "success_rec": 0.898,
+     "success_ci": 0.8200000000000001,
+     "p10_rec": 40125.51938901649,
+     "p10_ci": 23476.669552212512,
+     "clears_hurdle": true
+    },
+    {
+     "model": "t_copula",
+     "gain": 0.06978406417484906,
+     "ce_rec": 166294.90425116915,
+     "ce_ci": 155447.16903166485,
+     "success_rec": 0.91,
+     "success_ci": 0.829,
+     "p10_rec": 46288.37838707279,
+     "p10_ci": 25504.695336911267,
+     "clears_hurdle": true
+    }
+   ],
+   "share_clearing_hurdle": 1.0,
+   "required_share": 0.8,
+   "hurdle": 0.02,
+   "robust": true,
+   "n_paths": 1000
+  },
+  "sensitivity": {
+   "base_gain": 0.06905254137260797,
+   "rows": [
+    {
+     "input": "Advisory fee",
+     "step": "\u00b10.25% a year",
+     "low": 0.12255544376096572,
+     "high": 0.019271514590495142
+    },
+    {
+     "input": "Expected returns",
+     "step": "\u00b11% a year on every fund",
+     "low": 0.05153572893116376,
+     "high": 0.0906343962844911
+    },
+    {
+     "input": "Inflation",
+     "step": "\u00b11% a year",
+     "low": 0.08754207530512215,
+     "high": 0.05298939691625382
+    },
+    {
+     "input": "Planning horizon",
+     "step": "\u00b15 years",
+     "low": 0.05608305247506218,
+     "high": 0.08460023053772536
+    },
+    {
+     "input": "State tax",
+     "step": "\u00b12%",
+     "low": 0.0690469844352215,
+     "high": 0.06887919324544667
+    },
+    {
+     "input": "Spending",
+     "step": "\u00b110%",
+     "low": 0.06905254137260797,
+     "high": 0.06905254137260797
+    }
+   ],
+   "flips_verdict": [],
+   "n_paths": 1000
+  },
+  "convergence": {
+   "rows": [
+    {
+     "n_paths": 500,
+     "success": 0.908,
+     "success_se": 0.012925633446759966,
+     "median_wealth": 227498.85024238814,
+     "p10_wealth": 42656.819628558136,
+     "mean_wealth_se": 27410.273302677826
+    },
+    {
+     "n_paths": 1000,
+     "success": 0.9,
+     "success_se": 0.009486832980505136,
+     "median_wealth": 225914.47903742612,
+     "p10_wealth": 39899.40084724326,
+     "mean_wealth_se": 16762.013444474902,
+     "median_change_vs_previous": -0.006964304229555296,
+     "p10_change_vs_previous": -0.0646419213932401
+    },
+    {
+     "n_paths": 2000,
+     "success": 0.9005,
+     "success_se": 0.006693270874542581,
+     "median_wealth": 220338.32156087089,
+     "p10_wealth": 40282.7564559558,
+     "mean_wealth_se": 13419.473318365175,
+     "median_change_vs_previous": -0.02468260334757677,
+     "p10_change_vs_previous": 0.009608054270795474
+    },
+    {
+     "n_paths": 4000,
+     "success": 0.89825,
+     "success_se": 0.004780087276922881,
+     "median_wealth": 222709.10056442415,
+     "p10_wealth": 39332.287123014496,
+     "mean_wealth_se": 9029.669975264516,
+     "median_change_vs_previous": 0.01075972162608263,
+     "p10_change_vs_previous": -0.023594942763674243
+    }
+   ],
+   "converged_within_0_5pct": false
+  },
+  "stress_replays": [
+   {
+    "window": "2000-02 dot-com crash",
+    "start_age": 62,
+    "years": 3,
+    "no_history": [
+     "CASH",
+     "EQ",
+     "MID",
+     "SML",
+     "DIV",
+     "INTL",
+     "EM",
+     "WORLD",
+     "REIT",
+     "SHORT",
+     "ITT",
+     "LTT",
+     "TIPS",
+     "BD",
+     "IGC",
+     "MBS",
+     "HY",
+     "LOAN",
+     "EMB",
+     "MUNI",
+     "BAL",
+     "TDF",
+     "GLD",
+     "CMD",
+     "OIL",
+     "VA",
+     "BND",
+     "SCHB",
+     "BTC",
+     "ETH",
+     "SILVER",
+     "COPPER",
+     "AGRI",
+     "BCOM",
+     "INFRA",
+     "MLP",
+     "INTLREIT",
+     "LPE",
+     "BDC",
+     "MFUT",
+     "MARB",
+     "COVCALL",
+     "VAGLWB",
+     "VALOW",
+     "FIA7",
+     "RILA10",
+     "VALEG",
+     "EUR",
+     "CHN",
+     "ASXJ",
+     "VAL",
+     "MOM",
+     "QLT",
+     "MVOL",
+     "XLRE",
+     "XLC",
+     "GROW",
+     "EQWT",
+     "ESG",
+     "ISC",
+     "XUS",
+     "IDIV",
+     "INTLBD",
+     "WGOV",
+     "LCORP",
+     "LGOVCR",
+     "EMLOC",
+     "EMCORP",
+     "HYMUNI",
+     "ULTRA",
+     "PREF",
+     "CONV",
+     "STTIPS",
+     "STMUNI",
+     "GFACX",
+     "BFACX",
+     "MDIDX"
+    ],
+    "recommended": {
+     "success": 0.779,
+     "median_wealth_eval": 120570.5679907756,
+     "median_drawdown": -0.5129750532331074
+    },
+    "current": {
+     "success": 0.606,
+     "median_wealth_eval": 58534.87384478365,
+     "median_drawdown": -0.5460006955138028
+    },
+    "within_target": false
+   },
+   {
+    "window": "2000-02 dot-com crash",
+    "start_age": 70,
+    "years": 3,
+    "no_history": [
+     "CASH",
+     "EQ",
+     "MID",
+     "SML",
+     "DIV",
+     "INTL",
+     "EM",
+     "WORLD",
+     "REIT",
+     "SHORT",
+     "ITT",
+     "LTT",
+     "TIPS",
+     "BD",
+     "IGC",
+     "MBS",
+     "HY",
+     "LOAN",
+     "EMB",
+     "MUNI",
+     "BAL",
+     "TDF",
+     "GLD",
+     "CMD",
+     "OIL",
+     "VA",
+     "BND",
+     "SCHB",
+     "BTC",
+     "ETH",
+     "SILVER",
+     "COPPER",
+     "AGRI",
+     "BCOM",
+     "INFRA",
+     "MLP",
+     "INTLREIT",
+     "LPE",
+     "BDC",
+     "MFUT",
+     "MARB",
+     "COVCALL",
+     "VAGLWB",
+     "VALOW",
+     "FIA7",
+     "RILA10",
+     "VALEG",
+     "EUR",
+     "CHN",
+     "ASXJ",
+     "VAL",
+     "MOM",
+     "QLT",
+     "MVOL",
+     "XLRE",
+     "XLC",
+     "GROW",
+     "EQWT",
+     "ESG",
+     "ISC",
+     "XUS",
+     "IDIV",
+     "INTLBD",
+     "WGOV",
+     "LCORP",
+     "LGOVCR",
+     "EMLOC",
+     "EMCORP",
+     "HYMUNI",
+     "ULTRA",
+     "PREF",
+     "CONV",
+     "STTIPS",
+     "STMUNI",
+     "GFACX",
+     "BFACX",
+     "MDIDX"
+    ],
+    "recommended": {
+     "success": 0.675,
+     "median_wealth_eval": 85746.35574989158,
+     "median_drawdown": -0.5880507468009948
+    },
+    "current": {
+     "success": 0.5900000000000001,
+     "median_wealth_eval": 54128.91991984684,
+     "median_drawdown": -0.5653113877794496
+    },
+    "within_target": false
+   },
+   {
+    "window": "2008-09 financial crisis",
+    "start_age": 62,
+    "years": 2,
+    "no_history": [
+     "DIV",
+     "WORLD",
+     "LOAN",
+     "BAL",
+     "CMD",
+     "SCHB",
+     "BTC",
+     "ETH",
+     "COPPER",
+     "MLP",
+     "INTLREIT",
+     "BDC",
+     "MFUT",
+     "MARB",
+     "COVCALL",
+     "FIA7",
+     "RILA10",
+     "ASXJ",
+     "MOM",
+     "QLT",
+     "MVOL",
+     "XLRE",
+     "XLC",
+     "ESG",
+     "LCORP",
+     "EMLOC",
+     "EMCORP",
+     "HYMUNI",
+     "CONV",
+     "STTIPS",
+     "STMUNI"
+    ],
+    "recommended": {
+     "success": 0.846,
+     "median_wealth_eval": 167173.71625293692,
+     "median_drawdown": -0.32845157932256264
+    },
+    "current": {
+     "success": 0.756,
+     "median_wealth_eval": 98037.91588483154,
+     "median_drawdown": -0.2910435561925133
+    },
+    "within_target": true
+   },
+   {
+    "window": "2008-09 financial crisis",
+    "start_age": 70,
+    "years": 2,
+    "no_history": [
+     "DIV",
+     "WORLD",
+     "LOAN",
+     "BAL",
+     "CMD",
+     "SCHB",
+     "BTC",
+     "ETH",
+     "COPPER",
+     "MLP",
+     "INTLREIT",
+     "BDC",
+     "MFUT",
+     "MARB",
+     "COVCALL",
+     "FIA7",
+     "RILA10",
+     "ASXJ",
+     "MOM",
+     "QLT",
+     "MVOL",
+     "XLRE",
+     "XLC",
+     "ESG",
+     "LCORP",
+     "EMLOC",
+     "EMCORP",
+     "HYMUNI",
+     "CONV",
+     "STTIPS",
+     "STMUNI"
+    ],
+    "recommended": {
+     "success": 0.731,
+     "median_wealth_eval": 112590.54423586326,
+     "median_drawdown": -0.476437472970106
+    },
+    "current": {
+     "success": 0.75,
+     "median_wealth_eval": 92265.71239852638,
+     "median_drawdown": -0.31185362884189605
+    },
+    "within_target": false
+   },
+   {
+    "window": "2020 pandemic",
+    "start_age": 62,
+    "years": 1,
+    "no_history": [
+     "COVCALL",
+     "FIA7",
+     "RILA10"
+    ],
+    "recommended": {
+     "success": 0.908,
+     "median_wealth_eval": 244384.90360414193,
+     "median_drawdown": -0.005817046947955762
+    },
+    "current": {
+     "success": 0.85,
+     "median_wealth_eval": 140425.09380394983,
+     "median_drawdown": 0.04732630166590257
+    },
+    "within_target": true
+   },
+   {
+    "window": "2020 pandemic",
+    "start_age": 70,
+    "years": 1,
+    "no_history": [
+     "COVCALL",
+     "FIA7",
+     "RILA10"
+    ],
+    "recommended": {
+     "success": 0.915,
+     "median_wealth_eval": 242848.06488657952,
+     "median_drawdown": 0.0042284807109153055
+    },
+    "current": {
+     "success": 0.852,
+     "median_wealth_eval": 143497.61226916075,
+     "median_drawdown": 0.04015026691237611
+    },
+    "within_target": true
+   },
+   {
+    "window": "2022 rates and inflation",
+    "start_age": 62,
+    "years": 1,
+    "no_history": [
+     "FIA7",
+     "RILA10"
+    ],
+    "recommended": {
+     "success": 0.855,
+     "median_wealth_eval": 183995.0836138575,
+     "median_drawdown": -0.25794738566045355
+    },
+    "current": {
+     "success": 0.754,
+     "median_wealth_eval": 99017.37705317233,
+     "median_drawdown": -0.2541800488032227
+    },
+    "within_target": true
+   },
+   {
+    "window": "2022 rates and inflation",
+    "start_age": 70,
+    "years": 1,
+    "no_history": [
+     "FIA7",
+     "RILA10"
+    ],
+    "recommended": {
+     "success": 0.857,
+     "median_wealth_eval": 174975.9180526994,
+     "median_drawdown": -0.24557663101895322
+    },
+    "current": {
+     "success": 0.767,
+     "median_wealth_eval": 98829.37007335474,
+     "median_drawdown": -0.26150742923761966
+    },
+    "within_target": true
+   }
+  ],
+  "reconcile_year1": {
+   "hand": {
+    "deferral_total": 34500,
+    "roth_catch_up": 0.0,
+    "employer_match": 10000,
+    "rmd": 0.0,
+    "fund_fees_year1": 209.99999999999997
+   },
+   "engine": {
+    "deferral_total": 34500.0,
+    "rmd": 0.0
+   },
+   "match": {
+    "deferral_total": true,
+    "rmd": true
+   },
+   "tolerance_usd": 1.0,
+   "all_match": true
+  },
+  "confirmation": {
+   "seed": 7961,
+   "n_paths": 2000,
+   "plans": 3,
+   "winner": "EQ 27 / MID 5 / DIV 3 / INTL 10 / EM 14 / WORLD 4 / IGC 6 / MBS 11 / VAL 5 / MOM 5 / XLK 4 / XUS 5 \u00b7 SS@67, Roth\u219224%",
+   "winner_p10_in_sample": 40282.76171875,
+   "winner_p10": 36744.264453125,
+   "ci_p10": 20731.821484375,
+   "winner_ce": 164625.29662211685,
+   "ci_ce": 154438.74325022826,
+   "winner_rank_among_tied": 1,
+   "n_tied": 2,
+   "n_tied_total": 2,
+   "confirmed": true,
+   "ce_gain": 10186.553371888585,
+   "text": "On 2,000 independent futures the winner keeps its lead over the current portfolio (bad-case wealth $36,744 vs $20,732; risk-adjusted spending +$10,187/yr). Re-scored with 1 of the 1 plans statistically tied with it, it ranks 1 of 2 on risk-adjusted spending: tied plans are interchangeable. Its bad-case wealth moved from $40,283 to $36,744 (-9%): part of a plan's lead on the futures it was picked on is luck.",
+   "winner_id": "c284"
+  },
+  "sharpe_difference": {
+   "sharpe_recommended": 0.827668733266729,
+   "sharpe_current": 0.9772622938242987,
+   "difference": -0.14959356055756978,
+   "ci90": [
+    -0.3292047853459689,
+    0.010432128676580972
+   ],
+   "p_value": 0.133,
+   "significant_at_10pct": false,
+   "months": 78
+  },
+  "backtest_error": null
+ },
+ "reference_2_3": {
+  "verdict": "no_plan_meets_target",
+  "recommended": "EQ 16 / MID 4 / DIV 4 / INTL 4 / EM 7 / WORLD 4 / LTT 4 / BD 5 / IGC 10 / MBS 29 / VAL 5 / MOM 4 / XUS 4 \u00b7 SS@67, Roth\u219212%",
+  "model_vote": {
+   "rows": [
+    {
+     "model": "normal",
+     "gain": 0.12888691159715093,
+     "ce_rec": 74154.08652808194,
+     "ce_ci": 65687.79012874604,
+     "success_rec": 0.7150000000000001,
+     "success_ci": 0.594,
+     "p10_rec": 0.0,
+     "p10_ci": 0.0,
+     "clears_hurdle": true
+    },
+    {
+     "model": "student_t",
+     "gain": 0.12927226353443144,
+     "ce_rec": 74287.93288344886,
+     "ce_ci": 65783.89931489168,
+     "success_rec": 0.722,
+     "success_ci": 0.5860000000000001,
+     "p10_rec": 0.0,
+     "p10_ci": 0.0,
+     "clears_hurdle": true
+    },
+    {
+     "model": "bootstrap",
+     "gain": 0.16032996035653224,
+     "ce_rec": 74947.83840307395,
+     "ce_ci": 64591.832464659354,
+     "success_rec": 0.751,
+     "success_ci": 0.5469999999999999,
+     "p10_rec": 0.0,
+     "p10_ci": 0.0,
+     "clears_hurdle": true
+    },
+    {
+     "model": "garch",
+     "gain": 0.1395895794585471,
+     "ce_rec": 74610.9636991881,
+     "ce_ci": 65471.78479346748,
+     "success_rec": 0.7130000000000001,
+     "success_ci": 0.593,
+     "p10_rec": 0.0,
+     "p10_ci": 0.0,
+     "clears_hurdle": true
+    },
+    {
+     "model": "heston",
+     "gain": 0.15541800964155628,
+     "ce_rec": 75803.94148983428,
+     "ce_ci": 65607.37400427992,
+     "success_rec": 0.752,
+     "success_ci": 0.6,
+     "p10_rec": 0.0,
+     "p10_ci": 0.0,
+     "clears_hurdle": true
+    },
+    {
+     "model": "regime",
+     "gain": 0.11777584575506772,
+     "ce_rec": 72925.20335703364,
+     "ce_ci": 65241.348374075846,
+     "success_rec": 0.698,
+     "success_ci": 0.5760000000000001,
+     "p10_rec": 0.0,
+     "p10_ci": 0.0,
+     "clears_hurdle": true
+    },
+    {
+     "model": "merton",
+     "gain": 0.12768791409179192,
+     "ce_rec": 73388.06172638843,
+     "ce_ci": 65078.34375922447,
+     "success_rec": 0.71,
+     "success_ci": 0.5569999999999999,
+     "p10_rec": 0.0,
+     "p10_ci": 0.0,
+     "clears_hurdle": true
+    },
+    {
+     "model": "t_copula",
+     "gain": 0.12072497970119422,
+     "ce_rec": 73466.85787753596,
+     "ce_ci": 65552.9761611306,
+     "success_rec": 0.6930000000000001,
+     "success_ci": 0.5569999999999999,
+     "p10_rec": 0.0,
+     "p10_ci": 0.0,
+     "clears_hurdle": true
+    }
+   ],
+   "share_clearing_hurdle": 1.0,
+   "required_share": 0.8,
+   "hurdle": 0.02,
+   "robust": true,
+   "n_paths": 1000
+  },
+  "sensitivity": {
+   "base_gain": 0.12888691159715093,
+   "rows": [
+    {
+     "input": "Advisory fee",
+     "step": "\u00b10.25% a year",
+     "low": 0.12888691159715093,
+     "high": 0.08555368103812033
+    },
+    {
+     "input": "Inflation",
+     "step": "\u00b11% a year",
+     "low": 0.1641493304507211,
+     "high": 0.09689047330366463
+    },
+    {
+     "input": "Expected returns",
+     "step": "\u00b11% a year on every fund",
+     "low": 0.10154390764793209,
+     "high": 0.1594788277052428
+    },
+    {
+     "input": "Spending",
+     "step": "\u00b110%",
+     "low": 0.14528701806952893,
+     "high": 0.11460435662420343
+    },
+    {
+     "input": "Planning horizon",
+     "step": "\u00b15 years",
+     "low": 0.12868091290235917,
+     "high": 0.12361595117879487
+    },
+    {
+     "input": "State tax",
+     "step": "\u00b12%",
+     "low": 0.13221569983528858,
+     "high": 0.1256937124157549
+    }
+   ],
+   "flips_verdict": [],
+   "n_paths": 1000
+  },
+  "convergence": {
+   "rows": [
+    {
+     "n_paths": 500,
+     "success": 0.722,
+     "success_se": 0.020035768016225385,
+     "median_wealth": 501251.924477476,
+     "p10_wealth": 0.0,
+     "mean_wealth_se": 72377.92937276633
+    },
+    {
+     "n_paths": 1000,
+     "success": 0.7150000000000001,
+     "success_se": 0.01427497810856465,
+     "median_wealth": 549209.3131197118,
+     "p10_wealth": 0.0,
+     "mean_wealth_se": 59928.796607184886,
+     "median_change_vs_previous": 0.09567522098240011,
+     "p10_change_vs_previous": null
+    },
+    {
+     "n_paths": 2000,
+     "success": 0.7204999999999999,
+     "success_se": 0.010034434463386565,
+     "median_wealth": 556852.9759104324,
+     "p10_wealth": 0.0,
+     "mean_wealth_se": 40768.17879790999,
+     "median_change_vs_previous": 0.013917576792902064,
+     "p10_change_vs_previous": null
+    },
+    {
+     "n_paths": 4000,
+     "success": 0.7130000000000001,
+     "success_se": 0.007152464610188575,
+     "median_wealth": 540827.1842594886,
+     "p10_wealth": 0.0,
+     "mean_wealth_se": 28877.61088289959,
+     "median_change_vs_previous": -0.02877921524032856,
+     "p10_change_vs_previous": null
+    }
+   ],
+   "converged_within_0_5pct": false
+  },
+  "stress_replays": [
+   {
+    "window": "2000-02 dot-com crash",
+    "start_age": 60,
+    "years": 3,
+    "no_history": [
+     "CASH",
+     "EQ",
+     "MID",
+     "SML",
+     "DIV",
+     "INTL",
+     "EM",
+     "WORLD",
+     "REIT",
+     "SHORT",
+     "ITT",
+     "LTT",
+     "TIPS",
+     "BD",
+     "IGC",
+     "MBS",
+     "HY",
+     "LOAN",
+     "EMB",
+     "MUNI",
+     "BAL",
+     "TDF",
+     "GLD",
+     "CMD",
+     "OIL",
+     "VA",
+     "BND",
+     "SCHB",
+     "BTC",
+     "ETH",
+     "SILVER",
+     "COPPER",
+     "AGRI",
+     "BCOM",
+     "INFRA",
+     "MLP",
+     "INTLREIT",
+     "LPE",
+     "BDC",
+     "MFUT",
+     "MARB",
+     "COVCALL",
+     "VAGLWB",
+     "VALOW",
+     "FIA7",
+     "RILA10",
+     "VALEG",
+     "EUR",
+     "CHN",
+     "ASXJ",
+     "VAL",
+     "MOM",
+     "QLT",
+     "MVOL",
+     "XLRE",
+     "XLC",
+     "GROW",
+     "EQWT",
+     "ESG",
+     "ISC",
+     "XUS",
+     "IDIV",
+     "INTLBD",
+     "WGOV",
+     "LCORP",
+     "LGOVCR",
+     "EMLOC",
+     "EMCORP",
+     "HYMUNI",
+     "ULTRA",
+     "PREF",
+     "CONV",
+     "STTIPS",
+     "STMUNI",
+     "GFACX",
+     "BFACX",
+     "MDIDX",
+     "SPF",
+     "ALT"
+    ],
+    "recommended": {
+     "success": 0.43100000000000005,
+     "median_wealth_eval": 0.0,
+     "median_drawdown": -0.4215959280307339
+    },
+    "current": {
+     "success": 0.401,
+     "median_wealth_eval": 0.0,
+     "median_drawdown": -0.3410505616821866
+    },
+    "within_target": false
+   },
+   {
+    "window": "2000-02 dot-com crash",
+    "start_age": 70,
+    "years": 3,
+    "no_history": [
+     "CASH",
+     "EQ",
+     "MID",
+     "SML",
+     "DIV",
+     "INTL",
+     "EM",
+     "WORLD",
+     "REIT",
+     "SHORT",
+     "ITT",
+     "LTT",
+     "TIPS",
+     "BD",
+     "IGC",
+     "MBS",
+     "HY",
+     "LOAN",
+     "EMB",
+     "MUNI",
+     "BAL",
+     "TDF",
+     "GLD",
+     "CMD",
+     "OIL",
+     "VA",
+     "BND",
+     "SCHB",
+     "BTC",
+     "ETH",
+     "SILVER",
+     "COPPER",
+     "AGRI",
+     "BCOM",
+     "INFRA",
+     "MLP",
+     "INTLREIT",
+     "LPE",
+     "BDC",
+     "MFUT",
+     "MARB",
+     "COVCALL",
+     "VAGLWB",
+     "VALOW",
+     "FIA7",
+     "RILA10",
+     "VALEG",
+     "EUR",
+     "CHN",
+     "ASXJ",
+     "VAL",
+     "MOM",
+     "QLT",
+     "MVOL",
+     "XLRE",
+     "XLC",
+     "GROW",
+     "EQWT",
+     "ESG",
+     "ISC",
+     "XUS",
+     "IDIV",
+     "INTLBD",
+     "WGOV",
+     "LCORP",
+     "LGOVCR",
+     "EMLOC",
+     "EMCORP",
+     "HYMUNI",
+     "ULTRA",
+     "PREF",
+     "CONV",
+     "STTIPS",
+     "STMUNI",
+     "GFACX",
+     "BFACX",
+     "MDIDX",
+     "SPF",
+     "ALT"
+    ],
+    "recommended": {
+     "success": 0.585,
+     "median_wealth_eval": 148051.72680145066,
+     "median_drawdown": -0.36041809351895515
+    },
+    "current": {
+     "success": 0.55,
+     "median_wealth_eval": 63755.250771757754,
+     "median_drawdown": -0.18900605589310754
+    },
+    "within_target": false
+   },
+   {
+    "window": "2008-09 financial crisis",
+    "start_age": 60,
+    "years": 2,
+    "no_history": [
+     "DIV",
+     "WORLD",
+     "LOAN",
+     "BAL",
+     "CMD",
+     "SCHB",
+     "BTC",
+     "ETH",
+     "COPPER",
+     "MLP",
+     "INTLREIT",
+     "BDC",
+     "MFUT",
+     "MARB",
+     "COVCALL",
+     "FIA7",
+     "RILA10",
+     "ASXJ",
+     "MOM",
+     "QLT",
+     "MVOL",
+     "XLRE",
+     "XLC",
+     "ESG",
+     "LCORP",
+     "EMLOC",
+     "EMCORP",
+     "HYMUNI",
+     "CONV",
+     "STTIPS",
+     "STMUNI",
+     "ALT"
+    ],
+    "recommended": {
+     "success": 0.5760000000000001,
+     "median_wealth_eval": 179445.99063153658,
+     "median_drawdown": -0.23813847653064835
+    },
+    "current": {
+     "success": 0.44599999999999995,
+     "median_wealth_eval": 0.0,
+     "median_drawdown": -0.2282562044278822
+    },
+    "within_target": false
+   },
+   {
+    "window": "2008-09 financial crisis",
+    "start_age": 70,
+    "years": 2,
+    "no_history": [
+     "DIV",
+     "WORLD",
+     "LOAN",
+     "BAL",
+     "CMD",
+     "SCHB",
+     "BTC",
+     "ETH",
+     "COPPER",
+     "MLP",
+     "INTLREIT",
+     "BDC",
+     "MFUT",
+     "MARB",
+     "COVCALL",
+     "FIA7",
+     "RILA10",
+     "ASXJ",
+     "MOM",
+     "QLT",
+     "MVOL",
+     "XLRE",
+     "XLC",
+     "ESG",
+     "LCORP",
+     "EMLOC",
+     "EMCORP",
+     "HYMUNI",
+     "CONV",
+     "STTIPS",
+     "STMUNI",
+     "ALT"
+    ],
+    "recommended": {
+     "success": 0.657,
+     "median_wealth_eval": 357384.6557407825,
+     "median_drawdown": -0.1658340909558998
+    },
+    "current": {
+     "success": 0.5409999999999999,
+     "median_wealth_eval": 60332.29645114372,
+     "median_drawdown": -0.12809536835103336
+    },
+    "within_target": false
+   },
+   {
+    "window": "2020 pandemic",
+    "start_age": 60,
+    "years": 1,
+    "no_history": [
+     "COVCALL",
+     "FIA7",
+     "RILA10"
+    ],
+    "recommended": {
+     "success": 0.745,
+     "median_wealth_eval": 619523.9548813478,
+     "median_drawdown": -0.0012515527789082048
+    },
+    "current": {
+     "success": 0.637,
+     "median_wealth_eval": 184878.52691624436,
+     "median_drawdown": 0.024416499817012327
+    },
+    "within_target": false
+   },
+   {
+    "window": "2020 pandemic",
+    "start_age": 70,
+    "years": 1,
+    "no_history": [
+     "COVCALL",
+     "FIA7",
+     "RILA10"
+    ],
+    "recommended": {
+     "success": 0.726,
+     "median_wealth_eval": 611099.776261826,
+     "median_drawdown": 0.04261801421072153
+    },
+    "current": {
+     "success": 0.5880000000000001,
+     "median_wealth_eval": 135717.1925167418,
+     "median_drawdown": 0.01833345128231001
+    },
+    "within_target": false
+   },
+   {
+    "window": "2022 rates and inflation",
+    "start_age": 60,
+    "years": 1,
+    "no_history": [
+     "FIA7",
+     "RILA10"
+    ],
+    "recommended": {
+     "success": 0.527,
+     "median_wealth_eval": 56890.628363545395,
+     "median_drawdown": -0.2450290190280539
+    },
+    "current": {
+     "success": 0.31999999999999995,
+     "median_wealth_eval": 0.0,
+     "median_drawdown": -0.2719343458421739
+    },
+    "within_target": false
+   },
+   {
+    "window": "2022 rates and inflation",
+    "start_age": 70,
+    "years": 1,
+    "no_history": [
+     "FIA7",
+     "RILA10"
+    ],
+    "recommended": {
+     "success": 0.636,
+     "median_wealth_eval": 296356.6053618728,
+     "median_drawdown": -0.21536684859572325
+    },
+    "current": {
+     "success": 0.46799999999999997,
+     "median_wealth_eval": 0.0,
+     "median_drawdown": -0.22971321154726326
+    },
+    "within_target": false
+   }
+  ],
+  "reconcile_year1": {
+   "hand": {
+    "deferral_total": 0.0,
+    "roth_catch_up": 0.0,
+    "employer_match": 0.0,
+    "rmd": 0.0,
+    "fund_fees_year1": 1060.0
+   },
+   "engine": {
+    "deferral_total": 0.0,
+    "rmd": 0.0
+   },
+   "match": {
+    "deferral_total": true,
+    "rmd": true
+   },
+   "tolerance_usd": 1.0,
+   "all_match": true
+  },
+  "confirmation": {
+   "error": "ZeroDivisionError: float division by zero",
+   "winner_id": null
+  },
+  "sharpe_difference": {
+   "sharpe_recommended": 0.618398492061085,
+   "sharpe_current": 0.7784627870855398,
+   "difference": -0.16006429502445485,
+   "ci90": [
+    -0.40594895055207186,
+    0.07251214921872987
+   ],
+   "p_value": 0.273,
+   "significant_at_10pct": false,
+   "months": 144
+  },
+  "backtest_error": null
+ },
+ "retiree_62_tx_no_change": {
+  "verdict": "switch",
+  "recommended": "CASH 4 / DIV 4 / SHORT 8 / LTT 4 / BD 24 / MBS 33 / LOAN 4 / CMD 4 / JPN 2 / CHN 3 / VAL 4 / INTLBD 6 \u00b7 SS@67, Roth\u219212%",
+  "model_vote": {
+   "rows": [
+    {
+     "model": "normal",
+     "gain": 0.07975314052223959,
+     "ce_rec": 62889.24916969868,
+     "ce_ci": 58244.09933115018,
+     "success_rec": 0.992,
+     "success_ci": 1.0,
+     "p10_rec": 313409.3398649427,
+     "p10_ci": 323912.5861964626,
+     "clears_hurdle": true
+    },
+    {
+     "model": "student_t",
+     "gain": 0.0670489192235515,
+     "ce_rec": 61732.1936264818,
+     "ce_ci": 57853.19914985887,
+     "success_rec": 0.984,
+     "success_ci": 0.999,
+     "p10_rec": 286165.4879740787,
+     "p10_ci": 293596.6838010003,
+     "clears_hurdle": true
+    },
+    {
+     "model": "bootstrap",
+     "gain": 0.13372945592561614,
+     "ce_rec": 67447.47381991723,
+     "ce_ci": 59491.683370659855,
+     "success_rec": 1.0,
+     "success_ci": 1.0,
+     "p10_rec": 456682.93829477445,
+     "p10_ci": 392408.76060994255,
+     "clears_hurdle": true
+    },
+    {
+     "model": "garch",
+     "gain": 0.1101100747171948,
+     "ce_rec": 64621.21662568506,
+     "ce_ci": 58211.53964587484,
+     "success_rec": 0.997,
+     "success_ci": 1.0,
+     "p10_rec": 356484.82521048555,
+     "p10_ci": 328944.8823412549,
+     "clears_hurdle": true
+    },
+    {
+     "model": "heston",
+     "gain": 0.07625562893708171,
+     "ce_rec": 62615.27649908226,
+     "ce_ci": 58178.81441504895,
+     "success_rec": 0.987,
+     "success_ci": 0.999,
+     "p10_rec": 299631.7397699999,
+     "p10_ci": 310279.06536711095,
+     "clears_hurdle": true
+    },
+    {
+     "model": "regime",
+     "gain": 0.05484531058869346,
+     "ce_rec": 60392.17099936783,
+     "ce_ci": 57252.158580165524,
+     "success_rec": 0.986,
+     "success_ci": 1.0,
+     "p10_rec": 245079.57992696992,
+     "p10_ci": 263839.33632809104,
+     "clears_hurdle": true
+    },
+    {
+     "model": "merton",
+     "gain": 0.08031085133353666,
+     "ce_rec": 62206.86411723425,
+     "ce_ci": 57582.37459194827,
+     "success_rec": 0.995,
+     "success_ci": 1.0,
+     "p10_rec": 303034.3539036287,
+     "p10_ci": 296239.8942063449,
+     "clears_hurdle": true
+    },
+    {
+     "model": "t_copula",
+     "gain": 0.09759020283427389,
+     "ce_rec": 63759.57773099624,
+     "ce_ci": 58090.512803732956,
+     "success_rec": 0.997,
+     "success_ci": 1.0,
+     "p10_rec": 327202.76804614195,
+     "p10_ci": 321272.84501225536,
+     "clears_hurdle": true
+    }
+   ],
+   "share_clearing_hurdle": 1.0,
+   "required_share": 0.8,
+   "hurdle": 0.02,
+   "robust": true,
+   "n_paths": 1000
+  },
+  "sensitivity": {
+   "base_gain": 0.07975314052223959,
+   "rows": [
+    {
+     "input": "Spending",
+     "step": "\u00b110%",
+     "low": 0.0912523117523758,
+     "high": 0.06683237834629185
+    },
+    {
+     "input": "Planning horizon",
+     "step": "\u00b15 years",
+     "low": 0.07588302811719139,
+     "high": 0.0891279238866649
+    },
+    {
+     "input": "Inflation",
+     "step": "\u00b11% a year",
+     "low": 0.07467375967510326,
+     "high": 0.08315299526364384
+    },
+    {
+     "input": "Expected returns",
+     "step": "\u00b11% a year on every fund",
+     "low": 0.07956046223205582,
+     "high": 0.0795913322604711
+    },
+    {
+     "input": "Advisory fee",
+     "step": "\u00b10.25% a year",
+     "low": 0.07975314052223959,
+     "high": 0.07967421240954087
+    },
+    {
+     "input": "State tax",
+     "step": "\u00b12%",
+     "low": 0.07975314052223959,
+     "high": 0.07975314052223959
+    }
+   ],
+   "flips_verdict": [],
+   "n_paths": 1000
+  },
+  "convergence": {
+   "rows": [
+    {
+     "n_paths": 500,
+     "success": 0.996,
+     "success_se": 0.002822764602300377,
+     "median_wealth": 992883.2891570035,
+     "p10_wealth": 310550.3997390611,
+     "mean_wealth_se": 74349.64280305772
+    },
+    {
+     "n_paths": 1000,
+     "success": 0.992,
+     "success_se": 0.0028170906978654425,
+     "median_wealth": 1012746.5690349495,
+     "p10_wealth": 313409.3398649427,
+     "mean_wealth_se": 58115.29983840767,
+     "median_change_vs_previous": 0.02000565433507373,
+     "p10_change_vs_previous": 0.00920604233091904
+    },
+    {
+     "n_paths": 2000,
+     "success": 0.991,
+     "success_se": 0.002111752826445369,
+     "median_wealth": 1011474.2373887242,
+     "p10_wealth": 315303.1851751975,
+     "mean_wealth_se": 42321.089325789144,
+     "median_change_vs_previous": -0.0012563179033405758,
+     "p10_change_vs_previous": 0.006042721353074265
+    },
+    {
+     "n_paths": 4000,
+     "success": 0.9925,
+     "success_se": 0.0013641618305758258,
+     "median_wealth": 1009180.6545472913,
+     "p10_wealth": 307986.13150125963,
+     "mean_wealth_se": 30621.5964374025,
+     "median_change_vs_previous": -0.0022675642706967425,
+     "p10_change_vs_previous": -0.023206405827686627
+    }
+   ],
+   "converged_within_0_5pct": true
+  },
+  "stress_replays": [
+   {
+    "window": "2000-02 dot-com crash",
+    "start_age": 62,
+    "years": 3,
+    "no_history": [
+     "CASH",
+     "EQ",
+     "MID",
+     "SML",
+     "DIV",
+     "INTL",
+     "EM",
+     "WORLD",
+     "REIT",
+     "SHORT",
+     "ITT",
+     "LTT",
+     "TIPS",
+     "BD",
+     "IGC",
+     "MBS",
+     "HY",
+     "LOAN",
+     "EMB",
+     "MUNI",
+     "BAL",
+     "TDF",
+     "GLD",
+     "CMD",
+     "OIL",
+     "VA",
+     "BND",
+     "SCHB",
+     "BTC",
+     "ETH",
+     "SILVER",
+     "COPPER",
+     "AGRI",
+     "BCOM",
+     "INFRA",
+     "MLP",
+     "INTLREIT",
+     "LPE",
+     "BDC",
+     "MFUT",
+     "MARB",
+     "COVCALL",
+     "VAGLWB",
+     "VALOW",
+     "FIA7",
+     "RILA10",
+     "VALEG",
+     "EUR",
+     "CHN",
+     "ASXJ",
+     "VAL",
+     "MOM",
+     "QLT",
+     "MVOL",
+     "XLRE",
+     "XLC",
+     "GROW",
+     "EQWT",
+     "ESG",
+     "ISC",
+     "XUS",
+     "IDIV",
+     "INTLBD",
+     "WGOV",
+     "LCORP",
+     "LGOVCR",
+     "EMLOC",
+     "EMCORP",
+     "HYMUNI",
+     "ULTRA",
+     "PREF",
+     "CONV",
+     "STTIPS",
+     "STMUNI",
+     "GFACX",
+     "BFACX",
+     "MDIDX"
+    ],
+    "recommended": {
+     "success": 0.985,
+     "median_wealth_eval": 779108.4413231264,
+     "median_drawdown": -0.33289996892566065
+    },
+    "current": {
+     "success": 0.997,
+     "median_wealth_eval": 453446.5713387405,
+     "median_drawdown": -0.3768549034008912
+    },
+    "within_target": true
+   },
+   {
+    "window": "2000-02 dot-com crash",
+    "start_age": 70,
+    "years": 3,
+    "no_history": [
+     "CASH",
+     "EQ",
+     "MID",
+     "SML",
+     "DIV",
+     "INTL",
+     "EM",
+     "WORLD",
+     "REIT",
+     "SHORT",
+     "ITT",
+     "LTT",
+     "TIPS",
+     "BD",
+     "IGC",
+     "MBS",
+     "HY",
+     "LOAN",
+     "EMB",
+     "MUNI",
+     "BAL",
+     "TDF",
+     "GLD",
+     "CMD",
+     "OIL",
+     "VA",
+     "BND",
+     "SCHB",
+     "BTC",
+     "ETH",
+     "SILVER",
+     "COPPER",
+     "AGRI",
+     "BCOM",
+     "INFRA",
+     "MLP",
+     "INTLREIT",
+     "LPE",
+     "BDC",
+     "MFUT",
+     "MARB",
+     "COVCALL",
+     "VAGLWB",
+     "VALOW",
+     "FIA7",
+     "RILA10",
+     "VALEG",
+     "EUR",
+     "CHN",
+     "ASXJ",
+     "VAL",
+     "MOM",
+     "QLT",
+     "MVOL",
+     "XLRE",
+     "XLC",
+     "GROW",
+     "EQWT",
+     "ESG",
+     "ISC",
+     "XUS",
+     "IDIV",
+     "INTLBD",
+     "WGOV",
+     "LCORP",
+     "LGOVCR",
+     "EMLOC",
+     "EMCORP",
+     "HYMUNI",
+     "ULTRA",
+     "PREF",
+     "CONV",
+     "STTIPS",
+     "STMUNI",
+     "GFACX",
+     "BFACX",
+     "MDIDX"
+    ],
+    "recommended": {
+     "success": 0.927,
+     "median_wealth_eval": 422783.48798670934,
+     "median_drawdown": -0.5163434985545652
+    },
+    "current": {
+     "success": 0.999,
+     "median_wealth_eval": 470984.13241036894,
+     "median_drawdown": -0.24724080587881342
+    },
+    "within_target": true
+   },
+   {
+    "window": "2008-09 financial crisis",
+    "start_age": 62,
+    "years": 2,
+    "no_history": [
+     "DIV",
+     "WORLD",
+     "LOAN",
+     "BAL",
+     "CMD",
+     "SCHB",
+     "BTC",
+     "ETH",
+     "COPPER",
+     "MLP",
+     "INTLREIT",
+     "BDC",
+     "MFUT",
+     "MARB",
+     "COVCALL",
+     "FIA7",
+     "RILA10",
+     "ASXJ",
+     "MOM",
+     "QLT",
+     "MVOL",
+     "XLRE",
+     "XLC",
+     "ESG",
+     "LCORP",
+     "EMLOC",
+     "EMCORP",
+     "HYMUNI",
+     "CONV",
+     "STTIPS",
+     "STMUNI"
+    ],
+    "recommended": {
+     "success": 0.99,
+     "median_wealth_eval": 948670.8402240698,
+     "median_drawdown": -0.14315345974512583
+    },
+    "current": {
+     "success": 1.0,
+     "median_wealth_eval": 565792.4025297445,
+     "median_drawdown": -0.20087059677614988
+    },
+    "within_target": true
+   },
+   {
+    "window": "2008-09 financial crisis",
+    "start_age": 70,
+    "years": 2,
+    "no_history": [
+     "DIV",
+     "WORLD",
+     "LOAN",
+     "BAL",
+     "CMD",
+     "SCHB",
+     "BTC",
+     "ETH",
+     "COPPER",
+     "MLP",
+     "INTLREIT",
+     "BDC",
+     "MFUT",
+     "MARB",
+     "COVCALL",
+     "FIA7",
+     "RILA10",
+     "ASXJ",
+     "MOM",
+     "QLT",
+     "MVOL",
+     "XLRE",
+     "XLC",
+     "ESG",
+     "LCORP",
+     "EMLOC",
+     "EMCORP",
+     "HYMUNI",
+     "CONV",
+     "STTIPS",
+     "STMUNI"
+    ],
+    "recommended": {
+     "success": 0.976,
+     "median_wealth_eval": 675676.0292510862,
+     "median_drawdown": -0.3070051410454663
+    },
+    "current": {
+     "success": 1.0,
+     "median_wealth_eval": 556406.4927329673,
+     "median_drawdown": -0.09650160925131984
+    },
+    "within_target": true
+   },
+   {
+    "window": "2020 pandemic",
+    "start_age": 62,
+    "years": 1,
+    "no_history": [
+     "COVCALL",
+     "FIA7",
+     "RILA10"
+    ],
+    "recommended": {
+     "success": 0.992,
+     "median_wealth_eval": 1034157.8520219693,
+     "median_drawdown": -0.037453521917067134
+    },
+    "current": {
+     "success": 1.0,
+     "median_wealth_eval": 634793.3494532746,
+     "median_drawdown": 0.022366469557926205
+    },
+    "within_target": true
+   },
+   {
+    "window": "2020 pandemic",
+    "start_age": 70,
+    "years": 1,
+    "no_history": [
+     "COVCALL",
+     "FIA7",
+     "RILA10"
+    ],
+    "recommended": {
+     "success": 0.994,
+     "median_wealth_eval": 1029564.222977258,
+     "median_drawdown": 0.06871028392418654
+    },
+    "current": {
+     "success": 1.0,
+     "median_wealth_eval": 647174.7048041774,
+     "median_drawdown": 0.07369115040048879
+    },
+    "within_target": true
+   },
+   {
+    "window": "2022 rates and inflation",
+    "start_age": 62,
+    "years": 1,
+    "no_history": [
+     "FIA7",
+     "RILA10"
+    ],
+    "recommended": {
+     "success": 0.983,
+     "median_wealth_eval": 845111.5133032342,
+     "median_drawdown": -0.2121134122809034
+    },
+    "current": {
+     "success": 1.0,
+     "median_wealth_eval": 520876.20050960593,
+     "median_drawdown": -0.23336479445051633
+    },
+    "within_target": true
+   },
+   {
+    "window": "2022 rates and inflation",
+    "start_age": 70,
+    "years": 1,
+    "no_history": [
+     "FIA7",
+     "RILA10"
+    ],
+    "recommended": {
+     "success": 0.984,
+     "median_wealth_eval": 778162.4615575637,
+     "median_drawdown": -0.21728764079302004
+    },
+    "current": {
+     "success": 1.0,
+     "median_wealth_eval": 516121.60594625823,
+     "median_drawdown": -0.19031074659111558
+    },
+    "within_target": true
+   }
+  ],
+  "reconcile_year1": {
+   "hand": {
+    "deferral_total": 0.0,
+    "roth_catch_up": 0.0,
+    "employer_match": 0.0,
+    "rmd": 0.0,
+    "fund_fees_year1": 195.0
+   },
+   "engine": {
+    "deferral_total": 0.0,
+    "rmd": 0.0
+   },
+   "match": {
+    "deferral_total": true,
+    "rmd": true
+   },
+   "tolerance_usd": 1.0,
+   "all_match": true
+  },
+  "confirmation": {
+   "seed": 7961,
+   "n_paths": 2000,
+   "plans": 3,
+   "winner": "CASH 4 / DIV 4 / SHORT 8 / LTT 4 / BD 24 / MBS 33 / LOAN 4 / CMD 4 / JPN 2 / CHN 3 / VAL 4 / INTLBD 6 \u00b7 SS@67, Roth\u219212%",
+   "winner_p10_in_sample": 315303.1875,
+   "winner_p10": 294524.98125,
+   "ci_p10": 309256.36875,
+   "winner_ce": 62263.1176849967,
+   "ci_ce": 58116.00518902165,
+   "winner_rank_among_tied": 1,
+   "n_tied": 2,
+   "n_tied_total": 2,
+   "confirmed": false,
+   "ce_gain": 4147.112495975052,
+   "text": "On 2,000 independent futures the winner's lead over the current portfolio does not hold (bad-case wealth $294,525 vs $309,256; risk-adjusted spending +4,147/yr). Re-scored with 1 of the 1 plans statistically tied with it, it ranks 1 of 2 on risk-adjusted spending: tied plans are interchangeable. Its bad-case wealth moved from $315,303 to $294,525 (-7%): part of a plan's lead on the futures it was picked on is luck.",
+   "winner_id": "c180"
+  },
+  "sharpe_difference": {
+   "sharpe_recommended": 0.4607932631332125,
+   "sharpe_current": 0.8231531822377632,
+   "difference": -0.36235991910455073,
+   "ci90": [
+    -0.6319718102392377,
+    -0.09286620403590615
+   ],
+   "p_value": 0.027,
+   "significant_at_10pct": true,
+   "months": 78
+  },
+  "backtest_error": null
+ }
+}

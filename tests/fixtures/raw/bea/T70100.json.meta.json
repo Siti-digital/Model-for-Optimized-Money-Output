@@ -1,0 +1,5 @@
+{
+ "source_url": "https://apps.bea.gov/api/data?method=GetData&datasetname=NIPA&TableName=T70100&Frequency=A&Year=ALL&ResultFormat=JSON",
+ "retrieved_at": "2026-11-26T14:20:56+00:00",
+ "sha256": "e164b23aa0549427088b214c92bd650d04c93e09acef1e5655bc325387d0a100"
+}

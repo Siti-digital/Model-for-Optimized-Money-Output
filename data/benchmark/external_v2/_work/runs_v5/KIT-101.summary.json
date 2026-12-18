@@ -1,0 +1,1 @@
+{"case_id": "KIT-101", "source_family": "KIT", "completeness": "partial", "age": 60, "verdict": "switch", "engine_equity": 0.45, "equity_range": [0.45, 0.6], "published_equity": null, "gap": null, "success": 1.0, "n_paths": 2000, "engine_commit": "1d36d11", "seconds": 42}

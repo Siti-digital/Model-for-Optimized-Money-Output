@@ -1,0 +1,95 @@
+% Shared look for the MOMO (Model for Optimized Money Output) submission documents
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{momo}
+\RequirePackage[T1]{fontenc}
+\RequirePackage[utf8]{inputenc}
+\RequirePackage[scaled=0.95]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\RequirePackage{microtype}
+\RequirePackage[a4paper,margin=1.8cm,top=2.0cm,bottom=1.9cm]{geometry}
+\RequirePackage[table]{xcolor}
+\RequirePackage{graphicx}
+\RequirePackage{booktabs,tabularx,array}
+\RequirePackage{enumitem}
+\RequirePackage{titlesec}
+\RequirePackage{fancyhdr}
+\RequirePackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric,fit,calc,backgrounds}
+\RequirePackage[most]{tcolorbox}
+\RequirePackage{caption}
+\RequirePackage{float}
+\RequirePackage{amsmath}
+\RequirePackage[hidelinks]{hyperref}
+\RequirePackage{lastpage}
+
+\definecolor{ink}{HTML}{111827}
+\definecolor{muted}{HTML}{4B5563}
+\definecolor{brand}{HTML}{4F46E5}
+\definecolor{brandlight}{HTML}{EEF2FF}
+\definecolor{ci}{HTML}{C2410C}
+\definecolor{pi}{HTML}{6B7280}
+\definecolor{rec}{HTML}{047857}
+\definecolor{reclight}{HTML}{ECFDF5}
+\definecolor{warn}{HTML}{B45309}
+\definecolor{warnlight}{HTML}{FFFBEB}
+\definecolor{rule}{HTML}{E5E7EB}
+
+\color{ink}
+\pagecolor{white}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\linespread{1.06}
+\setlist{itemsep=1pt,topsep=2pt,leftmargin=1.2em}
+\captionsetup{font={small,color=muted},labelfont={bf,color=ink},skip=4pt}
+\arrayrulecolor{rule}
+\renewcommand{\arraystretch}{1.18}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+\titleformat{\section}{\Large\bfseries\color{brand}}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\large\bfseries\color{ink}}{\thesubsection}{0.5em}{}
+\titleformat{\subsubsection}{\normalsize\bfseries\color{ink}}{}{0em}{}
+\titlespacing*{\section}{0pt}{10pt}{4pt}
+\titlespacing*{\subsection}{0pt}{8pt}{3pt}
+\titlespacing*{\subsubsection}{0pt}{6pt}{2pt}
+
+\newcommand{\doctitle}{}
+\newcommand{\setdoctitle}[1]{\renewcommand{\doctitle}{#1}}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyhead[L]{\small\color{muted}\textbf{MOMO} \textbar{} Model for Optimized Money Output}
+\fancyhead[R]{\small\color{muted}\doctitle}
+\fancyfoot[L]{\scriptsize\color{muted}Inter IIT Tech Meet 15.0 \textbullet{} LPL Financial problem statement}
+\fancyfoot[R]{\scriptsize\color{muted}Page \thepage{} of \pageref{LastPage}}
+
+\newtcolorbox{keybox}[1][]{colback=brandlight,colframe=brand,boxrule=0pt,leftrule=3pt,arc=2pt,left=8pt,right=8pt,top=5pt,bottom=5pt,#1}
+\newtcolorbox{goodbox}[1][]{colback=reclight,colframe=rec,boxrule=0pt,leftrule=3pt,arc=2pt,left=8pt,right=8pt,top=5pt,bottom=5pt,#1}
+\newtcolorbox{warnbox}[1][]{colback=warnlight,colframe=warn,boxrule=0pt,leftrule=3pt,arc=2pt,left=8pt,right=8pt,top=5pt,bottom=5pt,#1}
+
+% a framed screenshot
+\newcommand{\screen}[2][\linewidth]{\tcbox[colback=white,colframe=rule,boxrule=0.6pt,arc=3pt,left=0pt,right=0pt,top=0pt,bottom=0pt]{\includegraphics[width=#1]{#2}}}
+
+% the eight-step engine as a flow diagram
+\newcommand{\engineflow}{%
+\begin{tikzpicture}[
+  node distance=4mm and 4mm,
+  stp/.style={draw=brand,fill=brandlight,rounded corners=3pt,align=center,font=\footnotesize,minimum height=12mm,text width=24mm,line width=0.6pt},
+  ion/.style={draw=muted,fill=white,rounded corners=3pt,align=center,font=\footnotesize,minimum height=12mm,text width=24mm,dashed},
+  outn/.style={draw=rec,fill=reclight,rounded corners=3pt,align=center,font=\footnotesize,minimum height=12mm,text width=24mm,line width=0.6pt},
+  arr/.style={-{Stealth[length=2mm]},color=muted,line width=0.7pt}]
+\node[ion] (in) {\textbf{Client inputs}\\facts, goals, holdings (CI)};
+\node[stp,right=of in] (s1) {\textbf{1 Risk profile}\\limits on risk and stock share};
+\node[stp,right=of s1] (s2) {\textbf{2 Market view}\\11-firm forecast consensus};
+\node[stp,right=of s2] (s3) {\textbf{3 Mixes}\\frontier, house, CVaR, glide};
+\node[stp,right=of s3] (s4) {\textbf{4 Plans}\\mix $\times$ SS age $\times$ Roth $\times$ withdrawals};
+\node[stp,below=7mm of s4] (s5) {\textbf{5 Switch cost}\\tax, surrender, exchange};
+\node[stp,left=of s5] (s6) {\textbf{6 Simulation}\\2,000 futures, tax every year};
+\node[stp,left=of s6] (s7) {\textbf{7 Evaluator}\\hard limits, then risk-adjusted spending};
+\node[stp,left=of s7] (s8) {\textbf{8 Recommendation}\\actions, back-test, disclosures};
+\node[outn,left=of s8] (o) {\textbf{Proposed plan (PI)}\\or keep today's (CI)};
+\draw[arr] (in)--(s1); \draw[arr] (s1)--(s2); \draw[arr] (s2)--(s3); \draw[arr] (s3)--(s4);
+\draw[arr] (s4)--(s5); \draw[arr] (s5)--(s6); \draw[arr] (s6)--(s7); \draw[arr] (s7)--(s8); \draw[arr] (s8)--(o);
+\end{tikzpicture}}
+\newcommand{\screenpair}[2]{\noindent\begin{minipage}[t]{0.495\linewidth}\vspace{0pt}\centering\screen[0.96\linewidth]{#1}\end{minipage}\hfill\begin{minipage}[t]{0.495\linewidth}\vspace{0pt}\centering\screen[0.96\linewidth]{#2}\end{minipage}}
+\endinput

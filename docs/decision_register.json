@@ -1,0 +1,590 @@
+{
+ "_note": "Every financial choice built into the engine, for the finance team's review. status: 'input' = needs the team's input; 'confirm' = our default, please confirm. 'where' names the setting that changes it.",
+ "decisions": [
+  {
+   "step": 1,
+   "decision": "Risk score",
+   "choice": "The lower of willingness and ability to take risk",
+   "alternatives": "Average of the two; willingness only",
+   "why": "Standard suitability practice: capacity caps what a client may want",
+   "where": "src/risk.py",
+   "status": "confirm"
+  },
+  {
+   "step": 1,
+   "decision": "Risk limits per level",
+   "choice": "Volatility band and equity range from the five-level profile table",
+   "alternatives": "The firm's own model portfolios' ranges",
+   "why": "Sets which plans are allowed; editable in the app",
+   "where": "src/risk.py tables",
+   "status": "confirm"
+  },
+  {
+   "step": 1,
+   "decision": "Household balance sheet",
+   "choice": "Present values at the real 10-year TIPS yield, before income tax, at today's claiming ages and the pension as a single-life annuity; planning to 95 and weighted by life expectancy",
+   "alternatives": "After-tax values; a nominal rate",
+   "why": "A funded ratio shows how much of the goal is covered before market risk",
+   "where": "src/balance_sheet.py",
+   "status": "confirm"
+  },
+  {
+   "step": 2,
+   "decision": "Combining firms' forecasts",
+   "choice": "Median of 11 firms per asset class; volatility median if 3+ firms publish one, else J.P. Morgan; J.P. Morgan correlations",
+   "alternatives": "Mean; trimmed mean; one house view",
+   "why": "The median resists one outlier firm; only J.P. Morgan publishes a full, consistent correlation matrix",
+   "where": "src/cma.py consensus_cma",
+   "status": "confirm"
+  },
+  {
+   "step": 2,
+   "decision": "Converting forecasts",
+   "choice": "Compound to arithmetic: add half the variance; real to nominal with 2.4% inflation",
+   "alternatives": "Each firm's own inflation",
+   "why": "Puts all firms on one basis; every conversion is logged",
+   "where": "src/cma.py firm_estimates",
+   "status": "confirm"
+  },
+  {
+   "step": 2,
+   "decision": "Products outside the asset classes",
+   "choice": "Provider numbers, or market beta times the equity premium from history",
+   "alternatives": "Exclude them",
+   "why": "Keeps annuities, single stocks and niche funds in the comparison",
+   "where": "product assumptions blocks",
+   "status": "confirm"
+  },
+  {
+   "step": 2,
+   "decision": "Forecast horizon versus plan length",
+   "choice": "The 10-15 year forecasts are used for every year of the 45-year plan",
+   "alternatives": "Blend towards long-run averages after year 15",
+   "why": "Firms publish 10-15 year numbers only; a blend needs a long-run source the team trusts",
+   "where": "src/cma.py",
+   "status": "input"
+  },
+  {
+   "step": 2,
+   "decision": "Products without a forecast class",
+   "choice": "One product (OIL) keeps its own numbers and a one-factor correlation with US equities",
+   "alternatives": "Map it to the commodities class",
+   "why": "The forecasts do not cover single commodities",
+   "where": "data/cma.json product_map",
+   "status": "confirm"
+  },
+  {
+   "step": 2,
+   "decision": "Earlier-engine settings not ported",
+   "choice": "A one-time convert-everything-to-Roth lever (reference persona 2.3) is not used; conversions run through the bracket-filling choices",
+   "alternatives": "Add it as a retirement choice",
+   "why": "Bracket filling already tests conversions year by year",
+   "where": "src/personas.py",
+   "status": "confirm"
+  },
+  {
+   "step": 3,
+   "decision": "Frontier method",
+   "choice": "Resampled frontier, 40 forecast draws averaged",
+   "alternatives": "Plain mean-variance; Black-Litterman",
+   "why": "23% more stable mixes in our test",
+   "where": "step3.resample",
+   "status": "confirm"
+  },
+  {
+   "step": 3,
+   "decision": "House investment policy",
+   "choice": "Core funds at least 75% (at most 35% each), satellites at most 10% each and 25% together, 2% minimum position, international 20-40% of equity, crypto only from risk level 4",
+   "alternatives": "The firm's actual policy",
+   "why": "Illustrative limits; see the question on house investment policy limits",
+   "where": "data/policy.json",
+   "status": "input"
+  },
+  {
+   "step": 3,
+   "decision": "House models",
+   "choice": "Rule-based target-risk models: equity at the profile midpoint, global split 62/28/10 (US / developed / emerging)",
+   "alternatives": "A published model family",
+   "why": "An independent benchmark for the optimizer",
+   "where": "scripts/build_house_models.py",
+   "status": "input"
+  },
+  {
+   "step": 3,
+   "decision": "Transition-aware mixes",
+   "choice": "Tax-and-exit budgets of 0% and 0.5% of the portfolio",
+   "alternatives": "Other budgets",
+   "why": "Mixes that get close to the target for little or no tax",
+   "where": "step3.transition_budgets",
+   "status": "confirm"
+  },
+  {
+   "step": 3,
+   "decision": "Glide paths",
+   "choice": "Straight line from today's mix to the end mix by retirement",
+   "alternatives": "No glide; glide through retirement",
+   "why": "Common target-date practice",
+   "where": "step3.glides",
+   "status": "confirm"
+  },
+  {
+   "step": 3,
+   "decision": "Mean-CVaR mixes (from the earlier engine)",
+   "choice": "Two extra candidates: maximise mean wealth minus 1 x the worst-5% shortfall (CVaR 95%) over 10 years, with each sale's exit charge, gain tax, half spread and a $25 ticket; risk weight max(1, risk aversion - 1); 800 futures; the house policy inside the optimisation",
+   "alternatives": "Leave them out; other CVaR levels",
+   "why": "They compete on equal terms in the same evaluator; in the reference run the best one ranks 23rd, 1% below the winner on risk-adjusted spending",
+   "where": "src/optimizer_cvar.py, data/assumptions.json milp",
+   "status": "confirm"
+  },
+  {
+   "step": 3,
+   "decision": "Black-Litterman returns",
+   "choice": "Prior from a 60/40 market split over the catalogue's stock and bond funds (delta 2.5, tau 0.05), the forecasts as views: used for the second mean-CVaR candidate",
+   "alternatives": "Market-cap weights from index data",
+   "why": "Shrinks forecast differences towards equilibrium",
+   "where": "data/assumptions.json bl_market_weights",
+   "status": "confirm"
+  },
+  {
+   "step": 4,
+   "decision": "Mortality",
+   "choice": "US life table (NCHS 2022), unisex when sex is not given; the survivor is planned to 95",
+   "alternatives": "Sex-specific tables; random survivor lifetime",
+   "why": "Official table; the planning age is conservative",
+   "where": "data/mortality_us_2022.json, persona.sex",
+   "status": "confirm"
+  },
+  {
+   "step": 4,
+   "decision": "Survivor spending",
+   "choice": "71% of the couple's budget (OECD square-root scale)",
+   "alternatives": "The firm's own rule; 60-80%",
+   "why": "Standard household equivalence scale",
+   "where": "persona.survivor_spending_share",
+   "status": "confirm"
+  },
+  {
+   "step": 4,
+   "decision": "Social Security discount rate",
+   "choice": "10-year TIPS yield (FRED DFII10)",
+   "alternatives": "A fixed 2-3% real rate",
+   "why": "Benefits are inflation-indexed and government-backed, like TIPS",
+   "where": "src/social_security.py",
+   "status": "confirm"
+  },
+  {
+   "step": 4,
+   "decision": "Pension joint forms without a quote",
+   "choice": "Priced by actuarial equivalence; on a tie the legal default (joint and 50%) is tested",
+   "alternatives": "Require a plan quote",
+   "why": "Quotes are often unavailable; ERISA default for married clients",
+   "where": "src/pension.py",
+   "status": "confirm"
+  },
+  {
+   "step": 4,
+   "decision": "Roth conversion caps",
+   "choice": "Brackets tested: none, 12%, 22%, 24%; from 63 stay under the first IRMAA tier; before 65 stay under the ACA 400% cliff",
+   "alternatives": "No caps",
+   "why": "Avoids Medicare surcharges and losing the premium credit",
+   "where": "persona.conversion_irmaa_cap, conversion_aca_cap",
+   "status": "confirm"
+  },
+  {
+   "step": 4,
+   "decision": "Marketplace premiums",
+   "choice": "2026 rules (no enhanced credit); benchmark $625/month at 40 (KFF) with the CMS age curve",
+   "alternatives": "The client's own quote (supported)",
+   "why": "National average benchmark until a quote is entered",
+   "where": "data/aca_2026.json, persona.aca_benchmark_annual",
+   "status": "confirm"
+  },
+  {
+   "step": 4,
+   "decision": "Mortality table (audit change)",
+   "choice": "IRS 2026 static mortality table (Notice 2025-40), the table pension plans use for lump sums; the US population table (NCHS 2022) is an option",
+   "alternatives": "Population table; a table with extra years for affluent clients",
+   "why": "The population table gives a 65-year-old man about 3 fewer years (17.5 against 20.4), which undervalues lifetime income and tilts the pension choice towards the lump sum",
+   "where": "src/mortality.py, MOMO_MORTALITY",
+   "status": "input"
+  },
+  {
+   "step": 4,
+   "decision": "Social Security trust fund (audit addition)",
+   "choice": "Scheduled benefits by default; an option pays 81% from 2034 (2025 Trustees Report), also shown as a line in the sensitivity tornado",
+   "alternatives": "Make the cut the default; other dates and shares",
+   "why": "SSA's convention is scheduled benefits; many advisers stress the cut",
+   "where": "persona.ss_payable",
+   "status": "input"
+  },
+  {
+   "step": 4,
+   "decision": "Age-65 deductions for couples (audit fix)",
+   "choice": "The extra deduction and the senior bonus are counted per spouse at each spouse's own age",
+   "alternatives": "Both spouses at the client's age (the earlier rule)",
+   "why": "The earlier rule overstated the deduction for the years one spouse was under 65",
+   "where": "src/tax.py deduction(n65)",
+   "status": "confirm"
+  },
+  {
+   "step": 5,
+   "decision": "Ledger yardstick",
+   "choice": "Risk-adjusted spending (risk aversion 3) with a 1%-of-holding materiality hurdle and a paired bootstrap",
+   "alternatives": "Median wealth; bad-case wealth",
+   "why": "Bad-case wealth broke calibration cases for the wrong reason",
+   "where": "src/transition/ledger.py",
+   "status": "confirm"
+  },
+  {
+   "step": 5,
+   "decision": "Step-up at first death",
+   "choice": "100% in community-property states, 50% elsewhere (joint ownership assumed)",
+   "alternatives": "The account's actual titling",
+   "why": "IRC 1014; titling is not in the client data",
+   "where": "src/engine.py COMMUNITY_PROPERTY_STATES",
+   "status": "confirm"
+  },
+  {
+   "step": 5,
+   "decision": "Phased selling",
+   "choice": "Each phased holding sells at least 1/N per year",
+   "alternatives": "A free schedule",
+   "why": "A free schedule pushed most sales into the last year",
+   "where": "src/transition/ledger.py",
+   "status": "confirm"
+  },
+  {
+   "step": 5,
+   "decision": "Calibration case C7",
+   "choice": "Expected verdict changed to retain",
+   "alternatives": "Keep convert",
+   "why": "See the question on calibration case C7",
+   "where": "tests/calibration/C7.json",
+   "status": "input"
+  },
+  {
+   "step": 6,
+   "decision": "Inflation",
+   "choice": "Random: mean 2.4%, volatility 1.87% and correlations from J.P. Morgan; persistence 0.72 (US CPI 1951-2025)",
+   "alternatives": "Fixed 2.4%; persistence 0.35 (last 40 years)",
+   "why": "The full history includes the 1970s; lowers today's plan's bad-case wealth by about 16%",
+   "where": "persona.inflation_model, data/cma.json inflation",
+   "status": "confirm"
+  },
+  {
+   "step": 6,
+   "decision": "Inflation pass-through",
+   "choice": "TIPS rise with inflation; cash yields follow it a year later; fixed-rate products do not",
+   "alternatives": "Through correlations only",
+   "why": "How these securities actually work",
+   "where": "data/cma.json inflation.pass_through",
+   "status": "confirm"
+  },
+  {
+   "step": 6,
+   "decision": "Advisory fee",
+   "choice": "0% until the firm's rate is known",
+   "alternatives": "A typical 1%",
+   "why": "A 1% fee roughly halves bad-case wealth at 90",
+   "where": "persona.advisory_fee",
+   "status": "input"
+  },
+  {
+   "step": 6,
+   "decision": "Health care",
+   "choice": "12% of retirement spending, growing 1.5% a year above inflation",
+   "alternatives": "Grow with inflation",
+   "why": "BLS spending share for 65+; CMS health spending vs GDP projections",
+   "where": "persona.healthcare_share, healthcare_excess_inflation",
+   "status": "input"
+  },
+  {
+   "step": 6,
+   "decision": "Long-term care",
+   "choice": "Off",
+   "alternatives": "A cost, length and probability per person",
+   "why": "Needs the team's figures",
+   "where": "persona.ltc",
+   "status": "input"
+  },
+  {
+   "step": 6,
+   "decision": "Return distribution",
+   "choice": "Normal by default; fat-tailed option (Student t, 5 degrees of freedom)",
+   "alternatives": "Historical bootstrap",
+   "why": "Fat tails change this client's result by about 1-2%",
+   "where": "persona.return_distribution",
+   "status": "confirm"
+  },
+  {
+   "step": 6,
+   "decision": "Simulation size and horizon",
+   "choice": "2,000 futures, planned to 95, mirrored pairs",
+   "alternatives": "5,000-10,000 futures",
+   "why": "The fresh-futures check confirms the result; a run takes about a minute",
+   "where": "n_paths, persona.horizon_age",
+   "status": "confirm"
+  },
+  {
+   "step": 6,
+   "decision": "Spending pattern",
+   "choice": "Constant real spending (plus the faster health-care growth); guardrails optional",
+   "alternatives": "A retirement spending smile (falls in the 70s and 80s, rises late)",
+   "why": "Conservative; the smile needs the team's view",
+   "where": "persona.spending_rule",
+   "status": "input"
+  },
+  {
+   "step": 6,
+   "decision": "Advisory fee on today's plan",
+   "choice": "The same fee on every plan, including today's (in the simulation and the back-test)",
+   "alternatives": "No fee on today's plan (a self-directed client)",
+   "why": "Otherwise every switch carries a fee that keeping the plan does not",
+   "where": "persona.advisory_fee, backtest config",
+   "status": "input"
+  },
+  {
+   "step": 6,
+   "decision": "Alternative return models (from the earlier engine)",
+   "choice": "Normal stays the default; six monthly models (historical blocks, GARCH, Heston, regimes, jumps, t-copula) are options, each matched to the forecasts' mean AND volatility (the earlier engine matched the mean only)",
+   "alternatives": "Mean only; a different default",
+   "why": "With the mean only, a 2006-2026 bootstrap carried that window's lower volatility and doubled bad-case wealth",
+   "where": "persona.return_distribution",
+   "status": "input"
+  },
+  {
+   "step": 6,
+   "decision": "Historical bootstrap window",
+   "choice": "Funds with 20+ years of history (2008 included); the rest drawn from the forecast correlations given those funds",
+   "alternatives": "Shorter window with more funds",
+   "why": "History from 2006-2026 shows mean reversion (a bad year tends to be followed by a better one) that cuts 10-year risk by about a third",
+   "where": "src/scenario_models.py HISTORY_MONTHS",
+   "status": "input"
+  },
+  {
+   "step": 6,
+   "decision": "Advisory fee on today's plan",
+   "choice": "A separate fee can be set for today's plan (advisory_fee_current); by default the same fee as a new plan",
+   "alternatives": "Always the same; always none",
+   "why": "The 40-year-old New York persona pays no fee today and 1% in the proposed program",
+   "where": "persona.advisory_fee_current",
+   "status": "input"
+  },
+  {
+   "step": 6,
+   "decision": "Spending rules (from the earlier engine)",
+   "choice": "Added the 4% rule, variable-percentage withdrawals (3% real) and an RMD-based rule; fixed real spending stays the default",
+   "alternatives": "Only fixed and guardrails",
+   "why": "The team's personas use them",
+   "where": "persona.spending_rule, vpw_real_rate",
+   "status": "confirm"
+  },
+  {
+   "step": 6,
+   "decision": "Health care for every client",
+   "choice": "The 12% share and 1.5% faster growth are firm-wide defaults, so the team's personas get them too",
+   "alternatives": "Per client only",
+   "why": "Consistency across clients",
+   "where": "src/models.py Persona defaults",
+   "status": "confirm"
+  },
+  {
+   "step": 6,
+   "decision": "Rebalancing in the simulation (audit note)",
+   "choice": "Every year back to the target mix, while the recommendation tells the advisor to rebalance with 5 / 25 bands",
+   "alternatives": "Simulate the bands",
+   "why": "Yearly rebalancing slightly overstates taxed turnover (cautious); simulating bands needs fund-level tracking",
+   "where": "src/engine.py",
+   "status": "input"
+  },
+  {
+   "step": 6,
+   "decision": "State income tax (audit note)",
+   "choice": "A flat effective rate on state taxable income plus each state's retirement-income rules",
+   "alternatives": "Each state's brackets and deductions",
+   "why": "Brackets matter most for high earners; a flat rate is a common planning simplification",
+   "where": "src/states.py",
+   "status": "input"
+  },
+  {
+   "step": 6,
+   "decision": "Tax-exempt interest (audit note)",
+   "choice": "Muni interest is not added to the Social Security provisional income or the Marketplace income test",
+   "alternatives": "Add it",
+   "why": "Small for most clients; matters for large muni holders",
+   "where": "src/engine.py",
+   "status": "confirm"
+  },
+  {
+   "step": 7,
+   "decision": "Ranking yardstick",
+   "choice": "Risk-adjusted spending (certainty equivalent), risk aversion 3",
+   "alternatives": "Bad-case wealth; average of the worst 10%",
+   "why": "The same measure decides keep-or-switch; the verdict holds from risk aversion 1 to 5",
+   "where": "evaluator.objective, crra",
+   "status": "confirm"
+  },
+  {
+   "step": 7,
+   "decision": "Safety filter",
+   "choice": "At least the 80% target, and not less safe than today's plan by more than 1 point and significantly",
+   "alternatives": "Strictly at least today's success",
+   "why": "The strict rule removed 779 of 1,216 plans over a few simulated futures",
+   "where": "evaluator.success_tolerance, success_z",
+   "status": "confirm"
+  },
+  {
+   "step": 7,
+   "decision": "Ties",
+   "choice": "Paired test at 90%; the cheapest tied plan to switch to wins",
+   "alternatives": "The leader (highest point estimate) wins",
+   "why": "Changed after the independent evaluation: with the leader rule the advice flipped between statistically identical plans depending on the starting holdings (starting from the engine's own plan it recommended a 52% trade costing $2,100 over its own tied plan costing $47). Among plans the data cannot tell apart, trade the least.",
+   "where": "evaluator.tie_test, tie_break",
+   "status": "confirm"
+  },
+  {
+   "step": 7,
+   "decision": "Glide paths",
+   "choice": "The end mix must stay inside the age band (the lower of the profile minimum and the playbook band) and under every cap",
+   "alternatives": "Check the start mix only; hold the profile range every year",
+   "why": "De-risking is allowed, but not below the playbook band",
+   "where": "src/evaluator.py glide_end",
+   "status": "input"
+  },
+  {
+   "step": 7,
+   "decision": "Retain hurdle",
+   "choice": "2% more risk-adjusted spending",
+   "alternatives": "1%; 3%",
+   "why": "See the question on the retain hurdle",
+   "where": "evaluator.hurdle",
+   "status": "input"
+  },
+  {
+   "step": 7,
+   "decision": "Success target and evaluation age",
+   "choice": "80% chance spending is met to 90",
+   "alternatives": "Higher targets; to 95",
+   "why": "Client settings",
+   "where": "persona.min_success_probability, evaluation_age",
+   "status": "confirm"
+  },
+  {
+   "step": 7,
+   "decision": "Risk aversion by risk level (from the earlier engine)",
+   "choice": "Conservative 5, moderately conservative 4, moderate 3, moderately aggressive 2.5, aggressive 2; a client value overrides",
+   "alternatives": "3 for everyone",
+   "why": "The earlier engine's anchors; the in-between levels are halfway and need your view",
+   "where": "src/risk.py CRRA_BY_LEVEL",
+   "status": "input"
+  },
+  {
+   "step": 7,
+   "decision": "Market-model vote",
+   "choice": "Reported, not part of the verdict: the gain must clear the hurdle under 80% of return models to be called robust (the earlier engine's rule)",
+   "alternatives": "Make it a condition of switching",
+   "why": "Today all 8 models agree for the reference couple",
+   "where": "src/validation.py MODEL_SHARE",
+   "status": "input"
+  },
+  {
+   "step": 8,
+   "decision": "Rebalancing rule",
+   "choice": "5 points or 25% of a sleeve's target, whichever is smaller; reviewed yearly",
+   "alternatives": "Calendar-only rebalancing",
+   "why": "A common band rule",
+   "where": "src/recommendation.py DRIFT_ABS, DRIFT_REL",
+   "status": "confirm"
+  },
+  {
+   "step": 8,
+   "decision": "Re-run triggers",
+   "choice": "Yearly review; a market fall of 20% or more; tax law, forecast or life changes; wealth at 65 below the plan's lower quartile",
+   "alternatives": "The firm's review policy",
+   "why": "Keeps the plan current",
+   "where": "src/recommendation.py monitoring",
+   "status": "confirm"
+  },
+  {
+   "step": 8,
+   "decision": "Alternatives shown",
+   "choice": "Today's plan, today's investments with new retirement choices, the runner-up and the best plan of each type",
+   "alternatives": "All tied plans",
+   "why": "What Reg BI's care obligation asks",
+   "where": "src/recommendation.py alternatives",
+   "status": "confirm"
+  },
+  {
+   "step": 8,
+   "decision": "Disclosures",
+   "choice": "FINRA Rule 2214 wording and topics",
+   "alternatives": "The firm's standard disclosures",
+   "why": "Needs compliance review before client use",
+   "where": "src/recommendation.py disclosures",
+   "status": "input"
+  },
+  {
+   "step": 8,
+   "decision": "History vs forecast",
+   "choice": "The back-test is shown next to the recommendation, with a plain explanation when they disagree",
+   "alternatives": "Leave the back-test on its own screen",
+   "why": "See the question on back-test versus forecast",
+   "where": "src/recommendation.py backtest_note",
+   "status": "input"
+  },
+  {
+   "step": 8,
+   "decision": "Highest sustainable spending",
+   "choice": "Highest spending with at most a 10% chance of running short, by search on the engine, for the recommended, runner-up and today's plans",
+   "alternatives": "At the client's own success target",
+   "why": "The earlier engine's measure; easy for clients to read",
+   "where": "data/assumptions.json ruin_target_for_sustainable_spending",
+   "status": "confirm"
+  },
+  {
+   "step": 8,
+   "decision": "Crisis replays",
+   "choice": "2000-02, 2008-09, 2020 and 2022 actual returns, from retirement and from 70; funds without history move as their forecast correlations imply",
+   "alternatives": "More windows (1973-74, 1966-82)",
+   "why": "Saved history starts in 1990",
+   "where": "src/validation.py STRESS_WINDOWS",
+   "status": "confirm"
+  },
+  {
+   "step": 8,
+   "decision": "Sensitivity steps",
+   "choice": "Returns and inflation ±1 point, spending ±10%, advisory fee ±0.25 point, state tax ±2 points, horizon ±5 years",
+   "alternatives": "Larger steps",
+   "why": "The earlier engine's steps",
+   "where": "src/validation.py SENS_STEPS",
+   "status": "confirm"
+  },
+  {
+   "step": 8,
+   "decision": "Texas 'no change' persona",
+   "choice": "The engine recommends a lower-risk mix: today's portfolio (9.1% volatility) is above this client's 8% limit; +8.3% risk-adjusted spending at risk aversion 5",
+   "alternatives": "Treat it as a retain case, as the earlier engine did",
+   "why": "The earlier engine only compared today's plan with the client's own proposal (none here)",
+   "where": "data/personas/retiree_62_tx_no_change.json",
+   "status": "input"
+  },
+  {
+   "step": 8,
+   "decision": "AI layer: principle",
+   "choice": "The engine decides; AI explains, questions and gathers. Every number an AI writes is checked against the run, and AI ideas are run through the engine before they count",
+   "alternatives": "Let AI choose or adjust portfolios",
+   "why": "Regulators and judges will ask who decides; a checked, explaining AI is the defensible answer",
+   "where": "proposal",
+   "status": "input"
+  },
+  {
+   "step": 8,
+   "decision": "AI layer: what was built",
+   "choice": "Built: narrator of how the plan was built, expert reviewer with engine what-ifs, ask-the-results chat, statement intake and input check, scenario builder, compliance check of the client report",
+   "alternatives": "Also tried and dropped: a client letter, a claim fact-checker and a tie-breaker by preference (they made factual errors the number checker cannot catch)",
+   "why": "Keep only what the model does reliably; the engine stays the decision-maker",
+   "where": "src/ai/",
+   "status": "confirm"
+  }
+ ]
+}

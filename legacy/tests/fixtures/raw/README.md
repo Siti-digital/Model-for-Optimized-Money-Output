@@ -1,0 +1,1 @@
+Offline test fixtures. Treasury yields (FRED DGS*), T10YIE, BAMLC0A0CM, BLS, BEA and SEC files are real responses trimmed to 2015+. Index and ETF prices (FRED SP500/NASDAQCOM and every Yahoo file) are SYNTHETIC deterministic series (scripts/make_fixtures.py) because S&P, Nasdaq and Yahoo data may not be redistributed. Do not use these files for analysis.

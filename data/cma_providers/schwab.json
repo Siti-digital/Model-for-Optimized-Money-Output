@@ -1,0 +1,58 @@
+{
+  "provider": "Charles Schwab (Schwab Center for Financial Research)",
+  "document": "Schwab's 2026 Long-Term Capital Market Expectations",
+  "url": "https://www.schwab.com/learn/story/schwabs-long-term-capital-market-expectations",
+  "as_of": "2025-10-31",
+  "published": "2025-12 / 2026-01 (2026 edition; exact day not shown on page)",
+  "horizon": "10 years (2026-2035)",
+  "currency": "USD",
+  "retrieved": "2026-11-30",
+  "return_type": "compound",
+  "real_or_nominal": "nominal",
+  "inflation_assumption": 0.024,
+  "asset_classes": {
+    "us_large_cap": {
+      "provider_label": "U.S. Large Cap (S&P 500 Total Return)",
+      "compound": 0.059
+    },
+    "us_small_cap": {
+      "provider_label": "U.S. Small Cap (Russell 2000 Total Return)",
+      "compound": 0.059
+    },
+    "eafe": {
+      "provider_label": "Int'l Dev Large Cap (MSCI EAFE Net Return)",
+      "compound": 0.07
+    },
+    "em_equity": {
+      "provider_label": "EM Equities (MSCI Emerging Market Net Return)",
+      "compound": 0.068
+    },
+    "us_reits": {
+      "provider_label": "U.S. REITs (S&P U.S. REIT Total Return)",
+      "compound": 0.064
+    },
+    "us_aggregate": {
+      "provider_label": "U.S. Agg. Bonds (Bloomberg US Aggregate)",
+      "compound": 0.048
+    },
+    "tips": {
+      "provider_label": "TIPS (Bloomberg US TIPS)",
+      "compound": 0.046
+    },
+    "us_cash": {
+      "provider_label": "Cash Equivalents (FTSE 3-Month T-Bill)",
+      "compound": 0.033
+    }
+  },
+  "unmapped": [
+    {
+      "provider_label": "Int'l Dev Small Cap (MSCI EAFE Small Cap)",
+      "compound": 0.08
+    },
+    {
+      "provider_label": "U.S. Short Treasuries (Bloomberg 1-3 Year Treasury)",
+      "compound": 0.034
+    }
+  ],
+  "notes": "Text of page: nominal, annualized, 10-year, USD, benchmark indices, no fees or taxes. Small cap, Int'l small cap, EM, REIT, TIPS and short Treasury values are read from the alt text of Schwab's own 10-year-forecast chart (Chart1); U.S. large cap, EAFE, Agg, cash and inflation are stated in the page text. Real GDP forecast 1.9%. No volatility published. Page lacks commodities and gold."
+}

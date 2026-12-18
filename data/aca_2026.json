@@ -1,0 +1,22 @@
+{
+  "_note": "Inputs for pre-Medicare health insurance bought on the ACA Marketplace (src/aca.py). 2026 rules: the enhanced subsidies (ARPA/IRA) expired after 2025, so no premium tax credit above 400% of the federal poverty line.",
+  "applicable_percentage": {
+    "source": "IRS Rev. Proc. 2025-25, section 3.01, Applicable Percentage Table for 2026 (Internal Revenue Bulletin 2025-32), https://www.irs.gov/pub/irs-irbs/irb25-32.pdf",
+    "rows": [[0.0, 1.33, 0.0210, 0.0210], [1.33, 1.50, 0.0314, 0.0419], [1.50, 2.00, 0.0419, 0.0660],
+             [2.00, 2.50, 0.0660, 0.0844], [2.50, 3.00, 0.0844, 0.0996], [3.00, 4.00, 0.0996, 0.0996]],
+    "max_fpl_multiple": 4.0
+  },
+  "poverty_line": {
+    "source": "HHS 2025 poverty guidelines, 48 contiguous states (used for 2026 coverage): $15,650 for one person, +$5,500 per additional person",
+    "first_person": 15650, "each_additional": 5500
+  },
+  "benchmark_premium": {
+    "source": "KFF analysis of CMS Marketplace data: national average benchmark (second-lowest-cost silver) premium for a 40-year-old, $625/month in 2026 (up from $497 in 2025)",
+    "monthly_age_40": 625
+  },
+  "age_curve": {
+    "source": "CMS federal default standard age curve (45 CFR 147.102); premium ratio to age 21 = 1.000",
+    "factors": {"21": 1.0, "40": 1.278, "45": 1.402, "50": 1.786, "55": 2.23, "56": 2.33, "57": 2.43, "58": 2.505, "59": 2.613,
+                "60": 2.714, "61": 2.81, "62": 2.873, "63": 2.952, "64": 3.0}
+  }
+}

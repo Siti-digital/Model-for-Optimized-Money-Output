@@ -1,0 +1,109 @@
+{
+  "_note": "Product universe for the problem-statement section 2.3 persona and the extra personas. expected_return / volatility below are LEGACY placeholders used only with cma_mode='legacy'; with cma_mode simple/advanced they are replaced by src/cma.py from data snapshots (see data/cma_map.json). Fees, loads and exit charges are the client's contract terms (persona input) unless a SEC ticker is named.",
+  "products": [
+    {
+      "id": "SPF",
+      "name": "Client's S&P 500 index mutual fund",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.07,
+      "volatility": 0.15,
+      "corr_equity": 1.0,
+      "expense_ratio": 0.0075,
+      "exit_charge": 0.01,
+      "dividend_yield": 0.012,
+      "source": "Problem statement 2.3: 0.75% fee, 1% exit charge (contract terms). Dividend yield ~1.2% (S&P 500)."
+    },
+    {
+      "id": "NDX",
+      "name": "Nasdaq-100 index fund (proposed)",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.08,
+      "volatility": 0.21,
+      "corr_equity": 0.9,
+      "expense_ratio": 0.01,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.007,
+      "source": "Problem statement 2.3 PI: 1% expense ratio. Market proxy: FRED NASDAQCOM (QQQ failed the Yahoo gate)."
+    },
+    {
+      "id": "FIXA",
+      "name": "Vanguard fixed annuity (client's)",
+      "asset_class": "bond",
+      "tax_class": "annuity",
+      "expected_return": 0.03,
+      "volatility": 0.0,
+      "corr_equity": 0.0,
+      "expense_ratio": 0.0,
+      "exit_charge": 0.015,
+      "open_to_new_money": false,
+      "source": "Problem statement 2.3: 3% credited rate, 1.5% exit (contract terms, persona input).",
+      "vehicle": "Fixed annuity"
+    },
+    {
+      "id": "FIXA2",
+      "name": "Fidelity fixed annuity (proposed)",
+      "asset_class": "bond",
+      "tax_class": "annuity",
+      "expected_return": 0.0325,
+      "volatility": 0.0,
+      "corr_equity": 0.0,
+      "expense_ratio": 0.0,
+      "exit_charge": 0.0,
+      "source": "Problem statement 2.3 PI: 3.25% credited rate (contract terms). A 1035 exchange keeps the move tax-free; a new surrender schedule usually starts (not modelled: no exit at the horizon).",
+      "vehicle": "Fixed annuity"
+    },
+    {
+      "id": "BD",
+      "name": "Bond index fund",
+      "asset_class": "bond",
+      "tax_class": "bond",
+      "expected_return": 0.04,
+      "volatility": 0.05,
+      "corr_equity": 0.1,
+      "expense_ratio": 0.0005,
+      "exit_charge": 0.0,
+      "source": "Assumed holding of the Traditional IRA (problem statement gives only its value). Proxy AGG."
+    },
+    {
+      "id": "REIT",
+      "name": "Real estate (REIT fund proxy)",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.065,
+      "volatility": 0.19,
+      "corr_equity": 0.7,
+      "expense_ratio": 0.0013,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.035,
+      "source": "Problem statement 2.3: $250k real estate, unchanged in the PI. Modelled with a listed-REIT proxy (VNQ): direct property is less liquid and smoother than this."
+    },
+    {
+      "id": "ALT",
+      "name": "Alternatives sleeve (crypto / bonds / gold)",
+      "asset_class": "commodity",
+      "tax_class": "collectible",
+      "expected_return": 0.05,
+      "volatility": 0.25,
+      "corr_equity": 0.3,
+      "expense_ratio": 0.003,
+      "exit_charge": 0.0,
+      "source": "Problem statement 2.3: $100k of crypto, bonds and gold, unchanged in the PI. Equal thirds assumed. Bitcoin failed the Yahoo gate, so this product keeps these placeholder values (is_synthetic) in every CMA mode; taxed at the collectible rate (gold) as a conservative simplification."
+    },
+    {
+      "id": "EQ",
+      "name": "US Equity Index Fund",
+      "asset_class": "equity",
+      "tax_class": "equity",
+      "expected_return": 0.07,
+      "volatility": 0.15,
+      "corr_equity": 1.0,
+      "expense_ratio": 0.0005,
+      "exit_charge": 0.0,
+      "dividend_yield": 0.012,
+      "source": "Low-cost S&P 500 index fund (VFIAX expense ratio 0.04% per SEC; 0.05% used)."
+    }
+  ],
+  "correlation_overrides": []
+}

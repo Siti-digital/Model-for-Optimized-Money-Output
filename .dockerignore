@@ -1,0 +1,13 @@
+**/node_modules
+**/__pycache__
+web/dist
+results
+.git
+*.pdf
+ChatGPT-*.md
+.env
+.env.*
+data/raw
+data/official/raw
+legacy
+data/firm

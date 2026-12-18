@@ -1,0 +1,116 @@
+{
+ "irs_notice_2026_65": {
+  "id": "irs_notice_2026_65",
+  "url": "https://www.irs.gov/pub/irs-drop/n-26-65.pdf",
+  "title": "IRS Notice 2026-65: segment rates for September 2026 (IRC 417(e) minimum lump sums)",
+  "licence_note": "US government work, public domain.",
+  "retrieved_at": "2026-11-26T14:54:36+00:00",
+  "http_status": 200,
+  "status": "pinned",
+  "sha256": "77c1d27fc44015948311965fb491f56d9ce78e42504ca885478825cc884281c7",
+  "bytes": 203155,
+  "local_file": "data/official/raw/irs_notice_2026_65.pdf"
+ },
+ "irs_segment_rates_page": {
+  "id": "irs_segment_rates_page",
+  "url": "https://www.irs.gov/retirement-plans/minimum-present-value-segment-rates",
+  "title": "IRS: minimum present value segment rates (417(e)) history",
+  "licence_note": "US government work, public domain.",
+  "retrieved_at": "2026-11-26T14:54:38+00:00",
+  "http_status": 200,
+  "status": "pinned",
+  "sha256": "94b68dc5090d80f1a749318e34955d05171e8ed64be595178c50f671df8da578",
+  "bytes": 119700,
+  "local_file": "data/official/raw/irs_segment_rates_page.html"
+ },
+ "irs_rev_proc_2025_32": {
+  "id": "irs_rev_proc_2025_32",
+  "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+  "title": "IRS Rev. Proc. 2025-32: 2026 inflation adjustments (brackets, standard deduction)",
+  "licence_note": "US government work, public domain.",
+  "retrieved_at": "2026-11-26T14:54:39+00:00",
+  "http_status": 200,
+  "status": "pinned",
+  "sha256": "e9ada115fb43a4af5ea326ca91edd40ab0bf29b9be01d2c13d7b8fa96214635b",
+  "bytes": 260406,
+  "local_file": "data/official/raw/irs_rev_proc_2025_32.pdf"
+ },
+ "irs_notice_2025_67": {
+  "id": "irs_notice_2025_67",
+  "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+  "title": "IRS Notice 2025-67: 2026 retirement plan limits",
+  "licence_note": "US government work, public domain.",
+  "retrieved_at": "2026-11-26T14:54:41+00:00",
+  "http_status": 200,
+  "status": "pinned",
+  "sha256": "1eea8f141b0cddd182f9f09b3bc8ffad683d27ceb806dfc6da126811dc0a1f8d",
+  "bytes": 133701,
+  "local_file": "data/official/raw/irs_notice_2025_67.pdf"
+ },
+ "irs_pub_590b": {
+  "id": "irs_pub_590b",
+  "url": "https://www.irs.gov/publications/p590b",
+  "title": "IRS Publication 590-B: Uniform Lifetime Table (Appendix B)",
+  "licence_note": "US government work, public domain.",
+  "retrieved_at": "2026-11-26T14:54:43+00:00",
+  "http_status": 200,
+  "status": "pinned",
+  "sha256": "653ff3e2efc28d14678229c8c1985ef225a3153372af78c10e4a8193c8ae4615",
+  "bytes": 998186,
+  "local_file": "data/official/raw/irs_pub_590b.html"
+ },
+ "irs_notice_2025_40": {
+  "id": "irs_notice_2025_40",
+  "url": "https://www.irs.gov/pub/irs-drop/n-25-40.pdf",
+  "title": "IRS Notice 2025-40: 2026 mortality tables for defined benefit plans",
+  "licence_note": "US government work, public domain.",
+  "retrieved_at": "2026-11-26T14:54:45+00:00",
+  "http_status": 200,
+  "status": "pinned",
+  "sha256": "4b6f183cf4eec2400cf7c37a26c817b7505bf680869c5a3c59e821da8ea86f56",
+  "bytes": 170115,
+  "local_file": "data/official/raw/irs_notice_2025_40.pdf"
+ },
+ "cms_2026_part_b": {
+  "id": "cms_2026_part_b",
+  "url": "https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles",
+  "title": "CMS fact sheet: 2026 Medicare Part B premiums and IRMAA tiers",
+  "licence_note": "US government work, public domain.",
+  "retrieved_at": "2026-11-26T14:54:47+00:00",
+  "http_status": 200,
+  "status": "pinned",
+  "sha256": "cb50f94872e69fe4eb7880b1a74e4867640676fb3a1f8428a1996f76b8a77f9d",
+  "bytes": 66690,
+  "local_file": "data/official/raw/cms_2026_part_b.html"
+ },
+ "ssa_pia_formula": {
+  "id": "ssa_pia_formula",
+  "url": "https://www.ssa.gov/oact/cola/piaformula.html",
+  "title": "SSA: PIA formula bend points",
+  "licence_note": "US government work, public domain.",
+  "retrieved_at": "2026-11-26T14:54:47+00:00",
+  "http_status": 403,
+  "status": "unreachable",
+  "note": "HTTP 403 to automated requests; values that depend on it are marked unverified"
+ },
+ "ssa_auto_adjust": {
+  "id": "ssa_auto_adjust",
+  "url": "https://www.ssa.gov/oact/cola/autoAdj.html",
+  "title": "SSA: automatically adjusted amounts",
+  "licence_note": "US government work, public domain.",
+  "retrieved_at": "2026-11-26T14:54:49+00:00",
+  "http_status": 403,
+  "status": "unreachable",
+  "note": "HTTP 403 to automated requests; values that depend on it are marked unverified"
+ },
+ "ssa_period_life_table": {
+  "id": "ssa_period_life_table",
+  "url": "https://www.ssa.gov/oact/STATS/table4c6.html",
+  "title": "SSA: period life table",
+  "licence_note": "US government work, public domain.",
+  "retrieved_at": "2026-11-26T14:54:49+00:00",
+  "http_status": 403,
+  "status": "unreachable",
+  "note": "HTTP 403 to automated requests; values that depend on it are marked unverified"
+ }
+}

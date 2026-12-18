@@ -1,0 +1,189 @@
+{
+ "case": "B6",
+ "group": "stress",
+ "description": "Very low risk: all cash and CDs",
+ "seconds": 101,
+ "engine_crash": null,
+ "seed": 42,
+ "owl_dropped": null,
+ "gain_split": {
+  "ce_today": 72672.74279672671,
+  "total_gain": 83883.3948877096,
+  "from_retirement_choices": 3816.933494404002,
+  "from_investments": 80066.4613933056,
+  "share_from_investments": 0.9544971504847469,
+  "keep_investments_feasible": true,
+  "keep_investments_why_not": ""
+ },
+ "client": {
+  "age": 50,
+  "retirement_age": 60,
+  "spending": 64000,
+  "total": 700000.0,
+  "risk_level": 3,
+  "equity_range": [
+   0.45,
+   0.65
+  ],
+  "volatility_cap": 0.125
+ },
+ "engine": {
+  "verdict": "switch",
+  "recommended": "EQ 20 / MID 9 / INTL 3 / EM 6 / WORLD 4 / LTT 6 / BD 5 / IGC 10 / MBS 31 / CHN 3 / XUS 3 \u00b7 SS@70/62, pension J&S 50%, Roth\u219212%",
+  "retirement_choices": [
+   "Claim Social Security at 70; spouse claims at 62",
+   "Pension as a joint-and-50% survivor annuity",
+   "Roth conversions to top of 12% bracket"
+  ],
+  "ce_gain_vs_current": 1.1542621299204332,
+  "switching_cost": 2212,
+  "success": 1.0,
+  "success_current": 1.0,
+  "n_tied": 12,
+  "reason": "It has the best risk-adjusted (certainty-equivalent) spending (12 plans are statistically tied with it after the noise check; it is the one closest to the risk level at which this client's risk-adjusted spending peaks, volatility 9.7%), and raises certainty-equivalent spending by $83,883/yr (115.4%) over the current portfolio.",
+  "scope": "both",
+  "risk_fit_volatility": 0.09711673292051827,
+  "tie_break": "risk_fit",
+  "gain_range_across_forecasts": {
+   "min": 0.7556240540961243,
+   "median": 1.2456931238283506,
+   "max": 1.3918348138666112
+  },
+  "history": {
+   "windows": [
+    {
+     "years": 1,
+     "n": 133,
+     "share_beating_current": 0.7518796992481203,
+     "median_rec": 0.07731674458685878,
+     "median_current": 0.013192067388711148,
+     "worst_drawdown_rec": -0.21073338628950433,
+     "worst_drawdown_current": -0.0012881696825309819
+    },
+    {
+     "years": 3,
+     "n": 109,
+     "share_beating_current": 0.7981651376146789,
+     "median_rec": 0.06038655754683364,
+     "median_current": 0.01264980792026793,
+     "worst_drawdown_rec": -0.21177416645988978,
+     "worst_drawdown_current": -0.001288370800394567
+    },
+    {
+     "years": 5,
+     "n": 85,
+     "share_beating_current": 1.0,
+     "median_rec": 0.04772641535281097,
+     "median_current": 0.012772752700402679,
+     "worst_drawdown_rec": -0.21181012092802953,
+     "worst_drawdown_current": -0.001288370800394567
+    },
+    {
+     "years": 10,
+     "n": 25,
+     "share_beating_current": 1.0,
+     "median_rec": 0.06187021369167356,
+     "median_current": 0.016688767411412675,
+     "worst_drawdown_rec": -0.2118835369254628,
+     "worst_drawdown_current": -0.001288370800394567
+    }
+   ],
+   "sharpe": {
+    "sharpe_recommended": 0.6525524761939637,
+    "sharpe_current": 4.373765191393973,
+    "difference": -3.7212127152000094,
+    "p_value": 0.0,
+    "significant_at_10pct": true,
+    "months": 144
+   }
+  },
+  "glide": false
+ },
+ "ci": {
+  "weights": {
+   "CASH": 0.6000000000000001,
+   "CD5": 0.39999999999999997
+  },
+  "equity_share": 0.0,
+  "buckets": {
+   "Cash": 0.6,
+   "Bank & government savings": 0.4
+  },
+  "n_funds": 2,
+  "effective_n": 1.923076923076923,
+  "largest_position": [
+   "CASH",
+   0.6000000000000001
+  ],
+  "fund_fee": 0.0005400000000000001,
+  "forecast": {
+   "expected_return": 0.027432000000000005,
+   "volatility": 0.0033300000000000005
+  },
+  "history": {
+   "start": "2007-06",
+   "end": "2026-11",
+   "months": 234,
+   "annual_return": 0.014473411234135147,
+   "volatility": 0.003396461700815585,
+   "max_drawdown": -0.0009187930836457303,
+   "worst_12m": 0.004813934917188956,
+   "return_per_vol": 4.261320311858567
+  }
+ },
+ "pi": {
+  "weights": {
+   "EQ": 0.2,
+   "MID": 0.09,
+   "INTL": 0.03,
+   "EM": 0.06,
+   "WORLD": 0.04,
+   "LTT": 0.06,
+   "BD": 0.05,
+   "IGC": 0.1,
+   "MBS": 0.31,
+   "CHN": 0.03,
+   "XUS": 0.03
+  },
+  "equity_share": 0.48,
+  "buckets": {
+   "Core bonds": 0.52,
+   "US equity": 0.29,
+   "International equity": 0.19
+  },
+  "n_funds": 11,
+  "effective_n": 5.945303210463733,
+  "largest_position": [
+   "MBS",
+   0.31
+  ],
+  "fund_fee": 0.000734,
+  "forecast": {
+   "expected_return": 0.071826,
+   "volatility": 0.09382806616997502
+  },
+  "history": {
+   "start": "2008-07",
+   "end": "2026-11",
+   "months": 221,
+   "annual_return": 0.061398216214725077,
+   "volatility": 0.09036802834466226,
+   "max_drawdown": -0.2125840701550521,
+   "worst_12m": -0.1909015799089937,
+   "return_per_vol": 0.6794240987592783
+  }
+ },
+ "turnover": 1.0,
+ "pi_compliance": {
+  "equity_in_range": true,
+  "volatility_under_cap": true,
+  "commodities_under_cap": true,
+  "gold_under_cap": true
+ },
+ "ci_compliance": {
+  "equity_in_range": false,
+  "volatility_under_cap": true,
+  "commodities_under_cap": true,
+  "gold_under_cap": true
+ }
+}

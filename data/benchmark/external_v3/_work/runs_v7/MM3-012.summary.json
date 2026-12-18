@@ -1,0 +1,1 @@
+{"case_id": "MM3-012", "source_family": "MM3", "completeness": "complete", "age": 25, "verdict": "no_plan_meets_target", "engine_equity": 0.6499999999999998, "equity_range": [0.523, 0.673], "published_equity": 0.15, "gap": 0.4999999999999998, "success": 0.149, "n_paths": 2000, "engine_commit": "1d36d11", "seconds": 97}

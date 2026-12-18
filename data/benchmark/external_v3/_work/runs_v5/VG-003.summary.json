@@ -1,0 +1,1 @@
+{"case_id": "VG-003", "source_family": "VG", "completeness": "partial", "age": 75, "verdict": "no_plan_meets_target", "engine_equity": 0.49, "equity_range": [0.3, 0.5], "published_equity": null, "gap": null, "success": 0.6, "n_paths": 2000, "engine_commit": "1d36d11", "seconds": 56}

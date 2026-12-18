@@ -1,0 +1,14 @@
+[Unit]
+Description=Momo: Cloudflare tunnel publishing the Ollama gateway over HTTPS
+After=ollama-gateway.service
+Requires=ollama-gateway.service
+
+[Service]
+# Named tunnel (stable hostname): see docs/remote_ollama.md step 4. The token comes from the Cloudflare dashboard.
+EnvironmentFile=%h/.config/momo/ollama_gateway.env
+ExecStart=%h/.local/bin/cloudflared tunnel --no-autoupdate run --token ${CLOUDFLARE_TUNNEL_TOKEN}
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=default.target

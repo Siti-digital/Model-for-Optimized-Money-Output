@@ -1,0 +1,58 @@
+{
+  "_note": "Investment policy for the house model portfolios: the rules an asset allocation committee sets so that optimised mixes stay diversified and recommendable. These are documented POLICY CHOICES (like a firm's investment policy statement), not forecasts. Markowitz alone concentrates in whatever the forecasts rate slightly higher; these limits keep the mixes realistic. Shown in the UI and the trace.",
+  "core": {
+    "_note": "Broad, low-cost index funds that may form the bulk of a model. Everything else eligible is a satellite.",
+    "ids": [
+      "EQ",
+      "INTL",
+      "EM",
+      "XUS",
+      "WORLD",
+      "CASH",
+      "SHORT",
+      "ITT",
+      "TIPS",
+      "STTIPS",
+      "BD",
+      "IGC",
+      "MBS",
+      "INTLBD",
+      "MUNI",
+      "STMUNI"
+    ],
+    "max_weight": 0.35,
+    "min_total": 0.75
+  },
+  "satellite_max_weight": 0.1,
+  "min_position": 0.02,
+  "category_caps": {
+    "Cash": 0.1,
+    "Real estate": 0.1,
+    "Credit": 0.15,
+    "International bonds": 0.15,
+    "Sector & factor equity": 0.15,
+    "Alternatives": 0.1,
+    "Digital assets": 0.02
+  },
+  "category_min_risk_level": {
+    "_note": "Categories only allowed from this risk-profile level up (1 conservative ... 5 aggressive).",
+    "Digital assets": 4
+  },
+  "excluded_categories": {
+    "_note": "Never bought into a model mix (they can still be current holdings). Balanced and target-date funds are blends of what the model already holds directly.",
+    "list": [
+      "Balanced"
+    ]
+  },
+  "international_share_of_equity": {
+    "_note": "International equity as a share of all equity in the mix (home bias limits).",
+    "min": 0.2,
+    "max": 0.4
+  },
+  "municipal_bonds_min_taxable_share": {
+    "_note": "Tax-exempt munis only make sense in a taxable account. The model uses one mix in every account, so munis are allowed only when most of the money is taxable.",
+    "value": 0.5
+  },
+  "satellite_total_max": 0.25,
+  "_note_satellite_total_max": "All satellites together (everything eligible that is not a core fund)."
+}

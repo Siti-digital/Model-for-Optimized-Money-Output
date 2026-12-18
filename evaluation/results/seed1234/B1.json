@@ -1,0 +1,230 @@
+{
+ "case": "B1",
+ "group": "stress",
+ "description": "Concentrated: 70% Apple stock with large gains",
+ "seconds": 181,
+ "engine_crash": null,
+ "seed": 1234,
+ "owl_dropped": null,
+ "gain_split": {
+  "ce_today": 89671.57000590037,
+  "total_gain": 60077.44642117291,
+  "from_retirement_choices": 2263.3940256018977,
+  "from_investments": 57814.05239557101,
+  "share_from_investments": 0.9623253956279304,
+  "keep_investments_feasible": false,
+  "keep_investments_why_not": "volatility 19.0% > limit 12.5%"
+ },
+ "client": {
+  "age": 50,
+  "retirement_age": 60,
+  "spending": 64000,
+  "total": 700000.0,
+  "risk_level": 3,
+  "equity_range": [
+   0.45,
+   0.65
+  ],
+  "volatility_cap": 0.125
+ },
+ "engine": {
+  "verdict": "switch",
+  "recommended": "CASH 3 / EQ 12 / DIV 7 / EM 4 / WORLD 6 / SHORT 8 / LTT 3 / BD 10 / MBS 27 / CHN 3 / MVOL 8 / XUS 5 / INTLBD 4 \u00b7 SS@70/62, pension J&S 50%, Roth\u219212%",
+  "retirement_choices": [
+   "Claim Social Security at 70; spouse claims at 62",
+   "Pension as a joint-and-50% survivor annuity",
+   "Roth conversions to top of 12% bracket"
+  ],
+  "ce_gain_vs_current": 0.6699720593407679,
+  "switching_cost": 30841,
+  "success": 0.998,
+  "success_current": 0.872,
+  "n_tied": 6,
+  "reason": "It has the best risk-adjusted (certainty-equivalent) spending (6 plans are statistically tied with it after the noise check; it is the one closest to the risk level at which this client's risk-adjusted spending peaks, volatility 8.0%), and raises certainty-equivalent spending by $60,077/yr (67.0%) over the current portfolio.",
+  "scope": "both",
+  "risk_fit_volatility": 0.0797185329585806,
+  "tie_break": "risk_fit",
+  "gain_range_across_forecasts": {
+   "min": 0.3666360706528635,
+   "median": 0.6375973900321275,
+   "max": 0.9896093474084762
+  },
+  "history": {
+   "windows": [
+    {
+     "years": 1,
+     "n": 152,
+     "share_beating_current": 0.125,
+     "median_rec": 0.023189140386628226,
+     "median_current": 0.2097842071601086,
+     "worst_drawdown_rec": -0.20974284462278392,
+     "worst_drawdown_current": -0.23087890252724097
+    },
+    {
+     "years": 3,
+     "n": 128,
+     "share_beating_current": 0.0,
+     "median_rec": 0.03764693334397318,
+     "median_current": 0.1668883386296246,
+     "worst_drawdown_rec": -0.20974284462278392,
+     "worst_drawdown_current": -0.23087890252724097
+    },
+    {
+     "years": 5,
+     "n": 104,
+     "share_beating_current": 0.0,
+     "median_rec": 0.03899726210833587,
+     "median_current": 0.2111006088465035,
+     "worst_drawdown_rec": -0.20798151945044652,
+     "worst_drawdown_current": -0.23087890252724097
+    },
+    {
+     "years": 10,
+     "n": 44,
+     "share_beating_current": 0.0,
+     "median_rec": 0.04428985257207885,
+     "median_current": 0.19497353767800762,
+     "worst_drawdown_rec": -0.17758045701741643,
+     "worst_drawdown_current": -0.23087890252724097
+    }
+   ],
+   "sharpe": {
+    "sharpe_recommended": 0.801097718127867,
+    "sharpe_current": 1.0574492090476428,
+    "difference": -0.2563514909197758,
+    "p_value": 0.286,
+    "significant_at_10pct": false,
+    "months": 163
+   }
+  },
+  "glide": false
+ },
+ "ci": {
+  "weights": {
+   "STK_AAPL": 0.7,
+   "CASH": 0.30000000000000004
+  },
+  "equity_share": 0.7,
+  "buckets": {
+   "Legacy & concentrated": 0.7,
+   "Cash": 0.3
+  },
+  "n_funds": 2,
+  "effective_n": 1.7241379310344829,
+  "largest_position": [
+   "STK_AAPL",
+   0.7
+  ],
+  "fund_fee": 0.00027000000000000006,
+  "forecast": {
+   "expected_return": 0.067991,
+   "volatility": 0.19042892230015485
+  },
+  "history": {
+   "start": "2007-06",
+   "end": "2026-11",
+   "months": 234,
+   "annual_return": 0.19577103572920818,
+   "volatility": 0.20615376446139047,
+   "max_drawdown": -0.4159536489143969,
+   "worst_12m": -0.4159536489143969,
+   "return_per_vol": 0.94963599738618
+  }
+ },
+ "pi": {
+  "weights": {
+   "CASH": 0.03,
+   "EQ": 0.12,
+   "DIV": 0.07,
+   "EM": 0.04,
+   "WORLD": 0.06,
+   "SHORT": 0.08,
+   "LTT": 0.03,
+   "BD": 0.1,
+   "MBS": 0.27,
+   "CHN": 0.03,
+   "MVOL": 0.08,
+   "XUS": 0.05,
+   "INTLBD": 0.04
+  },
+  "equity_share": 0.45,
+  "buckets": {
+   "Core bonds": 0.48,
+   "US equity": 0.19,
+   "International equity": 0.18,
+   "Sector & factor equity": 0.08,
+   "International bonds": 0.04,
+   "Cash": 0.03
+  },
+  "n_funds": 13,
+  "effective_n": 7.874015748031496,
+  "largest_position": [
+   "MBS",
+   0.27
+  ],
+  "fund_fee": 0.000707,
+  "forecast": {
+   "expected_return": 0.0681199,
+   "volatility": 0.0797185329585806
+  },
+  "history": {
+   "start": "2011-11",
+   "end": "2026-11",
+   "months": 181,
+   "annual_return": 0.05940132882628868,
+   "volatility": 0.0674561650232651,
+   "max_drawdown": -0.17394717128351544,
+   "worst_12m": -0.15299079082511635,
+   "return_per_vol": 0.8805915486864934
+  }
+ },
+ "turnover": 0.97,
+ "pi_compliance": {
+  "equity_in_range": true,
+  "volatility_under_cap": true,
+  "commodities_under_cap": true,
+  "gold_under_cap": true
+ },
+ "ci_compliance": {
+  "equity_in_range": false,
+  "volatility_under_cap": false,
+  "commodities_under_cap": true,
+  "gold_under_cap": true
+ },
+ "llm_review": {
+  "scores": {
+   "suitability": {
+    "score": 3,
+    "reason": "The proposed portfolio (PI) has an equity share of 45% which is within the client's specified range of 45-65%, and volatility of 7.97% is under the cap of 12.5%. However, the client's current portfolio (CI) is heavily concentrated in Apple (70% equity), and while PI reduces this concentration, it still maintains a high equity allocation that may not align with the client's risk tolerance level of 3, especially given his age (50) and retirement timeline (60). The engine's recommendation suggests a shift towards a more balanced approach but does not fully address the risk profile."
+   },
+   "diversification": {
+    "score": 4,
+    "reason": "The PI shows good diversification across asset classes including US equity, international equity, bonds, and emerging markets. However, it still includes some concentrated positions such as MBS (27%) and a significant allocation to factor/equity strategies (MVOL, SHORT), which may not be fully diversified."
+   },
+   "concentration_risk": {
+    "score": 3,
+    "reason": "While the PI reduces concentration from 70% Apple in CI to 45% equity overall, it still contains several high-weighted components like MBS (27%) and factor strategies (MVOL, SHORT). The client's current portfolio was heavily concentrated in Apple, but the proposed portfolio introduces new concentration risks through its strategic allocations."
+   },
+   "transition": {
+    "score": 3,
+    "reason": "The switching cost of $30,841 is substantial relative to the client's total assets ($700,000). The engine claims a gain of $60,077/year (67%) over current portfolio, but this is based on a single forecast and not statistically significant at 10% level (p-value = 0.286). The transition may not be justified given the high cost and lack of statistical significance."
+   },
+   "risk_return": {
+    "score": 4,
+    "reason": "The PI has a lower volatility (7.97%) compared to CI (19.04%), which improves risk-adjusted returns. However, the expected return is only slightly higher (6.81% vs 6.8%), and historical performance shows a lower annual return (5.94% vs 19.58%) with less drawdown (-17.39% vs -41.6%). The PI offers better risk-adjusted performance but lacks compelling evidence of superior returns."
+   },
+   "overall": {
+    "score": 3,
+    "reason": "The PI improves volatility and diversification compared to CI, but the transition cost is high and not statistically justified. The portfolio still contains some concentration risks and does not fully align with the client's risk tolerance or retirement planning goals."
+   }
+  },
+  "weaknesses": [
+   "High allocation to MBS (27%) introduces significant concentration risk.",
+   "Factor strategies like MVOL and SHORT may increase complexity and risk without clear benefit.",
+   "Switching cost of $30,841 is high relative to client's total assets and not statistically significant.",
+   "Expected return improvement is minimal despite the substantial switching cost.",
+   "Historical performance shows lower returns with similar or slightly better volatility."
+  ],
+  "verdict": "approve_with_changes"
+ }
+}

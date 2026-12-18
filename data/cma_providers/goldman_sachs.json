@@ -1,0 +1,22 @@
+{
+  "provider": "Goldman Sachs Research (Global Investment Research)",
+  "document": "Global Stocks Are Forecast to Return 7.7% Annually in Coming Decade (long-term equity forecast, Peter Oppenheimer)",
+  "url": "https://www.goldmansachs.com/insights/articles/global-stocks-are-forecast-to-return-7-point-7-percent-annually-in-coming-decade",
+  "as_of": "2025-11-21",
+  "published": "2025-11-21",
+  "horizon": "10 years",
+  "currency": "USD",
+  "retrieved": "2026-11-30",
+  "return_type": "compound",
+  "real_or_nominal": "nominal",
+  "inflation_assumption": null,
+  "asset_classes": {
+    "ac_world": {
+      "provider_label": "Global stocks",
+      "compound": 0.077,
+      "note": "USD terms, annual; article does not name the index. Earnings (incl. buybacks) ~6% a year plus dividends; ~0.6 pt currency lift from dollar weakness included per the article"
+    }
+  },
+  "unmapped": [],
+  "notes": "Only the global headline figure is on the publicly retrievable page; regional numbers (US, Europe, EM, Japan) are in a chart/report not retrievable, and a secondary source's S&P 500 6.5% figure was not recorded. Older (2025-11) than the other providers; no bonds, cash, commodities or gold."
+}

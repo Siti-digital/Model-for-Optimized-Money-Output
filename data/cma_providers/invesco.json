@@ -1,0 +1,136 @@
+{
+  "provider": "Invesco (Invesco Solutions and Custom Strategies)",
+  "document": "Capital Market Assumptions, USD, Q3 Update (Figure 6: 10-year asset class expected returns, risk)",
+  "url": "https://www.invesco.com/no/en/insights/capital-markets-assumptions.html",
+  "data_url": "https://www.invesco.com/content/dam/invesco/emea/en/pdf/invesco-capital-market-assumption-usd.pdf",
+  "as_of": "2026-06-30",
+  "published": "2026-10-12",
+  "horizon": "10 years",
+  "currency": "USD",
+  "retrieved": "2026-11-30",
+  "return_type": "both",
+  "real_or_nominal": "nominal",
+  "inflation_assumption": null,
+  "asset_classes": {
+    "tips": {
+      "provider_label": "US TIPS (BBG US TIPS)",
+      "compound": 0.049,
+      "arithmetic": 0.05,
+      "volatility": 0.049
+    },
+    "us_aggregate": {
+      "provider_label": "US agg (BBG US agg)",
+      "compound": 0.052,
+      "arithmetic": 0.054,
+      "volatility": 0.05
+    },
+    "us_securitized": {
+      "provider_label": "US MBS (BBG US MBS)",
+      "compound": 0.053,
+      "arithmetic": 0.055,
+      "volatility": 0.061,
+      "note": "PROXY: agency MBS index for U.S. Securitized"
+    },
+    "us_ig_corp": {
+      "provider_label": "US IG corp (BBG US IG)",
+      "compound": 0.054,
+      "arithmetic": 0.056,
+      "volatility": 0.055
+    },
+    "us_high_yield": {
+      "provider_label": "US HY corps (BBG US HY)",
+      "compound": 0.059,
+      "arithmetic": 0.06,
+      "volatility": 0.04
+    },
+    "us_lev_loans": {
+      "provider_label": "US brd synd loans (CSFB leverage loan)",
+      "compound": 0.074,
+      "arithmetic": 0.075,
+      "volatility": 0.048
+    },
+    "em_sovereign": {
+      "provider_label": "EM agg (BBG EM agg)",
+      "compound": 0.058,
+      "arithmetic": 0.06,
+      "volatility": 0.052,
+      "note": "PROXY: broad Bloomberg EM aggregate (USD sovereign, quasi-sovereign and corporate), not EMBI sovereign only"
+    },
+    "us_muni": {
+      "provider_label": "US muni (BOA ML US muni)",
+      "compound": 0.043,
+      "arithmetic": 0.044,
+      "volatility": 0.052
+    },
+    "us_large_cap": {
+      "provider_label": "US large cap (S&P 500)",
+      "compound": 0.055,
+      "arithmetic": 0.068,
+      "volatility": 0.17
+    },
+    "us_mid_cap": {
+      "provider_label": "US mid cap (S&P 400)",
+      "compound": 0.087,
+      "arithmetic": 0.105,
+      "volatility": 0.206
+    },
+    "us_small_cap": {
+      "provider_label": "US small cap (S&P 600)",
+      "compound": 0.053,
+      "arithmetic": 0.075,
+      "volatility": 0.224
+    },
+    "em_equity": {
+      "provider_label": "EM equity (MSCI EM)",
+      "compound": 0.071,
+      "arithmetic": 0.09,
+      "volatility": 0.206
+    },
+    "ac_world": {
+      "provider_label": "Global equity (MSCI ACWI)",
+      "compound": 0.064,
+      "arithmetic": 0.076,
+      "volatility": 0.165
+    },
+    "us_reits": {
+      "provider_label": "US REITs (FTSE NAREIT equity)",
+      "compound": 0.067,
+      "arithmetic": 0.084,
+      "volatility": 0.191
+    },
+    "commodities": {
+      "provider_label": "GS commodities (S&P GSCI)",
+      "compound": 0.065,
+      "arithmetic": 0.085,
+      "volatility": 0.211
+    }
+  },
+  "unmapped": [
+    {
+      "provider_label": "US tsy (BBG US tsy, all maturities)",
+      "compound": 0.05,
+      "volatility": 0.045
+    },
+    {
+      "provider_label": "Global ex-US equity (MSCI ACWI ex-US)",
+      "compound": 0.074,
+      "volatility": 0.177
+    },
+    {
+      "provider_label": "Developed market (MSCI World)",
+      "compound": 0.059,
+      "volatility": 0.165
+    },
+    {
+      "provider_label": "Global agg (BBG global agg)",
+      "compound": 0.049,
+      "volatility": 0.055
+    },
+    {
+      "provider_label": "US broad market (S&P 1500)",
+      "compound": 0.057,
+      "volatility": 0.171
+    }
+  ],
+  "notes": "Geometric and arithmetic returns and 'expected risk' (volatility) from Figure 6 of the Q3 2026 USD PDF. Previous edition (Q2 2026, estimates as of 2026-03-31): US large cap 4.9 geo, US agg 5.3, US HY 6.1, EM equity 7.1, GS commodities 3.8. No cash, gold or EAFE-equivalent row; ACWI ex-US includes EM so it is not mapped to eafe. Correlation matrix (Figure 7) is in the PDF."
+}

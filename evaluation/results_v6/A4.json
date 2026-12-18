@@ -1,0 +1,202 @@
+{
+ "case": "A4",
+ "group": "reference",
+ "description": "CRR with a $1,000/month pension, $275k",
+ "seconds": 12,
+ "engine_crash": null,
+ "seed": 42,
+ "owl_dropped": "Owl did not solve the case (status 'infeasible': No plan satisfies all the constraints. An input has to give: most often a bequest or a spending floor set higher than the assets can support.)",
+ "gain_split": {
+  "ce_today": 35748.72970724416,
+  "total_gain": 4187.607164125002,
+  "from_retirement_choices": 86.4857991024328,
+  "from_investments": 4101.121365022569,
+  "share_from_investments": 0.9793472033758678,
+  "keep_investments_feasible": false,
+  "keep_investments_why_not": "NO FEASIBLE PLAN - fallback ranking; success 0% < target 80%"
+ },
+ "client": {
+  "age": 65,
+  "retirement_age": 65,
+  "spending": 54000,
+  "total": 275000.0,
+  "risk_level": 3,
+  "equity_range": [
+   0.45,
+   0.65
+  ],
+  "volatility_cap": 0.125
+ },
+ "engine": {
+  "verdict": "no_plan_meets_target",
+  "recommended": "EQ 21 / MID 6 / INTL 7 / EM 11 / WORLD 4 / LTT 3 / IGC 9 / MBS 25 / VAL 6 / MOM 4 / XLK 4 \u00b7 SS@64/64, pension J&S 50%, WD fill 12%",
+  "retirement_choices": [
+   "Claim Social Security at 64; spouse claims at 64",
+   "Pension as a joint-and-50% survivor annuity",
+   "Withdrawals: 401(k)/IRA up to the top of the 12% bracket, then taxable, then Roth"
+  ],
+  "ce_gain_vs_current": 0.11714002702804908,
+  "switching_cost": 110,
+  "success": 0.111,
+  "success_current": 0.0,
+  "n_tied": 2,
+  "reason": "No plan keeps the money lasting to 90 in at least 80% of futures; the plan with the best risk-adjusted spending within the client's risk limits is shown. Spending, retirement date or savings need to change to reach the target.",
+  "scope": "both",
+  "risk_fit_volatility": 0.10681739402568113,
+  "tie_break": "robust",
+  "gain_range_across_forecasts": {
+   "min": 0.03134311054200056,
+   "median": 0.1335701100447858,
+   "max": 0.17272344707342913
+  },
+  "history": {
+   "windows": [
+    {
+     "years": 1,
+     "n": 152,
+     "share_beating_current": 0.8026315789473685,
+     "median_rec": 0.09410957117106955,
+     "median_current": 0.008697598299583498,
+     "worst_drawdown_rec": -0.22466519361849857,
+     "worst_drawdown_current": -0.0033787792421182683
+    },
+    {
+     "years": 3,
+     "n": 128,
+     "share_beating_current": 0.9296875,
+     "median_rec": 0.0715543677092283,
+     "median_current": 0.01042238786192351,
+     "worst_drawdown_rec": -0.22560086273012958,
+     "worst_drawdown_current": -0.007713764288765357
+    },
+    {
+     "years": 5,
+     "n": 104,
+     "share_beating_current": 1.0,
+     "median_rec": 0.07162354465907161,
+     "median_current": 0.008110130204736055,
+     "worst_drawdown_rec": -0.22560086273012958,
+     "worst_drawdown_current": -0.007930336283961448
+    },
+    {
+     "years": 10,
+     "n": 44,
+     "share_beating_current": 1.0,
+     "median_rec": 0.06962839438678281,
+     "median_current": 0.01539849661177195,
+     "worst_drawdown_rec": -0.22560086273012947,
+     "worst_drawdown_current": -0.007930336283961448
+    }
+   ],
+   "sharpe": {
+    "sharpe_recommended": 0.8040186340966357,
+    "sharpe_current": 2.644688510292145,
+    "difference": -1.8406698761955091,
+    "p_value": 0.008,
+    "significant_at_10pct": true,
+    "months": 163
+   }
+  },
+  "glide": false
+ },
+ "ci": {
+  "weights": {
+   "CASH": 1.0
+  },
+  "equity_share": 0.0,
+  "buckets": {
+   "Cash": 1.0
+  },
+  "n_funds": 1,
+  "effective_n": 1.0,
+  "largest_position": [
+   "CASH",
+   1.0
+  ],
+  "fund_fee": 0.0009,
+  "forecast": {
+   "expected_return": 0.03612,
+   "volatility": 0.005549999999999999
+  },
+  "history": {
+   "start": "2007-06",
+   "end": "2026-11",
+   "months": 234,
+   "annual_return": 0.01451590566011185,
+   "volatility": 0.005660769501359308,
+   "max_drawdown": -0.004206338827498768,
+   "worst_12m": -0.0015306124056814197,
+   "return_per_vol": 2.564299015641986
+  }
+ },
+ "pi": {
+  "weights": {
+   "EQ": 0.21,
+   "MID": 0.06,
+   "INTL": 0.07,
+   "EM": 0.11,
+   "WORLD": 0.04,
+   "LTT": 0.03,
+   "IGC": 0.09,
+   "MBS": 0.25,
+   "VAL": 0.06,
+   "MOM": 0.04,
+   "XLK": 0.04
+  },
+  "equity_share": 0.63,
+  "buckets": {
+   "Core bonds": 0.37,
+   "US equity": 0.27,
+   "International equity": 0.22,
+   "Sector & factor equity": 0.14
+  },
+  "n_funds": 11,
+  "effective_n": 6.915629322268326,
+  "largest_position": [
+   "MBS",
+   0.25
+  ],
+  "fund_fee": 0.0006929999999999999,
+  "forecast": {
+   "expected_return": 0.0767358,
+   "volatility": 0.1180370727438651
+  },
+  "history": {
+   "start": "2013-05",
+   "end": "2026-11",
+   "months": 163,
+   "annual_return": 0.07926887578112018,
+   "volatility": 0.1010505745107758,
+   "max_drawdown": -0.22219498932946802,
+   "worst_12m": -0.18724525215557086,
+   "return_per_vol": 0.7844475517817777
+  }
+ },
+ "turnover": 1.0,
+ "pi_compliance": {
+  "equity_in_range": true,
+  "volatility_under_cap": true,
+  "commodities_under_cap": true,
+  "gold_under_cap": true
+ },
+ "ci_compliance": {
+  "equity_in_range": false,
+  "volatility_under_cap": true,
+  "commodities_under_cap": true,
+  "gold_under_cap": true
+ },
+ "reference": {
+  "source": "CRR advisor survey 2025 (400 advisors), Table 1",
+  "mean": 0.44,
+  "sd": 0.2,
+  "no_stocks_share": 0.02,
+  "morningstar": null,
+  "engine_equity": 0.63,
+  "difference": 0.19,
+  "z": 0.95,
+  "advisor_percentile_normal": 0.8289438736915181,
+  "within_1sd": true,
+  "vs_morningstar": null,
+  "two_bucket_tvd": 0.19
+ }
+}

@@ -1,0 +1,5312 @@
+{
+"series": {
+"CUUR0000SA0": "CPI-U all items, US city average, NSA (1982-84=100)",
+"CUUR0000SEHA": "CPI-U rent of primary residence, NSA (1982-84=100)"
+},
+"rows": [
+{
+"series_id": "CUUR0000SA0",
+"year": 2009,
+"period": "M12",
+"value": "215.949"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2009,
+"period": "M11",
+"value": "216.330"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2009,
+"period": "M10",
+"value": "216.177"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2009,
+"period": "M09",
+"value": "215.969"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2009,
+"period": "M08",
+"value": "215.834"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2009,
+"period": "M07",
+"value": "215.351"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2009,
+"period": "M06",
+"value": "215.693"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2009,
+"period": "M05",
+"value": "213.856"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2009,
+"period": "M04",
+"value": "213.240"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2009,
+"period": "M03",
+"value": "212.709"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2009,
+"period": "M02",
+"value": "212.193"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2009,
+"period": "M01",
+"value": "211.143"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2008,
+"period": "M12",
+"value": "210.228"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2008,
+"period": "M11",
+"value": "212.425"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2008,
+"period": "M10",
+"value": "216.573"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2008,
+"period": "M09",
+"value": "218.783"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2008,
+"period": "M08",
+"value": "219.086"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2008,
+"period": "M07",
+"value": "219.964"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2008,
+"period": "M06",
+"value": "218.815"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2008,
+"period": "M05",
+"value": "216.632"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2008,
+"period": "M04",
+"value": "214.823"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2008,
+"period": "M03",
+"value": "213.528"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2008,
+"period": "M02",
+"value": "211.693"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2008,
+"period": "M01",
+"value": "211.080"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2007,
+"period": "M12",
+"value": "210.036"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2007,
+"period": "M11",
+"value": "210.177"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2007,
+"period": "M10",
+"value": "208.936"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2007,
+"period": "M09",
+"value": "208.490"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2007,
+"period": "M08",
+"value": "207.917"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2007,
+"period": "M07",
+"value": "208.299"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2007,
+"period": "M06",
+"value": "208.352"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2007,
+"period": "M05",
+"value": "207.949"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2007,
+"period": "M04",
+"value": "206.686"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2007,
+"period": "M03",
+"value": "205.352"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2007,
+"period": "M02",
+"value": "203.499"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2007,
+"period": "M01",
+"value": "202.416"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2006,
+"period": "M12",
+"value": "201.8"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2006,
+"period": "M11",
+"value": "201.5"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2006,
+"period": "M10",
+"value": "201.8"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2006,
+"period": "M09",
+"value": "202.9"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2006,
+"period": "M08",
+"value": "203.9"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2006,
+"period": "M07",
+"value": "203.5"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2006,
+"period": "M06",
+"value": "202.9"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2006,
+"period": "M05",
+"value": "202.5"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2006,
+"period": "M04",
+"value": "201.5"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2006,
+"period": "M03",
+"value": "199.8"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2006,
+"period": "M02",
+"value": "198.7"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2006,
+"period": "M01",
+"value": "198.3"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2005,
+"period": "M12",
+"value": "196.8"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2005,
+"period": "M11",
+"value": "197.6"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2005,
+"period": "M10",
+"value": "199.2"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2005,
+"period": "M09",
+"value": "198.8"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2005,
+"period": "M08",
+"value": "196.4"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2005,
+"period": "M07",
+"value": "195.4"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2005,
+"period": "M06",
+"value": "194.5"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2005,
+"period": "M05",
+"value": "194.4"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2005,
+"period": "M04",
+"value": "194.6"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2005,
+"period": "M03",
+"value": "193.3"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2005,
+"period": "M02",
+"value": "191.8"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2005,
+"period": "M01",
+"value": "190.7"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2004,
+"period": "M12",
+"value": "190.3"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2004,
+"period": "M11",
+"value": "191.0"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2004,
+"period": "M10",
+"value": "190.9"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2004,
+"period": "M09",
+"value": "189.9"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2004,
+"period": "M08",
+"value": "189.5"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2004,
+"period": "M07",
+"value": "189.4"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2004,
+"period": "M06",
+"value": "189.7"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2004,
+"period": "M05",
+"value": "189.1"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2004,
+"period": "M04",
+"value": "188.0"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2004,
+"period": "M03",
+"value": "187.4"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2004,
+"period": "M02",
+"value": "186.2"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2004,
+"period": "M01",
+"value": "185.2"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2003,
+"period": "M12",
+"value": "184.3"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2003,
+"period": "M11",
+"value": "184.5"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2003,
+"period": "M10",
+"value": "185.0"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2003,
+"period": "M09",
+"value": "185.2"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2003,
+"period": "M08",
+"value": "184.6"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2003,
+"period": "M07",
+"value": "183.9"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2003,
+"period": "M06",
+"value": "183.7"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2003,
+"period": "M05",
+"value": "183.5"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2003,
+"period": "M04",
+"value": "183.8"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2003,
+"period": "M03",
+"value": "184.2"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2003,
+"period": "M02",
+"value": "183.1"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2003,
+"period": "M01",
+"value": "181.7"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2002,
+"period": "M12",
+"value": "180.9"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2002,
+"period": "M11",
+"value": "181.3"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2002,
+"period": "M10",
+"value": "181.3"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2002,
+"period": "M09",
+"value": "181.0"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2002,
+"period": "M08",
+"value": "180.7"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2002,
+"period": "M07",
+"value": "180.1"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2002,
+"period": "M06",
+"value": "179.9"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2002,
+"period": "M05",
+"value": "179.8"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2002,
+"period": "M04",
+"value": "179.8"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2002,
+"period": "M03",
+"value": "178.8"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2002,
+"period": "M02",
+"value": "177.8"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2002,
+"period": "M01",
+"value": "177.1"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2001,
+"period": "M12",
+"value": "176.7"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2001,
+"period": "M11",
+"value": "177.4"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2001,
+"period": "M10",
+"value": "177.7"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2001,
+"period": "M09",
+"value": "178.3"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2001,
+"period": "M08",
+"value": "177.5"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2001,
+"period": "M07",
+"value": "177.5"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2001,
+"period": "M06",
+"value": "178.0"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2001,
+"period": "M05",
+"value": "177.7"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2001,
+"period": "M04",
+"value": "176.9"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2001,
+"period": "M03",
+"value": "176.2"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2001,
+"period": "M02",
+"value": "175.8"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2001,
+"period": "M01",
+"value": "175.1"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2000,
+"period": "M12",
+"value": "174.0"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2000,
+"period": "M11",
+"value": "174.1"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2000,
+"period": "M10",
+"value": "174.0"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2000,
+"period": "M09",
+"value": "173.7"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2000,
+"period": "M08",
+"value": "172.8"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2000,
+"period": "M07",
+"value": "172.8"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2000,
+"period": "M06",
+"value": "172.4"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2000,
+"period": "M05",
+"value": "171.5"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2000,
+"period": "M04",
+"value": "171.3"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2000,
+"period": "M03",
+"value": "171.2"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2000,
+"period": "M02",
+"value": "169.8"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2000,
+"period": "M01",
+"value": "168.8"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1999,
+"period": "M12",
+"value": "168.3"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1999,
+"period": "M11",
+"value": "168.3"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1999,
+"period": "M10",
+"value": "168.2"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1999,
+"period": "M09",
+"value": "167.9"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1999,
+"period": "M08",
+"value": "167.1"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1999,
+"period": "M07",
+"value": "166.7"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1999,
+"period": "M06",
+"value": "166.2"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1999,
+"period": "M05",
+"value": "166.2"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1999,
+"period": "M04",
+"value": "166.2"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1999,
+"period": "M03",
+"value": "165.0"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1999,
+"period": "M02",
+"value": "164.5"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1999,
+"period": "M01",
+"value": "164.3"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1998,
+"period": "M12",
+"value": "163.9"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1998,
+"period": "M11",
+"value": "164.0"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1998,
+"period": "M10",
+"value": "164.0"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1998,
+"period": "M09",
+"value": "163.6"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1998,
+"period": "M08",
+"value": "163.4"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1998,
+"period": "M07",
+"value": "163.2"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1998,
+"period": "M06",
+"value": "163.0"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1998,
+"period": "M05",
+"value": "162.8"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1998,
+"period": "M04",
+"value": "162.5"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1998,
+"period": "M03",
+"value": "162.2"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1998,
+"period": "M02",
+"value": "161.9"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1998,
+"period": "M01",
+"value": "161.6"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1997,
+"period": "M12",
+"value": "161.3"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1997,
+"period": "M11",
+"value": "161.5"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1997,
+"period": "M10",
+"value": "161.6"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1997,
+"period": "M09",
+"value": "161.2"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1997,
+"period": "M08",
+"value": "160.8"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1997,
+"period": "M07",
+"value": "160.5"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1997,
+"period": "M06",
+"value": "160.3"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1997,
+"period": "M05",
+"value": "160.1"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1997,
+"period": "M04",
+"value": "160.2"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1997,
+"period": "M03",
+"value": "160.0"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1997,
+"period": "M02",
+"value": "159.6"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1997,
+"period": "M01",
+"value": "159.1"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1996,
+"period": "M12",
+"value": "158.6"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1996,
+"period": "M11",
+"value": "158.6"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1996,
+"period": "M10",
+"value": "158.3"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1996,
+"period": "M09",
+"value": "157.8"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1996,
+"period": "M08",
+"value": "157.3"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1996,
+"period": "M07",
+"value": "157.0"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1996,
+"period": "M06",
+"value": "156.7"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1996,
+"period": "M05",
+"value": "156.6"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1996,
+"period": "M04",
+"value": "156.3"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1996,
+"period": "M03",
+"value": "155.7"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1996,
+"period": "M02",
+"value": "154.9"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1996,
+"period": "M01",
+"value": "154.4"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1995,
+"period": "M12",
+"value": "153.5"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1995,
+"period": "M11",
+"value": "153.6"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1995,
+"period": "M10",
+"value": "153.7"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1995,
+"period": "M09",
+"value": "153.2"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1995,
+"period": "M08",
+"value": "152.9"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1995,
+"period": "M07",
+"value": "152.5"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1995,
+"period": "M06",
+"value": "152.5"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1995,
+"period": "M05",
+"value": "152.2"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1995,
+"period": "M04",
+"value": "151.9"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1995,
+"period": "M03",
+"value": "151.4"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1995,
+"period": "M02",
+"value": "150.9"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1995,
+"period": "M01",
+"value": "150.3"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1994,
+"period": "M12",
+"value": "149.7"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1994,
+"period": "M11",
+"value": "149.7"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1994,
+"period": "M10",
+"value": "149.5"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1994,
+"period": "M09",
+"value": "149.4"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1994,
+"period": "M08",
+"value": "149.0"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1994,
+"period": "M07",
+"value": "148.4"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1994,
+"period": "M06",
+"value": "148.0"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1994,
+"period": "M05",
+"value": "147.5"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1994,
+"period": "M04",
+"value": "147.4"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1994,
+"period": "M03",
+"value": "147.2"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1994,
+"period": "M02",
+"value": "146.7"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1994,
+"period": "M01",
+"value": "146.2"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1993,
+"period": "M12",
+"value": "145.8"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1993,
+"period": "M11",
+"value": "145.8"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1993,
+"period": "M10",
+"value": "145.7"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1993,
+"period": "M09",
+"value": "145.1"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1993,
+"period": "M08",
+"value": "144.8"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1993,
+"period": "M07",
+"value": "144.4"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1993,
+"period": "M06",
+"value": "144.4"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1993,
+"period": "M05",
+"value": "144.2"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1993,
+"period": "M04",
+"value": "144.0"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1993,
+"period": "M03",
+"value": "143.6"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1993,
+"period": "M02",
+"value": "143.1"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1993,
+"period": "M01",
+"value": "142.6"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1992,
+"period": "M12",
+"value": "141.9"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1992,
+"period": "M11",
+"value": "142.0"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1992,
+"period": "M10",
+"value": "141.8"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1992,
+"period": "M09",
+"value": "141.3"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1992,
+"period": "M08",
+"value": "140.9"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1992,
+"period": "M07",
+"value": "140.5"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1992,
+"period": "M06",
+"value": "140.2"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1992,
+"period": "M05",
+"value": "139.7"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1992,
+"period": "M04",
+"value": "139.5"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1992,
+"period": "M03",
+"value": "139.3"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1992,
+"period": "M02",
+"value": "138.6"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1992,
+"period": "M01",
+"value": "138.1"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1991,
+"period": "M12",
+"value": "137.9"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1991,
+"period": "M11",
+"value": "137.8"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1991,
+"period": "M10",
+"value": "137.4"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1991,
+"period": "M09",
+"value": "137.2"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1991,
+"period": "M08",
+"value": "136.6"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1991,
+"period": "M07",
+"value": "136.2"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1991,
+"period": "M06",
+"value": "136.0"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1991,
+"period": "M05",
+"value": "135.6"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1991,
+"period": "M04",
+"value": "135.2"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1991,
+"period": "M03",
+"value": "135.0"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1991,
+"period": "M02",
+"value": "134.8"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1991,
+"period": "M01",
+"value": "134.6"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1990,
+"period": "M12",
+"value": "133.8"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1990,
+"period": "M11",
+"value": "133.8"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1990,
+"period": "M10",
+"value": "133.5"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1990,
+"period": "M09",
+"value": "132.7"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1990,
+"period": "M08",
+"value": "131.6"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1990,
+"period": "M07",
+"value": "130.4"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1990,
+"period": "M06",
+"value": "129.9"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1990,
+"period": "M05",
+"value": "129.2"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1990,
+"period": "M04",
+"value": "128.9"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1990,
+"period": "M03",
+"value": "128.7"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1990,
+"period": "M02",
+"value": "128.0"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 1990,
+"period": "M01",
+"value": "127.4"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2009,
+"period": "M12",
+"value": "248.999"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2009,
+"period": "M11",
+"value": "248.886"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2009,
+"period": "M10",
+"value": "248.888"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2009,
+"period": "M09",
+"value": "248.965"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2009,
+"period": "M08",
+"value": "249.029"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2009,
+"period": "M07",
+"value": "248.994"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2009,
+"period": "M06",
+"value": "249.092"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2009,
+"period": "M05",
+"value": "249.069"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2009,
+"period": "M04",
+"value": "248.899"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2009,
+"period": "M03",
+"value": "248.639"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2009,
+"period": "M02",
+"value": "248.305"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2009,
+"period": "M01",
+"value": "247.974"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2008,
+"period": "M12",
+"value": "247.278"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2008,
+"period": "M11",
+"value": "246.681"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2008,
+"period": "M10",
+"value": "245.855"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2008,
+"period": "M09",
+"value": "244.926"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2008,
+"period": "M08",
+"value": "244.181"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2008,
+"period": "M07",
+"value": "243.367"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2008,
+"period": "M06",
+"value": "242.640"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2008,
+"period": "M05",
+"value": "241.803"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2008,
+"period": "M04",
+"value": "241.474"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2008,
+"period": "M03",
+"value": "240.874"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2008,
+"period": "M02",
+"value": "240.325"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2008,
+"period": "M01",
+"value": "239.850"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2007,
+"period": "M12",
+"value": "239.102"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2007,
+"period": "M11",
+"value": "238.169"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2007,
+"period": "M10",
+"value": "237.135"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2007,
+"period": "M09",
+"value": "236.058"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2007,
+"period": "M08",
+"value": "235.311"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2007,
+"period": "M07",
+"value": "234.732"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2007,
+"period": "M06",
+"value": "234.071"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2007,
+"period": "M05",
+"value": "233.549"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2007,
+"period": "M04",
+"value": "232.980"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2007,
+"period": "M03",
+"value": "232.495"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2007,
+"period": "M02",
+"value": "231.739"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2007,
+"period": "M01",
+"value": "230.806"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2006,
+"period": "M12",
+"value": "230.0"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2006,
+"period": "M11",
+"value": "228.9"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2006,
+"period": "M10",
+"value": "228.0"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2006,
+"period": "M09",
+"value": "227.1"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2006,
+"period": "M08",
+"value": "226.2"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2006,
+"period": "M07",
+"value": "225.2"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2006,
+"period": "M06",
+"value": "224.4"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2006,
+"period": "M05",
+"value": "223.6"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2006,
+"period": "M04",
+"value": "222.9"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2006,
+"period": "M03",
+"value": "222.3"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2006,
+"period": "M02",
+"value": "221.6"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2006,
+"period": "M01",
+"value": "220.9"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2005,
+"period": "M12",
+"value": "220.5"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2005,
+"period": "M11",
+"value": "220.0"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2005,
+"period": "M10",
+"value": "219.3"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2005,
+"period": "M09",
+"value": "218.6"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2005,
+"period": "M08",
+"value": "218.0"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2005,
+"period": "M07",
+"value": "217.5"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2005,
+"period": "M06",
+"value": "216.8"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2005,
+"period": "M05",
+"value": "216.4"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2005,
+"period": "M04",
+"value": "216.0"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2005,
+"period": "M03",
+"value": "215.5"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2005,
+"period": "M02",
+"value": "215.0"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2005,
+"period": "M01",
+"value": "214.5"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2004,
+"period": "M12",
+"value": "213.9"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2004,
+"period": "M11",
+"value": "213.2"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2004,
+"period": "M10",
+"value": "212.8"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2004,
+"period": "M09",
+"value": "212.4"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2004,
+"period": "M08",
+"value": "211.9"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2004,
+"period": "M07",
+"value": "211.2"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2004,
+"period": "M06",
+"value": "210.7"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2004,
+"period": "M05",
+"value": "210.2"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2004,
+"period": "M04",
+"value": "209.7"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2004,
+"period": "M03",
+"value": "209.2"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2004,
+"period": "M02",
+"value": "208.8"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2004,
+"period": "M01",
+"value": "208.3"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2003,
+"period": "M12",
+"value": "207.9"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2003,
+"period": "M11",
+"value": "207.5"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2003,
+"period": "M10",
+"value": "206.9"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2003,
+"period": "M09",
+"value": "206.6"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2003,
+"period": "M08",
+"value": "206.1"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2003,
+"period": "M07",
+"value": "205.6"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2003,
+"period": "M06",
+"value": "205.1"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2003,
+"period": "M05",
+"value": "204.9"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2003,
+"period": "M04",
+"value": "204.5"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2003,
+"period": "M03",
+"value": "204.1"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2003,
+"period": "M02",
+"value": "203.7"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2003,
+"period": "M01",
+"value": "203.3"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2002,
+"period": "M12",
+"value": "202.5"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2002,
+"period": "M11",
+"value": "202.0"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2002,
+"period": "M10",
+"value": "201.3"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2002,
+"period": "M09",
+"value": "200.7"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2002,
+"period": "M08",
+"value": "200.2"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2002,
+"period": "M07",
+"value": "199.8"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2002,
+"period": "M06",
+"value": "199.3"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2002,
+"period": "M05",
+"value": "198.8"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2002,
+"period": "M04",
+"value": "198.5"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2002,
+"period": "M03",
+"value": "198.2"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2002,
+"period": "M02",
+"value": "197.7"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2002,
+"period": "M01",
+"value": "197.0"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2001,
+"period": "M12",
+"value": "196.4"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2001,
+"period": "M11",
+"value": "195.5"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2001,
+"period": "M10",
+"value": "194.7"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2001,
+"period": "M09",
+"value": "193.9"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2001,
+"period": "M08",
+"value": "193.1"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2001,
+"period": "M07",
+"value": "192.3"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2001,
+"period": "M06",
+"value": "191.6"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2001,
+"period": "M05",
+"value": "191.0"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2001,
+"period": "M04",
+"value": "190.2"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2001,
+"period": "M03",
+"value": "189.6"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2001,
+"period": "M02",
+"value": "188.9"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2001,
+"period": "M01",
+"value": "188.2"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2000,
+"period": "M12",
+"value": "187.6"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2000,
+"period": "M11",
+"value": "186.8"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2000,
+"period": "M10",
+"value": "186.1"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2000,
+"period": "M09",
+"value": "185.3"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2000,
+"period": "M08",
+"value": "184.6"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2000,
+"period": "M07",
+"value": "183.9"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2000,
+"period": "M06",
+"value": "183.2"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2000,
+"period": "M05",
+"value": "182.7"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2000,
+"period": "M04",
+"value": "182.3"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2000,
+"period": "M03",
+"value": "182.0"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2000,
+"period": "M02",
+"value": "181.5"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2000,
+"period": "M01",
+"value": "181.1"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1999,
+"period": "M12",
+"value": "180.3"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1999,
+"period": "M11",
+"value": "179.8"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1999,
+"period": "M10",
+"value": "178.8"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1999,
+"period": "M09",
+"value": "178.4"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1999,
+"period": "M08",
+"value": "177.9"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1999,
+"period": "M07",
+"value": "177.5"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1999,
+"period": "M06",
+"value": "177.1"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1999,
+"period": "M05",
+"value": "176.7"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1999,
+"period": "M04",
+"value": "176.4"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1999,
+"period": "M03",
+"value": "176.0"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1999,
+"period": "M02",
+"value": "175.6"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1999,
+"period": "M01",
+"value": "175.3"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1998,
+"period": "M12",
+"value": "174.9"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1998,
+"period": "M11",
+"value": "174.5"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1998,
+"period": "M10",
+"value": "173.9"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1998,
+"period": "M09",
+"value": "173.4"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1998,
+"period": "M08",
+"value": "172.8"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1998,
+"period": "M07",
+"value": "172.2"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1998,
+"period": "M06",
+"value": "171.7"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1998,
+"period": "M05",
+"value": "171.1"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1998,
+"period": "M04",
+"value": "170.7"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1998,
+"period": "M03",
+"value": "170.3"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1998,
+"period": "M02",
+"value": "169.9"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1998,
+"period": "M01",
+"value": "169.5"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1997,
+"period": "M12",
+"value": "169.1"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1997,
+"period": "M11",
+"value": "168.7"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1997,
+"period": "M10",
+"value": "168.2"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1997,
+"period": "M09",
+"value": "167.8"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1997,
+"period": "M08",
+"value": "167.3"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1997,
+"period": "M07",
+"value": "166.8"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1997,
+"period": "M06",
+"value": "166.4"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1997,
+"period": "M05",
+"value": "165.9"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1997,
+"period": "M04",
+"value": "165.5"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1997,
+"period": "M03",
+"value": "165.1"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1997,
+"period": "M02",
+"value": "164.8"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1997,
+"period": "M01",
+"value": "164.4"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1996,
+"period": "M12",
+"value": "164.0"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1996,
+"period": "M11",
+"value": "163.7"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1996,
+"period": "M10",
+"value": "163.3"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1996,
+"period": "M09",
+"value": "162.9"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1996,
+"period": "M08",
+"value": "162.5"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1996,
+"period": "M07",
+"value": "162.2"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1996,
+"period": "M06",
+"value": "161.7"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1996,
+"period": "M05",
+"value": "161.2"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1996,
+"period": "M04",
+"value": "160.9"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1996,
+"period": "M03",
+"value": "160.6"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1996,
+"period": "M02",
+"value": "160.4"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1996,
+"period": "M01",
+"value": "160.0"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1995,
+"period": "M12",
+"value": "159.6"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1995,
+"period": "M11",
+"value": "159.3"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1995,
+"period": "M10",
+"value": "158.9"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1995,
+"period": "M09",
+"value": "158.5"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1995,
+"period": "M08",
+"value": "158.2"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1995,
+"period": "M07",
+"value": "157.9"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1995,
+"period": "M06",
+"value": "157.5"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1995,
+"period": "M05",
+"value": "157.2"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1995,
+"period": "M04",
+"value": "157.0"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1995,
+"period": "M03",
+"value": "156.7"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1995,
+"period": "M02",
+"value": "156.4"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1995,
+"period": "M01",
+"value": "156.1"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1994,
+"period": "M12",
+"value": "155.7"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1994,
+"period": "M11",
+"value": "155.6"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1994,
+"period": "M10",
+"value": "155.2"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1994,
+"period": "M09",
+"value": "155.0"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1994,
+"period": "M08",
+"value": "154.5"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1994,
+"period": "M07",
+"value": "153.9"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1994,
+"period": "M06",
+"value": "153.4"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1994,
+"period": "M05",
+"value": "153.3"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1994,
+"period": "M04",
+"value": "153.3"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1994,
+"period": "M03",
+"value": "153.2"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1994,
+"period": "M02",
+"value": "152.8"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1994,
+"period": "M01",
+"value": "152.2"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1993,
+"period": "M12",
+"value": "151.9"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1993,
+"period": "M11",
+"value": "151.6"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1993,
+"period": "M10",
+"value": "151.4"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1993,
+"period": "M09",
+"value": "151.0"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1993,
+"period": "M08",
+"value": "150.8"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1993,
+"period": "M07",
+"value": "150.4"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1993,
+"period": "M06",
+"value": "150.3"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1993,
+"period": "M05",
+"value": "149.9"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1993,
+"period": "M04",
+"value": "149.7"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1993,
+"period": "M03",
+"value": "149.1"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1993,
+"period": "M02",
+"value": "149.1"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1993,
+"period": "M01",
+"value": "148.9"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1992,
+"period": "M12",
+"value": "148.6"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1992,
+"period": "M11",
+"value": "148.6"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1992,
+"period": "M10",
+"value": "148.0"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1992,
+"period": "M09",
+"value": "147.2"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1992,
+"period": "M08",
+"value": "147.0"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1992,
+"period": "M07",
+"value": "147.0"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1992,
+"period": "M06",
+"value": "146.6"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1992,
+"period": "M05",
+"value": "146.3"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1992,
+"period": "M04",
+"value": "146.2"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1992,
+"period": "M03",
+"value": "146.4"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1992,
+"period": "M02",
+"value": "145.6"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1992,
+"period": "M01",
+"value": "145.4"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1991,
+"period": "M12",
+"value": "145.2"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1991,
+"period": "M11",
+"value": "145.0"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1991,
+"period": "M10",
+"value": "144.6"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1991,
+"period": "M09",
+"value": "144.6"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1991,
+"period": "M08",
+"value": "143.7"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1991,
+"period": "M07",
+"value": "143.7"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1991,
+"period": "M06",
+"value": "143.0"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1991,
+"period": "M05",
+"value": "142.8"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1991,
+"period": "M04",
+"value": "142.5"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1991,
+"period": "M03",
+"value": "142.0"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1991,
+"period": "M02",
+"value": "141.5"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1991,
+"period": "M01",
+"value": "141.2"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1990,
+"period": "M12",
+"value": "141.1"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1990,
+"period": "M11",
+"value": "140.7"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1990,
+"period": "M10",
+"value": "140.5"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1990,
+"period": "M09",
+"value": "140.0"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1990,
+"period": "M08",
+"value": "139.4"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1990,
+"period": "M07",
+"value": "138.7"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1990,
+"period": "M06",
+"value": "137.9"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1990,
+"period": "M05",
+"value": "137.3"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1990,
+"period": "M04",
+"value": "137.0"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1990,
+"period": "M03",
+"value": "136.5"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1990,
+"period": "M02",
+"value": "136.0"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 1990,
+"period": "M01",
+"value": "135.8"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2026,
+"period": "M10",
+"value": "337.511"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2026,
+"period": "M09",
+"value": "336.940"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2026,
+"period": "M08",
+"value": "334.980"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2026,
+"period": "M07",
+"value": "333.918"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2026,
+"period": "M06",
+"value": "333.952"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2026,
+"period": "M05",
+"value": "335.123"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2026,
+"period": "M04",
+"value": "333.020"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2026,
+"period": "M03",
+"value": "330.213"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2026,
+"period": "M02",
+"value": "326.785"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2026,
+"period": "M01",
+"value": "325.252"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2025,
+"period": "M12",
+"value": "324.054"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2025,
+"period": "M11",
+"value": "324.122"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2025,
+"period": "M10",
+"value": "-"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2025,
+"period": "M09",
+"value": "324.800"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2025,
+"period": "M08",
+"value": "323.976"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2025,
+"period": "M07",
+"value": "323.048"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2025,
+"period": "M06",
+"value": "322.561"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2025,
+"period": "M05",
+"value": "321.465"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2025,
+"period": "M04",
+"value": "320.795"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2025,
+"period": "M03",
+"value": "319.799"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2025,
+"period": "M02",
+"value": "319.082"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2025,
+"period": "M01",
+"value": "317.671"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2024,
+"period": "M12",
+"value": "315.605"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2024,
+"period": "M11",
+"value": "315.493"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2024,
+"period": "M10",
+"value": "315.664"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2024,
+"period": "M09",
+"value": "315.301"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2024,
+"period": "M08",
+"value": "314.796"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2024,
+"period": "M07",
+"value": "314.540"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2024,
+"period": "M06",
+"value": "314.175"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2024,
+"period": "M05",
+"value": "314.069"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2024,
+"period": "M04",
+"value": "313.548"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2024,
+"period": "M03",
+"value": "312.332"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2024,
+"period": "M02",
+"value": "310.326"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2024,
+"period": "M01",
+"value": "308.417"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2023,
+"period": "M12",
+"value": "306.746"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2023,
+"period": "M11",
+"value": "307.051"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2023,
+"period": "M10",
+"value": "307.671"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2023,
+"period": "M09",
+"value": "307.789"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2023,
+"period": "M08",
+"value": "307.026"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2023,
+"period": "M07",
+"value": "305.691"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2023,
+"period": "M06",
+"value": "305.109"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2023,
+"period": "M05",
+"value": "304.127"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2023,
+"period": "M04",
+"value": "303.363"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2023,
+"period": "M03",
+"value": "301.836"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2023,
+"period": "M02",
+"value": "300.840"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2023,
+"period": "M01",
+"value": "299.170"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2022,
+"period": "M12",
+"value": "296.797"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2022,
+"period": "M11",
+"value": "297.711"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2022,
+"period": "M10",
+"value": "298.012"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2022,
+"period": "M09",
+"value": "296.808"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2022,
+"period": "M08",
+"value": "296.171"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2022,
+"period": "M07",
+"value": "296.276"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2022,
+"period": "M06",
+"value": "296.311"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2022,
+"period": "M05",
+"value": "292.296"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2022,
+"period": "M04",
+"value": "289.109"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2022,
+"period": "M03",
+"value": "287.504"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2022,
+"period": "M02",
+"value": "283.716"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2022,
+"period": "M01",
+"value": "281.148"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2021,
+"period": "M12",
+"value": "278.802"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2021,
+"period": "M11",
+"value": "277.948"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2021,
+"period": "M10",
+"value": "276.589"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2021,
+"period": "M09",
+"value": "274.310"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2021,
+"period": "M08",
+"value": "273.567"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2021,
+"period": "M07",
+"value": "273.003"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2021,
+"period": "M06",
+"value": "271.696"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2021,
+"period": "M05",
+"value": "269.195"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2021,
+"period": "M04",
+"value": "267.054"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2021,
+"period": "M03",
+"value": "264.877"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2021,
+"period": "M02",
+"value": "263.014"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2021,
+"period": "M01",
+"value": "261.582"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2020,
+"period": "M12",
+"value": "260.474"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2020,
+"period": "M11",
+"value": "260.229"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2020,
+"period": "M10",
+"value": "260.388"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2020,
+"period": "M09",
+"value": "260.280"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2020,
+"period": "M08",
+"value": "259.918"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2020,
+"period": "M07",
+"value": "259.101"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2020,
+"period": "M06",
+"value": "257.797"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2020,
+"period": "M05",
+"value": "256.394"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2020,
+"period": "M04",
+"value": "256.389"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2020,
+"period": "M03",
+"value": "258.115"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2020,
+"period": "M02",
+"value": "258.678"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2020,
+"period": "M01",
+"value": "257.971"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2019,
+"period": "M12",
+"value": "256.974"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2019,
+"period": "M11",
+"value": "257.208"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2019,
+"period": "M10",
+"value": "257.346"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2019,
+"period": "M09",
+"value": "256.759"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2019,
+"period": "M08",
+"value": "256.558"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2019,
+"period": "M07",
+"value": "256.571"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2019,
+"period": "M06",
+"value": "256.143"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2019,
+"period": "M05",
+"value": "256.092"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2019,
+"period": "M04",
+"value": "255.548"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2019,
+"period": "M03",
+"value": "254.202"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2019,
+"period": "M02",
+"value": "252.776"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2019,
+"period": "M01",
+"value": "251.712"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2018,
+"period": "M12",
+"value": "251.233"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2018,
+"period": "M11",
+"value": "252.038"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2018,
+"period": "M10",
+"value": "252.885"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2018,
+"period": "M09",
+"value": "252.439"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2018,
+"period": "M08",
+"value": "252.146"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2018,
+"period": "M07",
+"value": "252.006"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2018,
+"period": "M06",
+"value": "251.989"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2018,
+"period": "M05",
+"value": "251.588"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2018,
+"period": "M04",
+"value": "250.546"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2018,
+"period": "M03",
+"value": "249.554"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2018,
+"period": "M02",
+"value": "248.991"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2018,
+"period": "M01",
+"value": "247.867"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2017,
+"period": "M12",
+"value": "246.524"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2017,
+"period": "M11",
+"value": "246.669"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2017,
+"period": "M10",
+"value": "246.663"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2017,
+"period": "M09",
+"value": "246.819"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2017,
+"period": "M08",
+"value": "245.519"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2017,
+"period": "M07",
+"value": "244.786"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2017,
+"period": "M06",
+"value": "244.955"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2017,
+"period": "M05",
+"value": "244.733"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2017,
+"period": "M04",
+"value": "244.524"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2017,
+"period": "M03",
+"value": "243.801"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2017,
+"period": "M02",
+"value": "243.603"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2017,
+"period": "M01",
+"value": "242.839"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2016,
+"period": "M12",
+"value": "241.432"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2016,
+"period": "M11",
+"value": "241.353"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2016,
+"period": "M10",
+"value": "241.729"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2016,
+"period": "M09",
+"value": "241.428"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2016,
+"period": "M08",
+"value": "240.849"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2016,
+"period": "M07",
+"value": "240.628"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2016,
+"period": "M06",
+"value": "241.018"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2016,
+"period": "M05",
+"value": "240.229"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2016,
+"period": "M04",
+"value": "239.261"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2016,
+"period": "M03",
+"value": "238.132"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2016,
+"period": "M02",
+"value": "237.111"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2016,
+"period": "M01",
+"value": "236.916"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2015,
+"period": "M12",
+"value": "236.525"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2015,
+"period": "M11",
+"value": "237.336"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2015,
+"period": "M10",
+"value": "237.838"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2015,
+"period": "M09",
+"value": "237.945"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2015,
+"period": "M08",
+"value": "238.316"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2015,
+"period": "M07",
+"value": "238.654"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2015,
+"period": "M06",
+"value": "238.638"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2015,
+"period": "M05",
+"value": "237.805"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2015,
+"period": "M04",
+"value": "236.599"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2015,
+"period": "M03",
+"value": "236.119"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2015,
+"period": "M02",
+"value": "234.722"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2015,
+"period": "M01",
+"value": "233.707"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2014,
+"period": "M12",
+"value": "234.812"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2014,
+"period": "M11",
+"value": "236.151"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2014,
+"period": "M10",
+"value": "237.433"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2014,
+"period": "M09",
+"value": "238.031"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2014,
+"period": "M08",
+"value": "237.852"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2014,
+"period": "M07",
+"value": "238.250"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2014,
+"period": "M06",
+"value": "238.343"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2014,
+"period": "M05",
+"value": "237.900"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2014,
+"period": "M04",
+"value": "237.072"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2014,
+"period": "M03",
+"value": "236.293"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2014,
+"period": "M02",
+"value": "234.781"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2014,
+"period": "M01",
+"value": "233.916"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2013,
+"period": "M12",
+"value": "233.049"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2013,
+"period": "M11",
+"value": "233.069"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2013,
+"period": "M10",
+"value": "233.546"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2013,
+"period": "M09",
+"value": "234.149"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2013,
+"period": "M08",
+"value": "233.877"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2013,
+"period": "M07",
+"value": "233.596"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2013,
+"period": "M06",
+"value": "233.504"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2013,
+"period": "M05",
+"value": "232.945"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2013,
+"period": "M04",
+"value": "232.531"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2013,
+"period": "M03",
+"value": "232.773"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2013,
+"period": "M02",
+"value": "232.166"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2013,
+"period": "M01",
+"value": "230.280"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2012,
+"period": "M12",
+"value": "229.601"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2012,
+"period": "M11",
+"value": "230.221"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2012,
+"period": "M10",
+"value": "231.317"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2012,
+"period": "M09",
+"value": "231.407"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2012,
+"period": "M08",
+"value": "230.379"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2012,
+"period": "M07",
+"value": "229.104"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2012,
+"period": "M06",
+"value": "229.478"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2012,
+"period": "M05",
+"value": "229.815"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2012,
+"period": "M04",
+"value": "230.085"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2012,
+"period": "M03",
+"value": "229.392"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2012,
+"period": "M02",
+"value": "227.663"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2012,
+"period": "M01",
+"value": "226.665"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2011,
+"period": "M12",
+"value": "225.672"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2011,
+"period": "M11",
+"value": "226.230"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2011,
+"period": "M10",
+"value": "226.421"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2011,
+"period": "M09",
+"value": "226.889"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2011,
+"period": "M08",
+"value": "226.545"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2011,
+"period": "M07",
+"value": "225.922"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2011,
+"period": "M06",
+"value": "225.722"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2011,
+"period": "M05",
+"value": "225.964"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2011,
+"period": "M04",
+"value": "224.906"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2011,
+"period": "M03",
+"value": "223.467"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2011,
+"period": "M02",
+"value": "221.309"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2011,
+"period": "M01",
+"value": "220.223"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2010,
+"period": "M12",
+"value": "219.179"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2010,
+"period": "M11",
+"value": "218.803"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2010,
+"period": "M10",
+"value": "218.711"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2010,
+"period": "M09",
+"value": "218.439"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2010,
+"period": "M08",
+"value": "218.312"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2010,
+"period": "M07",
+"value": "218.011"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2010,
+"period": "M06",
+"value": "217.965"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2010,
+"period": "M05",
+"value": "218.178"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2010,
+"period": "M04",
+"value": "218.009"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2010,
+"period": "M03",
+"value": "217.631"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2010,
+"period": "M02",
+"value": "216.741"
+},
+{
+"series_id": "CUUR0000SA0",
+"year": 2010,
+"period": "M01",
+"value": "216.687"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2026,
+"period": "M10",
+"value": "451.486"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2026,
+"period": "M09",
+"value": "450.402"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2026,
+"period": "M08",
+"value": "448.997"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2026,
+"period": "M07",
+"value": "447.963"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2026,
+"period": "M06",
+"value": "446.945"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2026,
+"period": "M05",
+"value": "446.380"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2026,
+"period": "M04",
+"value": "445.029"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2026,
+"period": "M03",
+"value": "442.864"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2026,
+"period": "M02",
+"value": "442.157"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2026,
+"period": "M01",
+"value": "441.718"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2025,
+"period": "M12",
+"value": "440.667"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2025,
+"period": "M11",
+"value": "439.275"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2025,
+"period": "M10",
+"value": "-"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2025,
+"period": "M09",
+"value": "438.212"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2025,
+"period": "M08",
+"value": "436.981"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2025,
+"period": "M07",
+"value": "435.489"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2025,
+"period": "M06",
+"value": "434.594"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2025,
+"period": "M05",
+"value": "433.698"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2025,
+"period": "M04",
+"value": "432.956"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2025,
+"period": "M03",
+"value": "431.798"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2025,
+"period": "M02",
+"value": "430.603"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2025,
+"period": "M01",
+"value": "429.506"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2024,
+"period": "M12",
+"value": "428.151"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2024,
+"period": "M11",
+"value": "426.651"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2024,
+"period": "M10",
+"value": "425.381"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2024,
+"period": "M09",
+"value": "423.821"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2024,
+"period": "M08",
+"value": "422.223"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2024,
+"period": "M07",
+"value": "420.577"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2024,
+"period": "M06",
+"value": "418.820"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2024,
+"period": "M05",
+"value": "417.772"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2024,
+"period": "M04",
+"value": "416.386"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2024,
+"period": "M03",
+"value": "415.219"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2024,
+"period": "M02",
+"value": "413.695"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2024,
+"period": "M01",
+"value": "412.019"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2023,
+"period": "M12",
+"value": "410.606"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2023,
+"period": "M11",
+"value": "408.838"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2023,
+"period": "M10",
+"value": "406.683"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2023,
+"period": "M09",
+"value": "404.487"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2023,
+"period": "M08",
+"value": "402.247"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2023,
+"period": "M07",
+"value": "400.210"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2023,
+"period": "M06",
+"value": "398.593"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2023,
+"period": "M05",
+"value": "396.726"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2023,
+"period": "M04",
+"value": "394.898"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2023,
+"period": "M03",
+"value": "392.910"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2023,
+"period": "M02",
+"value": "391.141"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2023,
+"period": "M01",
+"value": "388.372"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2022,
+"period": "M12",
+"value": "385.649"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2022,
+"period": "M11",
+"value": "382.562"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2022,
+"period": "M10",
+"value": "379.436"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2022,
+"period": "M09",
+"value": "376.569"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2022,
+"period": "M08",
+"value": "373.283"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2022,
+"period": "M07",
+"value": "370.448"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2022,
+"period": "M06",
+"value": "367.927"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2022,
+"period": "M05",
+"value": "365.116"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2022,
+"period": "M04",
+"value": "362.951"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2022,
+"period": "M03",
+"value": "361.083"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2022,
+"period": "M02",
+"value": "359.627"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2022,
+"period": "M01",
+"value": "357.737"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2021,
+"period": "M12",
+"value": "355.931"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2021,
+"period": "M11",
+"value": "354.526"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2021,
+"period": "M10",
+"value": "352.892"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2021,
+"period": "M09",
+"value": "351.255"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2021,
+"period": "M08",
+"value": "349.710"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2021,
+"period": "M07",
+"value": "348.469"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2021,
+"period": "M06",
+"value": "347.833"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2021,
+"period": "M05",
+"value": "347.016"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2021,
+"period": "M04",
+"value": "346.267"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2021,
+"period": "M03",
+"value": "345.717"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2021,
+"period": "M02",
+"value": "345.242"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2021,
+"period": "M01",
+"value": "344.758"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2020,
+"period": "M12",
+"value": "344.455"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2020,
+"period": "M11",
+"value": "344.039"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2020,
+"period": "M10",
+"value": "343.615"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2020,
+"period": "M09",
+"value": "342.910"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2020,
+"period": "M08",
+"value": "342.444"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2020,
+"period": "M07",
+"value": "341.950"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2020,
+"period": "M06",
+"value": "341.294"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2020,
+"period": "M05",
+"value": "340.811"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2020,
+"period": "M04",
+"value": "340.135"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2020,
+"period": "M03",
+"value": "339.519"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2020,
+"period": "M02",
+"value": "338.616"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2020,
+"period": "M01",
+"value": "337.825"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2019,
+"period": "M12",
+"value": "336.789"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2019,
+"period": "M11",
+"value": "335.819"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2019,
+"period": "M10",
+"value": "334.680"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2019,
+"period": "M09",
+"value": "333.834"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2019,
+"period": "M08",
+"value": "332.638"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2019,
+"period": "M07",
+"value": "331.605"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2019,
+"period": "M06",
+"value": "330.648"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2019,
+"period": "M05",
+"value": "329.333"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2019,
+"period": "M04",
+"value": "328.678"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2019,
+"period": "M03",
+"value": "327.513"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2019,
+"period": "M02",
+"value": "326.351"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2019,
+"period": "M01",
+"value": "325.597"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2018,
+"period": "M12",
+"value": "324.815"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2018,
+"period": "M11",
+"value": "323.968"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2018,
+"period": "M10",
+"value": "322.628"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2018,
+"period": "M09",
+"value": "321.533"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2018,
+"period": "M08",
+"value": "320.651"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2018,
+"period": "M07",
+"value": "319.351"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2018,
+"period": "M06",
+"value": "318.318"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2018,
+"period": "M05",
+"value": "317.490"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2018,
+"period": "M04",
+"value": "316.763"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2018,
+"period": "M03",
+"value": "315.883"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2018,
+"period": "M02",
+"value": "315.277"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2018,
+"period": "M01",
+"value": "314.788"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2017,
+"period": "M12",
+"value": "313.904"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2017,
+"period": "M11",
+"value": "312.670"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2017,
+"period": "M10",
+"value": "311.501"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2017,
+"period": "M09",
+"value": "310.268"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2017,
+"period": "M08",
+"value": "309.479"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2017,
+"period": "M07",
+"value": "308.173"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2017,
+"period": "M06",
+"value": "307.314"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2017,
+"period": "M05",
+"value": "306.379"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2017,
+"period": "M04",
+"value": "305.477"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2017,
+"period": "M03",
+"value": "304.868"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2017,
+"period": "M02",
+"value": "304.211"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2017,
+"period": "M01",
+"value": "303.467"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2016,
+"period": "M12",
+"value": "302.735"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2016,
+"period": "M11",
+"value": "301.587"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2016,
+"period": "M10",
+"value": "300.400"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2016,
+"period": "M09",
+"value": "298.962"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2016,
+"period": "M08",
+"value": "297.916"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2016,
+"period": "M07",
+"value": "296.862"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2016,
+"period": "M06",
+"value": "295.902"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2016,
+"period": "M05",
+"value": "295.036"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2016,
+"period": "M04",
+"value": "294.175"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2016,
+"period": "M03",
+"value": "293.489"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2016,
+"period": "M02",
+"value": "292.777"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2016,
+"period": "M01",
+"value": "292.004"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2015,
+"period": "M12",
+"value": "291.204"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2015,
+"period": "M11",
+"value": "290.322"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2015,
+"period": "M10",
+"value": "289.428"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2015,
+"period": "M09",
+"value": "288.306"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2015,
+"period": "M08",
+"value": "287.068"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2015,
+"period": "M07",
+"value": "286.090"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2015,
+"period": "M06",
+"value": "285.031"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2015,
+"period": "M05",
+"value": "284.245"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2015,
+"period": "M04",
+"value": "283.598"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2015,
+"period": "M03",
+"value": "283.130"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2015,
+"period": "M02",
+"value": "282.389"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2015,
+"period": "M01",
+"value": "281.572"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2014,
+"period": "M12",
+"value": "280.874"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2014,
+"period": "M11",
+"value": "280.123"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2014,
+"period": "M10",
+"value": "278.985"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2014,
+"period": "M09",
+"value": "277.998"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2014,
+"period": "M08",
+"value": "277.048"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2014,
+"period": "M07",
+"value": "276.248"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2014,
+"period": "M06",
+"value": "275.321"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2014,
+"period": "M05",
+"value": "274.710"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2014,
+"period": "M04",
+"value": "274.100"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2014,
+"period": "M03",
+"value": "273.486"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2014,
+"period": "M02",
+"value": "272.733"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2014,
+"period": "M01",
+"value": "272.317"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2013,
+"period": "M12",
+"value": "271.688"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2013,
+"period": "M11",
+"value": "270.698"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2013,
+"period": "M10",
+"value": "269.960"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2013,
+"period": "M09",
+"value": "269.137"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2013,
+"period": "M08",
+"value": "268.505"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2013,
+"period": "M07",
+"value": "267.482"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2013,
+"period": "M06",
+"value": "266.905"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2013,
+"period": "M05",
+"value": "266.559"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2013,
+"period": "M04",
+"value": "265.984"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2013,
+"period": "M03",
+"value": "265.821"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2013,
+"period": "M02",
+"value": "265.256"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2013,
+"period": "M01",
+"value": "264.700"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2012,
+"period": "M12",
+"value": "264.098"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2012,
+"period": "M11",
+"value": "263.365"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2012,
+"period": "M10",
+"value": "262.707"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2012,
+"period": "M09",
+"value": "261.421"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2012,
+"period": "M08",
+"value": "260.677"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2012,
+"period": "M07",
+"value": "260.107"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2012,
+"period": "M06",
+"value": "259.407"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2012,
+"period": "M05",
+"value": "259.231"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2012,
+"period": "M04",
+"value": "258.922"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2012,
+"period": "M03",
+"value": "258.569"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2012,
+"period": "M02",
+"value": "258.184"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2012,
+"period": "M01",
+"value": "257.714"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2011,
+"period": "M12",
+"value": "257.189"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2011,
+"period": "M11",
+"value": "256.367"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2011,
+"period": "M10",
+"value": "255.651"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2011,
+"period": "M09",
+"value": "254.628"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2011,
+"period": "M08",
+"value": "254.003"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2011,
+"period": "M07",
+"value": "253.085"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2011,
+"period": "M06",
+"value": "252.592"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2011,
+"period": "M05",
+"value": "252.393"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2011,
+"period": "M04",
+"value": "252.221"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2011,
+"period": "M03",
+"value": "252.145"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2011,
+"period": "M02",
+"value": "251.829"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2011,
+"period": "M01",
+"value": "251.555"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2010,
+"period": "M12",
+"value": "250.986"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2010,
+"period": "M11",
+"value": "250.317"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2010,
+"period": "M10",
+"value": "249.618"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2010,
+"period": "M09",
+"value": "249.368"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2010,
+"period": "M08",
+"value": "249.024"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2010,
+"period": "M07",
+"value": "249.126"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2010,
+"period": "M06",
+"value": "248.999"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2010,
+"period": "M05",
+"value": "248.925"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2010,
+"period": "M04",
+"value": "249.012"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2010,
+"period": "M03",
+"value": "249.089"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2010,
+"period": "M02",
+"value": "249.017"
+},
+{
+"series_id": "CUUR0000SEHA",
+"year": 2010,
+"period": "M01",
+"value": "249.144"
+}
+]
+}

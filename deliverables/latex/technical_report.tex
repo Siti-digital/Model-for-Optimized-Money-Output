@@ -1,0 +1,319 @@
+\documentclass[10pt]{article}
+\usepackage{momo}
+\setdoctitle{Technical Report}
+\begin{document}
+
+{\color{brand}\rule{\linewidth}{2pt}}\\[2pt]
+{\Huge\bfseries Technical Report}\\[3pt]
+{\large\color{muted}MOMO (Model for Optimized Money Output): approach, implementation, assumptions and outcomes of an engine that compares a client's
+Current Investment (CI) with Proposed Investments (PI) and recommends the best plan from 60 to 90}\\[-2pt]
+{\color{brand}\rule{\linewidth}{0.6pt}}
+
+\begin{keybox}
+\textbf{In brief.} momo builds hundreds of candidate plans for a client (investment mix $\times$ retirement
+choices), simulates each one on the same 2,000 futures with 2026 federal and state tax, charges the real cost of
+switching, rejects plans that break the client's limits and ranks the rest by risk-adjusted spending. We validated
+it against 89 published planner cases and an advisor survey, and back-tested it on fund prices. The engine is
+deterministic: no AI model makes or changes a recommendation. Deployed as a web workstation (FastAPI + React) with
+a Postgres store; 226 automated tests.
+\end{keybox}
+
+\section{Approach}
+
+\subsection{What ``best'' means}
+For each plan $p$ and simulated future $s$ we record yearly real spending $c_{p,s,t}$ from retirement to the
+horizon and after-tax wealth left $W_{p,s}$ (pre-tax balances reduced by the heirs' tax rate). The plan's
+\emph{risk-adjusted spending} is the certainty equivalent
+\[
+\mathrm{CE}_p = u^{-1}\!\left(\frac{1}{S}\sum_{s}\, u\!\left(\bar c_{p,s}\right)\right),\qquad
+u(x)=\frac{x^{1-\gamma}}{1-\gamma},
+\]
+where $\gamma$ is the client's risk aversion (the client's own value if set; else by questionnaire level 1--5: 5, 4,
+3, 2.5, 2; else by stated tolerance: conservative 5, moderate 3, aggressive 2, which the five personas use; else by
+volatility limit) and $\bar c_{p,s}$ pools the spending path with the end wealth converted to an equivalent yearly amount. A plan is
+\emph{feasible} if its volatility is within the profile cap, its stock share inside the profile band, commodity and
+single-asset caps hold, and the money lasts to the horizon in at least the target share of futures (85\% by
+default). The recommendation is the feasible plan with the highest $\mathrm{CE}$; plans whose difference with the
+leader has a 90\% paired-bootstrap interval (500 resamples) that includes zero are tied, and the tie goes to the plan
+closest to the client's risk level. A switch is recommended only if it beats today's plan by more than a 2\% hurdle
+after all switching costs. If no plan is feasible, the engine says so and ranks by the chance of lasting, then by
+bad-case wealth.
+
+\subsection{The eight steps}
+
+\begin{figure}[H]
+\centering
+\engineflow
+\caption{Pipeline (src/pipeline\_trace.py). Each step writes its inputs and outputs to the trace, which the UI and the
+JSON export read.}
+\end{figure}
+
+\begin{table}[H]
+\small
+\begin{tabularx}{\linewidth}{@{}P{2.4cm}L@{}}
+\toprule
+\textbf{Step (module)} & \textbf{Method}\\
+\midrule
+1 Risk profile (risk.py) & Willingness from a questionnaire, ability from horizon, income cover and liquidity need;
+the lower of the two sets a level 1--5 with a volatility cap and stock band. Advisors can set limits directly.\\
+2 Market view (cma.py) & Median of 11 firms' long-term capital market assumptions per asset class; J.P.\ Morgan's
+correlation matrix. Classes covered by one firm are shifted by $\beta\cdot$(consensus$-$firm) of their most
+correlated well-covered class ($\rho\ge0.5$). Products map to classes; 38 are estimated by CAPM betas on history.\\
+3 Mixes (frontier.py) & Resampled Markowitz frontier (7 points) inside the band with house-policy caps; house models;
+mean-CVaR (and a Black-Litterman variant); transition-aware mixes that limit taxable sales; glide paths.\\
+4 Plans (optimizer.py) & Each mix $\times$ Social Security claiming pairs (62--70, couple rule selectable) $\times$
+pension election $\times$ Roth conversion bracket (none/12/22/24\%) $\times$ withdrawal order; optional lifetime
+annuity (10/20/30\% of IRA money) when the client asks.\\
+5 Switching cost (transition/) & Per holding: capital-gains tax by lot (specific identification), surrender
+schedules, 1035 exchanges, tax-free IRA moves; options switch, phase over 2--3 years, partial, retain, each scored on
+the same futures; then joint schedules with one shared tax budget.\\
+6 Simulation (engine.py, tax.py, states.py) & 2,000 antithetic futures, yearly to the horizon. Returns and inflation
+drawn jointly (AR(1) inflation, persistence 0.72); each product has its own random stream so adding products never
+moves other results. Every year: wages and 401(k) limits, Social Security, RMDs, withdrawals in the chosen order,
+Roth conversions, federal tax (brackets, LTCG stacking, NIIT, taxable Social Security, OBBBA senior deduction), state
+tax for 50 states and DC, IRMAA, ACA premiums before 65; tax gross-up iterated to convergence.\\
+7 Evaluator (evaluator.py) & Hard limits, CE ranking, paired-bootstrap ties, 2\% hurdle; robustness re-ranking under
+other risk aversions and eight return models (normal, Student $t$, bootstrap, GARCH, Heston, regime-switching,
+Merton jumps, $t$-copula).\\
+8 Recommendation (recommendation.py, backtest/) & Actions by year, back-test on monthly fund prices (1, 3, 5, 10
+years, rolling windows, Sharpe-difference test), crisis replays, alternatives table (Reg BI), FINRA 2330 notes,
+disclosures.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Key formulas}
+\textbf{Roth conversions.} In each retired year before the RMD age, convert
+$x_t=\min\{B_k+D-I_t,\;\text{IRA}_t\}$ where $B_k$ is the top of bracket $k$, $D$ the standard deduction and $I_t$
+other ordinary income (pension, RMD, withdrawals, taxable Social Security); before 65 the household's ACA income is
+kept under 400\% of the poverty line; from 63 MAGI is kept under the first IRMAA tier (it sets Medicare premiums two
+years later). The tax is paid from the taxable account.\\
+\textbf{Social Security.} Benefit = PIA $\times$ claiming factor (70\% at 62 to 124\% at 70, 2026 bend points);
+survivor gets the larger benefit; taxable share by the provisional-income formula.\\
+\textbf{Annuity.} Payout rate $= L/a_x$, with $a_x$ the life (or last-survivor) annuity factor from the IRS 2026
+mortality table at the consensus Treasury rate, and load $L$ calibrated to a published SPIA quote (male 65:
+8.41\%); a woman of 65 then gets 8.00\% against 8.06\% quoted.\\
+\textbf{Switch cost.} $\sum_h \big[\tau_h\cdot\max(0,\text{sold}_h\cdot g_h) + e_h\cdot\text{sold}_h\big]$ with
+gain share $g_h$, the client's marginal LTCG or ordinary rate $\tau_h$ (federal + state + NIIT) and exit charge $e_h$;
+zero tax inside IRAs and for 1035 exchanges.
+
+\section{Implementation}
+
+\begin{table}[H]
+\small
+\begin{tabularx}{\linewidth}{@{}P{3cm}L@{}}
+\toprule
+Engine & Python 3.12, NumPy, SciPy, HiGHS (MILP), pandas; about 65 modules in \texttt{src/}.\\
+API & FastAPI; long runs as background jobs with progress; \texttt{/api/run}, what-ifs, personas, data sources.\\
+Web app & React + TypeScript + Vite; one screen per engine step; light and dark themes; copilot panel.\\
+Storage & Neon Postgres (clients, analyses, activity, benchmark runs); falls back to local storage.\\
+Copilot & LangChain agent; self-hosted Ollama model by default (client data stays on the firm's servers) or Amazon Bedrock; the live demo uses Bedrock (AWS Mumbai) with fictional personas only; engine tools only.\\
+Deployment & Docker image; Render (live) and an Azure VM with Caddy HTTPS; access code in front of the app.\\
+Tests & 226 unit and integration tests (tax tables, Social Security, RMDs, annuity pricing, back-test leakage,
+stable random streams, golden baseline).\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\screenpair{figures/ui_candidates.jpg}{figures/ui_simulation.jpg}
+\caption{Step 3--4 (efficient frontier with the client's risk band, today's portfolio and every tested mix) and steps
+5--6 (wealth bands from 50 to 90 and the snapshot at 60, 70, 80 and 90).}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\screenpair{figures/ui_evaluator.jpg}{figures/ui_transition.jpg}
+\caption{Step 7 (limits, tie rule, verdict) and step 5's decision ledger (per-holding options and joint schedules).}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\screenpair{figures/ui_market.jpg}{figures/ui_copilot.jpg}
+\caption{Left: the market view, with the source of every product's numbers (J.P.\ Morgan, other firms, contractual
+rate or CAPM estimate). Right: the copilot beside a recommendation; it suggests questions, runs engine tools and
+asks before changing anything.}
+\end{figure}
+
+\section{Assumptions}
+
+\begin{table}[H]
+\small
+\begin{tabularx}{\linewidth}{@{}P{3.4cm}LP{4.2cm}@{}}
+\toprule
+\textbf{Area} & \textbf{Assumption} & \textbf{Source}\\
+\midrule
+Tax year & 2026 federal law incl.\ OBBBA (senior deduction to 2028), indexed with inflation after 2026 & IRS Rev.\ Proc.\ 2025-32, Notice 2025-67\\
+State tax & effective rates by state; state rules for pensions, IRA and Social Security & state revenue departments\\
+Medicare / ACA & IRMAA 2026 tiers, 2-year look-back; ACA 400\% cliff (enhanced credits ended 2025) & CMS 2026; HHS poverty guidelines\\
+RMDs & SECURE 2.0 start age (73 or 75), Uniform Lifetime Table & IRS Pub.\ 590-B\\
+Returns & 10--15 year forecasts, median of 11 firms; same forecast for every plan & firms' 2026--27 CMA reports\\
+Inflation & mean 2.5\%, volatility 1.9\%, AR(1) 0.72, correlated with returns & BLS CPI history\\
+Wages & flat in real terms until retirement (no promotions) & team assumption\\
+Health care & 12\% of spending, growing 1.5\% a year faster than prices & team assumption\\
+Fees & fund expense ratios; advisory fee per persona (0--1\%) & prospectuses, SEC EDGAR\\
+Mortality & IRS 2026 table; couples: first death drawn per future & IRS Notice 2025-40\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Personas}
+The brief asks for several documented personas. Each lists its own assumptions in \texttt{data/personas/}; all are
+fictional.
+
+\begin{table}[H]
+\footnotesize
+\begin{tabularx}{\linewidth}{@{}P{3.4cm}rrrrrL@{}}
+\toprule
+\textbf{Persona} & \textbf{Assets} & \textbf{Spend/yr} & \textbf{Retire} & \textbf{Risk} & \textbf{Liquidity} & \textbf{Tax profile, other income}\\
+\midrule
+Reference 2.3, CA & \$700k & \$60k & 60 & moderate & 12 mo & MFJ, 9.3\% state, \$180k wages, SS \$38k\\
+Married couple, CA & \$700k & \$64k & 60 & moderate & -- & MFJ, 6\% state, \$150k wages, SS \$36k, DB \$18k\\
+Single, 55, FL (annuity) & \$570k & \$55k & 63 & moderate & 12 mo & single, no state tax, \$120k, SS \$31k, DB \$12k\\
+Married, 40, NY (advisory) & \$700k & \$110k & 62 & aggressive & 6 mo & MFJ, 6.85\% state, \$260k, SS \$52k, 1\% fee\\
+Single, 62, TX (retired) & \$650k & \$42k & 62 & conservative & 24 mo & single, no state tax, SS \$26k\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Outcomes}
+
+\subsection{Personas (results file)}
+\texttt{results/results.csv} and \texttt{.json} hold one row per persona $\times$ strategy $\times$ age (60, 70, 80, 90)
+$\times$ return model, with a fixed 29-column schema (464 rows).
+
+\begin{table}[H]
+\small
+\begin{tabularx}{\linewidth}{@{}P{3.6cm}P{2.6cm}rL@{}}
+\toprule
+\textbf{Persona} & \textbf{Verdict} & \textbf{CE gain/yr} & \textbf{Recommended mix (main funds)}\\
+\midrule
+Reference 2.3, CA & best available (goal out of reach) & +\$8,662 & 61\% stocks incl.\ real estate; 1035 exchange; SS at 69; Roth to 12\%\\
+Married couple, CA & switch & +\$43,206 & broad index mix, MBS and corporate bonds\\
+Single, 55, FL & switch & +\$17,051 & about 61\% stocks; SS at 69\\
+Married, 40, NY & switch & +\$13,922 & about 76\% stocks; Roth to 24\% from 62\\
+Single, 62, TX & switch & +\$6,998 & short and mortgage bonds, small real assets\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+For the section 2.3 client (details in the Client Proposal) the brief's own proposal raises the chance of lasting to
+90 only from 59\% to 60\%; the recommended plan, reached through its chosen transition (a 1035 exchange into a 6.1\%
+guaranteed annuity and taxable sales phased over 2026--28), reaches 77\% and leaves \$621k instead of \$160k at 90 in a
+typical future, for a one-time cost of \$26,709 that it earns back by 54. Switching everything at once with the same
+exchange reaches 76.8\% for \$25,609; cashing the annuity into the funds instead, 73.5\%.
+
+\subsection{Validation against published advice}
+We collected 264 published cases (planner case studies, firm samples, a 400-advisor survey) and could run 100 of
+them with enough facts; 89 in the latest round. For each we compare the engine's plan with the published one.
+
+\begin{figure}[H]
+\centering
+\begin{minipage}{0.42\linewidth}\centering\includegraphics[width=\linewidth]{figures/benchmark.pdf}\end{minipage}\hfill
+\begin{minipage}{0.55\linewidth}\small
+\begin{tabularx}{\linewidth}{@{}Lr@{}}
+\toprule
+Stock-share gap, 39 households & 11.5 pts mean\\
+\quad median; within 10 pts & 10.0; 20 of 39\\
+\quad complete facts (17) & 10.6 pts\\
+\quad some facts assumed (20) & 13.1 pts\\
+Planners above the engine & +5.1 pts on average\\
+Social Security age (35) & 2.2 years off\\
+Advisor survey (16-case study) & $|z|=0.24$\\
+Distinct portfolios, 16 clients & 12\\
+\bottomrule
+\end{tabularx}
+\vspace{3pt}
+For scale: five planners advising one couple ranged from 30\% to 80\% stocks, and surveyed advisors differ by about
+19 points (one standard deviation).
+\end{minipage}
+\caption{Engine against published planners. Points near the diagonal agree; the shaded band is $\pm$10 points.}
+\end{figure}
+
+Final-review fixes (4 December): a client's held or proposed products keep the consensus market view but use the
+client's own contract costs (the brief's 1.00\% Nasdaq fund had been priced at a catalogue ETF's 0.18\%); the
+headline is re-scored with the chosen transition (1035 exchanges, phased sales), and ``switch everything now'' keeps
+the 1035 exchange; every results row uses 2,000 paths; a shortfall-depth measure (share of spending unpaid and years
+short) sits beside the pass/fail chance; several client proposals can be compared in one run; real-to-nominal
+conversion compounds inflation; the access-code gate issues a session token and limits guesses. Earlier in the
+round: real products instead of look-alikes (8 added; no change in 20 of 23 portfolios, but hidden
+costs such as a surrender charge are now caught); stable random streams per product; a selectable couple's claiming
+rule; an opt-in lifetime annuity (when chosen freely it matched planners in 1 of 12 cases, so it is the client's
+choice). A ``middle of the band'' tie rule changed only 3 of 89 picks and stays optional.
+
+\begin{figure}[H]
+\centering
+\screenpair{figures/ui_backtest.jpg}{figures/ui_confidence.jpg}
+\caption{Left: the back-test screen (whole period, recent 1/3/5/10-year windows, the Sharpe-difference test and every
+mix tested). Right: confidence checks: other risk aversions, alternative forecasts, return models, crisis replays and
+the 2008--09 stress test at retirement.}
+\end{figure}
+
+\subsection{Back-test}
+On the 16-case study, the engine's plans returned 0.67 per unit of risk on 2007--2026 history against 0.78 for a
+plain 60/40 mix: history does not favour the engine's lower-stock plans. Back-testing today's plan, the proposal(s) and the recommendation on their own history
+(October 2014 or earlier) gives every persona its 10-year window except the Texas retiree, whose recommended mix
+holds a managed-futures fund launched in 2019. For the 2.3 client, the recommendation led over 3 and 5 years (break-even
+after 23 and 47 months) but trailed today's portfolio over 10 and 12 (Bitcoin and REITs); no difference is significant
+(p = 0.26). We report this as evidence, not proof; the recommendation rests on forward-looking forecasts.
+
+\section{Limitations and next steps}
+\begin{itemize}
+\item \textbf{Leans to bonds.} The 2026 consensus gives stocks a small premium over bonds, so the engine holds about
+5 points less stock than planners, most for clients under 50. Next: a risk-aware yardstick (time-separable CE) and a
+documented equity-premium view.
+\item \textbf{Back-test windows.} The comparison of all 22 mixes uses their common window (June 2020--November 2026
+for most personas); the 1/3/5/10-year windows and break-even months are computed on today's plan, the proposal(s)
+and the recommendation alone, which reach October 2014 or earlier.
+\item \textbf{The yardstick's risk aversion is diluted.} The default certainty equivalent pools paid spending and
+wealth left at the evaluation age into one level before applying risk aversion; because paid spending is nearly the
+same on every path, the effective risk aversion on the risky part is about 0.05--0.8 rather than the stated 2--5.
+This is why plans sit low in the risk band and annuities rarely win. A time-separable form is built
+(\texttt{MOMO\_CE\_FORM=time\_separable}) but needs a decided bequest valuation before it can be the default.
+\item \textbf{Income before retirement.} Wages are taxed, but the part not spent before retirement is not saved unless
+the client enters 401(k) or other contributions; a client with spare income is therefore shown as poorer at
+retirement than they are (the proposal shows saving \$15,000 a year lifts the 2.3 client from 77\% to 89\%).
+\item \textbf{Couples without spouse details} are modelled as one household to the planning age (no survivor
+Social Security switch, no mortality); with the spouse's age, sex and benefit entered, both are modelled.
+\item \textbf{Simplifications.} Flat real wages; state tax by effective rate plus main rules; long-term care only
+when a cost is given; heirs pay one flat rate on pre-tax money; no step-up in cost basis at death (overstates the tax
+on taxable wealth left to heirs), no estate tax, no AMT; the client's cash reserve (liquidity need) shapes the risk
+profile but is not held in the portfolio; a full one-year Roth conversion in a proposal is replaced by
+bracket-limited conversions.
+\item \textbf{Simulation precision.} Each analysis uses 2,000 paired futures (fixed seed), and so does every results-file
+row. Between 2,000 and 4,000 paths, median wealth moves by under 1\% and the chance of lasting
+by under 1 point (standard error about 1 point); the bad-case (10th percentile) wealth still moves by 2--6\%. Next: 10,000 paths for the final figures.
+\item \textbf{Crisis replays use asset-class histories.} Most funds did not exist in 2000--02 or 2008--09, so the
+replays apply each asset class's returns in those years (index stand-ins listed in \texttt{dataset/proxy\_mapping.csv}),
+not the funds' own.
+\item \textbf{Year-one reconciliation} compares the engine with a hand calculation for deferrals, employer match,
+RMDs and fund fees (fees measured as the difference against a zero-fee run): exact for the four working personas, within 7\% for
+the retiree, whose spending is withdrawn before fees are charged.
+\item \textbf{Ground truth quality.} Published cases omit facts (state, cost basis, account split); we filled them and
+flagged them; results on complete cases are better (10.6 vs 13.1 points).
+\end{itemize}
+
+\section{Responsible AI, data and compliance}
+\textbf{No AI in the decision path.} Recommendations come from deterministic code; the same inputs give the same
+output. \textbf{Copilot guardrails} (with reference to the NIST AI Risk Management Framework and FINRA Notice
+24-09): it runs on a self-hosted model by default (Amazon Bedrock is an option, in which case prompts are processed by AWS under its data terms); it can only call listed engine tools; what-ifs are limited to five typed
+kinds, scored by the engine; every number in its text is matched against the run and unmatched figures are flagged;
+changes to client data or the product catalogue are proposals the advisor must approve; web fetches are limited to
+public URLs. \textbf{PII.} Personas are fictional; client data stays in the firm's database; the app sits behind an
+access code; secrets are kept out of the repository and the submission script refuses to package them.
+\textbf{Data and licences.} Public sources only (FRED, BLS, BEA, Treasury, IRS, SSA, CMS, SEC EDGAR, firms' published
+CMAs); Yahoo prices are labelled unofficial and only derived returns are redistributed (DATA\_LICENSES.md). Values we
+could not verify are marked unverified; synthetic data appears only in tests and is labelled. \textbf{Compliance
+notes in the output}: FINRA Rule 2330 for annuity exchanges, Reg BI alternatives table, FINRA 2210-style disclosures
+on hypothetical projections. \textbf{AI-assisted work.} Parts of the code, tests and these documents were written
+with an AI coding assistant (Claude Code) and reviewed by the team; the problem framing, the finance
+specification and decisions are the team's.
+
+\section{Reproducing the results}
+\texttt{pip install -r requirements.txt}; \texttt{python scripts/make\_results.py} (results file and dataset);
+\texttt{python evaluation/run\_evaluation.py --no-llm} (16-case study); \texttt{python
+evaluation/ground\_truth/compare.py runs\_v12} (published-case comparison); \texttt{pytest}. The engine version is
+tagged \texttt{engine-final}.
+
+\end{document}

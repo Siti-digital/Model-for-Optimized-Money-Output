@@ -1,0 +1,1 @@
+{"case_id": "PLAN-002", "source_family": "PLAN", "completeness": "complete", "age": 58, "verdict": "switch", "engine_equity": 0.6, "equity_range": [0.6, 0.75], "published_equity": 0.7, "gap": 0.09999999999999998, "success": 0.986, "n_paths": 2000, "engine_commit": "1d36d11", "seconds": 135}

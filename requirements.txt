@@ -1,0 +1,30 @@
+fastapi==0.115.0
+uvicorn==0.55.0
+pydantic==2.13.4
+numpy==2.0.2
+scipy==1.14.1
+httpx==0.29.0
+# Owl retirement planner (withdrawal strategy "owl") and its solver
+owlplanner==2026.11.19
+highspy==1.16.0
+pandas==3.1.1
+loguru==0.8.0
+# GARCH fits for the "garch" return model
+arch==9.0.0
+# Catalogue agent and copilot (LangChain on Ollama, or an OpenAI-compatible API such as Bedrock) and its web tools
+langchain==1.5.2
+langchain-core==1.8.5
+langchain-ollama==1.2.0
+langchain-openai==1.8.5
+langgraph==1.2.24
+requests==2.34.2
+beautifulsoup4==4.15.0
+lxml==6.2.1
+trafilatura==2.4.0
+pypdf==7.2.0
+ddgs==9.16.1
+# firm database: SQLite by default, Postgres (Neon) when DATABASE_URL is set
+SQLAlchemy==2.1.9
+psycopg[binary]==3.3.9
+python-multipart==0.0.34
+openpyxl==3.1.5
