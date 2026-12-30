@@ -10,9 +10,6 @@ Use the Azure deployment to run the final engine:
 - **Backup link (Render):** https://momo-ggbn.onrender.com (a free instance, so the first load can take a minute
   while it wakes up)
 
-Both links open a page called **Wiggle Land**. Type the access code **`LPLFINANCIALWEALTHMANAGER`** on that page to get
-into the engine. The code is checked on the server and stays valid in your browser for 30 days.
-
 Engine version: git tag `engine-final` plus the fixes listed in `git log`.
 
 ## Submission contents
@@ -108,10 +105,10 @@ Backend (Python 3.12, the version the Docker image uses):
 
 ```bash
 pip install -r requirements.txt
-MOMO_GATE=off uvicorn api.server:app --reload --port 8765
+uvicorn api.server:app --reload --port 8765
 ```
 
-`MOMO_GATE=off` skips the Wiggle Land access page on your own machine. Leave it out to keep the page.
+The optional access-code gate (`api/gate.py`) is off by default; set `MOMO_GATE=on` to enable it.
 
 Frontend (Node 20+), in another terminal:
 

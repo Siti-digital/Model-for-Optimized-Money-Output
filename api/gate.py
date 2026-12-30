@@ -9,7 +9,8 @@ The cookie holds a session token derived from the hash (HMAC), never the code it
 per client address (MAX_FAILS in WINDOW_S seconds, then 429), so the code cannot be guessed online.
 
 Env:
-  MOMO_GATE=off          turn the gate off (local dev, tests)
+  MOMO_GATE=off          turn the gate off (default)
+  MOMO_GATE=on           enable the API gate
   MOMO_GATE_SHA256=<hex> use another code: sha256 of the code in UPPER CASE (set it in the server's environment;
                          the default below is kept only so an unconfigured server is not left open)
 """
@@ -64,7 +65,7 @@ def _hash(code: str) -> str:
 
 
 def gate_enabled() -> bool:
-    return os.environ.get("MOMO_GATE", "on").lower() not in {"off", "0", "false", "no"}
+    return os.environ.get("MOMO_GATE", "off").lower() not in {"off", "0", "false", "no"}
 
 
 def _token() -> str:
